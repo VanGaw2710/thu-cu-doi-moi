@@ -1,0 +1,623 @@
+{
+ "crawled_at": "2026-12-07",
+ "source": "dienmayxanh.com · khối \"Sản phẩm thường mua cùng\" (API Product/GetProductBoughtTogether) · THẬT",
+ "stats": {
+  "tivi": {
+   "queried": 14,
+   "withItems": 14
+  },
+  "may-lanh": {
+   "queried": 52,
+   "withItems": 52
+  }
+ },
+ "cates": {
+  "may-lanh": {
+   "groups": [
+    {
+     "cate": "Dịch vụ vệ sinh, bảo dưỡng",
+     "n": 51,
+     "items": [
+      {
+       "code": "4241412000773",
+       "name": "Vệ Sinh Máy Lạnh Treo Tường",
+       "cate": "Dịch vụ vệ sinh, bảo dưỡng",
+       "image": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/12838/325121/ve-sinh-may-lanh-tu-1-hp-2-5-hp-thumb-638652943332856802-300x300.jpg",
+       "price": 200000,
+       "sys": 200000,
+       "pct": 0,
+       "n": 51
+      }
+     ]
+    },
+    {
+     "cate": "Máy tạo ẩm",
+     "n": 29,
+     "items": [
+      {
+       "code": "4842053001413",
+       "name": "Máy tạo độ ẩm Deerma F628 5 lít",
+       "cate": "Máy tạo ẩm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4842053001413-dmx-530-20261117-600x600.jpg",
+       "price": 499000,
+       "sys": 590000,
+       "pct": 15,
+       "n": 6
+      },
+      {
+       "code": "4842053001437",
+       "name": "Máy tạo ẩm khuếch tán tinh dầu FUJIHOME HM09UV1 9 lít",
+       "cate": "Máy tạo ẩm",
+       "image": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/9659/344614/may-tao-am-khuech-tan-tinh-dau-fujihome-hm09uv1-thumb-638934926280982441-300x300.jpg",
+       "price": 1150000,
+       "sys": 1519000,
+       "pct": 24,
+       "n": 6
+      },
+      {
+       "code": "4842053001436",
+       "name": "Máy tạo ẩm khuếch tán tinh dầu FUJIHOME HM09UV2 9 lít",
+       "cate": "Máy tạo ẩm",
+       "image": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/9659/344613/may-tao-am-khuech-tan-tinh-dau-fujihome-hm09uv2-thumb-638934928811818483-300x300.jpg",
+       "price": 1290000,
+       "sys": 1640000,
+       "pct": 21,
+       "n": 6
+      },
+      {
+       "code": "4842053001439",
+       "name": "Máy tạo ẩm khuếch tán tinh dầu FUJIHOME HM06E 6 lít",
+       "cate": "Máy tạo ẩm",
+       "image": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/9659/344616/may-tao-am-khuech-tan-tinh-dau-fujihome-hm06e-thumb-638934920549231337-300x300.jpg",
+       "price": 720000,
+       "sys": 939000,
+       "pct": 23,
+       "n": 5
+      },
+      {
+       "code": "4842053001438",
+       "name": "Máy tạo ẩm khuếch tán tinh dầu FUJIHOME HM04EUV",
+       "cate": "Máy tạo ẩm",
+       "image": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/9659/344615/may-tao-am-khuech-tan-tinh-dau-fujihome-hm04euv-thumb-638934923242689158-300x300.jpg",
+       "price": 750000,
+       "sys": 984000,
+       "pct": 23,
+       "n": 4
+      },
+      {
+       "code": "4842053001435",
+       "name": "Máy tạo ẩm khuếch tán tinh dầu FUJIHOME HM10UV-WIFI 10 lít",
+       "cate": "Máy tạo ẩm",
+       "image": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/9659/344612/may-tao-am-khuech-tan-tinh-dau-fujihome-hm10uv-wifi-thumb-638934931526919815-300x300.jpg",
+       "price": 1690000,
+       "sys": 2180000,
+       "pct": 22,
+       "n": 2
+      }
+     ]
+    },
+    {
+     "cate": "Ổ cắm - Phích cắm",
+     "n": 14,
+     "items": [
+      {
+       "code": "4844152000043",
+       "name": "Ổ cắm điện Comet 4 lỗ 5m CES10405",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4844152000043-231230-standard-20261104-600x600.png",
+       "price": 189000,
+       "sys": 225000,
+       "pct": 16,
+       "n": 3
+      },
+      {
+       "code": "2003122914300",
+       "name": "Ổ cắm điện Điện Quang 3 lỗ 2m 002A-02",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/Products/Images/346/75291/o-cam-3-lo-day-2m-dien-quang-002a-02-300x300.jpg",
+       "price": 130000,
+       "sys": 140000,
+       "pct": 7,
+       "n": 2
+      },
+      {
+       "code": "4844152000042",
+       "name": "Ổ cắm điện Comet 7 lỗ 3m CES4433",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4844152000042-231229-gallery-20261102-600x600.png",
+       "price": 195000,
+       "sys": 236000,
+       "pct": 17,
+       "n": 2
+      },
+      {
+       "code": "4844152000050",
+       "name": "Ổ cắm điện Sunhouse 3 lỗ 2.5m SHE-OC2-3R",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4844152000050-232089-cord-20261102-600x600.png",
+       "price": 200000,
+       "sys": 235000,
+       "pct": 14,
+       "n": 1
+      },
+      {
+       "code": "4844152000035",
+       "name": "Ổ cắm điện Comet 4 lỗ 2 USB 3m CES4223",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4844152000035-222420-cord-20261102-600x600.png",
+       "price": 259000,
+       "sys": 315000,
+       "pct": 17,
+       "n": 1
+      },
+      {
+       "code": "4844152000045",
+       "name": "Ổ cắm điện Điện Quang 3 lỗ 5m ĐQ ESKHP 3RW",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4844152000045-231233-gallery-20261102-600x600.png",
+       "price": 260000,
+       "sys": 280000,
+       "pct": 7,
+       "n": 1
+      },
+      {
+       "code": "4844152000047",
+       "name": "Ổ cắm điện Điện Quang 5 lỗ 2 USB 5m ECO ĐQ ESK 5WR 5ECO 2A",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/Products/Images/346/231231/dien-quang-5-lo-2-usb-2m-eco-dq-esk-5wr-300x300.jpg",
+       "price": 340000.0,
+       "sys": 340000.0,
+       "pct": 0,
+       "n": 1
+      },
+      {
+       "code": "4844152000034",
+       "name": "Ổ cắm điện Comet 3 lỗ 2 USB 3m CES5303",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4844152000034-222412-cord-20261102-600x600.png",
+       "price": 220000,
+       "sys": 280000,
+       "pct": 21,
+       "n": 1
+      },
+      {
+       "code": "2003122914600",
+       "name": "Ổ cắm điện Điện Quang 5 lỗ 2m SM-750SL",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/2003122914600-183658-plain-20261104-600x600.png",
+       "price": 250000,
+       "sys": 270000,
+       "pct": 7,
+       "n": 1
+      },
+      {
+       "code": "4844152000046",
+       "name": "Ổ cắm điện Điện Quang 6 lỗ 5m ECO ĐQ ESK 5WR 6ECO",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4844152000046-231232-cord-20261102-600x600.png",
+       "price": 160000,
+       "sys": 200000,
+       "pct": 20,
+       "n": 1
+      }
+     ]
+    },
+    {
+     "cate": "Máy lọc không khí",
+     "n": 8,
+     "items": [
+      {
+       "code": "4843639000128",
+       "name": "Máy lọc không khí Daikin MC30YVM7 25W",
+       "cate": "Máy lọc không khí",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4843639000128-280245-clean-20261102-600x600.png",
+       "price": 3990000,
+       "sys": 4503000,
+       "pct": 11,
+       "n": 2
+      },
+      {
+       "code": "4843639000249",
+       "name": "Máy lọc không khí Philips AC2220/10 28W",
+       "cate": "Máy lọc không khí",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4843639000249-344426-clean-20261102-600x600.png",
+       "price": 5990000,
+       "sys": 6790000,
+       "pct": 11,
+       "n": 1
+      },
+      {
+       "code": "4843639000175",
+       "name": "Máy lọc không khí kết hợp quạt LG PuriCare AeroTower Hit FS15GPBK0.ABAE 40W",
+       "cate": "Máy lọc không khí",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4843639000175-317161-standard-20261104-600x600.png",
+       "price": 12990000,
+       "sys": 16500000,
+       "pct": 21,
+       "n": 1
+      },
+      {
+       "code": "4843639000165",
+       "name": "Máy lọc không khí LG PuriCare Aero Furniture AS20GPWU0 màu trắng 28W",
+       "cate": "Máy lọc không khí",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4843639000165-309908-gallery-20261102-600x600.png",
+       "price": 11750000,
+       "sys": 15750000,
+       "pct": 25,
+       "n": 1
+      },
+      {
+       "code": "4843639000187",
+       "name": "Máy lọc không khí Sharp FP-J30E-A 50W",
+       "cate": "Máy lọc không khí",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4843639000187-199064-clean-20261102-600x600.png",
+       "price": 2390000,
+       "sys": 2610000,
+       "pct": 8,
+       "n": 1
+      },
+      {
+       "code": "4843639000190",
+       "name": "Máy lọc không khí Sharp FP-J60E-W 38W",
+       "cate": "Máy lọc không khí",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4843639000190-202542-clean-20261102-600x600.png",
+       "price": 5990000,
+       "sys": 7197000,
+       "pct": 16,
+       "n": 1
+      },
+      {
+       "code": "4843639000123",
+       "name": "Máy lọc không khí Levoit Core 200s 26W",
+       "cate": "Máy lọc không khí",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4843639000123-273031-clean-20261102-600x600.png",
+       "price": 2690000,
+       "sys": 2936000,
+       "pct": 8,
+       "n": 1
+      }
+     ]
+    }
+   ]
+  },
+  "tivi": {
+   "groups": [
+    {
+     "cate": "Khung treo Tivi",
+     "n": 13,
+     "items": [
+      {
+       "code": "1394324000002",
+       "name": "Khung treo Tivi 44-65 inch Điện máy XANH DMX65T",
+       "cate": "Khung treo Tivi",
+       "image": "https://cdn.tgdd.vn/Products/Images/5005/328441/khung-treo-tivi-44-65-inch-dmx65t-thumb-600x600.jpg",
+       "price": 261000,
+       "sys": 290000,
+       "pct": 10,
+       "n": 4
+      },
+      {
+       "code": "0160073000039",
+       "name": "Khung treo Tivi 42-65 inch Cố định Camel CMT65",
+       "cate": "Khung treo Tivi",
+       "image": "https://cdn.tgdd.vn/Products/Images/5005/99730/khung-treo-tivi-khung-treo-tivi-42-65-inch-co-dinh-camel-cmt65-600x600.jpg",
+       "price": 210000,
+       "sys": 350000,
+       "pct": 40,
+       "n": 2
+      },
+      {
+       "code": "1394324000006",
+       "name": "Khung treo Tivi 44-65 inch Xoay Điện máy XANH DMX65X",
+       "cate": "Khung treo Tivi",
+       "image": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/5005/330073/khung-treo-tivi-44-65-inch-xoay-dmx65x-thumb-638629657727235304-300x300.jpg",
+       "price": 711000,
+       "sys": 790000,
+       "pct": 10,
+       "n": 2
+      },
+      {
+       "code": "0164324000007",
+       "name": "Khung treo Tivi 32-70 inch Đa năng Văn Thành X5",
+       "cate": "Khung treo Tivi",
+       "image": "https://cdn.tgdd.vn/Products/Images/5005/249294/32-60-inch-da-nang-van-thanh-x5-1-300x300.jpg",
+       "price": 550000,
+       "sys": 550000,
+       "pct": 0,
+       "n": 2
+      },
+      {
+       "code": "1394324000003",
+       "name": "Khung treo Tivi 66-85 inch Điện máy XANH DMX85T",
+       "cate": "Khung treo Tivi",
+       "image": "https://cdn.tgdd.vn/Products/Images/5005/328442/khung-treo-tivi-66-85-inch-dmx85t-thumb-600x600.jpg",
+       "price": 351000,
+       "sys": 390000,
+       "pct": 10,
+       "n": 1
+      },
+      {
+       "code": "0160073000111",
+       "name": "Khung treo Tivi 37-63 inch Nghiêng Cảnh Phong N6-4",
+       "cate": "Khung treo Tivi",
+       "image": "https://cdn.tgdd.vn/Products/Images/5005/113677/khung-treo-tivi-37-63-inch-nghieng-canh-phong-n6-4-avatar-600x600.jpg",
+       "price": 222000,
+       "sys": 370000,
+       "pct": 40,
+       "n": 1
+      },
+      {
+       "code": "0164324000004",
+       "name": "Khung treo Tivi 37-65 inch Cố định Văn Thành VT-42",
+       "cate": "Khung treo Tivi",
+       "image": "https://cdn.tgdd.vn/Products/Images/5005/253385/37-65-inch-co-dinh-van-thanh-vt-421.-600x600.jpg",
+       "price": 210000,
+       "sys": 350000,
+       "pct": 40,
+       "n": 1
+      }
+     ]
+    },
+    {
+     "cate": "Thiết bị chống giật, ổn áp",
+     "n": 12,
+     "items": [
+      {
+       "code": "1214339000005",
+       "name": "Ổn áp Robot 1 pha 3KVA 140",
+       "cate": "Thiết bị chống giật, ổn áp",
+       "image": "https://cdn.tgdd.vn/Products/Images/9055/228051/robot-3kva-140-300x300.jpg",
+       "price": 3190000,
+       "sys": 5390000,
+       "pct": 40,
+       "n": 5
+      },
+      {
+       "code": "1214339000007",
+       "name": "Ổn áp Robot 1 pha 5KVA 140",
+       "cate": "Thiết bị chống giật, ổn áp",
+       "image": "https://cdn.tgdd.vn/Products/Images/9055/228053/robot-5kva-140-300x300.jpg",
+       "price": 3990000,
+       "sys": 6660000,
+       "pct": 40,
+       "n": 2
+      },
+      {
+       "code": "1214339000004",
+       "name": "Ổn áp Robot 1 pha 2KVA 90",
+       "cate": "Thiết bị chống giật, ổn áp",
+       "image": "https://cdn.tgdd.vn/Products/Images/9055/228050/robot-2kva-90-300x300.jpg",
+       "price": 2390000,
+       "sys": 4030000,
+       "pct": 40,
+       "n": 1
+      },
+      {
+       "code": "1214339000006",
+       "name": "Ổn áp Robot 1 pha 3KVA 90",
+       "cate": "Thiết bị chống giật, ổn áp",
+       "image": "https://cdn.tgdd.vn/Products/Images/9055/228052/robot-3kva-90-300x300.jpg",
+       "price": 3290000,
+       "sys": 5540000,
+       "pct": 40,
+       "n": 1
+      },
+      {
+       "code": "1214339000017",
+       "name": "Biến thế tròn Robot RT1P1500A 1.5 KVA",
+       "cate": "Thiết bị chống giật, ổn áp",
+       "image": "https://cdn.tgdd.vn/Products/Images/9055/278794/bien-the-tron-robot-1500va-rt1p1500a-050522-085111-600x600.jpg",
+       "price": 690000,
+       "sys": 1160000,
+       "pct": 40,
+       "n": 1
+      },
+      {
+       "code": "1214339000003",
+       "name": "Ổn áp Robot 1 pha 2KVA 140",
+       "cate": "Thiết bị chống giật, ổn áp",
+       "image": "https://cdn.tgdd.vn/Products/Images/9055/228049/robot-2kva-140-300x300.jpg",
+       "price": 2350000,
+       "sys": 3960000,
+       "pct": 40,
+       "n": 1
+      },
+      {
+       "code": "1214339000014",
+       "name": "Biến thế Robot UT1P3000A - AP15 3KVA",
+       "cate": "Thiết bị chống giật, ổn áp",
+       "image": "https://cdn.tgdd.vn/Products/Images/9055/278791/bien-the-robot-3k-ap15-ut1p3000a-050522-091945-600x600.jpg",
+       "price": 1290000,
+       "sys": 2230000,
+       "pct": 42,
+       "n": 1
+      }
+     ]
+    },
+    {
+     "cate": "Ổ cắm - Phích cắm",
+     "n": 5,
+     "items": [
+      {
+       "code": "4844152000046",
+       "name": "Ổ cắm điện Điện Quang 6 lỗ 5m ECO ĐQ ESK 5WR 6ECO",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4844152000046-231232-cord-20261102-600x600.png",
+       "price": 160000,
+       "sys": 200000,
+       "pct": 20,
+       "n": 1
+      },
+      {
+       "code": "4844152000042",
+       "name": "Ổ cắm điện Comet 7 lỗ 3m CES4433",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/4844152000042-231229-gallery-20261102-600x600.png",
+       "price": 195000,
+       "sys": 236000,
+       "pct": 17,
+       "n": 1
+      },
+      {
+       "code": "4844152000047",
+       "name": "Ổ cắm điện Điện Quang 5 lỗ 2 USB 5m ECO ĐQ ESK 5WR 5ECO 2A",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/Products/Images/346/231231/dien-quang-5-lo-2-usb-2m-eco-dq-esk-5wr-300x300.jpg",
+       "price": 340000,
+       "sys": 340000,
+       "pct": 0,
+       "n": 1
+      },
+      {
+       "code": "2003122914700",
+       "name": "Ổ cắm điện Điện Quang 5 lỗ 5m SM750SL",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/2003122914700-75336-plain-20261104-600x600.png",
+       "price": 310000,
+       "sys": 330000,
+       "pct": 6,
+       "n": 1
+      },
+      {
+       "code": "2003122914600",
+       "name": "Ổ cắm điện Điện Quang 5 lỗ 2m SM-750SL",
+       "cate": "Ổ cắm - Phích cắm",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/2003122914600-183658-plain-20261104-600x600.png",
+       "price": 250000,
+       "sys": 270000,
+       "pct": 7,
+       "n": 1
+      }
+     ]
+    },
+    {
+     "cate": "Loa",
+     "n": 5,
+     "items": [
+      {
+       "code": "3040875000392",
+       "name": "Loa thanh LG S20A",
+       "cate": "Loa",
+       "image": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/2162/339489/loa-thanh-lg-s20a-thumb-638858412574316452-300x300.jpg",
+       "price": 2540000.0,
+       "sys": 2540000.0,
+       "pct": 0,
+       "n": 2
+      },
+      {
+       "code": "0161031000400",
+       "name": "Loa thanh Xiaomi Soundbar Pro 2.0 ch",
+       "cate": "Loa",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/0161031000400-thumb530-20261116-cd5eb587.jpg",
+       "price": 2990000.0,
+       "sys": 2990000.0,
+       "pct": 0,
+       "n": 1
+      },
+      {
+       "code": "3040880000191",
+       "name": "Loa kéo karaoke BOBOS BS-989",
+       "cate": "Loa",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/3040880000191-thumb530-20261116-b35a5344.jpg",
+       "price": 22760000,
+       "sys": 22760000,
+       "pct": 0,
+       "n": 1
+      },
+      {
+       "code": "3040875000398",
+       "name": "Bộ loa thanh Samsung HW-B450F/XV",
+       "cate": "Loa",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/3040875000398-thumb530-20261116-f9904204.jpg",
+       "price": 4490000.0,
+       "sys": 4490000.0,
+       "pct": 0,
+       "n": 1
+      }
+     ]
+    },
+    {
+     "cate": "Điều khiển Tivi",
+     "n": 3,
+     "items": [
+      {
+       "code": "0160073000120",
+       "name": "Điều khiển Tivi LCD-LED Sony COSANO RM-SN01 Đen",
+       "cate": "Điều khiển Tivi",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/0160073000120-dmx-530-20261117-600x600.jpg",
+       "price": 80000,
+       "sys": 80000,
+       "pct": 0,
+       "n": 2
+      },
+      {
+       "code": "0160073000374",
+       "name": "Điều khiển Tivi LCD-LED Sony COSANO RM-SN02 Đen",
+       "cate": "Điều khiển Tivi",
+       "image": "https://cdn.tgdd.vn/2026/11/timerseo/0160073000374-dmx-530-20261117-600x600.jpg",
+       "price": 100000.0,
+       "sys": 100000.0,
+       "pct": 0,
+       "n": 1
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "byProduct": {
+  "1751098000073": [
+   "4844152000043",
+   "4241412000773"
+  ],
+  "3051098001594": [
+   "4842053001439"
+  ],
+  "1751098000027": [
+   "4842053001413",
+   "4241412000773"
+  ],
+  "1751098000160": [
+   "4843639000249",
+   "4241412000773"
+  ],
+  "1751098000159": [
+   "4842053001439",
+   "4241412000773"
+  ],
+  "1751098000150": [
+   "4842053001437",
+   "4241412000773"
+  ],
+  "1751098000151": [
+   "4842053001413",
+   "4241412000773"
+  ],
+  "1751098000123": [
+   "4241412000773"
+  ],
+  "1751098000124": [
+   "4842053001438",
+   "4241412000773",
+   "4843639000175"
+  ],
+  "1751098000134": [
+   "4842053001439",
+   "4241412000773",
+   "4844152000050"
+  ],
+  "1751098000131": [
+   "4842053001439",
+   "4241412000773"
+  ],
+  "1751098000132": [
+   "4844152000043",
+   "4241412000773"
+  ],
+  "1751098000133": [
+   "4842053001436",
+   "4241412000773"
+  ]
+ },
+ "note": "Crawl 07/12/2026: gọi 250 mã (193 mã tivi/máy lạnh trong catalog.json + 57 mã đang bán trên listing live) — 66 mã có \"thường mua cùng\" (13 mã của catalog, đều máy lạnh). stats bên dưới = lượt chạy lại chỉ 66 mã có data."
+}

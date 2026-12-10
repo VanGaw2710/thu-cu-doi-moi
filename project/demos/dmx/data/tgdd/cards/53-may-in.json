@@ -1,0 +1,2281 @@
+{
+ "slug": "may-in",
+ "name": "Máy in",
+ "cate_id": "48",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/may-in",
+ "total_on_site": 42,
+ "crawled_at": "2026-11-25 16:15",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "3640045000017",
+   "model_id": "194523",
+   "cms_id": "115902",
+   "name": "Máy in laser trắng đen Brother HL-L2321D",
+   "model_name": "Máy in laser trắng đen đơn năng Brother HL-L2321D",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/may-in-laser-brother-hl-l2321d",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3640045000017-thumb530-20261116-da10e7ba.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3290000,
+   "original": 3490000,
+   "discount_pct": 5,
+   "labels": [],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "In 30 trang/phút",
+    "250-2500 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3290000,
+     "original": 3490000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 22092,
+   "sold": "Đã bán 21,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "3640045000027",
+   "model_id": "194524",
+   "cms_id": "205982",
+   "name": "Máy in laser trắng đen Canon LBP6030W Wifi",
+   "model_name": "Máy in laser trắng đen đơn năng Canon LBP6030W Wifi",
+   "variant": null,
+   "brand": "Canon",
+   "url": "https://www.thegioididong.com/may-in/may-in-laser-canon-lbp-6030w-wifi",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3640045000027-thumb530-20261116-bed8f01e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3890000,
+   "original": 4090000,
+   "discount_pct": 4,
+   "labels": [],
+   "chips": [
+    "In 1 mặt",
+    "Wifi",
+    "In 18 trang/phút",
+    "200-800 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3890000,
+     "original": 4090000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6761,
+   "sold": "Đã bán 6,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "3641131000063",
+   "model_id": "194531",
+   "cms_id": "311351",
+   "name": "Máy in phun màu HP Smart Tank 580 Wifi (1F3Y2A)",
+   "model_name": "Máy in phun màu đa năng HP Smart Tank 580 Wifi (1F3Y2A)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/hp-smart-tank-580-wifi-1f3y2a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000063-thumb530-20261116-99a2df9c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3490000,
+   "original": 3690000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 22 trang/phút",
+    "400-800 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3490000,
+     "original": 3690000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6325,
+   "sold": "Đã bán 6,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "3641131000126",
+   "model_id": "224055",
+   "cms_id": "370757",
+   "name": "Máy in phun màu đa năng Epson L3350 Wifi (C11CL62503)",
+   "model_name": "Máy in phun màu đa năng Epson L3350 Wifi (C11CL62503)",
+   "variant": null,
+   "brand": "Epson",
+   "url": "https://www.thegioididong.com/may-in/may-in-phun-mau-da-nang-epson-l3350-wifi-c11cl62503",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000126-thumb530-20261116-3fdd2e4f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4590000,
+   "original": 5090000,
+   "discount_pct": 9,
+   "labels": [
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "Scan/Copy",
+    "Wifi",
+    "In 33 trang/phút"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4590000,
+     "original": 5090000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 123,
+   "sold": "Đã bán 122",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "3641131000113",
+   "model_id": "208855",
+   "cms_id": "367784",
+   "name": "Máy in laser trắng đen Pantum P2505W",
+   "model_name": "Máy in laser trắng đen đơn năng Pantum P2505W",
+   "variant": null,
+   "brand": "Pantum",
+   "url": "https://www.thegioididong.com/may-in/may-in-laser-trang-den-don-nang-pantum-p2505w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000113-thumb530-20261116-21c2e62a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2590000,
+   "original": 2890000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Wifi",
+    "In 23 trang/phút",
+    "2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2590000,
+     "original": 2890000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 58,
+   "sold": "Đã bán 58",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "3641131000103",
+   "model_id": "194558",
+   "cms_id": "343044",
+   "name": "Máy in nhiệt SingPC Print-311",
+   "model_name": "Máy in nhiệt SingPC Print-311",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-in/may-in-nhiet-singpc-print-311",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000103-thumb530-20261116-0915d6d3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1890000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "In 260 mm/s"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1890000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 57,
+   "sold": "Đã bán 57",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "3640045000003",
+   "model_id": "194521",
+   "cms_id": "115888",
+   "name": "Máy in laser trắng đen Brother HL-L2366DW Wifi",
+   "model_name": "Máy in laser trắng đen đơn năng Brother HL-L2366DW Wifi",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/may-in-laser-brother-hl-l2366dw",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3640045000003-thumb530-20261116-16f28571.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4290000,
+   "original": 4390000,
+   "discount_pct": 2,
+   "labels": [],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Wifi",
+    "In 30 trang/phút",
+    "250-2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4290000,
+     "original": 4390000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9559,
+   "sold": "Đã bán 9,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "3641131000095",
+   "model_id": "194551",
+   "cms_id": "335945",
+   "name": "Máy in phun màu Canon E410",
+   "model_name": "Máy in phun màu đa năng Canon E410",
+   "variant": null,
+   "brand": "Canon",
+   "url": "https://www.thegioididong.com/may-in/canon-e410",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000095-thumb530-20261116-f3320e78.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1390000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Scan/Copy",
+    "In 8 trang/phút",
+    "50-200 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1390000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3888,
+   "sold": "Đã bán 3,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "3641131000050",
+   "model_id": "194526",
+   "cms_id": "270160",
+   "name": "Máy in laser trắng đen HP LaserJet M211d (9YF82A)",
+   "model_name": "Máy in laser trắng đen đơn năng HP LaserJet M211d (9YF82A)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/laser-trang-den-hp-laserjet-m211d-9yf82a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000050-thumb530-20261116-17ae896a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3290000,
+   "original": 3590000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "In 29 trang/phút",
+    "200-2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3290000,
+     "original": 3590000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 8118,
+   "sold": "Đã bán 8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "3641131000076",
+   "model_id": "208225",
+   "cms_id": "320488",
+   "name": "Máy In phun màu Epson EcoTank L8050 Wifi (C11CK37501)",
+   "model_name": "Máy In phun màu đơn năng Epson EcoTank L8050 Wifi (C11CK37501)",
+   "variant": null,
+   "brand": "Epson",
+   "url": "https://www.thegioididong.com/may-in/phun-mau-epson-ecotank-l8050-wifi-c11ck37501",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000076-thumb530-20261116-84bd37dd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7890000,
+   "original": 8390000,
+   "discount_pct": 5,
+   "labels": [],
+   "chips": [
+    "In 1 mặt",
+    "Wifi",
+    "In 22 trang/phút",
+    "500-1000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7890000,
+     "original": 8390000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 180,
+   "sold": "Đã bán 180",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "3641131000114",
+   "model_id": "208856",
+   "cms_id": "367785",
+   "name": "Máy in laser trắng đen Pantum BM2310AW Wifi",
+   "model_name": "Máy in laser trắng đen đa năng Pantum BM2310AW Wifi",
+   "variant": null,
+   "brand": "Pantum",
+   "url": "https://www.thegioididong.com/may-in/may-in-laser-trang-den-da-nang-pantum-bm2310aw-wifi",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000114-thumb530-20261116-e78f16c4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3790000,
+   "original": 4590000,
+   "discount_pct": 17,
+   "labels": [],
+   "chips": [
+    "In 1 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 23 trang/phút",
+    "250-2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3790000,
+     "original": 4590000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10,
+   "sold": "Đã bán 10",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "3641131000079",
+   "model_id": "194541",
+   "cms_id": "328640",
+   "name": "Máy in nhiệt HPRT FT800 Wifi",
+   "model_name": "Máy in nhiệt HPRT FT800 Wifi",
+   "variant": null,
+   "brand": "Hprt",
+   "url": "https://www.thegioididong.com/may-in/hprt-ft800-bluetooth-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000079-thumb530-20261116-f3954fff.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1690000,
+   "original": 2290000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Wifi",
+    "In 100 mm/s"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1690000,
+     "original": 2290000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 1190000,
+     "original": 2290000,
+     "discount_pct": 48,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 119,
+   "sold": "Đã bán 119",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "3641131000102",
+   "model_id": "194557",
+   "cms_id": "343043",
+   "name": "Máy in nhiệt SingPC Print-211",
+   "model_name": "Máy in nhiệt SingPC Print-211",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-in/may-in-nhiet-singpc-print-211",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000102-thumb530-20261116-e5f5fa5b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "In 90 mm/s"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 30,
+   "sold": "Đã bán 30",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "3641131000100",
+   "model_id": "194555",
+   "cms_id": "338731",
+   "name": "Máy in phun màu Brother DCP-T530DW Wifi",
+   "model_name": "Máy in phun màu đa năng Brother DCP-T530DW Wifi",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/brother-dcp-t530dw-wifi",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000100-thumb530-20261116-879c789c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4590000,
+   "original": 4890000,
+   "discount_pct": 6,
+   "labels": [
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 27 trang/phút",
+    "50-1000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4590000,
+     "original": 4890000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2627,
+   "sold": "Đã bán 2,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "3641131000051",
+   "model_id": "194527",
+   "cms_id": "270162",
+   "name": "Máy in laser trắng đen HP LaserJet M211dw Wifi (9YF83A)",
+   "model_name": "Máy in laser trắng đen đơn năng HP LaserJet M211dw Wifi (9YF83A)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/laser-trang-den-hp-laserjet-m211dw-9yf83a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000051-thumb530-20261116-d593b1f6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3890000,
+   "original": 4290000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Wifi",
+    "In 29 trang/phút",
+    "200-2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3890000,
+     "original": 4290000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2641,
+   "sold": "Đã bán 2,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "3641131000091",
+   "model_id": "194548",
+   "cms_id": "332138",
+   "name": "Máy in laser trắng đen Canon LBP6030B",
+   "model_name": "Máy in laser trắng đen đơn năng Canon LBP6030B",
+   "variant": null,
+   "brand": "Canon",
+   "url": "https://www.thegioididong.com/may-in/canon-lbp-6030b",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000091-thumb530-20261116-7ee47d9b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3390000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "In 1 mặt",
+    "In 18 trang/phút",
+    "200-800 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3390000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3391,
+   "sold": "Đã bán 3,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "3641131000104",
+   "model_id": "194559",
+   "cms_id": "343045",
+   "name": "Máy in nhiệt SingPC Print-371",
+   "model_name": "Máy in nhiệt SingPC Print-371",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-in/may-in-nhiet-singpc-print-371",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000104-thumb530-20261116-59e9ee37.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1890000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "In 180 mm/s"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1890000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 38,
+   "sold": "Đã bán 38",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "3641131000080",
+   "model_id": "194542",
+   "cms_id": "328648",
+   "name": "Máy in nhiệt di động HPRT MT810 Bluetooth",
+   "model_name": "Máy in nhiệt di động HPRT MT810 Bluetooth",
+   "variant": null,
+   "brand": "Hprt",
+   "url": "https://www.thegioididong.com/may-in/may-in-nhiet-di-dong-hprt-mt810-bluetooth-hong",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000080-thumb530-20261116-5f13b10d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1690000,
+   "original": 2490000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "In 30 mm/s"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1690000,
+     "original": 2490000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 1090000,
+     "original": 2490000,
+     "discount_pct": 56,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 94,
+   "sold": "Đã bán 94",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "3641131000115",
+   "model_id": "221871",
+   "cms_id": "369452",
+   "name": "Máy in nhãn Brother PT-E110",
+   "model_name": "Máy in nhãn Brother PT-E110",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/may-in-nhan-brother-pt-e110",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000115-thumb530-20261116-a7ee466f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1090000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "In 20 mm/s"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1090000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "3641131000084",
+   "model_id": "194545",
+   "cms_id": "328753",
+   "name": "Máy in laser trắng đen HP 108w (4ZB80A)",
+   "model_name": "Máy in laser trắng đen đơn năng HP 108w (4ZB80A)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/laser-trang-den-hp-108w-4zb80a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000084-thumb530-20261116-19a32142.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3290000,
+   "original": 3490000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Wifi",
+    "In 20 trang/phút",
+    "100-1500 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3290000,
+     "original": 3490000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3141,
+   "sold": "Đã bán 3,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "3641131000116",
+   "model_id": "221872",
+   "cms_id": "369453",
+   "name": "Máy in nhãn Brother PT-D210",
+   "model_name": "Máy in nhãn Brother PT-D210",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/may-in-nhan-brother-pt-d210",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000116-thumb530-20261116-2e9992c1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1590000,
+   "original": 1690000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "In 20 mm/s"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1590000,
+     "original": 1690000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "3641131000112",
+   "model_id": "201964",
+   "cms_id": "368166",
+   "name": "Máy in phun màu HP DeskJet Ink Advantage 2989 Wifi (A24J7B)",
+   "model_name": "Máy in phun màu đa năng HP HP DeskJet Ink Advantage 2989 Wifi (A24J7B)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/may-in-phun-mau-da-nang-hp-hp-deskjet-ink-advantage-2989-wifi-a24j7b",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000112-thumb530-20261116-03ba6338.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1890000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 27 trang/phút",
+    "50-100 trang/ tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1890000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 272,
+   "sold": "Đã bán 270",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "3641131000107",
+   "model_id": "194562",
+   "cms_id": "357653",
+   "name": "Máy in phun màu Canon G570 Wifi",
+   "model_name": "Máy in phun màu đơn năng Canon G570 Wifi",
+   "variant": null,
+   "brand": "Canon",
+   "url": "https://www.thegioididong.com/may-in/canon-g570-wifi",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000107-thumb530-20261116-2274cce3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6690000,
+   "original": 6790000,
+   "discount_pct": 1,
+   "labels": [],
+   "chips": [
+    "In 1 mặt",
+    "Wifi",
+    "In 3.9 trang/phút",
+    "50-250 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6690000,
+     "original": 6790000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 49,
+   "sold": "Đã bán 49",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "3641131000072",
+   "model_id": "194538",
+   "cms_id": "319472",
+   "name": "Máy in laser trắng đen Brother DCP-B7640DW Wifi",
+   "model_name": "Máy in laser trắng đen đa năng Brother DCP-B7640DW Wifi",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/laser-brother-dcpb7640dw",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000072-thumb530-20261116-8d10e24e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6090000,
+   "original": 6290000,
+   "discount_pct": 3,
+   "labels": [],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 34 trang/phút",
+    "2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6090000,
+     "original": 6290000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3771,
+   "sold": "Đã bán 3,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "3641131000108",
+   "model_id": "194563",
+   "cms_id": "357979",
+   "name": "Máy in phun màu HP Smart Tank 670 Wifi (6UU48A)",
+   "model_name": "Máy in phun màu đa năng HP Smart Tank 670 Wifi (6UU48A)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/hp-smart-tank-670-wifi-6uu48a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000108-thumb530-20261116-732da543.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4890000,
+   "original": 5090000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 22 trang/phút",
+    "400-800 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4890000,
+     "original": 5090000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 486,
+   "sold": "Đã bán 486",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "3641131000125",
+   "model_id": "224054",
+   "cms_id": "370756",
+   "name": "Máy in phun màu đa năng Epson L3310 (C11CL61501)",
+   "model_name": "Máy in phun màu đa năng Epson L3310 (C11CL61501)",
+   "variant": null,
+   "brand": "Epson",
+   "url": "https://www.thegioididong.com/may-in/may-in-phun-mau-da-nang-epson-l3310-c11cl61501",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000125-thumb530-20261116-725da513.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3590000,
+   "original": 4090000,
+   "discount_pct": 12,
+   "labels": [
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "Scan/Copy",
+    "In 33 trang/phút"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3590000,
+     "original": 4090000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 107,
+   "sold": "Đã bán 107",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "3641131000117",
+   "model_id": "221885",
+   "cms_id": "369454",
+   "name": "Máy Scan Brother ADS-3100",
+   "model_name": "Máy Scan Brother ADS-3100",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/may-scan-brother-ads-3100",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000117-thumb530-20261116-9a296afe.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10290000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Scan",
+    "Quét 80 ảnh/phút",
+    "≤ 6.000 tờ/ngày, 120.000 tờ/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10290000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "3641131000073",
+   "model_id": "194539",
+   "cms_id": "319533",
+   "name": "Máy in phun màu HP Smart Tank 210 Wifi (3D4L3A)",
+   "model_name": "Máy in phun màu đơn năng HP Smart Tank 210 Wifi (3D4L3A)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/hp-smart-tank-210-wifi",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000073-thumb530-20261116-483f96d6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": 3290000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Wifi",
+    "In 12 trang/phút",
+    "400-800 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": 3290000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1591,
+   "sold": "Đã bán 1,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "3641131000070",
+   "model_id": "194536",
+   "cms_id": "319470",
+   "name": "Máy in laser trắng đen Brother HL-B2180DW Wifi",
+   "model_name": "Máy in laser trắng đen đơn năng Brother HL-B2180DW Wifi",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/laser-brother-hlb2180dw",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000070-thumb530-20261116-48ff8d47.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4390000,
+   "original": 4590000,
+   "discount_pct": 4,
+   "labels": [],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Wifi",
+    "In 34 trang/phút",
+    "2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4390000,
+     "original": 4590000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2258,
+   "sold": "Đã bán 2,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "3641131000052",
+   "model_id": "194528",
+   "cms_id": "270164",
+   "name": "Máy in laser trắng đen HP LaserJet MFP M236dw Wifi (9YF95A)",
+   "model_name": "Máy in laser trắng đen đa năng HP LaserJet MFP M236dw Wifi (9YF95A)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/laser-trang-den-hp-laserjet-mfp-m236dw-9yf95a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000052-thumb530-20261116-f6302a49.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5490000,
+   "original": 5690000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 29 trang/phút",
+    "200-2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5490000,
+     "original": 5690000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 868,
+   "sold": "Đã bán 850",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "3641131000118",
+   "model_id": "221886",
+   "cms_id": "369455",
+   "name": "Máy Scan Brother ADS-4700W",
+   "model_name": "Máy Scan Brother ADS-4700W",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/may-scan-brother-ads-4700w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000118-thumb530-20261116-7c9e21ec.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 15990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Scan",
+    "Quét 80 ảnh/phút",
+    "≤ 6.000 tờ/ngày, 120.000 tờ/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 15990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "3641131000111",
+   "model_id": "194566",
+   "cms_id": "357982",
+   "name": "Máy in phun màu Brother DCP-T430W Wifi",
+   "model_name": "Máy in phun màu đa năng Brother DCP-T430W Wifi",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/brother-dcp-t430w-wifi",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000111-thumb530-20261116-d0c66174.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3690000,
+   "original": 3890000,
+   "discount_pct": 5,
+   "labels": [
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 27 trang/phút",
+    "50-1000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3690000,
+     "original": 3890000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 918,
+   "sold": "Đã bán 916",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "3641131000097",
+   "model_id": "194567",
+   "cms_id": "328756",
+   "name": "Máy in phun màu HP Smart Tank 520 (1F3W2A)",
+   "model_name": "Máy in phun màu đa năng HP Smart Tank 520 (1F3W2A)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/hp-smart-tank-520-1f3w2a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000097-thumb530-20261116-da7eb85d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3390000,
+   "original": 3590000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Scan/Copy",
+    "In 22 trang/phút",
+    "400-800 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3390000,
+     "original": 3590000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 2890000,
+     "original": 3590000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 520,
+   "sold": "Đã bán 519",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "3641131000099",
+   "model_id": "194554",
+   "cms_id": "337845",
+   "name": "Máy in phun màu Brother DCP-T730DW Wifi",
+   "model_name": "Máy in phun màu đa năng Brother DCP-T730DW Wifi",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/brother-dcp-t730dw-wifi",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000099-thumb530-20261116-57cc9177.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5690000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 27 trang/phút",
+    "50-1000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5690000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Quà 100.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1504,
+   "sold": "Đã bán 1,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "3640045000014",
+   "model_id": "194522",
+   "cms_id": "115899",
+   "name": "Máy in laser trắng đen Brother DCP-L2520D",
+   "model_name": "Máy in laser trắng đen đa năng Brother DCP-L2520D",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/may-in-da-chuc-nang-brother-dcp-l2520d-in-photo",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3640045000014-thumb530-20261116-48bf1414.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4790000,
+   "original": 4990000,
+   "discount_pct": 4,
+   "labels": [],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Scan/Copy",
+    "In 30 trang/phút",
+    "250-2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4790000,
+     "original": 4990000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2065,
+   "sold": "Đã bán 2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "3641131000109",
+   "model_id": "194564",
+   "cms_id": "357980",
+   "name": "Máy in phun màu HP Smart Tank 750 Wifi (6UU47A)",
+   "model_name": "Máy in phun màu đa năng HP Smart Tank 750 Wifi (6UU47A)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/hp-smart-tank-750-wifi-6uu47a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000109-thumb530-20261116-e8f6408a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7990000,
+   "original": 8190000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 23 trang/phút",
+    "400-800 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7990000,
+     "original": 8190000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 6990000,
+     "original": 8190000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 77,
+   "sold": "Đã bán 77",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "3641131000069",
+   "model_id": "194535",
+   "cms_id": "319469",
+   "name": "Máy in laser trắng đen Brother HL-B2100D",
+   "model_name": "Máy in laser trắng đen đơn năng Brother HL-B2100D",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/laser-brother-hlb2100d",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000069-thumb530-20261116-e677ee31.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3590000,
+   "original": 3790000,
+   "discount_pct": 5,
+   "labels": [],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "In 34 trang/phút",
+    "2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3590000,
+     "original": 3790000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 991,
+   "sold": "Đã bán 981",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "3641131000110",
+   "model_id": "194565",
+   "cms_id": "357981",
+   "name": "Máy in phun màu HP OfficeJet Pro 9730 Wifi (537P5C)",
+   "model_name": "Máy in phun màu đa năng HP OfficeJet Pro 9730 Wifi (537P5C)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/hp-officejet-pro-9730-wifi-537p5c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000110-thumb530-20261116-aac8143d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13690000,
+   "original": 13890000,
+   "discount_pct": 1,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "In 1 mặt/2 mặt",
+    "Scan/Copy",
+    "Wifi",
+    "In 34 trang/phút",
+    "250-1500 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13690000,
+     "original": 13890000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 11690000,
+     "original": 13890000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 67,
+   "sold": "Đã bán 67",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "3641131000101",
+   "model_id": "194556",
+   "cms_id": "343042",
+   "name": "Máy in phun màu Brother DCP-T230",
+   "model_name": "Máy in phun màu đa năng Brother DCP-T230",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/may-in-phun-mau-da-nang-brother-dcp-t230",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000101-thumb530-20261116-d8039759.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3190000,
+   "original": 3390000,
+   "discount_pct": 5,
+   "labels": [
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Scan/Copy",
+    "In 27 trang/phút",
+    "50-1000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3190000,
+     "original": 3390000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 633,
+   "sold": "Đã bán 631",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "3641131000122",
+   "model_id": "221887",
+   "cms_id": "369459",
+   "name": "Máy Scan Brother ADS-1800W",
+   "model_name": "Máy Scan Brother ADS-1800W",
+   "variant": null,
+   "brand": "Brother",
+   "url": "https://www.thegioididong.com/may-in/may-scan-brother-ads-1800w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000122-thumb530-20261116-9290a40b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Scan",
+    "Quét 80 ảnh/phút",
+    "≤ 1.000 tờ/ngày, 10.000 tờ/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "3641131000087",
+   "model_id": "201225",
+   "cms_id": "330628",
+   "name": "Máy in laser trắng đen HP LaserJet MFP 136a (4ZB85A)",
+   "model_name": "Máy in laser trắng đen đa năng HP LaserJet MFP 136a (4ZB85A)",
+   "variant": "Không WiFi",
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/hp-laserjet-mfp-136a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000087-thumb530-20261116-03abbdde.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3690000,
+   "original": 4290000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "Scan/Copy",
+    "In 20 trang/phút",
+    "100-2000 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3690000,
+     "original": 4290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 876,
+   "sold": "Đã bán 874",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Không WiFi",
+       "url": "may-in/hp-laserjet-mfp-136a",
+       "codes": [
+        "3641131000087"
+       ]
+      },
+      {
+       "name": "Có WiFi",
+       "url": "may-in/hp-laserjet-mfp-136w-wifi-4zb86a",
+       "codes": [
+        "3641131000088"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "code": "3641131000086",
+   "model_id": "194546",
+   "cms_id": "330627",
+   "name": "Máy in laser trắng đen HP 108a (4ZB79A)",
+   "model_name": "Máy in laser trắng đen đơn năng HP 108a (4ZB79A)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-in/hp-108a-4zb79a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641131000086-thumb530-20261116-c6fa1904.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2790000,
+   "original": 3190000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "In 1 mặt",
+    "In 20 trang/phút",
+    "100-1500 trang/tháng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2790000,
+     "original": 3190000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3692,
+   "sold": "Đã bán 3,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

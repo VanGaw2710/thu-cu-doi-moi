@@ -1,0 +1,1222 @@
+{
+ "slug": "ghe-gaming-ghe-cong-thai-hoc",
+ "name": "Ghế gaming, ghế công thái học",
+ "cate_id": "149",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc",
+ "total_on_site": 19,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0162899000185",
+   "model_id": "222494",
+   "cms_id": "369650",
+   "name": "Ghế Gaming EDRA EGC236",
+   "model_name": "Ghế Gaming EDRA EGC236 Đen",
+   "variant": "Đen",
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-edra-egc236",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000185-thumb530-20261116-8899451a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ngả lưng 92°",
+    "Tay ghế nâng hạ 2D"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 1870000,
+     "original": 1990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 21,
+   "sold": "Đã bán 21",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0162899000201",
+   "model_id": "233403",
+   "cms_id": "371499",
+   "name": "Ghế Gaming EDRA Level E EGC229 Đen Đỏ",
+   "model_name": "Ghế Gaming EDRA Level E EGC229 Đen Đỏ",
+   "variant": null,
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-edra-level-e-egc229-den-do",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000201-thumb530-20261116-6964a273.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ngả lưng 180°",
+    "Tay ghế nâng hạ 2D"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2990000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 2685000,
+     "original": 2990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5,
+   "sold": "Đã bán 5",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0162899000188",
+   "model_id": "221893",
+   "cms_id": "369652",
+   "name": "Ghế công thái học EDRA EEC228",
+   "model_name": "Ghế công thái học EDRA EEC228",
+   "variant": "Đen",
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-cong-thai-hoc-edra-eec228",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000188-thumb530-20261116-ed759380.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ngả lưng 135°",
+    "Tay ghế nâng hạ 2D"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 1375000,
+     "original": 1490000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.8,
+   "rating_count": 31,
+   "sold": "Đã bán 30",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0162899000202",
+   "model_id": "233404",
+   "cms_id": "371500",
+   "name": "Ghế Gaming EDRA Dignity EGC234 Đen",
+   "model_name": "Ghế Gaming EDRA Dignity EGC234 Đen",
+   "variant": null,
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-edra-dignity-egc234-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000202-thumb530-20261116-755aacb1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1695000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tay ghế nâng hạ"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1695000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 1470000,
+     "original": 1695000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11,
+   "sold": "Đã bán 11",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0162899000187",
+   "model_id": "222496",
+   "cms_id": "369651",
+   "name": "Ghế công thái học EDRA EEC229",
+   "model_name": "Ghế công thái học EDRA EEC229",
+   "variant": "Đen",
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-cong-thai-hoc-edra-eec229",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000187-thumb530-20261116-b11e086e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ngả lưng 135°",
+    "Tay ghế nâng hạ 2D"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 2540000,
+     "original": 2990000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 179,
+   "sold": "Đã bán 179",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0162899000196",
+   "model_id": "233810",
+   "cms_id": "371533",
+   "name": "Kê Chân WARRIOR WEF200",
+   "model_name": "Kê Chân WARRIOR WEF200",
+   "variant": null,
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ke-chan-warrior-wef200",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000196-thumb530-20261116-e8eda85c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 395000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 395000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0162899000203",
+   "model_id": "233405",
+   "cms_id": "371501",
+   "name": "Ghế Gaming EDRA Dignity EGC234 Đỏ",
+   "model_name": "Ghế Gaming EDRA Dignity EGC234 Đỏ",
+   "variant": null,
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-edra-dignity-egc234-do",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000203-thumb530-20261116-59668b83.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1695000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tay ghế nâng hạ"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1695000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 1525000,
+     "original": 1695000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0162899000200",
+   "model_id": "233401",
+   "cms_id": "371498",
+   "name": "Ghế Gaming EDRA Level E EGC229 Đen Xám",
+   "model_name": "Ghế Gaming EDRA Level E EGC229 Đen Xám",
+   "variant": null,
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-edra-level-e-egc229-den-xam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000200-thumb530-20261116-3485d4dc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ngả lưng 180°",
+    "Tay ghế nâng hạ 2D"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2990000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 2685000,
+     "original": 2990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0162899000186",
+   "model_id": "223181",
+   "cms_id": "370315",
+   "name": "Ghế Gaming EDRA EGC236 Xám",
+   "model_name": "Ghế Gaming EDRA EGC236 Xám",
+   "variant": "Xám",
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-edra-egc236-xam",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14338/370315/ghe-gaming-edra-egc236-xam-thumb-639218998629763027-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2090000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2090000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 1870000,
+     "original": 2090000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0162899000183",
+   "model_id": "223180",
+   "cms_id": "370312",
+   "name": "Ghế Gaming EDRA Wisdom EGC231",
+   "model_name": "Ghế Gaming EDRA Wisdom EGC231 Đen Xám",
+   "variant": "Đen - Xám",
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-edra-wisdom-egc231-den-xam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000183-thumb530-20261116-ce1a6c2c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 3630000,
+     "original": 3990000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0162899000184",
+   "model_id": "223180",
+   "cms_id": "370313",
+   "name": "Ghế Gaming EDRA Wisdom EGC231 Đen Trắng",
+   "model_name": "Ghế Gaming EDRA Wisdom EGC231 Đen Xám",
+   "variant": "Đen/Trắng",
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-edra-wisdom-egc231-den-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000184-thumb530-20261116-1a4fa9ff.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3690000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3690000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 3290000,
+     "original": 3690000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0162899000174",
+   "model_id": "223178",
+   "cms_id": "370281",
+   "name": "Ghế Gaming WARRIOR Raider Series WGC206",
+   "model_name": "Ghế Gaming WARRIOR Raider Series WGC206 Hồng Trắng",
+   "variant": "Hồng",
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-warrior-raider-series-wgc206-hong",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000174-thumb530-20261116-a591f8a5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3290000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3290000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 2990000,
+     "original": 3290000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0162899000158",
+   "model_id": "222876",
+   "cms_id": "369968",
+   "name": "Ghế công thái học Ergonomic WARRIOR Pawn Series WEC106",
+   "model_name": "Ghế công thái học Ergonomic WARRIOR Pawn Series WEC106",
+   "variant": "Đen",
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-cong-thai-hoc-ergonomic-warrior-pawn-series-wec106",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000158-thumb530-20261116-482a2d7e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1995000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1995000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 18,
+   "sold": "Đã bán 18",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0162899000159",
+   "model_id": "222875",
+   "cms_id": "369969",
+   "name": "Ghế chơi game WARRIOR Raider Series WGC210",
+   "model_name": "Ghế chơi game WARRIOR Raider Series WGC210",
+   "variant": "Đen - Xám",
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-choi-game-warrior-raider-series-wgc210",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000159-thumb530-20261116-d0c968aa.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ngả lưng 135°",
+    "Tay ghế nâng hạ"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 1690000,
+     "original": 1990000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 16,
+   "sold": "Đã bán 16",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0162899000182",
+   "model_id": "222493",
+   "cms_id": "369649",
+   "name": "Ghế Gaming EDRA Wisdom EGC231",
+   "model_name": "Ghế Gaming EDRA Wisdom EGC231",
+   "variant": "Đen",
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-edra-wisdom-egc231",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000182-thumb530-20261116-33dd1263.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3690000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ngả lưng 92°",
+    "Tay ghế nâng hạ 4D"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3690000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 3290000,
+     "original": 3690000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5,
+   "sold": "Đã bán 5",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0162899000177",
+   "model_id": "216022",
+   "cms_id": "369530",
+   "name": "Ghế Công Thái Học Ergonomic WARRIOR Hero series WEC501 Plus",
+   "model_name": "Ghế Công Thái Học Ergonomic WARRIOR Hero series WEC501 Plus",
+   "variant": "Đen",
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-cong-thai-hoc-ergonomic-warrior-hero-series-wec501-plus",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000177-thumb530-20261116-414f3498.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tay ghế nâng hạ 2D"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 2890000,
+     "original": 3190000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0162899000176",
+   "model_id": "216014",
+   "cms_id": "369529",
+   "name": "Ghế Gaming WARRIOR lmmortal Series WGC225",
+   "model_name": "Ghế Gaming WARRIOR lmmortal Series WGC225",
+   "variant": "Đen",
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-warrior-lmmortal-series-wgc225",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000176-thumb530-20261116-03b83762.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3790000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ngả lưng 160°",
+    "Tay ghế nâng hạ 4D"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3790000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 3490000,
+     "original": 3790000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0162899000175",
+   "model_id": "216013",
+   "cms_id": "369528",
+   "name": "Ghế Gaming WARRIOR Raider Series WGC207",
+   "model_name": "Ghế Gaming WARRIOR Raider Series WGC207",
+   "variant": "Đen",
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-warrior-raider-series-wgc207",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000175-thumb530-20261116-2eebef3a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3090000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ngả lưng 135°",
+    "Tay ghế nâng hạ 2D"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3090000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 2790000,
+     "original": 3090000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0162899000173",
+   "model_id": "216010",
+   "cms_id": "369526",
+   "name": "Ghế Gaming WARRIOR Raider Series WGC206",
+   "model_name": "Ghế Gaming WARRIOR Raider Series WGC206 Đen",
+   "variant": "Đen",
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/ghe-gaming-ghe-cong-thai-hoc/ghe-gaming-warrior-raider-series-wgc206",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000173-thumb530-20261116-ab7bfb0c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3290000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ngả lưng 135°",
+    "Tay ghế nâng hạ 3D"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3290000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 2990000,
+     "original": 3290000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

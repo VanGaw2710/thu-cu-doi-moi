@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/typography.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/base.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+</helmet>
+<div data-id="quiz-block" data-ds="CoreQuiz" ref="{{ blockRef }}" style="position:relative;background:var(--zen-bg-accent-subtle);border-radius:16px;padding:16px;font-family:Inter,sans-serif;color:var(--zen-fg)">
+  <sc-if value="{{ isIntro }}" hint-placeholder-val="{{ true }}">
+    <div style="display:flex;gap:12px;align-items:stretch">
+      <div style="flex:1;min-width:0">
+        <div style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg-accent);text-transform:uppercase;letter-spacing:0">Tư vấn nhanh</div>
+        <div style="font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px;margin-top:2px">{{ title }}</div>
+        <div style="font-size:13px;line-height:20px;color:var(--zen-fg-base);margin-top:2px">Trả lời 5 câu — gợi ý 3 model phù hợp với phòng và ngân sách bạn. Luôn tuỳ chọn, bỏ qua được.</div>
+        <!-- QC 2026-11-09: mobile — nút "Bắt đầu ngay!" nằm DƯỚI mô tả (desktop giữ ở cột phải) -->
+        <sc-if value="{{ startBelow }}" hint-placeholder-val="{{ false }}"><div data-id="quiz-start-mobile" style="margin-top:12px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="small" on-click="{{ start }}" hint-size="96px,36px">{{ startLabel }}</x-import></div></sc-if>
+      </div>
+      <!-- QC 2026-10-18: nút X và "Bắt đầu ngay" chung 1 cột bên phải — X trên, nút dưới -->
+      <div data-id="quiz-intro-actions" style="flex:none;display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:4px;margin:-12px -12px 0 0">
+        <sc-if value="{{ closable }}" hint-placeholder-val="{{ false }}">
+          <button data-id="quiz-close" onClick="{{ close }}" aria-label="Ẩn tư vấn nhanh" style="width:36px;height:36px;padding:0;border:0;border-radius:1000px;background:transparent;display:flex;align-items:center;justify-content:center;color:var(--zen-fg-base);cursor:pointer" style-hover="background:rgba(42,131,233,.1)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none;display:block"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></button>
+        </sc-if>
+        <sc-if value="{{ startRight }}" hint-placeholder-val="{{ true }}"><div data-id="quiz-start" style="margin:auto 12px 0 0"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="small" on-click="{{ start }}" hint-size="96px,36px">{{ startLabel }}</x-import></div></sc-if>
+      </div>
+    </div>
+  </sc-if>
+  <sc-if value="{{ isStep }}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+      <span style="font-size:12px;font-weight:600;color:var(--zen-fg-accent)">Câu {{ stepNo }}/5</span>
+      <button onClick="{{ reset }}" style="height:44px;padding:0 8px;border:0;background:transparent;font-size:13px;color:var(--zen-fg-base);cursor:pointer">Bỏ qua</button>
+    </div>
+    <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Progress" value="{{ stepNo }}" max="5" weight="4" theme="accent" hint-size="100%,4px"></x-import>
+    <div style="font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px;margin:12px 0">{{ question }}</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <sc-for list="{{ options }}" as="o" hint-placeholder-count="3">
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" size="medium" theme="secondary" on-click="{{ o.pick }}" hint-size="auto,40px">{{ o.label }}</x-import>
+      </sc-for>
+    </div>
+  </sc-if>
+  <sc-if value="{{ isResult }}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px">
+      <div style="font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px">3 model phù hợp bạn</div>
+      <button onClick="{{ reset }}" style="height:44px;padding:0 8px;border:0;background:transparent;font-size:13px;color:var(--zen-fg-accent);cursor:pointer">Làm lại</button>
+    </div>
+    <div style="display:flex;flex-direction:column;background:var(--zen-bg);border-radius:12px;padding:0 12px">
+      <sc-for list="{{ results }}" as="p" hint-placeholder-count="3"><dc-import name="DMXProductCard" product="{{ p }}" app="{{ app }}" variant="mini" hint-size="100%,72px"></dc-import></sc-for>
+    </div>
+    <div style="margin-top:12px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ compareAll }}" hint-size="100%,48px">So sánh 3 model</x-import></div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:360,&quot;height&quot;:200},&quot;app&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;App&quot;},&quot;title&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Không biết chọn TV nào?&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  state = { step: -1, answers: [] };
+  // QC 2026-10-18: chuyển bước mượt — đo chiều cao trước/sau rồi animate (FLIP) + nội dung mới mờ dần vào; hiện/ẩn khối cũng trượt + mờ
+  blockRef = React.createRef();
+  calm() { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } }
+  morph(update) {
+    const el0 = this.blockRef.current, h0 = el0 ? el0.offsetHeight : 0;
+    this.setState(update, () => { const el = this.blockRef.current; if (!el || !el.animate || this.calm()) return;
+      const h1 = el.offsetHeight, ease = 'cubic-bezier(.2,.8,.2,1)';
+      if (Math.abs(h1 - h0) > 1) { el.style.overflow = 'hidden'; const a = el.animate([{ height: h0 + 'px' }, { height: h1 + 'px' }], { duration: 320, easing: ease }); a.onfinish = a.oncancel = () => { el.style.overflow = ''; }; }
+      Array.from(el.children).forEach((c) => c.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 280, delay: 60, easing: ease, fill: 'backwards' })); });
+  }
+  componentDidMount() { const el = this.blockRef.current; if (el && el.animate && !this.calm()) el.animate([{ opacity: 0, transform: 'translateY(-6px)' }, { opacity: 1, transform: 'none' }], { duration: 280, easing: 'cubic-bezier(.2,.8,.2,1)' }); }
+  closeSoft() { const el = this.blockRef.current, done = () => this.props.onClose && this.props.onClose();
+    if (!el || !el.animate || this.calm()) return done();
+    el.style.overflow = 'hidden'; // khối nằm trong cột flex gap 12px → kéo margin-bottom -12px để khoảng gap cũng khép lại
+    const a = el.animate([{ height: el.offsetHeight + 'px', opacity: 1, marginBottom: '0px' }, { height: '0px', opacity: 0, marginBottom: '-12px', paddingTop: '0px', paddingBottom: '0px' }], { duration: 260, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'forwards' });
+    a.onfinish = done; }
+  renderVals() {
+    const { app, title = 'Không biết chọn TV nào?' } = this.props; if (!app || !app.D) return {};
+    const D = app.D, st = this.state.step, done = (() => { try { return !!localStorage.getItem('dmx-quiz-done'); } catch (e) { return false; } })();
+    const q = D.QUIZ[st];
+    const results = st === 5 ? D.quizResult(this.state.answers) : [];
+    return {
+      closable: typeof this.props.onClose === 'function', close: () => this.closeSoft(), blockRef: this.blockRef,
+      app, title, isIntro: st === -1, isStep: st >= 0 && st < 5, isResult: st === 5, stepNo: st + 1,
+      startLabel: 'Bắt đầu ngay!', startBelow: !app.isDesktop, startRight: !!app.isDesktop, start: () => this.morph({ step: 0, answers: [] }), reset: () => this.morph({ step: -1, answers: [] }),
+      question: q ? q.q : '', options: q ? q.opts.map((label) => ({ label, pick: () => { const a = [...this.state.answers, label]; const next = st + 1; if (next === 5) { try { localStorage.setItem('dmx-quiz-done', '1'); } catch (e) {} } this.morph({ answers: a, step: next }); } })) : [],
+      results, compareAll: () => { app.clearCompare(); results.forEach((p) => app.toggleCompare(p, true)); app.go('#/compare'); },
+    };
+  }
+}
+</script>
+</body>
+</html>

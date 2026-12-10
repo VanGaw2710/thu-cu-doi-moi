@@ -1,0 +1,2545 @@
+{
+ "slug": "chuot-may-tinh-chuot-gaming",
+ "name": "Chuột máy tính",
+ "cate_id": "65",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  },
+  {
+   "filterId": 165,
+   "filterTypeId": 1,
+   "attrbuteCode": "product_type_filter_master",
+   "sortName": "",
+   "url": "chuot-gaming",
+   "name": "Gaming",
+   "priceFilterModel": []
+  }
+ ],
+ "url": "https://www.thegioididong.com/chuot-may-tinh-chuot-gaming",
+ "total_on_site": 108,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0160010000690",
+   "model_id": "200208",
+   "cms_id": "326724",
+   "name": "Chuột Không dây Gaming Logitech G304",
+   "model_name": "Chuột Không dây Gaming Logitech G304",
+   "variant": "Đen",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-logitech-g304",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000690-thumb530-20261116-69ad3453.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 725000,
+   "original": 930000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Tầm xa 10m",
+    "1 viên pin AA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 725000,
+     "original": 930000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6027,
+   "sold": "Đã bán 6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0160010000644",
+   "model_id": "200195",
+   "cms_id": "309759",
+   "name": "Chuột sạc Bluetooth Gaming Asus ROG Keris Aimpoint",
+   "model_name": "Chuột sạc Bluetooth Gaming Asus ROG Keris Aimpoint",
+   "variant": "Trắng",
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-asus-rog-keris-aimpoint",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000644-thumb530-20261116-f171f609.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2440000,
+   "original": 2640000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2440000,
+     "original": 2640000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 67,
+   "sold": "Đã bán 67",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0160010000740",
+   "model_id": "200222",
+   "cms_id": "337338",
+   "name": "Chuột sạc Bluetooth Asus ROG Harpe Ace Aim Lab Edition",
+   "model_name": "Chuột sạc Bluetooth Asus ROG Harpe Ace Aim Lab Edition",
+   "variant": "Trắng",
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-bluetooth-asus-rog-harpe-ace-aim-lab-edition",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000740-thumb530-20261116-629925ee.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2390000,
+   "original": 2640000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2390000,
+     "original": 2640000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 48,
+   "sold": "Đã bán 48",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0160010000521",
+   "model_id": "200187",
+   "cms_id": "234490",
+   "name": "Chuột Có dây Gaming Logitech G102 Gen2 Lightsync",
+   "model_name": "Chuột Có dây Gaming Logitech G102 Gen2 Lightsync",
+   "variant": "Đen",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-gaming-logitech-g102-gen2-lightsync",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000521-thumb530-20261116-4c26a495.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 590000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 2.09m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 590000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 25525,
+   "sold": "Đã bán 25,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0160010101033",
+   "model_id": "293343",
+   "cms_id": "99999",
+   "name": "Chuột có dây gaming AULA S11",
+   "model_name": "Chuột có dây gaming AULA S11",
+   "variant": null,
+   "brand": "AULA",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-aula-s11",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010101033-thumb530-20261116-42a9b0e1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 80000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.5m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 80000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 363,
+   "sold": "Đã bán 363",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0160010000667",
+   "model_id": "193146",
+   "cms_id": "313254",
+   "name": "Chuột Có dây Gaming Asus TUF M3 Gen II",
+   "model_name": "Chuột Có dây Gaming Asus TUF M3 Gen II",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-asus-tuf-m3-gen-ii",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000667-thumb530-20261116-e6454fa9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 420000,
+   "original": 580000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 2m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 420000,
+     "original": 580000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 18338,
+   "sold": "Đã bán 18,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0160010101035",
+   "model_id": "293347",
+   "cms_id": "99999",
+   "name": "Chuột có dây gaming AULA S12 Pro",
+   "model_name": "Chuột có dây gaming AULA S12 Pro",
+   "variant": null,
+   "brand": "AULA",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-aula-s12-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010101035-thumb530-20261116-0d455371.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 205000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 205000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 165,
+   "sold": "Đã bán 165",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0160010000727",
+   "model_id": "193164",
+   "cms_id": "330650",
+   "name": "Chuột Có dây Gaming Rapoo V11s",
+   "model_name": "Chuột Có dây Gaming Rapoo V11s",
+   "variant": null,
+   "brand": "Rapoo",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-rapoo-v11s",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000727-thumb530-20261116-f6ea7a65.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 175000,
+   "original": 195000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.56m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 175000,
+     "original": 195000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6169,
+   "sold": "Đã bán 6,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0160010000811",
+   "model_id": "200234",
+   "cms_id": "361806",
+   "name": "Chuột Có dây Gaming Machenike M7 Pro Wired",
+   "model_name": "Chuột Có dây Gaming Machenike M7 Pro Wired",
+   "variant": "Đen",
+   "brand": "Machenike",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-machenike-m7-pro-wired",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000811-thumb530-20261116-d2703c17.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": 350000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.8m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": 350000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 823,
+   "sold": "Đã bán 823",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0160010000751",
+   "model_id": "193167",
+   "cms_id": "339131",
+   "name": "Chuột Có dây Gaming Dareu EM908X",
+   "model_name": "Chuột Có dây Gaming Dareu EM908X",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-dareu-em908x",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000751-thumb530-20261116-21c31863.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 290000,
+   "original": 390000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.82m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 290000,
+     "original": 390000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1156,
+   "sold": "Đã bán 1,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0160010101034",
+   "model_id": "293345",
+   "cms_id": "99999",
+   "name": "Chuột có dây gaming AULA S12",
+   "model_name": "Chuột có dây gaming AULA S12",
+   "variant": null,
+   "brand": "AULA",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-aula-s12",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010101034-thumb530-20261116-662e91c3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 140000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.5m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 140000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 31,
+   "sold": "Đã bán 31",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0160010000908",
+   "model_id": "200264",
+   "cms_id": "365207",
+   "name": "Chuột sạc Bluetooth Gaming Dareu EM911T",
+   "model_name": "Chuột sạc Bluetooth Gaming Dareu EM911T",
+   "variant": "Đen",
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-bluetooth-gaming-dareu-em911t",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000908-thumb530-20261116-4d1893b1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": 500000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Có dây USB",
+    "Dây 1.57m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": 500000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 926,
+   "sold": "Đã bán 926",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0160010000772",
+   "model_id": "193179",
+   "cms_id": "243418",
+   "name": "Chuột Có dây Gaming Razer DeathAdder Essential",
+   "model_name": "Chuột Có dây Gaming Razer DeathAdder Essential",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-razer-deathadder-essential",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000772-thumb530-20261116-1612250a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 380000,
+   "original": 460000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.72m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 380000,
+     "original": 460000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1098,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0160010000689",
+   "model_id": "193150",
+   "cms_id": "326663",
+   "name": "Chuột Bluetooth Gaming Asus ROG Strix Impact III",
+   "model_name": "Chuột Bluetooth Gaming Asus ROG Strix Impact III",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-gaming-khong-day-asus-rog-strix-impact-iii",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000689-thumb530-20261116-f256c50d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1655000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Tầm xa 10m",
+    "Pin AA hoặc Pin AAA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1655000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 715,
+   "sold": "Đã bán 715",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0160010000691",
+   "model_id": "200208",
+   "cms_id": "326724",
+   "name": "Chuột Không dây Gaming Logitech G304",
+   "model_name": "Chuột Không dây Gaming Logitech G304",
+   "variant": "Trắng",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-logitech-g304",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000691-thumb530-20261116-344a8cbd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 725000,
+   "original": 930000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Tầm xa 10m",
+    "1 viên pin AA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 725000,
+     "original": 930000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6027,
+   "sold": "Đã bán 6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0160010001029",
+   "model_id": "293303",
+   "cms_id": "99999",
+   "name": "Chuột Không dây Gaming Logitech G304 X Đen",
+   "model_name": "Chuột Không dây Gaming Logitech G304 X",
+   "variant": "Đen",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-logitech-g304-x",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010001029-thumb530-20261116-857fb9bf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1050000,
+   "original": 1250000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Tầm xa 20m",
+    "Pin sạc 290 mAh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1050000,
+     "original": 1250000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 13,
+   "sold": "Đã bán 13",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0160010000813",
+   "model_id": "200235",
+   "cms_id": "361807",
+   "name": "Chuột sạc Bluetooth Gaming Machenike L9 X1 3311",
+   "model_name": "Chuột sạc Bluetooth Gaming Machenike L9 X1 3311",
+   "variant": "Đen",
+   "brand": "Machenike",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-bluetooth-gaming-machenike-l9-x1-3311",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000813-thumb530-20261116-6a0ea226.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 475000,
+   "original": 690000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 475000,
+     "original": 690000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 510,
+   "sold": "Đã bán 508",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0160010000520",
+   "model_id": "200187",
+   "cms_id": "234490",
+   "name": "Chuột Có dây Gaming Logitech G102 Gen2 Lightsync",
+   "model_name": "Chuột Có dây Gaming Logitech G102 Gen2 Lightsync",
+   "variant": "Trắng",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-gaming-logitech-g102-gen2-lightsync",
+   "img": "https://cdn.tgdd.vn/Products/Images/86/234490/chuot-gaming-logitech-g102-gen2-lightsync-01-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 590000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 2.09m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 590000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 25525,
+   "sold": "Đã bán 25,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0160010000780",
+   "model_id": "193187",
+   "cms_id": "357672",
+   "name": "Chuột Có dây Gaming Razer Basilisk V3",
+   "model_name": "Chuột Có dây Gaming Razer Basilisk V3",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-razer-basilisk-v3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000780-thumb530-20261116-c028884f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 940000,
+   "original": 1190000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.8m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 940000,
+     "original": 1190000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 287,
+   "sold": "Đã bán 287",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0160010000696",
+   "model_id": "193153",
+   "cms_id": "209753",
+   "name": "Chuột Có dây Gaming Logitech G403 Hero",
+   "model_name": "Chuột Có dây Gaming Logitech G403 Hero",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-gaming-logitech-g403-hero-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000696-thumb530-20261116-d0632576.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 925000,
+   "original": 1165000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 2.1m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 925000,
+     "original": 1165000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 406,
+   "sold": "Đã bán 406",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0160010101037",
+   "model_id": "293351",
+   "cms_id": "99999",
+   "name": "Chuột không dây gaming AULA V1 Đen",
+   "model_name": "Chuột không dây gaming AULA V1 Đen",
+   "variant": null,
+   "brand": "AULA",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-aula-v1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010101037-thumb530-20261116-4e993ec6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 330000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Pin sạc 300 mAh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 330000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12,
+   "sold": "Đã bán 12",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0160010000752",
+   "model_id": "193168",
+   "cms_id": "339134",
+   "name": "Chuột Có dây Gaming Dareu EM911",
+   "model_name": "Chuột Có dây Gaming Dareu EM911",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-dareu-em911",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000752-thumb530-20261116-0a2744db.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 360000,
+   "original": 440000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.82m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 360000,
+     "original": 440000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 911,
+   "sold": "Đã bán 911",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0160010000625",
+   "model_id": "193140",
+   "cms_id": "307842",
+   "name": "Chuột Có dây Gaming Rapoo V16S",
+   "model_name": "Chuột Có dây Gaming Rapoo V16S",
+   "variant": null,
+   "brand": "Rapoo",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-rapoo-v16s",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000625-thumb530-20261116-14c76605.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 265000,
+   "original": 295000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.85m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 265000,
+     "original": 295000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2408,
+   "sold": "Đã bán 2,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0160010001013",
+   "model_id": "231371",
+   "cms_id": "371084",
+   "name": "Chuột không dây Gaming Razer Viper V4 Pro pin sạc",
+   "model_name": "Chuột không dây Gaming Razer Viper V4 Pro pin sạc",
+   "variant": "Đen",
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-razer-viper-v4-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010001013-thumb530-20261116-287e208b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3580000,
+   "original": 4490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Tầm xa 1.8m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3580000,
+     "original": 4490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 16,
+   "sold": "Đã bán 16",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0160010000694",
+   "model_id": "200209",
+   "cms_id": "326726",
+   "name": "Chuột sạc Không dây Gaming Logitech G Pro X Superlight",
+   "model_name": "Chuột sạc Không dây Gaming Logitech G Pro X Superlight",
+   "variant": "Đen",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-logitech-g-pro-x-superlight",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000694-thumb530-20261116-838610bc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000,
+   "original": 3130000,
+   "discount_pct": 36,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1990000,
+     "original": 3130000,
+     "discount_pct": 36,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 117,
+   "sold": "Đã bán 117",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0160010000789",
+   "model_id": "193196",
+   "cms_id": "357684",
+   "name": "Chuột Có dây Gaming Razer Cobra",
+   "model_name": "Chuột Có dây Gaming Razer Cobra",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-razer-cobra",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000789-thumb530-20261116-c8fb2ebf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 740000,
+   "original": 990000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.88m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 740000,
+     "original": 990000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 255,
+   "sold": "Đã bán 254",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0160010000698",
+   "model_id": "193155",
+   "cms_id": "326734",
+   "name": "Chuột sạc Không dây Gaming Logitech G502 X Plus Lightspeed",
+   "model_name": "Chuột sạc Không dây Gaming Logitech G502 X Plus Lightspeed",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-logitech-g502-x-plus-lightspeed",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000698-thumb530-20261116-7a31fe6c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3190000,
+   "original": 3815000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3190000,
+     "original": 3815000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 124,
+   "sold": "Đã bán 124",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0160010101036",
+   "model_id": "293349",
+   "cms_id": "99999",
+   "name": "Chuột không dây gaming AULA SC580X",
+   "model_name": "Chuột không dây gaming AULA SC580X",
+   "variant": null,
+   "brand": "AULA",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-aula-sc580x",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010101036-thumb530-20261116-4b9859c5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 510000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Có dây USB",
+    "Pin sạc 500 mAh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 510000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10,
+   "sold": "Đã bán 10",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0160010101029",
+   "model_id": "292937",
+   "cms_id": "372181",
+   "name": "Chuột Không dây Gaming Logitech Pro X Superlight 2 SE",
+   "model_name": "Chuột Không dây Gaming Logitech Pro X Superlight 2 SE",
+   "variant": "Đen",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-logitech-pro-x-superlight-2-se",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010101029-thumb530-20261116-54f59c00.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 2790000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Có dây USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 2790000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0160010001014",
+   "model_id": "231371",
+   "cms_id": "371084",
+   "name": "Chuột không dây Gaming Razer Viper V4 Pro pin sạc",
+   "model_name": "Chuột không dây Gaming Razer Viper V4 Pro pin sạc",
+   "variant": "Trắng",
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-razer-viper-v4-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010001014-thumb530-20261116-aaecabf1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3580000,
+   "original": 4490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Tầm xa 1.8m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3580000,
+     "original": 4490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 16,
+   "sold": "Đã bán 16",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0160010000909",
+   "model_id": "200264",
+   "cms_id": "365207",
+   "name": "Chuột sạc Bluetooth Gaming Dareu EM911T",
+   "model_name": "Chuột sạc Bluetooth Gaming Dareu EM911T",
+   "variant": "Trắng",
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-bluetooth-gaming-dareu-em911t",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000909-thumb530-20261116-786a96ca.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": 500000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Có dây USB",
+    "Dây 1.57m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": 500000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 926,
+   "sold": "Đã bán 926",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0160010000906",
+   "model_id": "200262",
+   "cms_id": "365037",
+   "name": "Chuột sạc Bluetooth Gaming Dareu EM950T",
+   "model_name": "Chuột sạc Bluetooth Gaming Dareu EM950T",
+   "variant": "Đen",
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-bluetooth-gaming-dareu-em950t",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000906-thumb530-20261116-801368a2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 530000,
+   "original": 650000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Có dây USB",
+    "Dây 1.58m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 530000,
+     "original": 650000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 294,
+   "sold": "Đã bán 294",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "0160010000903",
+   "model_id": "200261",
+   "cms_id": "363939",
+   "name": "Chuột sạc Không dây Gaming Rapoo VT9 Max",
+   "model_name": "Chuột sạc Không dây Gaming Rapoo VT9 Max",
+   "variant": "Tím",
+   "brand": "Rapoo",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-khong-day-gaming-rapoo-vt9-max",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000903-thumb530-20261116-d1c66d38.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 855000,
+   "original": 1390000,
+   "discount_pct": 38,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 855000,
+     "original": 1390000,
+     "discount_pct": 38,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 35,
+   "sold": "Đã bán 34",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0160010000897",
+   "model_id": "200259",
+   "cms_id": "363936",
+   "name": "Chuột sạc Không dây Gaming Rapoo VT7 Max",
+   "model_name": "Chuột sạc Không dây Gaming Rapoo VT7 Max",
+   "variant": "Trắng",
+   "brand": "Rapoo",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-khong-day-gaming-rapoo-vt7-max",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000897-thumb530-20261116-4728dd94.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 855000,
+   "original": 1390000,
+   "discount_pct": 38,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 855000,
+     "original": 1390000,
+     "discount_pct": 38,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 22,
+   "sold": "Đã bán 22",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0160010000893",
+   "model_id": "200257",
+   "cms_id": "363934",
+   "name": "Chuột sạc Không dây Gaming Rapoo VT3S Max",
+   "model_name": "Chuột sạc Không dây Gaming Rapoo VT3S Max",
+   "variant": "Trắng",
+   "brand": "Rapoo",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-khong-day-gaming-rapoo-vt3s-max",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000893-thumb530-20261116-a2f7a224.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 855000,
+   "original": 1390000,
+   "discount_pct": 38,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 855000,
+     "original": 1390000,
+     "discount_pct": 38,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 25,
+   "sold": "Đã bán 25",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0160010000884",
+   "model_id": "200253",
+   "cms_id": "363928",
+   "name": "Chuột sạc Không dây Gaming Rapoo VT0 Max",
+   "model_name": "Chuột sạc Không dây Gaming Rapoo VT0 Max",
+   "variant": "Đen",
+   "brand": "Rapoo",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-khong-day-gaming-rapoo-vt0-max",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000884-thumb530-20261116-81dbdcbe.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 855000,
+   "original": 1390000,
+   "discount_pct": 38,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 855000,
+     "original": 1390000,
+     "discount_pct": 38,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 17,
+   "sold": "Đã bán 17",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0160010000814",
+   "model_id": "200235",
+   "cms_id": "361807",
+   "name": "Chuột sạc Bluetooth Gaming Machenike L9 X1 3311",
+   "model_name": "Chuột sạc Bluetooth Gaming Machenike L9 X1 3311",
+   "variant": "Trắng",
+   "brand": "Machenike",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-bluetooth-gaming-machenike-l9-x1-3311",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000814-thumb530-20261116-5b702c20.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 475000,
+   "original": 690000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 475000,
+     "original": 690000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 510,
+   "sold": "Đã bán 508",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0160010000869",
+   "model_id": "200232",
+   "cms_id": "361575",
+   "name": "Chuột không dây Gaming RAZER Orochi V2 - Đen",
+   "model_name": "Chuột không dây Gaming RAZER Orochi V2 - Đen",
+   "variant": "Đen",
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-razer-orochi-v2-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000869-thumb530-20261116-4fc059e2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Tầm xa 10m",
+    "Pin AA hoặc Pin AAA ( với khay chuyển đổi)"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 890000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 710000,
+     "original": 890000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 76,
+   "sold": "Đã bán 76",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0160010000939",
+   "model_id": "193223",
+   "cms_id": "365039",
+   "name": "Chuột sạc Không dây Gaming Razer Viper V3 Pro SE",
+   "model_name": "Chuột sạc Không dây Gaming Razer Viper V3 Pro SE",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-khong-day-gaming-razer-viper-v3-pro-se",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000939-thumb530-20261116-6e011f17.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2540000,
+   "original": 2690000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2540000,
+     "original": 2690000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 56,
+   "sold": "Đã bán 56",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "0160010000905",
+   "model_id": "193222",
+   "cms_id": "365036",
+   "name": "Chuột Có dây Gaming Dareu EM950",
+   "model_name": "Chuột Có dây Gaming Dareu EM950",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-dareu-em950",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000905-thumb530-20261116-1a8be5fd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 460000,
+   "original": 560000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Có dây USB",
+    "Dây 1.82m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 460000,
+     "original": 560000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 174,
+   "sold": "Đã bán 173",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "0160010000806",
+   "model_id": "193205",
+   "cms_id": "359536",
+   "name": "Chuột sạc Bluetooth Gaming Asus ROG KERIS II ORIGIN P722",
+   "model_name": "Chuột sạc Bluetooth Gaming Asus ROG KERIS II ORIGIN P722",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-sac-bluetooth-gaming-asus-rog-keris-ii-origin-p722",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000806-thumb530-20261116-5723bc31.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2850000,
+   "original": 3350000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2850000,
+     "original": 3350000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9,
+   "sold": "Đã bán 9",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "0160010000804",
+   "model_id": "193203",
+   "cms_id": "359535",
+   "name": "Chuột Bluetooth Gaming Asus ROG Strix Impact III Trắng",
+   "model_name": "Chuột Bluetooth Gaming Asus ROG Strix Impact III Trắng",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-bluetooth-gaming-asus-rog-strix-impact-iii-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000804-thumb530-20261116-396e1f1d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1655000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Tầm xa 10m",
+    "Pin AA hoặc Pin AAA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1655000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 149,
+   "sold": "Đã bán 149",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0160010000773",
+   "model_id": "193180",
+   "cms_id": "357670",
+   "name": "Chuột Có dây Gaming Razer DeathAdder Essential White Edition",
+   "model_name": "Chuột Có dây Gaming Razer DeathAdder Essential White Edition",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-co-day-gaming-razer-deathadder-essential-white-edition",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/86/357670/chuot-co-day-gaming-razer-deathadder-essential-white-edition-thumb-638962061834848537-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 380000,
+     "original": 490000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 26,
+   "sold": "Đã bán 26",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "0160010000769",
+   "model_id": "193176",
+   "cms_id": "357718",
+   "name": "Chuột Không dây Gaming Razer Viper V3 HyperSpeed",
+   "model_name": "Chuột Không dây Gaming Razer Viper V3 HyperSpeed",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-razer-viper-v3-hyperspeed",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000769-thumb530-20261116-f5e5758a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1590000,
+   "original": 1890000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Tầm xa 10m",
+    "1 viên pin AA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1590000,
+     "original": 1890000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 91,
+   "sold": "Đã bán 91",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "0160010000697",
+   "model_id": "193154",
+   "cms_id": "326733",
+   "name": "Chuột sạc Không dây Gaming Logitech G703 LIGHTSPEED",
+   "model_name": "Chuột sạc Không dây Gaming Logitech G703 LIGHTSPEED",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-logitech-g703-lightspeed",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010000697-thumb530-20261116-615b0817.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1890000,
+   "original": 2150000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Có dây USB",
+    "Tầm xa 10m",
+    "Pin sạc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1890000,
+     "original": 2150000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 74,
+   "sold": "Đã bán 74",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "0160010001030",
+   "model_id": "293303",
+   "cms_id": "99999",
+   "name": "Chuột Không dây Gaming Logitech G304 X Trắng",
+   "model_name": "Chuột Không dây Gaming Logitech G304 X",
+   "variant": "Trắng",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-logitech-g304-x",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010001030-thumb530-20261116-fd6ee2e6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1050000,
+   "original": 1250000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bluetooth",
+    "USB Receiver",
+    "Tầm xa 20m",
+    "Pin sạc 290 mAh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1050000,
+     "original": 1250000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 13,
+   "sold": "Đã bán 13",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "0160010101032",
+   "model_id": "292941",
+   "cms_id": "372183",
+   "name": "Chuột Không dây Gaming Logitech Pro X Superlight 2C SE",
+   "model_name": "Chuột Không dây Gaming Logitech Pro X Superlight 2C SE",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-logitech-pro-x-superlight-2c-se",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010101032-thumb530-20261116-f7c9e76b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 2790000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 2790000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0160010101031",
+   "model_id": "292939",
+   "cms_id": "372182",
+   "name": "Chuột Không dây Gaming Logitech Pro X Superlight 2 DEX SE",
+   "model_name": "Chuột Không dây Gaming Logitech Pro X Superlight 2 DEX SE",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/chuot-may-tinh/chuot-khong-day-gaming-logitech-pro-x-superlight-2-dex-se",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160010101031-thumb530-20261116-d4700cea.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 2790000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB Receiver",
+    "Có dây USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 2790000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

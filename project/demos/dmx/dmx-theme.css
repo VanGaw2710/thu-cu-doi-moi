@@ -1,0 +1,220 @@
+/*
+ * Theme DMX cho prototype (QC 2026-10-14): thay bảng màu gốc ZEN Kaiz còn sót bằng màu NEUTRAL / DMX theo bảng màu live
+ * (~/Downloads/dmx-color-palette.xlsx — cùng nguồn với src/app/globals.css).
+ * Override ở tầng token gốc `--color-*` (fig-tokens.css) nên cả alias `--zen-*` (semantic.css) lẫn component DS trong
+ * _ds_bundle.js đều đổi theo. `:root:root` để thắng `:root` của DS dù file DS nạp sau.
+ * Dải xanh thương hiệu (--zen-light-zen-*) + token xanh của màn: khối cuối file (2026-11-25 — trước chép inline `dmx-brand-critical` ở 23 màn).
+ */
+:root:root {
+  /* Chữ — ZEN: #0D0D0D · #202020 · đen 64% · đen 51% · đen 27% */
+  --color-content-neutral-strongest: #333333; /* text-1 — chữ chính */
+  --color-content-neutral-strong: #101828; /* grey-900 — tiêu đề đậm */
+  --color-content-neutral-base: #475467; /* gray-8 — chữ phụ (7,4:1 trên trắng) */
+  --color-content-neutral-light: #667085; /* gray-7 — chữ phụ nhạt (4,8:1) */
+  --color-content-disabled: #98a2b3; /* gray-5 */
+  --color-content-placeholder: #98a2b3; /* gray-5 */
+  --color-content-inverse-strongest: #ffffff; /* ZEN #F5F5F5 */
+  /* Nhấn / link — ZEN: navy #004C97 · indigo #383DDB → xanh thương hiệu ĐMX (PO chốt link primary-600 2026-10-07) */
+  --color-content-accent-base: #2a83e9;
+  --color-content-hyperlink-default: #2a83e9;
+
+  /* Nền — ZEN: #F7F7F7 · đen 3% · đen 6% · #0D0D0D · xanh alpha 9% */
+  --color-background-surface-alt: #f2f4f7; /* gray-0 — nền trang */
+  --color-background-neutral-pale-default: #f9fafb; /* gray-50 */
+  --color-background-neutral-subtle-default: #f2f4f7; /* gray-0 */
+  --color-background-neutral-flat-hover: #f2f4f7;
+  --color-background-neutral-subtle-pressed: #eaecf0;
+  --color-background-subtle-disabled: #f2f4f7;
+  --color-background-neutral-solid-default: #1d2939; /* black-7 */
+  --color-background-accent-subtle-default: #e3f1fe; /* primary-50 — nền badge / đang chọn */
+
+  /* Viền — ZEN: đen 11% · đen 6% · #0D0D0D */
+  --color-border-neutral-subtle-default: #d0d5dd; /* gray-3 */
+  --color-border-neutral-pale-default: #eaecf0; /* grey-200 */
+  --color-border-neutral-solid-default: #344054; /* grey-700 */
+  --color-border-disabled: #eaecf0;
+
+  /* Trạng thái — ZEN: đỏ cam #E5532E (3,7:1, fail AA) · xanh lá #3FAB53 */
+  --color-content-negative-base: #d92d20; /* red-5 */
+  --color-content-negative-light: #d92d20;
+  --color-background-negative-solid-default: #d92d20;
+  --color-border-negative-solid-default: #d92d20;
+  --color-background-negative-subtle-default: #fef3f2;
+  --color-content-positive-base: #039855; /* green-2 */
+  --color-content-positive-light: #039855;
+  --color-background-positive-solid-default: #039855;
+
+  /* Dải xám ZEN 12 bước (component DS như Badge/Tag đọc thẳng) → thang xám DMX live. Bản alpha đổi thành màu đặc
+     (viền/nền alpha chồng nhau thành vệt đậm nhạt — cùng lý do src/app/globals.css quy neutral về hex đặc) */
+  --zen-light-gray-1: #fcfcfd; --zen-light-gray-alpha-1: #fcfcfd;
+  --zen-light-gray-2: #f9fafb; --zen-light-gray-alpha-2: #f9fafb;
+  --zen-light-gray-3: #f2f4f7; --zen-light-gray-alpha-3: #f2f4f7;
+  --zen-light-gray-4: #eaecf0; --zen-light-gray-alpha-4: #eaecf0;
+  --zen-light-gray-5: #e4e7ec; --zen-light-gray-alpha-5: #e4e7ec;
+  --zen-light-gray-6: #d0d5dd; --zen-light-gray-alpha-6: #d0d5dd;
+  --zen-light-gray-7: #d0d5dd; --zen-light-gray-alpha-7: #d0d5dd;
+  --zen-light-gray-8: #98a2b3; --zen-light-gray-alpha-8: #98a2b3;
+  --zen-light-gray-9: #98a2b3; --zen-light-gray-alpha-9: #98a2b3;
+  --zen-light-gray-10: #667085; --zen-light-gray-alpha-10: #667085;
+  --zen-light-gray-11: #475467; --zen-light-gray-alpha-11: #475467;
+  --zen-light-gray-12: #333333; --zen-light-gray-alpha-12: #333333;
+
+  /* Alias ZEN khai literal (không trỏ token gốc) */
+  --zen-negative: #d92d20;
+  --zen-positive: #039855;
+  --zen-info: #2a83e9;
+  /* Focus: 2px xanh ĐMX như src/app/globals.css — ring alpha của DS chỉ 1,63:1 */
+  --zen-focus-ring: 0 0 0 2px #2a83e9;
+}
+
+/*
+ * Bo góc nút (QC 2026-10-14 → 2026-10-19, PO): KHÔNG còn nút pill — mọi <button> gắn inline `border-radius: 1000px`
+ * (ZEN Button lẫn nút viết tay; trình duyệt chuẩn hoá style về dạng có dấu cách) đổi theo cỡ:
+ * mặc định / cao 24·32·36 → 8 · cao 40 → 10 · cao 44·48 → 12 · cao 56 → 16.
+ * Giữ tròn: nút icon (đặt `width: Npx` cố định, width = height), ô tìm kiếm header (data-id *search*)
+ * và chip tài khoản header `main-header-profile` (QC 2026-10-19: không phải nút hành động — được phép pill).
+ * Nút Giỏ hàng header `main-header-cart-btn` cũng pill (QC 2026-10-22: header v2 có chữ "Giỏ hàng", cùng kiểu chip tài khoản).
+ * Trong khung chat Trợ lý / AI mode (`[data-pill-ok]`) chip được phép pill (QC 2026-10-19).
+ * `; width:` có dấu chấm phẩy trước để không khớp `min-width:` / `max-width:`.
+ */
+button[style*="border-radius: 1000px"]:not([data-id*="search"]):not([data-id="main-header-profile"]):not([data-id="main-header-cart-btn"]):not([data-pill-ok] button):is(:not([style^="width:"]):not([style*="; width:"]), [style*="width: auto"], [style*="width: 100%"]) { border-radius: 8px !important; }
+button[style*="border-radius: 1000px"]:not([data-id*="search"]):not([data-id="main-header-profile"]):not([data-id="main-header-cart-btn"]):not([data-pill-ok] button):is(:not([style^="width:"]):not([style*="; width:"]), [style*="width: auto"], [style*="width: 100%"])[style*="height: 40px"] { border-radius: 10px !important; }
+button[style*="border-radius: 1000px"]:not([data-id*="search"]):not([data-id="main-header-profile"]):not([data-id="main-header-cart-btn"]):not([data-pill-ok] button):is(:not([style^="width:"]):not([style*="; width:"]), [style*="width: auto"], [style*="width: 100%"]):is([style*="height: 44px"], [style*="height: 48px"]) { border-radius: 12px !important; }
+button[style*="border-radius: 1000px"]:not([data-id*="search"]):not([data-id="main-header-profile"]):not([data-id="main-header-cart-btn"]):not([data-pill-ok] button):is(:not([style^="width:"]):not([style*="; width:"]), [style*="width: auto"], [style*="width: 100%"])[style*="height: 56px"] { border-radius: 16px !important; }
+
+/*
+ * Viền product card — công tắc demo "Viền product card" ở menu tài khoản Core Flow (QC 2026-10-14).
+ * Viền gốc của card là box-shadow inset trên khung, bị nền trắng của khu ảnh đè → chỉ thấy viền ở phần chữ.
+ * Bật: vẽ thêm 1 lớp viền NẰM TRÊN ảnh (::after) → đủ viền quanh card. Tắt: bỏ viền (giữ bóng khi hover).
+ */
+[data-card-border="true"] [data-id="product-card"]::after { content:""; position:absolute; inset:0; border-radius:inherit; box-shadow:inset 0 0 0 1px #EAECF0; pointer-events:none; z-index:3; }
+[data-card-border="false"] [data-id="product-card"]:not(:hover) { box-shadow:none !important; }
+
+/*
+ * Màu thương hiệu ĐMX — 1 nguồn cho mọi màn (2026-11-25, bước 1 trước khi thêm TGDĐ: gom token, không đổi pixel nào).
+ * Trước: khối inline `<style id="dmx-brand-critical">` chép ở 23 màn + 349 mã xanh viết thẳng trong màn (còn giữ: xanh pha
+ * trong suốt rgba(42,131,233,α) — color-mix() làm gradient nội suy OKLab, lệch pixel · #0086E5 nền ăn theo ảnh banner ·
+ * DMXLifestyleHub đứng riêng, không nạp DS, đã có token riêng --blue).
+ * Dải 12 bước + info = y hệt _ds/…/tokens/brand-override.css (DS đã nạp qua styles.css). `:root:root` như khối neutral ở trên:
+ * thắng `:root` hồng ZEN của fig-tokens.css dù màn con dc-import nạp lại DS sau.
+ * Màn chỉ dùng token vai trò: chữ nhấn --zen-fg-accent · link --zen-fg-link · nền / viền / icon --zen-brand ·
+ * nền nhạt --zen-bg-accent-subtle · hover --zen-brand-hover / --zen-brand-light · nhấn --zen-brand-pressed.
+ * Thương hiệu khác (TGDĐ) = 1 file theme khác khai lại đúng các biến dưới đây.
+ */
+:root:root {
+  --zen-light-zen-1: rgb(250,252,255); --zen-light-zen-2: rgb(242,247,254); --zen-light-zen-3: rgb(225,237,253); --zen-light-zen-4: rgb(191,217,250);
+  --zen-light-zen-5: rgb(159,199,249); --zen-light-zen-6: rgb(134,184,248); --zen-light-zen-7: rgb(110,171,249); --zen-light-zen-8: rgb(89,160,248);
+  --zen-light-zen-9: rgb(42,131,233); --zen-light-zen-10: rgb(23,117,218); --zen-light-zen-11: rgb(0,76,151); --zen-light-zen-12: rgb(0,49,102);
+  --zen-light-zen-alpha-1: rgba(0,115,222,0.0157); --zen-light-zen-alpha-2: rgba(0,117,225,0.0392); --zen-light-zen-alpha-3: rgba(0,116,225,0.0863);
+  --zen-light-zen-alpha-4: rgba(0,117,226,0.1843); --zen-light-zen-alpha-5: rgba(0,117,226,0.2745); --zen-light-zen-alpha-6: rgba(0,118,227,0.349);
+  --zen-light-zen-alpha-7: rgba(0,118,228,0.4196); --zen-light-zen-alpha-8: rgba(0,118,227,0.4824); --zen-light-zen-alpha-9: rgba(0,110,213,0.6118);
+  --zen-light-zen-alpha-10: rgba(0,98,191,0.6902); --zen-light-zen-alpha-11: rgba(0,66,133,0.8863); --zen-light-zen-alpha-12: rgb(0,49,102);
+  /* info rời khỏi xanh → indigo, để màu trạng thái không lẫn với thương hiệu */
+  --light-info-1: var(--zen-light-indigo-1); --light-info-2: var(--zen-light-indigo-2); --light-info-3: var(--zen-light-indigo-3); --light-info-4: var(--zen-light-indigo-4);
+  --light-info-5: var(--zen-light-indigo-5); --light-info-6: var(--zen-light-indigo-6); --light-info-7: var(--zen-light-indigo-7); --light-info-8: var(--zen-light-indigo-8);
+  --light-info-9: var(--zen-light-indigo-9); --light-info-10: var(--zen-light-indigo-10); --light-info-11: var(--zen-light-indigo-11); --light-info-12: var(--zen-light-indigo-12);
+  --light-info-alpha-1: var(--zen-light-indigo-alpha-1); --light-info-alpha-2: var(--zen-light-indigo-alpha-2); --light-info-alpha-3: var(--zen-light-indigo-alpha-3);
+  --light-info-alpha-4: var(--zen-light-indigo-alpha-4); --light-info-alpha-5: var(--zen-light-indigo-alpha-5); --light-info-alpha-6: var(--zen-light-indigo-alpha-6);
+  --light-info-alpha-7: var(--zen-light-indigo-alpha-7); --light-info-alpha-8: var(--zen-light-indigo-alpha-8); --light-info-alpha-9: var(--zen-light-indigo-alpha-9);
+  --light-info-alpha-10: var(--zen-light-indigo-alpha-10); --light-info-alpha-11: var(--zen-light-indigo-alpha-11); --light-info-alpha-12: var(--zen-light-indigo-alpha-12);
+  --zen-brand: rgb(42,131,233); --zen-brand-hover: rgb(23,117,218); --zen-brand-pressed: rgb(0,76,151); --zen-brand-ink: rgb(0,49,102);
+  /* xanh lệch thang ZEN — các mã từng viết thẳng trong màn */
+  --zen-brand-light: #2a91f8;  /* primary-500 live — hover nút / link */
+  --zen-brand-strong: #1a6dd0; /* primary-700 live — đầu dải KM buybox (tab số, răng cưa), chữ "Chọn quà khác" */
+  --zen-brand-deep: #1f6fe0;   /* đuôi gradient thẻ trang chủ · nền chờ ảnh banner */
+}
+:root:root[data-theme="dark"] {
+  --zen-dark-zen-1: rgb(15,18,22); --zen-dark-zen-2: rgb(18,25,34); --zen-dark-zen-3: rgb(18,32,50); --zen-dark-zen-4: rgb(20,43,71);
+  --zen-dark-zen-5: rgb(15,50,92); --zen-dark-zen-6: rgb(5,56,111); --zen-dark-zen-7: rgb(0,62,126); --zen-dark-zen-8: rgb(0,67,135);
+  --zen-dark-zen-9: rgb(42,131,233); --zen-dark-zen-10: rgb(84,158,251); --zen-dark-zen-11: rgb(198,223,254); --zen-dark-zen-12: rgb(236,245,255);
+  --zen-dark-zen-alpha-1: rgba(21,16,19,0); --zen-dark-zen-alpha-2: rgba(54,140,241,0.0549); --zen-dark-zen-alpha-3: rgba(24,133,248,0.1255);
+  --zen-dark-zen-alpha-4: rgba(28,135,249,0.2157); --zen-dark-zen-alpha-5: rgba(0,127,244,0.302); --zen-dark-zen-alpha-6: rgba(0,124,239,0.3765);
+  --zen-dark-zen-alpha-7: rgba(0,122,235,0.4471); --zen-dark-zen-alpha-8: rgba(0,123,238,0.4863); --zen-dark-zen-alpha-9: rgba(49,143,251,0.9451);
+  --zen-dark-zen-alpha-10: rgba(89,163,254,0.9608); --zen-dark-zen-alpha-11: rgba(211,230,255,0.9608); --zen-dark-zen-alpha-12: rgba(251,253,255,0.9608);
+  --dark-info-1: var(--zen-dark-indigo-1); --dark-info-2: var(--zen-dark-indigo-2); --dark-info-3: var(--zen-dark-indigo-3); --dark-info-4: var(--zen-dark-indigo-4);
+  --dark-info-5: var(--zen-dark-indigo-5); --dark-info-6: var(--zen-dark-indigo-6); --dark-info-7: var(--zen-dark-indigo-7); --dark-info-8: var(--zen-dark-indigo-8);
+  --dark-info-9: var(--zen-dark-indigo-9); --dark-info-10: var(--zen-dark-indigo-10); --dark-info-11: var(--zen-dark-indigo-11); --dark-info-12: var(--zen-dark-indigo-12);
+  --dark-info-alpha-1: var(--zen-dark-indigo-alpha-1); --dark-info-alpha-2: var(--zen-dark-indigo-alpha-2); --dark-info-alpha-3: var(--zen-dark-indigo-alpha-3);
+  --dark-info-alpha-4: var(--zen-dark-indigo-alpha-4); --dark-info-alpha-5: var(--zen-dark-indigo-alpha-5); --dark-info-alpha-6: var(--zen-dark-indigo-alpha-6);
+  --dark-info-alpha-7: var(--zen-dark-indigo-alpha-7); --dark-info-alpha-8: var(--zen-dark-indigo-alpha-8); --dark-info-alpha-9: var(--zen-dark-indigo-alpha-9);
+  --dark-info-alpha-10: var(--zen-dark-indigo-alpha-10); --dark-info-alpha-11: var(--zen-dark-indigo-alpha-11); --dark-info-alpha-12: var(--zen-dark-indigo-alpha-12);
+  --zen-brand: rgb(42,131,233); --zen-brand-hover: rgb(84,158,251); --zen-brand-pressed: rgb(198,223,254); --zen-brand-ink: rgb(236,245,255);
+}
+
+/*
+ * Header site (2026-11-25, bước 3 TGDĐ) — tách khỏi --zen-brand: TGDĐ header vàng nhưng nút / link vẫn xanh như ĐMX.
+ * Giá trị ĐMX = y hệt mã viết thẳng trước đây (nền xanh thương hiệu, chữ trắng, chip trắng 10% / 20%, hover dải ngành 15%).
+ */
+:root:root {
+  --dmx-hdr-bg: var(--zen-brand);
+  --dmx-hdr-fg: #FFFFFF;
+  --dmx-hdr-chip: rgba(255,255,255,.10);
+  --dmx-hdr-chip-hover: rgba(255,255,255,.20);
+  --dmx-hdr-hover: rgba(255,255,255,.15);
+  --dmx-hdr-pill: rgba(255,255,255,.16);   /* nhãn trên header Trợ lý (2026-11-25) */
+  --dmx-hdr-fg-muted: rgba(255,255,255,.9); /* dòng phụ header Tài khoản */
+  --dmx-hdr-line: rgba(0,0,0,.12);          /* vạch đáy header */
+  /* QC 2026-12-08 (đợt 3): nút "Đăng nhập" header desktop đồng bộ nút Giỏ hàng ở CẢ 2 brand (user) — trước: ĐMX trắng, chữ xanh */
+  --dmx-hdr-login-bg: var(--dmx-hdr-chip);
+  --dmx-hdr-login-fg: var(--dmx-hdr-fg);
+  --dmx-hdr-login-hover: var(--dmx-hdr-chip-hover);
+  /* Khối Khuyến mãi online / Flash Sale trang chủ (QC 2026-11-25) — ĐMX = mã viết thẳng trước đây */
+  --dmx-promo: #0086e5;
+  --dmx-promo-deep: #006dbd;
+  --dmx-promo-img: url(/assets/876529da62c8a55f-1248.webp);
+  --dmx-promo-num: #175CD3;
+  --dmx-promo-fg: #FFFFFF;   /* QC 2026-12-07 (đợt 18): chữ trên khối (tab đang chọn, "Xem thêm") — TGDĐ vàng → chữ đậm */
+}
+/* TGDĐ — bật bằng ?brand=tgdd (brand.js gắn html[data-brand]). THẬT: thegioididong.com live 25/11/2026 — header #FFD500,
+   chữ #252A31, pill #FFE14C. DỰNG: chip-hover / hover dải ngành (live không có trạng thái tương ứng để đo) */
+:root:root[data-brand="tgdd"] {
+  --dmx-hdr-bg: #FFD500;
+  --dmx-hdr-fg: #252A31;
+  --dmx-hdr-chip: #FFE14C;
+  --dmx-hdr-chip-hover: #FFEB80;
+  --dmx-hdr-hover: rgba(0,0,0,.06);
+  --dmx-hdr-pill: #FFE14C;
+  --dmx-hdr-fg-muted: rgba(37,42,49,.8);
+  --dmx-hdr-line: transparent;   /* QC 2026-11-25: bỏ vạch đáy header vàng */
+  /* QC 2026-12-08 (đợt 2): "Đăng nhập" đồng bộ nút Giỏ hàng (chip vàng nhạt, chữ đậm) */
+  --dmx-hdr-login-bg: var(--dmx-hdr-chip);
+  --dmx-hdr-login-fg: var(--dmx-hdr-fg);
+  --dmx-hdr-login-hover: var(--dmx-hdr-chip-hover);
+  /* QC 2026-11-25: khối Flash Sale màu đỏ (DỰNG theo tông đỏ khối deal thegioididong.com), bỏ ảnh nền hoạ tiết xanh của ĐMX */
+  /* QC 2026-12-07 (đợt 18): khối Flash Sale đỏ → VÀNG thương hiệu (= header #FFD500), chữ #252A31; trước đó đỏ #8E1016 (QC 2026-11-25 đợt 6) */
+  --dmx-promo: #FFD500;
+  --dmx-promo-deep: #F5BC00;
+  --dmx-promo-img: none;
+  --dmx-promo-num: #B42318;
+  --dmx-promo-fg: #252A31;
+  /* QC 2026-12-07 (đợt 18): khối "Sản phẩm nổi bật" listing đồng bộ tone vàng khối Flash Sale trang chủ */
+  --color-cf-flash-panel: var(--dmx-promo);
+  --color-cf-flash-deep: var(--dmx-promo-deep);
+  --dmx-nav-on: #252A31;     /* QC 2026-11-25 (đợt 5): navbar mobile — mục đang chọn màu đen (QC 2026-12-01: icon + chữ + vạch dưới đen, không nền) */
+}
+
+/*
+ * Token Core Flow của DS ĐMX (~/DMX-DS-new src/app/globals.css) — QC 2026-11-29 "token đang chưa có tên": prototype listing + ô SP
+ * dùng CÙNG TÊN, CÙNG GIÁ TRỊ với DS thay cho mã viết thẳng (soát listing 2 site). Sửa giá trị → sửa ở DS trước rồi chép lại đây.
+ */
+:root:root {
+  --color-cf-discount: #d6011b;      /* chữ nhãn "Giảm x%" ô SP */
+  --color-cf-discount-bg: #ffd6db;   /* nền nhãn "Giảm x%" */
+  --color-cf-flash: #e72600;         /* tag Flash Sale ô SP */
+  --color-cf-star: #f79009;          /* sao đánh giá */
+  --color-cf-flash-panel: #0086e5;   /* khối "Sản phẩm nổi bật" listing (layout Flash Sale ĐMX) */
+  --color-cf-flash-deep: #006dbd;
+  --color-delivery-from: #e71818;    /* badge giao 6h */
+  --color-delivery-mid: #ff5d02;
+  --color-delivery-to: #df0000;
+  --shadow-cf-chevron: inset 0 0 0 1px #d0d5dd, 0 2px 6px rgb(16 24 40 / 0.12); /* nút chevron tròn banner / dải SP */
+  --shadow-cf-color-dot: inset 0 0 0 1px rgb(0 0 0 / 0.12);                      /* chấm màu biến thể ô SP điện thoại TGDĐ */
+  --shadow-cf-color-dot-on: inset 0 0 0 1px rgb(0 0 0 / 0.12), 0 0 0 1px #ffffff, 0 0 0 2px #333333;
+  --shadow-cf-dialog: 0 24px 64px rgb(0 0 0 / 0.28);                             /* popup chính sách listing desktop */
+  --shadow-cf-knob: 0 1px 2px rgb(16 24 40 / 0.2);                               /* núm công tắc "Tính năng nổi bật" */
+  --shadow-cf-ai-peek: 0 0 10px rgb(0 0 0 / 0.06), 0 4px 20px -8px rgb(0 0 0 / 0.11), 0 24px 48px -20px rgb(11 31 58 / 0.25); /* khung AI tóm tắt */
+  --color-cf-scrim: rgb(0 0 0 / 0.45);         /* nền mờ popup / sheet chính sách listing */
+  --color-cf-scrim-soft: rgb(16 24 40 / 0.32); /* nền mờ khung AI tóm tắt mobile */
+  --color-cf-scroll-thumb: rgb(16 24 40 / 0.35); /* thanh cuộn nổi cột lọc */
+  --color-cf-hero-dot: rgb(255 255 255 / 0.6);   /* chấm banner đầu trang ngành mobile */
+}

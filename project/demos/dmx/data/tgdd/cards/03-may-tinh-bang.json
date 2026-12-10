@@ -1,0 +1,4673 @@
+{
+ "slug": "may-tinh-bang",
+ "name": "Máy tính bảng",
+ "cate_id": "18",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/may-tinh-bang",
+ "total_on_site": 59,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "2440931001335",
+   "model_id": "291704",
+   "cms_id": "372104",
+   "name": "Moto Pad 60 Neo WiFi 6GB/128GB Xanh dương",
+   "model_name": "Máy tính bảng Moto Pad 60 Neo WiFi",
+   "variant": "6 GB/Xanh Dương",
+   "brand": "Motorola",
+   "url": "https://www.thegioididong.com/may-tinh-bang/moto-pad-60-neo-wifi-6gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/moto-pad-60-neo-xanh-duong-thumb215030.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5990000,
+   "original": 7290000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5990000,
+     "original": 7290000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 5590000,
+     "original": 7290000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 57,
+   "sold": "Đã bán 57",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "6 GB",
+       "url": "may-tinh-bang/moto-pad-60-neo-wifi-6gb-128gb",
+       "codes": [
+        "2440931001335"
+       ]
+      },
+      {
+       "name": "4 GB",
+       "url": "may-tinh-bang/moto-pad-60-neo-wifi-4gb-128gb",
+       "codes": [
+        "2440931101337"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931001335",
+        "2440931101337"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "code": "2440931101338",
+   "model_id": "291706",
+   "cms_id": "372107",
+   "name": "Moto Pad 70 WiFi 8GB/128GB Xanh ngọc",
+   "model_name": "Máy tính bảng Moto Pad 70 WiFi",
+   "variant": "8 GB/Xanh ngọc",
+   "brand": "Motorola",
+   "url": "https://www.thegioididong.com/may-tinh-bang/moto-pad-70-wifi-8gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/moto-pad-70-xanh-ngoc-thumb000711.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10690000,
+   "original": 11690000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 400.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10690000,
+     "original": 11690000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 400.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 159,
+   "sold": "Đã bán 159",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8 GB",
+       "url": "may-tinh-bang/moto-pad-70-wifi-8gb-128gb",
+       "codes": [
+        "2440931101338"
+       ]
+      },
+      {
+       "name": "6 GB",
+       "url": "may-tinh-bang/moto-pad-70-wifi-6gb-128gb",
+       "codes": [
+        "2440931001336"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh ngọc",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931101338",
+        "2440931001336"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "code": "2440931000949",
+   "model_id": "201388",
+   "cms_id": "335308",
+   "name": "iPad A16 WiFi 128GB",
+   "model_name": "iPad A16 WiFi",
+   "variant": "128 GB/Hồng",
+   "brand": "Ipad (Apple)",
+   "url": "https://www.thegioididong.com/may-tinh-bang/ipad-11-wifi-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/335308/ipad-11-wifi-pink-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12790000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Retina IPS LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12790000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 59041,
+   "sold": "Đã bán 59k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/ipad-11-wifi-128gb",
+       "codes": [
+        "2440931000949",
+        "2440931000946",
+        "2440931000947",
+        "2440931000948"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/ipad-11-wifi-256gb",
+       "codes": [
+        "2440931000952",
+        "2440931000950",
+        "2440931000951",
+        "2440931000953"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "may-tinh-bang/ipad-11-wifi-512gb",
+       "codes": [
+        "2440931000955",
+        "2440931000956",
+        "2440931000954",
+        "2440931000957"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "color": "#FFE3E3",
+       "codes": [
+        "2440931000949",
+        "2440931000953",
+        "2440931000957"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#C0C0C0",
+       "codes": [
+        "2440931000946",
+        "2440931000950",
+        "2440931000954"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931000947",
+        "2440931000951",
+        "2440931000955"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "color": "#F4E8CF",
+       "codes": [
+        "2440931000948",
+        "2440931000952",
+        "2440931000956"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "code": "2440931101339",
+   "model_id": "291710",
+   "cms_id": "372108",
+   "name": "Moto Pad 70 Pro WiFi 8GB/256GB Xanh dương",
+   "model_name": "Máy tính bảng Moto Pad 70 Pro WiFi 8GB/256GB",
+   "variant": "8GB/256GB/Xanh Dương",
+   "brand": "Motorola",
+   "url": "https://www.thegioididong.com/may-tinh-bang/moto-pad-70-pro-wifi-8gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/moto-pad-70-pro-xanh-duong-thumb000848.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 17990000,
+   "original": 18990000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 400.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 17990000,
+     "original": 18990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 400.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 20,
+   "sold": "Đã bán 20",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8GB/256GB",
+       "url": "may-tinh-bang/moto-pad-70-pro-wifi-8gb-256gb",
+       "codes": [
+        "2440931101339"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931101339"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "code": "2440931001203",
+   "model_id": "201412",
+   "cms_id": "359090",
+   "name": "Samsung Galaxy Tab A11+ 5G 8GB/256GB Bạc",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab A11+ 5G",
+   "variant": "8GB/256GB/Bạc",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-a11-plus-5g-8gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-a11-plus-bac-thumb230331.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10390000,
+   "original": 10690000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "TFT LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10390000,
+     "original": 10690000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4625,
+   "sold": "Đã bán 4,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8GB/256GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-a11-plus-5g-8gb-256gb",
+       "codes": [
+        "2440931001203",
+        "2440931001202"
+       ]
+      },
+      {
+       "name": "6GB/128GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-a11-plus-5g-6gb-128gb",
+       "codes": [
+        "2440931001199",
+        "2440931001198"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001203",
+        "2440931001199"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001198",
+        "2440931001202"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "code": "2440931001197",
+   "model_id": "201411",
+   "cms_id": "359086",
+   "name": "Samsung Galaxy Tab A11+ WiFi 6GB/128GB Bạc",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab A11+ WiFi",
+   "variant": "6GB/128GB/Bạc",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-a11-plus-wifi-6gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-a11-plus-bac-thumb230113.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6990000,
+   "original": 7590000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "TFT LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6990000,
+     "original": 7590000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 11579,
+   "sold": "Đã bán 11,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "6GB/128GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-a11-plus-wifi-6gb-128gb",
+       "codes": [
+        "2440931001197",
+        "2440931001196"
+       ]
+      },
+      {
+       "name": "8GB/256GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-a11-plus-wifi-8gb-256gb",
+       "codes": [
+        "2440931001200",
+        "2440931001201"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001197",
+        "2440931001201"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001196",
+        "2440931001200"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "code": "2440931001210",
+   "model_id": "201413",
+   "cms_id": "362717",
+   "name": "Xiaomi Pad 8 8GB/256GB",
+   "model_name": "Xiaomi Pad 8 8GB/128GB",
+   "variant": "256 GB/Xanh lá đậm",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/may-tinh-bang/xiaomi-pad-8-8gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/362717/xiaomi-pad-8-xanh-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14090000,
+   "original": 14490000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "IPS LCD",
+    "11.2\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14090000,
+     "original": 14490000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3395,
+   "sold": "Đã bán 3,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/xiaomi-pad-8-8gb-256gb",
+       "codes": [
+        "2440931001210",
+        "2440931001211",
+        "2440931001212"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh lá đậm",
+       "color": "#386B3F",
+       "codes": [
+        "2440931001210"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931001211"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001212"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "code": "2440931001089",
+   "model_id": "201394",
+   "cms_id": "339287",
+   "name": "OPPO Pad SE WiFi màn hình nhám 4GB/128GB",
+   "model_name": "OPPO Pad SE WiFi 4GB/128GB",
+   "variant": "Màn hình nhám/Bạc",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/may-tinh-bang/oppo-pad-se-matte-display-edition",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/339287/oppo-pad-se-sliver-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7290000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 700.000₫"
+   ],
+   "chips": [
+    "IPS LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7290000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 700.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 8982,
+   "sold": "Đã bán 9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Màn hình nhám",
+       "url": "may-tinh-bang/oppo-pad-se-matte-display-edition",
+       "codes": [
+        "2440931001089"
+       ]
+      },
+      {
+       "name": "Màn hình thường",
+       "url": "may-tinh-bang/oppo-pad-se-wifi-4gb-128gb",
+       "codes": [
+        "2440931001087",
+        "2440931001088"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001089",
+        "2440931001087"
+       ]
+      },
+      {
+       "name": "Xanh",
+       "color": "#DDF0FC",
+       "codes": [
+        "2440931001088"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "code": "2440931000889",
+   "model_id": "201381",
+   "cms_id": "331229",
+   "name": "iPad mini 7 WiFi 128GB",
+   "model_name": "iPad mini 7 WiFi 128GB",
+   "variant": "128 GB/Đen - Xám",
+   "brand": "Ipad (Apple)",
+   "url": "https://www.thegioididong.com/may-tinh-bang/ipad-mini-7-wifi",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/331229/ipad-mini-7-wifi-grey-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "LED-backlit IPS LCD",
+    "8.3\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6521,
+   "sold": "Đã bán 6,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/ipad-mini-7-wifi",
+       "codes": [
+        "2440931000889",
+        "2440931000890",
+        "2440931000891",
+        "2440931000892"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/ipad-mini-7-wifi-256gb",
+       "codes": [
+        "2440931000896",
+        "2440931000894",
+        "2440931000893",
+        "2440931000895"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "may-tinh-bang/ipad-mini-7-wifi-512gb",
+       "codes": [
+        "2440931000905",
+        "2440931000907",
+        "2440931000906",
+        "2440931000908"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen - Xám",
+       "color": "#4D4D4F",
+       "codes": [
+        "2440931000889",
+        "2440931000893",
+        "2440931000905"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931000890",
+        "2440931000894",
+        "2440931000906"
+       ]
+      },
+      {
+       "name": "Trắng Starlight",
+       "color": "#F8F9EC",
+       "codes": [
+        "2440931000891",
+        "2440931000895",
+        "2440931000907"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "2440931000892",
+        "2440931000896",
+        "2440931000908"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "code": "2440931001131",
+   "model_id": "201403",
+   "cms_id": "358082",
+   "name": "iPad Pro M5 11 inch WiFi 256GB",
+   "model_name": "iPad Pro M5 11 inch WiFi 256GB",
+   "variant": "12GB/256GB/Bạc",
+   "brand": "Ipad (Apple)",
+   "url": "https://www.thegioididong.com/may-tinh-bang/ipad-pro-m5-11-inch-wifi-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/358082/ipad-pro-m5-wifi-11-inch-sliver-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 33990000,
+   "original": 35590000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ultra Retina XDR",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 33990000,
+     "original": 35590000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2377,
+   "sold": "Đã bán 2,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "12GB/256GB",
+       "url": "may-tinh-bang/ipad-pro-m5-11-inch-wifi-256gb",
+       "codes": [
+        "2440931001131",
+        "2440931001130"
+       ]
+      },
+      {
+       "name": "12GB/512GB",
+       "url": "may-tinh-bang/ipad-pro-m5-11-inch-wifi-512gb",
+       "codes": [
+        "2440931001133",
+        "2440931001132"
+       ]
+      },
+      {
+       "name": "16GB/1TB",
+       "url": "may-tinh-bang/ipad-pro-m5-11-inch-wifi-1tb",
+       "codes": [
+        "2440931001134",
+        "2440931001135"
+       ]
+      },
+      {
+       "name": "16GB/2TB",
+       "url": "may-tinh-bang/ipad-pro-m5-11-inch-wifi-2tb",
+       "codes": [
+        "2440931001139",
+        "2440931001138"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#C0C0C0",
+       "codes": [
+        "2440931001131",
+        "2440931001133",
+        "2440931001135",
+        "2440931001139"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "2440931001130",
+        "2440931001132",
+        "2440931001134",
+        "2440931001138"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "code": "2440931001098",
+   "model_id": "201396",
+   "cms_id": "343061",
+   "name": "Samsung Galaxy Tab S10 Lite 5G 6GB/128GB Xám",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab S10 Lite 5G",
+   "variant": "5G/Xám",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s10-lite-5g-6gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s10-lite-xam-thumb234408.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10490000,
+   "original": 11490000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "TFT LCD",
+    "10.9\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10490000,
+     "original": 11490000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 20627,
+   "sold": "Đã bán 20,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "5G",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-lite-5g-6gb-128gb",
+       "codes": [
+        "2440931001098",
+        "2440931001099"
+       ]
+      },
+      {
+       "name": "WiFi",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-lite-wifi-6gb-128gb",
+       "codes": [
+        "2440931001101",
+        "2440931001102"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001098",
+        "2440931001101"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001102",
+        "2440931001099"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "code": "2440931001117",
+   "model_id": "201401",
+   "cms_id": "345549",
+   "name": "Samsung Galaxy Tab A11 4G 8GB/128GB Bạc",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab A11 4G",
+   "variant": "8GB/128GB/Bạc",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-a11-4g-8gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-a11-bac-thumb225749.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6790000,
+   "original": 7290000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "TFT LCD",
+    "8.7\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6790000,
+     "original": 7290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6658,
+   "sold": "Đã bán 6,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8GB/128GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-a11-4g-8gb-128gb",
+       "codes": [
+        "2440931001117",
+        "2440931001116"
+       ]
+      },
+      {
+       "name": "4GB/64GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-a11-4g-4gb-64gb",
+       "codes": [
+        "2440931001118",
+        "2440931001119"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001117",
+        "2440931001119"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001118",
+        "2440931001116"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "code": "2440931001105",
+   "model_id": "201397",
+   "cms_id": "344722",
+   "name": "Samsung Galaxy Tab S11 5G 12GB/256GB Xám",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab S11 5G",
+   "variant": "256 GB/Xám",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s11-5g-12gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s11-xam-thumb004635.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 30990000,
+   "original": 31990000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dynamic AMOLED 2X",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 30990000,
+     "original": 31990000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 24090000,
+     "original": 31990000,
+     "discount_pct": 24,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 810,
+   "sold": "Đã bán 810",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s11-5g-12gb-256gb",
+       "codes": [
+        "2440931001105",
+        "2440931001106"
+       ]
+      },
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s11-5g-12gb-128gb",
+       "codes": [
+        "2440931001103",
+        "2440931001104"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001105",
+        "2440931001103"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001104",
+        "2440931001106"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "code": "2440931001215",
+   "model_id": "201414",
+   "cms_id": "362719",
+   "name": "Xiaomi Pad 8 Pro 8GB/256GB",
+   "model_name": "Xiaomi Pad 8 Pro 8GB/128GB",
+   "variant": "256 GB/Xanh lá đậm",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/may-tinh-bang/xiaomi-pad-8-pro-8gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/362719/xiaomi-pad-8-pro-xanh-la-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 17490000,
+   "original": 17990000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "IPS LCD",
+    "11.2\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 17490000,
+     "original": 17990000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 833,
+   "sold": "Đã bán 833",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/xiaomi-pad-8-pro-8gb-256gb",
+       "codes": [
+        "2440931001215",
+        "2440931001216"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh lá đậm",
+       "color": "#386B3F",
+       "codes": [
+        "2440931001215"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001216"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "code": "2440931001083",
+   "model_id": "201393",
+   "cms_id": "339206",
+   "name": "Xiaomi Redmi Pad 2 WiFi 8GB/256GB",
+   "model_name": "Máy tính bảng Xiaomi Redmi Pad 2 WiFi",
+   "variant": "8GB/256GB/Tím",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/may-tinh-bang/xiaomi-redmi-pad-2-wifi-8gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/339206/xiaomi-redmi-pad-2-tim-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7490000,
+   "original": 7690000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "IPS LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7490000,
+     "original": 7690000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 24605,
+   "sold": "Đã bán 24,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8GB/256GB",
+       "url": "may-tinh-bang/xiaomi-redmi-pad-2-wifi-8gb-256gb",
+       "codes": [
+        "2440931001083",
+        "2440931001084"
+       ]
+      },
+      {
+       "name": "4GB/256GB",
+       "url": "may-tinh-bang/xiaomi-redmi-pad-2-wifi-4gb-256gb",
+       "codes": [
+        "2440931001311",
+        "2440931001309",
+        "2440931001310"
+       ]
+      },
+      {
+       "name": "4GB/128GB",
+       "url": "may-tinh-bang/xiaomi-redmi-pad-2-wifi-4gb-128gb",
+       "codes": [
+        "2440931001076",
+        "2440931001077",
+        "2440931001078"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "2440931001083",
+        "2440931001310",
+        "2440931001077"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "color": "#A7CC8E",
+       "codes": [
+        "2440931001311",
+        "2440931001078",
+        "2440931001084"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001309",
+        "2440931001076"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "code": "2440931000960",
+   "model_id": "201389",
+   "cms_id": "335311",
+   "name": "iPad A16 5G 128GB",
+   "model_name": "iPad A16 5G 128GB",
+   "variant": "128 GB/Vàng",
+   "brand": "Ipad (Apple)",
+   "url": "https://www.thegioididong.com/may-tinh-bang/ipad-11-5g-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/335311/ipad-11-5g-yellow-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Retina IPS LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2830,
+   "sold": "Đã bán 2,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/ipad-11-5g-128gb",
+       "codes": [
+        "2440931000960",
+        "2440931000958",
+        "2440931000961",
+        "2440931000959"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/ipad-11-5g-256gb",
+       "codes": [
+        "2440931000965",
+        "2440931000963",
+        "2440931000964",
+        "2440931000962"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "may-tinh-bang/ipad-11-5g-512gb",
+       "codes": [
+        "2440931000967",
+        "2440931000966",
+        "2440931000968",
+        "2440931000969"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Vàng",
+       "color": "#F4E8CF",
+       "codes": [
+        "2440931000960",
+        "2440931000964",
+        "2440931000968"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#C0C0C0",
+       "codes": [
+        "2440931000958",
+        "2440931000962",
+        "2440931000966"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "color": "#FFE3E3",
+       "codes": [
+        "2440931000961",
+        "2440931000965",
+        "2440931000969"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931000959",
+        "2440931000963",
+        "2440931000967"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "code": "2440931001124",
+   "model_id": "201402",
+   "cms_id": "356854",
+   "name": "Xiaomi Redmi Pad 2 Pro WiFi 6GB/128GB",
+   "model_name": "Xiaomi Redmi Pad 2 Pro WiFi 6GB/128GB",
+   "variant": "6GB/128GB/Xám",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/may-tinh-bang/xiaomi-redmi-pad-2-pro-6gb-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/356854/xiaomi-redmi-pad-2-pro-grey-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8390000,
+   "original": 9190000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "IPS LCD",
+    "12.1\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8390000,
+     "original": 9190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-14T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 16905,
+   "sold": "Đã bán 16,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "6GB/128GB",
+       "url": "may-tinh-bang/xiaomi-redmi-pad-2-pro-6gb-128gb",
+       "codes": [
+        "2440931001124",
+        "2440931001126",
+        "2440931001125"
+       ]
+      },
+      {
+       "name": "8GB/256GB",
+       "url": "may-tinh-bang/xiaomi-redmi-pad-2-pro-8gb-256gb",
+       "codes": [
+        "2440931001129",
+        "2440931001127",
+        "2440931001128"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001124",
+        "2440931001127"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001126",
+        "2440931001129"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "2440931001125",
+        "2440931001128"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "code": "2440931000929",
+   "model_id": "194572",
+   "cms_id": "333917",
+   "name": "OPPO Pad 3 8GB/256GB",
+   "model_name": "OPPO Pad 3 8GB/256GB",
+   "variant": null,
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/may-tinh-bang/oppo-pad-3",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/522/333917/oppo-pad-3-bac-thumb-638725440842878647-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11580000,
+   "original": 11780000,
+   "discount_pct": 1,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "LTPS LCD",
+    "11.61\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11580000,
+     "original": 11780000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 525,
+   "sold": "Đã bán 523",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "2440931001066",
+   "model_id": "201392",
+   "cms_id": "336740",
+   "name": "Samsung Galaxy Tab S10 FE+ WiFi 8GB/128GB Bạc",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab S10 FE+ WiFi",
+   "variant": "128 GB/Bạc",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s10-fe-plus",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s10-fe-plus-bac-thumb003507.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 15990000,
+   "original": 17490000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "TFT LCD",
+    "13.1\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 15990000,
+     "original": 17490000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4468,
+   "sold": "Đã bán 4,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-fe-plus",
+       "codes": [
+        "2440931001066",
+        "2440931001065",
+        "2440931001064"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-fe-plus-12gb-256gb",
+       "codes": [
+        "2440931001073",
+        "2440931001074",
+        "2440931001075"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001066",
+        "2440931001075"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931001065",
+        "2440931001074"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001064",
+        "2440931001073"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "code": "2440931000885",
+   "model_id": "201366",
+   "cms_id": "322131",
+   "name": "Samsung Galaxy Tab S10+ 5G 12GB/256GB Bạc",
+   "model_name": "Samsung Galaxy Tab S10+ WiFi 12GB/256GB",
+   "variant": "5G/Bạc",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s10-plus-5g",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s10-plus-bac-thumb235114.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 26990000,
+   "original": 30990000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dynamic AMOLED 2X",
+    "12.4\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 26990000,
+     "original": 30990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 22590000,
+     "original": 30990000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2245,
+   "sold": "Đã bán 2,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "5G",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-plus-5g",
+       "codes": [
+        "2440931000885",
+        "2440931000884"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931000885"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931000884"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "code": "2440931001220",
+   "model_id": "201415",
+   "cms_id": "363417",
+   "name": "iPad Air M4 11 inch WiFi 128GB",
+   "model_name": "iPad Air M4 11 inch WiFi",
+   "variant": "128 GB/Xanh Dương",
+   "brand": "Ipad (Apple)",
+   "url": "https://www.thegioididong.com/may-tinh-bang/ipad-air-m4-11-inch-wifi-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/363417/ipad-air-m4-11-inch-wifi-128gb-xanh-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19690000,
+   "original": 20990000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Liquid Retina",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19690000,
+     "original": 20990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4432,
+   "sold": "Đã bán 4,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/ipad-air-m4-11-inch-wifi-128gb",
+       "codes": [
+        "2440931001220",
+        "2440931001219",
+        "2440931001221",
+        "2440931001222"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/ipad-air-m4-11-inch-wifi-256gb",
+       "codes": [
+        "2440931001223",
+        "2440931001224",
+        "2440931001225",
+        "2440931001226"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "may-tinh-bang/ipad-air-m4-11-inch-wifi-512gb",
+       "codes": [
+        "2440931001230",
+        "2440931001227",
+        "2440931001229",
+        "2440931001228"
+       ]
+      },
+      {
+       "name": "1 TB",
+       "url": "may-tinh-bang/ipad-air-m4-11-inch-wifi-1tb",
+       "codes": [
+        "2440931001232",
+        "2440931001231",
+        "2440931001233",
+        "2440931001234"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931001220",
+        "2440931001224",
+        "2440931001227",
+        "2440931001232"
+       ]
+      },
+      {
+       "name": "Đen - Xám",
+       "color": "#4D4D4F",
+       "codes": [
+        "2440931001219",
+        "2440931001223",
+        "2440931001230",
+        "2440931001231"
+       ]
+      },
+      {
+       "name": "Trắng Starlight",
+       "color": "#F8F9EC",
+       "codes": [
+        "2440931001221",
+        "2440931001225",
+        "2440931001228",
+        "2440931001233"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "2440931001222",
+        "2440931001226",
+        "2440931001229",
+        "2440931001234"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "code": "2440931001204",
+   "model_id": "200608",
+   "cms_id": "361231",
+   "name": "OPPO Pad 5 8GB/256GB",
+   "model_name": "OPPO Pad 5 8GB/256GB",
+   "variant": "Hồng",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/may-tinh-bang/oppo-pad-5-8gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/361231/oppo-pad-5-8gb-256gb-hong-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "LTPS LCD",
+    "12.1\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 100.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2139,
+   "sold": "Đã bán 2,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "may-tinh-bang/oppo-pad-5-8gb-256gb",
+       "color": "#FFE3E3",
+       "codes": [
+        "2440931001204"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "may-tinh-bang/oppo-pad-5-8gb-256gb",
+       "color": "#000000",
+       "codes": [
+        "2440931001205"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "code": "2440931000898",
+   "model_id": "201382",
+   "cms_id": "331232",
+   "name": "iPad mini 7 5G 128GB",
+   "model_name": "iPad mini 7 5G 128GB",
+   "variant": "128 GB/Xanh Dương",
+   "brand": "Ipad (Apple)",
+   "url": "https://www.thegioididong.com/may-tinh-bang/ipad-mini-7-5g",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/331232/ipad-mini-7-5g-blue-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 20690000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 20690000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 735,
+   "sold": "Đã bán 733",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/ipad-mini-7-5g",
+       "codes": [
+        "2440931000898",
+        "2440931000899",
+        "2440931000897",
+        "2440931000900"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/ipad-mini-7-5g-256gb",
+       "codes": [
+        "2440931000904",
+        "2440931000903",
+        "2440931000901",
+        "2440931000902"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "may-tinh-bang/ipad-mini-7-5g-512gb",
+       "codes": [
+        "2440931000909",
+        "2440931000911",
+        "2440931000912",
+        "2440931000910"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931000898",
+        "2440931000902",
+        "2440931000910"
+       ]
+      },
+      {
+       "name": "Trắng Starlight",
+       "color": "#F8F9EC",
+       "codes": [
+        "2440931000899",
+        "2440931000903",
+        "2440931000911"
+       ]
+      },
+      {
+       "name": "Đen - Xám",
+       "color": "#4D4D4F",
+       "codes": [
+        "2440931000897",
+        "2440931000901",
+        "2440931000909"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "2440931000900",
+        "2440931000904",
+        "2440931000912"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "code": "2440931001304",
+   "model_id": "201419",
+   "cms_id": "366597",
+   "name": "Xiaomi Redmi Pad 2 Wifi 9.7 4GB/128GB",
+   "model_name": "Xiaomi Redmi Pad 2 Wifi 9.7 4GB/64GB",
+   "variant": "128 GB/Xám",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/may-tinh-bang/xiaomi-pad-2-wifi-9-7-4gb-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/366597/xiaomi-pad-2-wifi-9-7-xam-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4590000,
+   "original": 5490000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "LCD",
+    "9.7\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4590000,
+     "original": 5490000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-14T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5343,
+   "sold": "Đã bán 5,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/xiaomi-pad-2-wifi-9-7-4gb-128gb",
+       "codes": [
+        "2440931001304",
+        "2440931001303"
+       ]
+      },
+      {
+       "name": "64 GB",
+       "url": "may-tinh-bang/xiaomi-pad-2-wifi-9-7-4gb-64gb",
+       "codes": [
+        "2440931001301",
+        "2440931001302"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001304",
+        "2440931001302"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001303",
+        "2440931001301"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "code": "2440931001122",
+   "model_id": "201400",
+   "cms_id": "345546",
+   "name": "Samsung Galaxy Tab A11 WiFi 4GB/64GB Xám",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab A11 WiFi",
+   "variant": "4GB/64GB/Xám",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-a11-wifi-4gb-64gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-a11-xam-thumb225308.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3890000,
+   "original": 4390000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "TFT LCD",
+    "8.7\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3890000,
+     "original": 4390000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 3590000,
+     "original": 4390000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9623,
+   "sold": "Đã bán 9,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "4GB/64GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-a11-wifi-4gb-64gb",
+       "codes": [
+        "2440931001122",
+        "2440931001123"
+       ]
+      },
+      {
+       "name": "8GB/128GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-a11-wifi-8gb-128gb",
+       "codes": [
+        "2440931001120",
+        "2440931001121"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001122",
+        "2440931001120"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001123",
+        "2440931001121"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "code": "2440931001308",
+   "model_id": "201420",
+   "cms_id": "366599",
+   "name": "Xiaomi Redmi Pad 2 4G 9.7 4GB/128GB",
+   "model_name": "Xiaomi Redmi Pad 2 4G 9.7 4GB/64GB",
+   "variant": "128 GB/Xám",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/may-tinh-bang/xiaomi-pad-2-4g-9-7-4gb-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/366599/xiaomi-pad-2-4g-9-7-xam-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5090000,
+   "original": 6490000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "LCD",
+    "9.7\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5090000,
+     "original": 6490000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-14T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3176,
+   "sold": "Đã bán 3,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/xiaomi-pad-2-4g-9-7-4gb-128gb",
+       "codes": [
+        "2440931001308",
+        "2440931001307"
+       ]
+      },
+      {
+       "name": "64 GB",
+       "url": "may-tinh-bang/xiaomi-pad-2-4g-9-7-4gb-64gb",
+       "codes": [
+        "2440931001305",
+        "2440931001306"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001308",
+        "2440931001306"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001307",
+        "2440931001305"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "code": "2440931001090",
+   "model_id": "201239",
+   "cms_id": "339286",
+   "name": "OPPO Pad SE 4G 4GB/128GB",
+   "model_name": "OPPO Pad SE 4G 4GB/128GB",
+   "variant": "4GB/128GB",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/may-tinh-bang/oppo-pad-se-4g-4gb-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/339286/oppo-pad-se-sliver-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7990000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 700.000₫"
+   ],
+   "chips": [
+    "IPS LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7990000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 700.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9126,
+   "sold": "Đã bán 9,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "4GB/128GB",
+       "url": "may-tinh-bang/oppo-pad-se-4g-4gb-128gb",
+       "codes": [
+        "2440931001090"
+       ]
+      },
+      {
+       "name": "8GB/256GB",
+       "url": "may-tinh-bang/oppo-pad-se-4g-8gb-256gb",
+       "codes": [
+        "2440931001206"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "code": "2440931001059",
+   "model_id": "201390",
+   "cms_id": "336737",
+   "name": "Samsung Galaxy Tab S10 FE WiFi 8GB/128GB Xanh dương",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab S10 FE WiFi",
+   "variant": "8GB/128GB/Xanh Dương",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s10-fe",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s10-fe-xanh-duong-thumb002511.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12190000,
+   "original": 13690000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "TFT LCD",
+    "10.9\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12190000,
+     "original": 13690000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 11600000,
+     "original": 13690000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8233,
+   "sold": "Đã bán 8,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8GB/128GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-fe",
+       "codes": [
+        "2440931001059",
+        "2440931001058",
+        "2440931001060"
+       ]
+      },
+      {
+       "name": "12GB/256GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-fe-12gb-256gb",
+       "codes": [
+        "2440931001067",
+        "2440931001068",
+        "2440931001069"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931001059",
+        "2440931001068"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001058",
+        "2440931001067"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001060",
+        "2440931001069"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "code": "2440931001063",
+   "model_id": "201391",
+   "cms_id": "336738",
+   "name": "Samsung Galaxy Tab S10 FE 5G 8GB/128GB Bạc",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab S10 FE 5G",
+   "variant": "128 GB/Bạc",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s10-fe-5g",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s10-fe-bac-thumb002924.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14190000,
+   "original": 16190000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "TFT LCD",
+    "10.9\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14190000,
+     "original": 16190000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 13500000,
+     "original": 16190000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4537,
+   "sold": "Đã bán 4,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-fe-5g",
+       "codes": [
+        "2440931001063",
+        "2440931001061",
+        "2440931001062"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-fe-5g-12gb-256gb",
+       "codes": [
+        "2440931001070",
+        "2440931001071",
+        "2440931001072"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001063",
+        "2440931001072"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001061",
+        "2440931001070"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931001062",
+        "2440931001071"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "code": "2440931001094",
+   "model_id": "201395",
+   "cms_id": "342547",
+   "name": "Lenovo Idea Tab WiFi 8GB/128GB",
+   "model_name": "Lenovo Idea Tab WiFi 8GB/128GB",
+   "variant": "WiFi/Xám",
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/may-tinh-bang/lenovo-idea-tab-wifi-8gb-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/342547/lenovo-idea-tab-wifi-gray-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6490000,
+   "original": 8690000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "IPS LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6490000,
+     "original": 8690000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2505,
+   "sold": "Đã bán 2,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "WiFi",
+       "url": "may-tinh-bang/lenovo-idea-tab-wifi-8gb-128gb",
+       "codes": [
+        "2440931001094",
+        "2440931001095"
+       ]
+      },
+      {
+       "name": "5G",
+       "url": "may-tinh-bang/lenovo-idea-tab-5g-8gb-128gb",
+       "codes": [
+        "2440931001097",
+        "2440931001096"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001094",
+        "2440931001096"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931001095",
+        "2440931001097"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "code": "2440931001085",
+   "model_id": "200606",
+   "cms_id": "339207",
+   "name": "Xiaomi Redmi Pad 2 4G 4GB/128GB",
+   "model_name": "Xiaomi Redmi Pad 2 4G 4GB/128GB",
+   "variant": "Xám",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/may-tinh-bang/xiaomi-redmi-pad-2-4g-4gb-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/339207/xiaomi-redmi-pad-2-4g-gray-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6790000,
+   "original": 6990000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "IPS LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6790000,
+     "original": 6990000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 13995,
+   "sold": "Đã bán 14k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "may-tinh-bang/xiaomi-redmi-pad-2-4g-4gb-128gb",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001085"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "may-tinh-bang/xiaomi-redmi-pad-2-4g-4gb-128gb",
+       "color": "#A7CC8E",
+       "codes": [
+        "2440931001086"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "code": "2440931001195",
+   "model_id": "200607",
+   "cms_id": "356864",
+   "name": "Xiaomi Redmi Pad 2 Pro 5G 6GB/128GB",
+   "model_name": "Xiaomi Redmi Pad 2 Pro 5G 6GB/128GB",
+   "variant": "Bạc",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/may-tinh-bang/xiaomi-redmi-pad-2-pro-5g-6gb-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/356864/xiaomi-redmi-pad-2-pro-5g-6gb-128gb-bac.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10590000,
+   "original": 10990000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "IPS LCD",
+    "12.1\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10590000,
+     "original": 10990000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2586,
+   "sold": "Đã bán 2,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "url": "may-tinh-bang/xiaomi-redmi-pad-2-pro-5g-6gb-128gb",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001195"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "may-tinh-bang/xiaomi-redmi-pad-2-pro-5g-6gb-128gb",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001194"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "code": "2440931001299",
+   "model_id": "200609",
+   "cms_id": "365596",
+   "name": "Samsung Galaxy Tab S10 Lite Wifi 8GB/256GB Xám",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab S10 Lite WiFi",
+   "variant": "Xám",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s10-lite-wifi-8gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s10-lite-xam-thumb234240.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11190000,
+   "original": 12190000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "TFT LCD",
+    "10.9\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11190000,
+     "original": 12190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1259,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-lite-wifi-8gb-256gb",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001299"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s10-lite-wifi-8gb-256gb",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001300"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "code": "2440931001107",
+   "model_id": "201398",
+   "cms_id": "344723",
+   "name": "Samsung Galaxy Tab S11 WiFi 12GB/128GB Xám",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab S11 WiFi",
+   "variant": "128 GB/Xám",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s11-wifi-12gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s11-xam-thumb005224.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 23990000,
+   "original": 24990000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dynamic AMOLED 2X",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 23990000,
+     "original": 24990000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 19590000,
+     "original": 24990000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1272,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s11-wifi-12gb-128gb",
+       "codes": [
+        "2440931001107",
+        "2440931001108"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s11-wifi-12gb-256gb",
+       "codes": [
+        "2440931001110",
+        "2440931001109"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001107",
+        "2440931001109"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001108",
+        "2440931001110"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "code": "2440931001317",
+   "model_id": "209018",
+   "cms_id": "368575",
+   "name": "Lenovo Idea Tab Plus Matte Edition WiFi 8GB/256GB",
+   "model_name": "Lenovo Idea Tab Plus",
+   "variant": "8 GB/Xám",
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/may-tinh-bang/lenovo-idea-tab-plus-8gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202607/lenovo-idea-tab-plus-8gb-256gb-230626-115451-715-600x600000133.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10290000,
+   "original": 12390000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "IPS LCD",
+    "12.1\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10290000,
+     "original": 12390000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 233,
+   "sold": "Đã bán 232",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8 GB",
+       "url": "may-tinh-bang/lenovo-idea-tab-plus-8gb-256gb",
+       "codes": [
+        "2440931001317"
+       ]
+      },
+      {
+       "name": "12 GB",
+       "url": "may-tinh-bang/lenovo-idea-tab-plus-12gb-256gb",
+       "codes": [
+        "2440931001318"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001317",
+        "2440931001318"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "code": "2440931001322",
+   "model_id": "209310",
+   "cms_id": "368580",
+   "name": "Lenovo Legion Tab Gen 3 WiFi 12GB/256GB",
+   "model_name": "Lenovo Legion Tab Gen 3 Wifi 12GB/256GB",
+   "variant": "Đen",
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/may-tinh-bang/lenovo-legion-tab-gen-3-wifi-12gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/368580/lenovo-legion-tab-gen-3-den-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12390000,
+   "original": 15990000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "LTPS",
+    "8.8\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12390000,
+     "original": 15990000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 70,
+   "sold": "Đã bán 68",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "may-tinh-bang/lenovo-legion-tab-gen-3-wifi-12gb-256gb",
+       "color": "#000000",
+       "codes": [
+        "2440931001322"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "may-tinh-bang/lenovo-legion-tab-gen-3-wifi-12gb-256gb",
+       "color": "#FBF7F4",
+       "codes": [
+        "2440931001323"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "code": "2440931001315",
+   "model_id": "203023",
+   "cms_id": "368516",
+   "name": "Lenovo Idea Tab 4GB/128GB",
+   "model_name": "Lenovo Idea Tab 4GB/128GB",
+   "variant": "Xanh",
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/may-tinh-bang/lenovo-idea-tab-4gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202608/lenovo-idea-tab-xanh-thumb100555.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5790000,
+   "original": 7790000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "IPS LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5790000,
+     "original": 7790000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 170,
+   "sold": "Đã bán 170",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh",
+       "url": "may-tinh-bang/lenovo-idea-tab-4gb-128gb",
+       "color": "#DDF0FC",
+       "codes": [
+        "2440931001315"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "may-tinh-bang/lenovo-idea-tab-4gb-128gb",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001314"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "code": "2440931101341",
+   "model_id": "293590",
+   "cms_id": "372283",
+   "name": "iPad Mini (A20 Pro) Wifi 128GB Xanh Đen Đậm",
+   "model_name": "iPad Mini (A20 Pro) Wifi",
+   "variant": "128 GB/Xanh đen đậm",
+   "brand": "Ipad (Apple)",
+   "url": "https://www.thegioididong.com/may-tinh-bang/ipad-mini-8-8-5-inch-wifi-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/ipad-mini-8-8-5-inch-wifi-128gb-thumb222022.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/ipad-mini-8-8-5-inch-wifi-128gb",
+       "codes": [
+        "2440931101341",
+        "2440931101342"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/ipad-mini-a20-pro-wifi-256gb",
+       "codes": [
+        "2440931101343",
+        "2440931101344"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "may-tinh-bang/ipad-mini-a20-pro-wifi-512gb",
+       "codes": [
+        "2440931101348",
+        "2440931101347"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh đen đậm",
+       "color": "#29214E",
+       "codes": [
+        "2440931101341",
+        "2440931101343",
+        "2440931101347"
+       ]
+      },
+      {
+       "name": "Trắng Starlight",
+       "color": "#F8F9EC",
+       "codes": [
+        "2440931101342",
+        "2440931101344",
+        "2440931101348"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "code": "2440931001329",
+   "model_id": "234439",
+   "cms_id": "371200",
+   "name": "Samsung Galaxy Tab S12 Ultra WiFi 12GB/256GB Xám",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab S12 Ultra",
+   "variant": "WiFi/Xám",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s12-ultra-wifi-12gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s12-ultra-gray-thumb141026.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 38990000,
+   "original": 39990000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dynamic AMOLED 2X",
+    "14.6\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 38990000,
+     "original": 39990000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 34990000,
+     "original": 39990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 69,
+   "sold": "Đã bán 69",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "WiFi",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s12-ultra-wifi-12gb-256gb",
+       "codes": [
+        "2440931001329",
+        "2440931001330"
+       ]
+      },
+      {
+       "name": "5G",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s12-ultra-5g-12gb-256gb",
+       "codes": [
+        "2440931001327",
+        "2440931001328"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001329",
+        "2440931001327"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001330",
+        "2440931001328"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "code": "2440931000698",
+   "model_id": "201218",
+   "cms_id": "320992",
+   "name": "OPPO Pad Neo 4G 8GB/128GB",
+   "model_name": "OPPO Pad Neo 4G 8GB/128GB",
+   "variant": "4G",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/may-tinh-bang/oppo-pad-neo",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/320992/oppo-pad-neo-grey-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7650000,
+   "original": 7850000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "IPS LCD",
+    "11.4\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7650000,
+     "original": 7850000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 17962,
+   "sold": "Đã bán 17,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "4G",
+       "url": "may-tinh-bang/oppo-pad-neo",
+       "codes": [
+        "2440931000698"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "code": "2440931001235",
+   "model_id": "201416",
+   "cms_id": "363422",
+   "name": "iPad Air M4 13 inch WiFi 128GB",
+   "model_name": "iPad Air M4 13 inch WiFi 128GB",
+   "variant": "128 GB/Đen - Xám",
+   "brand": "Ipad (Apple)",
+   "url": "https://www.thegioididong.com/may-tinh-bang/ipad-air-m4-13-inch-wifi-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/363422/ipad-air-m4-13-inch-wifi-128gb-xam-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25390000,
+   "original": 26490000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Liquid Retina",
+    "13\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25390000,
+     "original": 26490000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 587,
+   "sold": "Đã bán 587",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/ipad-air-m4-13-inch-wifi-128gb",
+       "codes": [
+        "2440931001235",
+        "2440931001236",
+        "2440931001238",
+        "2440931001237"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/ipad-air-m4-13-inch-wifi-256gb",
+       "codes": [
+        "2440931001241",
+        "2440931001240",
+        "2440931001239",
+        "2440931001242"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "may-tinh-bang/ipad-air-m4-13-inch-wifi-512gb",
+       "codes": [
+        "2440931001243",
+        "2440931001244",
+        "2440931001245",
+        "2440931001246"
+       ]
+      },
+      {
+       "name": "1 TB",
+       "url": "may-tinh-bang/ipad-air-m4-13-inch-wifi-1tb",
+       "codes": [
+        "2440931001250",
+        "2440931001248",
+        "2440931001247",
+        "2440931001249"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen - Xám",
+       "color": "#4D4D4F",
+       "codes": [
+        "2440931001235",
+        "2440931001239",
+        "2440931001243",
+        "2440931001247"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931001236",
+        "2440931001240",
+        "2440931001244",
+        "2440931001248"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "2440931001238",
+        "2440931001242",
+        "2440931001246",
+        "2440931001250"
+       ]
+      },
+      {
+       "name": "Trắng Starlight",
+       "color": "#F8F9EC",
+       "codes": [
+        "2440931001237",
+        "2440931001241",
+        "2440931001245",
+        "2440931001249"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "code": "2440931001334",
+   "model_id": "234434",
+   "cms_id": "371198",
+   "name": "Samsung Galaxy Tab S12+ WiFi 12GB/256GB Bạc",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab S12+",
+   "variant": "WiFi/Bạc",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s12-plus-wifi-12gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s12-plus-sliver-thumb115535.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 33990000,
+   "original": 34990000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dynamic AMOLED 2X",
+    "12.6\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 33990000,
+     "original": 34990000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 29990000,
+     "original": 34990000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 80,
+   "sold": "Đã bán 80",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "WiFi",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s12-plus-wifi-12gb-256gb",
+       "codes": [
+        "2440931001334",
+        "2440931001333"
+       ]
+      },
+      {
+       "name": "5G",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s12-plus-5g-12gb-256gb",
+       "codes": [
+        "2440931001332",
+        "2440931001331"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001334",
+        "2440931001332"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001333",
+        "2440931001331"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "code": "2440931001321",
+   "model_id": "209016",
+   "cms_id": "368579",
+   "name": "Lenovo Idea Tab WiFi 8GB/256GB",
+   "model_name": "Lenovo Idea Tab wifi 8GB/256GB",
+   "variant": null,
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/may-tinh-bang/lenovo-idea-tab-wifi-8gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/522/368579/lenovo-idea-tab-wifi-8gb-256gb-thumb-639178129612110739-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8490000,
+   "original": 9690000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "IPS LCD",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8490000,
+     "original": 9690000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 68,
+   "sold": "Đã bán 68",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "2440931001143",
+   "model_id": "201405",
+   "cms_id": "358099",
+   "name": "iPad Pro M5 13 inch WiFi 256GB",
+   "model_name": "iPad Pro M5 13 inch WiFi 256GB",
+   "variant": "12GB/256GB/Bạc",
+   "brand": "Ipad (Apple)",
+   "url": "https://www.thegioididong.com/may-tinh-bang/ipad-pro-m5-13-inch-wifi-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/358099/ipad-pro-m5-wifi-13-inch-sliver-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 43290000,
+   "original": 45590000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ultra Retina XDR",
+    "13\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 43290000,
+     "original": 45590000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 340,
+   "sold": "Đã bán 340",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "12GB/256GB",
+       "url": "may-tinh-bang/ipad-pro-m5-13-inch-wifi-256gb",
+       "codes": [
+        "2440931001143",
+        "2440931001142"
+       ]
+      },
+      {
+       "name": "12GB/512GB",
+       "url": "may-tinh-bang/ipad-pro-m5-13-inch-wifi-512gb",
+       "codes": [
+        "2440931001144",
+        "2440931001145"
+       ]
+      },
+      {
+       "name": "16GB/1TB",
+       "url": "may-tinh-bang/ipad-pro-m5-13-inch-wifi-1tb",
+       "codes": [
+        "2440931001146",
+        "2440931001147"
+       ]
+      },
+      {
+       "name": "16GB/2TB",
+       "url": "may-tinh-bang/ipad-pro-m5-13-inch-wifi-2tb",
+       "codes": [
+        "2440931001150",
+        "2440931001151"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#C0C0C0",
+       "codes": [
+        "2440931001143",
+        "2440931001145",
+        "2440931001147",
+        "2440931001151"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "2440931001142",
+        "2440931001144",
+        "2440931001146",
+        "2440931001150"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "code": "2440931001254",
+   "model_id": "201417",
+   "cms_id": "363427",
+   "name": "iPad Air M4 11 inch 5G 128GB",
+   "model_name": "iPad Air M4 11 inch 5G 128GB",
+   "variant": "128 GB/Tím",
+   "brand": "Ipad (Apple)",
+   "url": "https://www.thegioididong.com/may-tinh-bang/ipad-air-m4-11-inch-5g-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/522/363427/ipad-air-m4-11-inch-5g-128gb-tim-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 23890000,
+   "original": 25190000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Liquid Retina",
+    "11\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 23890000,
+     "original": 25190000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 242,
+   "sold": "Đã bán 242",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "may-tinh-bang/ipad-air-m4-11-inch-5g-128gb",
+       "codes": [
+        "2440931001254",
+        "2440931001251",
+        "2440931001252",
+        "2440931001253"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/ipad-air-m4-11-inch-5g-256gb",
+       "codes": [
+        "2440931001255",
+        "2440931001257",
+        "2440931001256",
+        "2440931001258"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "may-tinh-bang/ipad-air-m4-11-inch-5g-512gb",
+       "codes": [
+        "2440931001261",
+        "2440931001259",
+        "2440931001260",
+        "2440931001262"
+       ]
+      },
+      {
+       "name": "1 TB",
+       "url": "may-tinh-bang/ipad-air-m4-11-inch-5g-1tb",
+       "codes": [
+        "2440931001265",
+        "2440931001263",
+        "2440931001264",
+        "2440931001266"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "2440931001254",
+        "2440931001258",
+        "2440931001262",
+        "2440931001266"
+       ]
+      },
+      {
+       "name": "Đen - Xám",
+       "color": "#4D4D4F",
+       "codes": [
+        "2440931001251",
+        "2440931001255",
+        "2440931001259",
+        "2440931001263"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "2440931001252",
+        "2440931001256",
+        "2440931001260",
+        "2440931001264"
+       ]
+      },
+      {
+       "name": "Trắng Starlight",
+       "color": "#F8F9EC",
+       "codes": [
+        "2440931001253",
+        "2440931001257",
+        "2440931001261",
+        "2440931001265"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "code": "2440931001111",
+   "model_id": "201399",
+   "cms_id": "344725",
+   "name": "Samsung Galaxy Tab S11 Ultra 5G 12GB/256GB Xám",
+   "model_name": "Máy tính bảng Samsung Galaxy Tab S11 Ultra 5G",
+   "variant": "12GB/256GB/Xám",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/may-tinh-bang/samsung-galaxy-tab-s11-ultra-5g-12gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-tab-s11-ultra-xám-thumb005628.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 34490000,
+   "original": 36490000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dynamic AMOLED 2X",
+    "14.6\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 34490000,
+     "original": 36490000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 28390000,
+     "original": 36490000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 468,
+   "sold": "Đã bán 468",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "12GB/256GB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s11-ultra-5g-12gb-256gb",
+       "codes": [
+        "2440931001111",
+        "2440931001112"
+       ]
+      },
+      {
+       "name": "16GB/1TB",
+       "url": "may-tinh-bang/samsung-galaxy-tab-s11-ultra-5g-16gb-1tb",
+       "codes": [
+        "2440931001113"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001111",
+        "2440931001113"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "2440931001112"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "code": "2440931101340",
+   "model_id": "292888",
+   "cms_id": "372157",
+   "name": "OPPO Pad Mini 8GB/256GB",
+   "model_name": "OPPO Pad Mini 8GB/256GB",
+   "variant": null,
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/may-tinh-bang/oppo-pad-mini-8gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/oppo-pad-mini-tim-thumb105109.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 24990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 24990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 22,
+   "sold": "Đã bán 22",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "2440931001319",
+   "model_id": "209823",
+   "cms_id": "368577",
+   "name": "Lenovo Idea Tab Pro Gen 2 Matte Edition WiFi 12GB/256GB",
+   "model_name": "Máy tính bảng Lenovo Idea Tab Pro Gen 2 (12+256) Xám",
+   "variant": "256 GB/Xám",
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/may-tinh-bang/lenovo-idea-tab-pro-gen-2-12gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/522/368577/lenovo-idea-tab-pro-gen-2-12gb-256gb-230626-120007-617-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16290000,
+   "original": 18890000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 390.000₫"
+   ],
+   "chips": [
+    "LTPS",
+    "13\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16290000,
+     "original": 18890000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 390.000₫"
+     ],
+     "start": "2026-11-10T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 149,
+   "sold": "Đã bán 149",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "may-tinh-bang/lenovo-idea-tab-pro-gen-2-12gb-256gb",
+       "codes": [
+        "2440931001319"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "may-tinh-bang/lenovo-idea-tab-pro-gen-2-12gb-512gb",
+       "codes": [
+        "2440931001320"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "2440931001319",
+        "2440931001320"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

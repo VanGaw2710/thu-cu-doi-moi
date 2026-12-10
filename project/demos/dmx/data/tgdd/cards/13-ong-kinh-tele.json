@@ -1,0 +1,259 @@
+{
+ "slug": "ong-kinh-tele",
+ "name": "Ống kính tele",
+ "cate_id": "44",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/ong-kinh-tele",
+ "total_on_site": 5,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0162111000120",
+   "model_id": "195233",
+   "cms_id": "362416",
+   "name": "Ống kính tele zoom 6X Apexel APL-TM6",
+   "model_name": "Ống kính tele zoom 6X Apexel APL-TM6",
+   "variant": null,
+   "brand": "Apexel",
+   "url": "https://www.thegioididong.com/ong-kinh-tele/ong-kinh-tele-zoom-6x-apexel-apl-tm6",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000120-thumb530-20261116-1994790c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1290000,
+   "original": 1790000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1290000,
+     "original": 1790000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 28,
+   "sold": "Đã bán 27",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0164239100018",
+   "model_id": "293804",
+   "cms_id": "99999",
+   "name": "Ống kính Hasselblad OPPO Find X10 Pro Max Trắng",
+   "model_name": "Ống kính Hasselblad OPPO Find X10 Pro Max Trắng",
+   "variant": null,
+   "brand": "Hasselblad",
+   "url": "https://www.thegioididong.com/ong-kinh-tele/ong-kinh-hasselblad-oppo-find-x10-pro-max-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164239100018-thumb530-20261116-ed12eaee.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0164239100017",
+   "model_id": "293802",
+   "cms_id": "99999",
+   "name": "Ống kính Hasselblad OPPO Find X10 Pro Max Titan",
+   "model_name": "Ống kính Hasselblad OPPO Find X10 Pro Max Titan",
+   "variant": null,
+   "brand": "Hasselblad",
+   "url": "https://www.thegioididong.com/ong-kinh-tele/ong-kinh-hasselblad-oppo-find-x10-pro-max-titan",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164239100017-thumb530-20261116-ed12eaee.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0164239100019",
+   "model_id": "293806",
+   "cms_id": "99999",
+   "name": "Ống kính Hasselblad OPPO Find X10",
+   "model_name": "Ống kính Hasselblad OPPO Find X10",
+   "variant": null,
+   "brand": "Hasselblad",
+   "url": "https://www.thegioididong.com/ong-kinh-tele/ong-kinh-hasselblad-oppo-find-x10",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164239100019-thumb530-20261116-ed12eaee.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0162111000121",
+   "model_id": "195234",
+   "cms_id": "362417",
+   "name": "Ống kính tele zoom 8X Apexel APL-22X105-4IN1",
+   "model_name": "Ống kính tele zoom 8X Apexel APL-22X105-4IN1",
+   "variant": null,
+   "brand": "Apexel",
+   "url": "https://www.thegioididong.com/ong-kinh-tele/ong-kinh-tele-zoom-8x-apexel-apl-22x105-4in1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000121-thumb530-20261116-c81a37c2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 990000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 990000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.8,
+   "rating_count": 47,
+   "sold": "Đã bán 45",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

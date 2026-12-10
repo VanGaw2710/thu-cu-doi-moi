@@ -1,0 +1,872 @@
+{
+ "slug": "quat-mini",
+ "name": "Quạt mini",
+ "cate_id": "38",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/quat-mini",
+ "total_on_site": 16,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0162791000282",
+   "model_id": "200848",
+   "cms_id": "366973",
+   "name": "Quạt cầm tay AVA+ Mini JF329",
+   "model_name": "Quạt cầm tay AVA+ Mini JF329",
+   "variant": "Xám",
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/quat-mini/quat-cam-tay-ava-mini-jf329",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000282-thumb530-20261116-485b372f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 250000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 150000,
+     "original": 250000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5380,
+   "sold": "Đã bán 5,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "quat-mini/quat-cam-tay-ava-mini-jf329",
+       "color": "#7B7B7B",
+       "codes": [
+        "0162791000282"
+       ]
+      },
+      {
+       "name": "Màu be",
+       "url": "quat-mini/quat-cam-tay-ava-mini-jf329",
+       "color": "#D6C08F",
+       "codes": [
+        "0162791000283"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "code": "0162791000276",
+   "model_id": "195994",
+   "cms_id": "363968",
+   "name": "Quạt cầm tay AVA+ JF-312",
+   "model_name": "Quạt cầm tay AVA+ JF-312",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/quat-mini/quat-cam-tay-ava-jf-312",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000276-thumb530-20261116-a8c950cd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 320000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 320000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 21990,
+   "sold": "Đã bán 22k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0162791000278",
+   "model_id": "195996",
+   "cms_id": "363970",
+   "name": "Quạt cầm tay AVA+ JF-402",
+   "model_name": "Quạt cầm tay AVA+ JF-402",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/quat-mini/quat-cam-tay-ava-jf-402",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000278-thumb530-20261116-7b39ec0c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 415000,
+   "original": 490000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 415000,
+     "original": 490000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 22446,
+   "sold": "Đã bán 22,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0162791000277",
+   "model_id": "195995",
+   "cms_id": "363969",
+   "name": "Quạt cầm tay AVA+ JF-203",
+   "model_name": "Quạt cầm tay AVA+ JF-203",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/quat-mini/quat-cam-tay-ava-jf-203",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000277-thumb530-20261116-dd12167a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 330000,
+   "original": 390000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 330000,
+     "original": 390000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 471,
+     "scenario": 4,
+     "price": 300000,
+     "original": 390000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 17675,
+   "sold": "Đã bán 17,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0162791000275",
+   "model_id": "195993",
+   "cms_id": "363967",
+   "name": "Quạt cầm tay AVA+ JF-412",
+   "model_name": "Quạt cầm tay AVA+ JF-412",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/quat-mini/quat-cam-tay-ava-jf-412",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000275-thumb530-20261116-cb9f9bdd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 220000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 220000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7871,
+   "sold": "Đã bán 7,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0167339000003",
+   "model_id": "223101",
+   "cms_id": "369828",
+   "name": "Quạt để bàn xoay 160 Độ AVA+ JF418",
+   "model_name": "Quạt để bàn xoay 160 Độ AVA+ JF418",
+   "variant": "Màu be",
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/quat-mini/quat-de-ban-xoay-160-do-ava-jf418",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167339000003-thumb530-20261116-e7cdf144.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 520000,
+   "original": 650000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 520000,
+     "original": 650000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1460,
+   "sold": "Đã bán 1,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0167339000001",
+   "model_id": "223099",
+   "cms_id": "369826",
+   "name": "Quạt để bàn AVA+ JF83",
+   "model_name": "Quạt để bàn AVA+ JF83",
+   "variant": "Đen",
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/quat-mini/quat-de-ban-ava-jf83",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167339000001-thumb530-20261116-9967b5ed.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 310000,
+   "original": 390000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 310000,
+     "original": 390000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 851,
+   "sold": "Đã bán 850",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0167339000002",
+   "model_id": "223100",
+   "cms_id": "369827",
+   "name": "Quạt để bàn AVA+ JF340",
+   "model_name": "Quạt để bàn AVA+ JF340",
+   "variant": "Màu be",
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/quat-mini/quat-de-ban-ava-jf340",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202609/quat-de-ban-ava-jf340-thumb2-639222063042774855-600x600153827.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 440000,
+   "original": 550000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 440000,
+     "original": 550000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 816,
+   "sold": "Đã bán 816",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0162791000227",
+   "model_id": "195990",
+   "cms_id": "336959",
+   "name": "Quạt để bàn mini Hydrus JF-96",
+   "model_name": "Quạt để bàn mini Hydrus JF-96",
+   "variant": null,
+   "brand": "Hydrus",
+   "url": "https://www.thegioididong.com/quat-mini/quat-de-ban-hydrus-jf-96",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000227-thumb530-20261116-6f4a0206.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 260000,
+   "original": 350000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 260000,
+     "original": 350000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 7393,
+   "sold": "Đã bán 7,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0162791000280",
+   "model_id": "195998",
+   "cms_id": "363909",
+   "name": "Quạt để bàn mini Totolink FAN02",
+   "model_name": "Quạt để bàn mini Totolink FAN02",
+   "variant": null,
+   "brand": "Totolink",
+   "url": "https://www.thegioididong.com/quat-mini/quat-de-ban-mini-totolink-fan02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000280-thumb530-20261116-b2bea332.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 400000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 240000,
+     "original": 400000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 25,
+   "sold": "Đã bán 25",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0162791000231",
+   "model_id": "195991",
+   "cms_id": "336957",
+   "name": "Quạt cầm tay mini Hydrus JF-91",
+   "model_name": "Quạt cầm tay mini Hydrus JF-91",
+   "variant": null,
+   "brand": "Hydrus",
+   "url": "https://www.thegioididong.com/quat-mini/quat-cam-tay-mini-hydrus-jf-91",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000231-thumb530-20261116-2091522e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 420000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 420000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 479,
+     "scenario": 4,
+     "price": 315000,
+     "original": 420000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 7733,
+   "sold": "Đã bán 7,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0162791000279",
+   "model_id": "195997",
+   "cms_id": "363908",
+   "name": "Quạt sạc kẹp mini Totolink FAN01",
+   "model_name": "Quạt sạc kẹp mini Totolink FAN01",
+   "variant": null,
+   "brand": "Totolink",
+   "url": "https://www.thegioididong.com/quat-mini/quat-sac-kep-mini-totolink-fan01",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000279-thumb530-20261116-f335d482.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 430000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 430000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 245000,
+     "original": 430000,
+     "discount_pct": 43,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 38,
+   "sold": "Đã bán 38",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0162791000223",
+   "model_id": "195988",
+   "cms_id": "336952",
+   "name": "Quạt cầm tay mini Hydrus JF-95",
+   "model_name": "Quạt cầm tay mini Hydrus JF-95",
+   "variant": null,
+   "brand": "Hydrus",
+   "url": "https://www.thegioididong.com/quat-mini/quat-cam-tay-mini-hydrus-jf-95",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000223-thumb530-20261116-2fefa691.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 130000,
+   "original": 190000,
+   "discount_pct": 31,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 130000,
+     "original": 190000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 10795,
+   "sold": "Đã bán 10,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "4844160000109",
+   "model_id": "209002",
+   "cms_id": "368515",
+   "name": "Quạt để bàn mini Lock&Lock ENF336IVY",
+   "model_name": "Quạt để bàn mini Lock&Lock ENF336IVY",
+   "variant": null,
+   "brand": "Lock&Lock",
+   "url": "https://www.thegioididong.com/quat-mini/quat-de-ban-mini-lock-lock-enf336ivy",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/4844160000109-thumb530-20261116-3a920d60.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 790000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 25,
+   "sold": "Đã bán 25",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "4844160000110",
+   "model_id": "209001",
+   "cms_id": "368514",
+   "name": "Quạt để bàn mini Lock&Lock ENF336PUP",
+   "model_name": "Quạt để bàn mini Lock&Lock ENF336PUP",
+   "variant": null,
+   "brand": "Lock&Lock",
+   "url": "https://www.thegioididong.com/quat-mini/quat-de-ban-mini-lock-lock-enf336pup",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/4844160000110-thumb530-20261116-3d2b6f96.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 790000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 14,
+   "sold": "Đã bán 14",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0162791000225",
+   "model_id": "200846",
+   "cms_id": "336955",
+   "name": "Quạt cầm tay mini Hydrus JF-79",
+   "model_name": "Quạt cầm tay mini Hydrus JF-79",
+   "variant": "Vàng",
+   "brand": "Hydrus",
+   "url": "https://www.thegioididong.com/quat-mini/quat-cam-tay-mini-hydrus-jf-79",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162791000225-thumb530-20261116-4440baf4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 290000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 290000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 14374,
+   "sold": "Đã bán 14,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

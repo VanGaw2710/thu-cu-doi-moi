@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hub ảnh lifestyle ngành CE</title>
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): ảnh nằm ở kho /assets (project/assets) — tên cũ → link kho -->
+<!-- Hub ảnh lifestyle CE: 7 cate mới, 12 ảnh/cate trong ce-lifestyle-v1; giữ nguyên danh bạ ảnh Giặt / sấy cũ ở IMAGES.
+     Trang tĩnh (không cần dữ liệu app Core Flow). Ảnh CE mới theo mẫu tên cate-01..12.webp, khai báo tại CE_CATEGORIES.
+     Ảnh dựng bằng AI để thử hướng hình, không phải ảnh đúng model sản phẩm. Màu theo bảng màu live DMX (dmx-theme.css). -->
+<style>
+  :root { --ink:#333333; --ink-2:#475467; --ink-3:#667085; --line:#EAECF0; --line-2:#D0D5DD; --bg:#F2F4F7; --blue:#2A83E9; --blue-bg:#E3F1FE; --ok:#067647; --ok-bg:#DCFAE6; --warn:#B54708; --warn-bg:#FEF0C7; }
+  html, body { margin:0; padding:0; background:var(--bg); font-family:Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+  * { box-sizing:border-box; }
+  .wrap { max-width:1232px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { margin:0; font-size:24px; line-height:32px; font-weight:700; letter-spacing:-0.5px; }
+  .sub { margin-top:4px; font-size:14px; line-height:20px; color:var(--ink-2); }
+  .bar { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:16px; }
+  .chip { min-height:36px; padding:0 14px; border:0; border-radius:1000px; background:#FFFFFF; color:#344054; font:500 13px/18px Inter, sans-serif; cursor:pointer; box-shadow:inset 0 0 0 1px var(--line-2); }
+  .chip[aria-pressed="true"] { background:var(--blue-bg); color:var(--blue); font-weight:600; box-shadow:inset 0 0 0 1px var(--blue); }
+  .count { margin-left:auto; font-size:13px; line-height:18px; color:var(--ink-3); }
+  .note { margin-top:12px; display:flex; gap:8px; padding:12px; border-radius:12px; background:var(--blue-bg); color:var(--blue); font-size:13px; line-height:18px; }
+  .note div { color:var(--ink-2); }
+  .guide { margin-top:12px; border:1px solid var(--line); border-radius:16px; background:#FFFFFF; }
+  .guide summary { display:flex; align-items:center; gap:12px; padding:16px; cursor:pointer; list-style:none; }
+  .guide summary::-webkit-details-marker { display:none; }
+  .guide summary:focus-visible { outline:2px solid var(--blue); outline-offset:2px; border-radius:16px; }
+  .guide-summary-title { font-size:15px; line-height:22px; font-weight:600; }
+  .guide-summary-hint { margin-left:auto; color:var(--ink-3); font-size:12px; line-height:18px; text-align:right; }
+  .guide summary::after { content:''; width:8px; height:8px; flex:none; border-right:2px solid var(--ink-2); border-bottom:2px solid var(--ink-2); transform:rotate(45deg); transition:transform .15s ease; }
+  .guide[open] summary::after { transform:rotate(225deg); }
+  .guide-content { border-top:1px solid var(--line); padding:20px; color:var(--ink-2); font-size:14px; line-height:21px; }
+  .guide-content h2 { margin:22px 0 8px; color:var(--ink); font-size:16px; line-height:22px; }
+  .guide-content h2:first-child { margin-top:0; }
+  .guide-content p { margin:0 0 10px; }
+  .guide-content ul, .guide-content ol { margin:8px 0 0; padding-left:20px; }
+  .guide-content li + li { margin-top:6px; }
+  .guide-layout { display:grid; grid-template-columns:minmax(0,1fr) 160px; gap:24px; align-items:start; }
+  .guide-frame { position:relative; width:160px; aspect-ratio:3/4; border:1px solid var(--line-2); border-radius:12px; overflow:hidden; background:linear-gradient(to bottom,#F4FAFF 0 66.66%,#F2F4F7 66.66%); }
+  .guide-safe { position:absolute; top:10%; left:12%; right:12%; height:55%; display:flex; align-items:center; justify-content:center; padding:8px; border:2px dashed var(--blue); border-radius:8px; color:var(--blue); text-align:center; font-size:12px; line-height:16px; font-weight:600; }
+  .guide-cut { position:absolute; left:0; right:0; top:66.66%; border-top:2px solid var(--warn); }
+  .guide-cut-label { position:absolute; left:8px; right:8px; bottom:12%; color:var(--ink-3); text-align:center; font-size:11px; line-height:15px; }
+  .guide-cates { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .guide-cate { padding:12px; border:1px solid var(--line); border-radius:10px; background:#F9FAFB; }
+  .guide-cate strong { display:block; margin-bottom:4px; color:var(--ink); }
+  .guide-cate p { margin:0; font-size:13px; line-height:19px; }
+  .guide-brief { margin-top:18px; padding:12px; border-radius:10px; background:var(--blue-bg); color:var(--ink-2); }
+  .guide-brief strong { color:var(--blue); }
+  .group { margin-top:24px; }
+  .group h2 { margin:0; font-size:16px; line-height:22px; font-weight:600; }
+  .group p { margin:2px 0 0; font-size:13px; line-height:18px; color:var(--ink-3); }
+  .grid { margin-top:12px; display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:12px; }
+  .card { display:flex; flex-direction:column; overflow:hidden; border-radius:16px; background:#FFFFFF; box-shadow:inset 0 0 0 1px var(--line); color:inherit; text-decoration:none; }
+  .shot { position:relative; display:flex; align-items:center; justify-content:center; height:260px; background:#F9FAFB; border-bottom:1px solid var(--line); }
+  .shot img { display:block; max-width:100%; max-height:100%; object-fit:contain; }
+  .tag { position:absolute; left:8px; top:8px; padding:0 8px; border-radius:4px; font-size:12px; line-height:20px; font-weight:600; }
+  .tag.giat { background:var(--blue-bg); color:var(--blue); }
+  .tag.say { background:var(--warn-bg); color:var(--warn); }
+  .tag.both { background:#F2F4F7; color:var(--ink-2); }
+  .tag.ce { background:#E7F4EE; color:#067647; }
+  .meta { display:flex; flex-direction:column; gap:6px; padding:12px; }
+  .name { font-size:14px; line-height:20px; font-weight:600; }
+  .path { font-size:12px; line-height:16px; color:var(--ink-3); word-break:break-all; }
+  .row { display:flex; flex-wrap:wrap; gap:4px 8px; font-size:12px; line-height:16px; color:var(--ink-2); }
+  .st { display:inline-flex; align-items:center; height:20px; padding:0 8px; border-radius:1000px; font-size:12px; line-height:16px; font-weight:600; }
+  .st.on { background:var(--ok-bg); color:var(--ok); }
+  .st.off { background:#F2F4F7; color:var(--ink-2); }
+  .use { font-size:12px; line-height:16px; color:var(--ink-2); }
+  .open { display:inline-flex; align-items:center; gap:2px; font-size:13px; line-height:18px; font-weight:600; color:var(--blue); }
+  .empty { margin-top:24px; padding:16px; border-radius:12px; background:#FFFFFF; font-size:14px; color:var(--ink-3); text-align:center; }
+  @media (max-width:720px) { .guide-summary-hint { display:none; } .guide-layout { grid-template-columns:1fr; } .guide-cates { grid-template-columns:1fr; } }
+  @media (max-width:520px) { .wrap { padding:16px 16px 40px; } h1 { font-size:20px; line-height:28px; } .grid { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:8px; } .shot { height:200px; } .count { width:100%; margin-left:0; } .guide-content { padding:16px; } }
+</style>
+</head>
+<body>
+<main class="wrap" data-id="lifestyle-hub">
+  <h1 data-id="lifestyle-hub-title">Ảnh lifestyle ngành CE</h1>
+  <div class="sub" data-id="lifestyle-hub-sub">Cảnh sản phẩm trong nhà, nhẹ nhàng và dễ xem theo từng ngành.</div>
+  <div class="bar" data-id="lifestyle-hub-filter" role="group" aria-label="Lọc theo ngành">
+    <button type="button" class="chip" data-id="lifestyle-hub-filter-all" data-f="all" aria-pressed="true">Tất cả</button>
+    <button type="button" class="chip" data-id="lifestyle-hub-filter-tivi" data-f="tivi" aria-pressed="false">Tivi</button>
+    <button type="button" class="chip" data-id="lifestyle-hub-filter-tu-lanh" data-f="tu-lanh" aria-pressed="false">Tủ lạnh</button>
+    <button type="button" class="chip" data-id="lifestyle-hub-filter-may-lanh" data-f="may-lanh" aria-pressed="false">Máy lạnh</button>
+    <button type="button" class="chip" data-id="lifestyle-hub-filter-giat-say" data-f="giat-say" aria-pressed="false">Máy giặt/sấy</button>
+    <button type="button" class="chip" data-id="lifestyle-hub-filter-camera" data-f="camera" aria-pressed="false">Camera</button>
+    <button type="button" class="chip" data-id="lifestyle-hub-filter-loc-khong-khi" data-f="loc-khong-khi" aria-pressed="false">Máy lọc không khí</button>
+    <button type="button" class="chip" data-id="lifestyle-hub-filter-loc-nuoc" data-f="loc-nuoc" aria-pressed="false">Máy lọc nước</button>
+    <button type="button" class="chip" data-id="lifestyle-hub-filter-unused" data-f="unused" aria-pressed="false">Chưa dùng</button>
+    <span class="count" data-id="lifestyle-hub-count" aria-live="polite"></span>
+  </div>
+  <div class="note" data-id="lifestyle-hub-note">
+    <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" style="flex:none;margin-top:1px"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 7.2v3.8M8 5h.01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <div>Ảnh lifestyle được dựng bằng AI để thử hướng hình; <b>không đại diện đúng model sản phẩm</b>. Mỗi ảnh mới chỉ có một loại thiết bị. Bấm vào thẻ để mở ảnh gốc.</div>
+  </div>
+  <details class="guide" data-id="lifestyle-hub-guide">
+    <summary><span class="guide-summary-title">Nguyên tắc tạo ảnh thumbnail Ô sản phẩm</span><span class="guide-summary-hint">Vùng an toàn · mức nhấn theo cate · checklist duyệt ảnh</span></summary>
+    <div class="guide-content">
+      <div class="guide-layout">
+        <div>
+          <h2>1. Khung hình và vùng an toàn</h2>
+          <p><strong>Một ảnh chỉ có một thiết bị chính, trong một không gian sống thật.</strong> Người xem phải nhận ra đúng loại sản phẩm khi ảnh thu về thumbnail; căn phòng tạo cảm xúc nhưng không tranh sự chú ý với máy.</p>
+          <ul>
+            <li>Ảnh nguồn khung dọc <strong>3:4</strong>. Ô sản phẩm hiện hiển thị trong khung vuông bằng <strong>cover</strong>, canh ảnh ở <strong>50% 30%</strong>.</li>
+            <li>Đặt <strong>toàn bộ thiết bị trong khoảng 10–65% chiều cao ảnh</strong>, tính từ mép trên; mục tiêu đẹp nhất là 10–62%. Cắt bỏ 1/3 dưới vẫn phải thấy trọn máy.</li>
+            <li>Chừa khoảng thở quanh mép máy. Tránh đặt chi tiết nhận diện ở góc trên trái vì nhãn giảm giá có thể phủ lên; mép dưới ảnh có thể có chip hoặc sticker.</li>
+          </ul>
+        </div>
+        <div class="guide-frame" role="img" aria-label="Sơ đồ ảnh dọc 3:4: thiết bị nằm trọn trong vùng từ 10 đến 65 phần trăm chiều cao; một phần ba dưới có thể cắt bỏ">
+          <div class="guide-safe">Thiết bị nằm trọn trong vùng này</div><div class="guide-cut"></div><div class="guide-cut-label">1/3 dưới có thể cắt bỏ</div>
+        </div>
+      </div>
+      <h2>2. Mức nhấn theo cate</h2>
+      <div class="guide-cates">
+        <div class="guide-cate"><strong>Tivi</strong><p>Thấy trọn màn hình và chân hoặc giá treo. Nội dung màn hình yên tĩnh, không chữ.</p></div>
+        <div class="guide-cate"><strong>Tủ lạnh</strong><p>Thấy trọn thân và kiểu cửa. Bếp mùa nóng có thể thêm trái cây hoặc ly nước mát; không có máy lạnh trong nền.</p></div>
+        <div class="guide-cate"><strong>Máy lạnh</strong><p>Chụp cận để thân máy rõ, chiếm phần lớn nửa trên. Giữ một ít rèm, tường hoặc góc phòng làm ngữ cảnh.</p></div>
+        <div class="guide-cate"><strong>Máy giặt/sấy</strong><p>Mỗi ảnh chỉ có một máy giặt hoặc một máy sấy. Thấy trọn cửa trước và thân máy; khăn, giỏ đồ là đạo cụ phụ.</p></div>
+        <div class="guide-cate"><strong>Camera</strong><p>Chụp cận để nhìn rõ ống kính và hình dáng. Đặt trên kệ hoặc tủ trong nhà, không để máy quá nhỏ.</p></div>
+        <div class="guide-cate"><strong>Máy lọc không khí</strong><p>Thấy trọn thân và mặt hút hoặc thổi khí. Không giấu máy sau cây hay rèm.</p></div>
+        <div class="guide-cate"><strong>Máy lọc nước</strong><p>Thấy rõ thân máy và vòi lấy nước. Ly nước hỗ trợ ngữ cảnh nhưng không che sản phẩm.</p></div>
+      </div>
+      <h2>3. Mood và độ chân thật</h2>
+      <p>Ánh sáng tự nhiên dịu, chất liệu nhà ở gần gũi, chỉ vài dấu hiệu sinh hoạt. Tủ lạnh và máy lạnh cần cảm giác <strong>ngoài trời nóng, trong nhà mát</strong> qua ánh sáng, rèm thoáng, màu xanh mát hoặc nước lạnh; không dùng hiệu ứng luồng khí giả. Không có người, thiết bị điện thứ hai, chữ quảng cáo, logo tự chế hoặc hình dạng máy thiếu hợp lý.</p>
+      <h2>4. Checklist duyệt ảnh</h2>
+      <ol>
+        <li>Thu ảnh về thumbnail vuông khoảng <strong>160–220 px</strong>: có nhận ra đúng loại thiết bị ngay không?</li>
+        <li>Cắt bỏ <strong>1/3 dưới ảnh gốc</strong>: có còn thấy trọn thiết bị không?</li>
+        <li>Đặt thử nhãn giảm giá ở góc trên trái và chip ở mép dưới: có che phần quan trọng của máy không?</li>
+        <li>Nếu gắn vào một SKU cụ thể, kiểm kiểu dáng, màu và cấu hình nhìn thấy. Ảnh AI chung chỉ dùng để thử hướng hình hoặc ngữ cảnh mùa vụ khi chi tiết máy chưa khớp model.</li>
+      </ol>
+      <div class="guide-brief"><strong>Brief mẫu:</strong> Một thiết bị CE duy nhất trong nhà Việt Nam hiện đại, ảnh lifestyle nhẹ nhàng; sản phẩm rõ ở thumbnail và nằm trọn trong 2/3 trên của khung dọc 3:4; 1/3 dưới có thể cắt bỏ; không có thiết bị điện khác, người, logo hoặc chữ.</div>
+    </div>
+  </details>
+  <div id="groups"></div>
+</main>
+<script>
+  // [nhóm, file (trong dmx/assets), tên, ngành, kích thước, dung lượng, nơi dùng ('' = chưa dùng)]
+  const GROUPS = [
+    ['tivi', 'Tivi', 'Không gian phòng khách và phòng ngủ'],
+    ['tu-lanh', 'Tủ lạnh', 'Bếp gia đình trong mùa nóng, sáng và tươi mát'],
+    ['may-lanh', 'Máy lạnh', 'Ở nhà giữa ngày hè, thoáng và mát'],
+    ['giat-say', 'Máy giặt/sấy', 'Mỗi cảnh chỉ có một máy giặt hoặc một máy sấy'],
+    ['camera', 'Camera', 'Góc quan sát nhẹ nhàng trong nhà'],
+    ['loc-khong-khi', 'Máy lọc không khí', 'Không gian nghỉ ngơi trong lành'],
+    ['loc-nuoc', 'Máy lọc nước', 'Góc bếp và ly nước mát'],
+    ['osp', 'Ảnh ô sản phẩm (OSP)', 'Khung dọc 600×840, hiện vuông lấy phần trên 30% (nơi có máy)'],
+    ['campaign', 'Banner chiến dịch trang chủ', 'Khung vuông 924×924, có chữ + mức giảm'],
+    ['ce-banner', 'Banner cột ngành CE', 'Khung dọc 480×1110, cột banner trái khối ngành CE trang chủ'],
+    ['scene', 'Ảnh scene', 'Ảnh nền không chữ'],
+  ];
+  const CE_CATEGORIES = [
+    ['tivi', 'Tivi'], ['tu-lanh', 'Tủ lạnh'], ['may-lanh', 'Máy lạnh'],
+    ['giat-say', 'Máy giặt/sấy'], ['camera', 'Camera'],
+    ['loc-khong-khi', 'Máy lọc không khí'], ['loc-nuoc', 'Máy lọc nước'],
+  ];
+  const CE_IMAGES = CE_CATEGORIES.flatMap(([cate, label]) =>
+    Array.from({ length: 12 }, (_, i) => {
+      const number = String(i + 1).padStart(2, '0');
+      const name = cate === 'giat-say'
+        ? `${i < 6 ? 'Máy giặt' : 'Máy sấy'} — cảnh trong nhà ${number}`
+        : `${label} — cảnh trong nhà ${number}`;
+      return [cate, `ce-lifestyle-v1/${cate}-${number}.webp`, name, cate, '1086×1448', '', ''];
+    })
+  );
+  const IMAGES = [...CE_IMAGES,
+    ['osp', 'osp-lifestyle-v1/may-giat-1.webp', 'Máy giặt 1 — máy tối màu', 'giat', '600×840', '68KB', 'Trang chủ › khối Mùa mưa — máy giặt tối màu (xen kẽ ảnh 1 / 3)'],
+    ['osp', 'osp-lifestyle-v1/may-giat-2.webp', 'Máy giặt 2 — máy trắng', 'giat', '600×840', '64KB', 'Trang chủ › khối Mùa mưa — máy giặt vỏ trắng (Toshiba 13 kg)'],
+    ['osp', 'osp-lifestyle-v1/may-giat-3.webp', 'Máy giặt 3 — máy tối màu', 'giat', '600×840', '68KB', 'Trang chủ › khối Mùa mưa — máy giặt tối màu (xen kẽ ảnh 1 / 3)'],
+    ['osp', 'osp-lifestyle-v1/may-say-quan-ao-1.webp', 'Máy sấy 1 — máy tối màu', 'say', '600×840', '64KB', ''],
+    ['osp', 'osp-lifestyle-v1/may-say-quan-ao-2.webp', 'Máy sấy 2 — máy trắng', 'say', '600×840', '64KB', ''],
+    ['osp', 'osp-lifestyle-v1/may-say-quan-ao-3.webp', 'Máy sấy 3 — máy tối màu', 'say', '600×840', '68KB', ''],
+    ['campaign', 'home-campaign-2026-10-15/giat.webp', 'Máy giặt — Giảm giá đến 50%', 'giat', '924×924', '176KB', 'Trang chủ › Mùa đông không lạnh — ô Máy giặt'],
+    ['campaign', 'home-campaign-2026-10-15/say.webp', 'Máy sấy quần áo — Giảm giá đến 50%', 'say', '924×924', '160KB', 'Trang chủ › Mùa đông không lạnh — ô Máy sấy quần áo'],
+    ['ce-banner', 'ce-banners-v1/giat-say-480x1110.webp', 'Giặt sấy — banner cột ngành', 'both', '480×1110', '68KB', 'Trang chủ › khối ngành CE, tab Máy giặt / sấy — banner cột trái'],
+    ['scene', 'scene-may-giat-doc.jpg', 'Máy giặt — scene ngoài trời', 'giat', '600×900', '132KB', ''],
+  ];
+  const TAG = { tivi: 'Tivi', 'tu-lanh': 'Tủ lạnh', 'may-lanh': 'Máy lạnh', 'giat-say': 'Máy giặt/sấy', camera: 'Camera', 'loc-khong-khi': 'Máy lọc không khí', 'loc-nuoc': 'Máy lọc nước', giat: 'Máy giặt', say: 'Máy sấy', both: 'Giặt + sấy' };
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const slug = (f) => f.replace(/\.[a-z]+$/, '').replace(/[^a-z0-9]+/gi, '-').toLowerCase();
+  const card = ([, file, name, cate, size, kb, use]) => '<a class="card" data-id="lifestyle-hub-card-' + slug(file) + '" href="' + dmxAsset(file) + '" target="_blank" rel="noopener">' +
+    '<span class="shot"><img src="' + dmxAsset(file) + '" alt="' + esc(name) + '" loading="lazy"><span class="tag ' + (['giat', 'say', 'both'].includes(cate) ? cate : 'ce') + '">' + TAG[cate] + '</span></span>' +
+    '<span class="meta"><span class="name">' + esc(name) + '</span><span class="path">' + esc(dmxAsset(file)) + '</span>' +
+    '<span class="row"><span>' + size + ' px</span>' + (kb ? '<span>' + kb + '</span>' : '') + '<span class="st ' + (use ? 'on' : 'off') + '">' + (use ? 'Đang dùng' : 'Chưa dùng') + '</span></span>' +
+    (use ? '<span class="use">' + esc(use) + '</span>' : '') +
+    '<span class="open">Mở ảnh gốc<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a>';
+  let filter = 'all';
+  const render = () => {
+    const keep = (x) => filter === 'all' || (filter === 'unused' ? !x[6] : filter === 'giat-say' ? ['giat-say', 'giat', 'say', 'both'].includes(x[3]) : x[3] === filter);
+    const shown = IMAGES.filter(keep);
+    document.getElementById('groups').innerHTML = GROUPS.map(([id, title, desc]) => { const list = shown.filter((x) => x[0] === id); if (!list.length) return '';
+      return '<section class="group" data-id="lifestyle-hub-group-' + id + '"><h2>' + title + ' (' + list.length + ')</h2><p>' + desc + '</p><div class="grid">' + list.map(card).join('') + '</div></section>'; }).join('')
+      || '<div class="empty" data-id="lifestyle-hub-empty">Không có ảnh nào khớp bộ lọc.</div>';
+    document.querySelector('[data-id="lifestyle-hub-count"]').textContent = shown.length + '/' + IMAGES.length + ' ảnh · ' + IMAGES.filter((x) => !x[6]).length + ' ảnh chưa dùng';
+    document.querySelectorAll('.chip').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.f === filter)));
+  };
+  document.querySelector('[data-id="lifestyle-hub-filter"]').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { filter = b.dataset.f; render(); } });
+  render();
+</script>
+</body>
+</html>

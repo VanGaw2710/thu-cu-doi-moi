@@ -1,0 +1,2985 @@
+{
+ "slug": "adapter-sac",
+ "name": "Adapter sạc",
+ "cate_id": "87",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/adapter-sac",
+ "total_on_site": 198,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0160014000516",
+   "model_id": "199959",
+   "cms_id": "318156",
+   "name": "Sạc nhanh Type-C PD 25W Samsung EP-T2510N",
+   "model_name": "Sạc nhanh Type-C PD 25W Samsung EP-T2510N",
+   "variant": "Đen",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-25w-samsung-ep-t2510n",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000516-thumb530-20261116-26d217e4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 330000,
+   "original": 540000,
+   "discount_pct": 38,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 25W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 330000,
+     "original": 540000,
+     "discount_pct": 38,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1053610,
+   "sold": "Đã bán 1000k+",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "adapter-sac/adapter-sac-type-c-pd-25w-samsung-ep-t2510n",
+       "color": "#000000",
+       "codes": [
+        "0160014000516"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-type-c-pd-25w-samsung-ep-t2510n",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000517"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "code": "0164659000109",
+   "model_id": "235531",
+   "cms_id": "372013",
+   "name": "Sạc nhanh Apple Dynamic 40W - 60W MGTU4",
+   "model_name": "Sạc nhanh Apple Dynamic 40W - 60W MGTU4",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-nhanh-apple-dynamic-40w-60w-mgtu4",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164659000109-thumb530-20261116-6640d33a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 60W"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11320,
+   "sold": "Đã bán 11,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0160014000870",
+   "model_id": "199992",
+   "cms_id": "363084",
+   "name": "Sạc nhanh Type-C IQ3 45W Anker Nano A121D",
+   "model_name": "Sạc nhanh Type-C IQ3 45W Anker Nano A121D",
+   "variant": "Cam",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-nhanh-type-c-iq3-45w-anker-nano-a121d",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000870-thumb530-20261116-77aa360c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": 850000,
+   "discount_pct": 47,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 45W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Công nghệ GaN"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": 850000,
+     "discount_pct": 47,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 22754,
+   "sold": "Đã bán 22,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Cam",
+       "url": "adapter-sac/sac-nhanh-type-c-iq3-45w-anker-nano-a121d",
+       "color": "#FFA500",
+       "codes": [
+        "0160014000870"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "adapter-sac/sac-nhanh-type-c-iq3-45w-anker-nano-a121d",
+       "color": "#000000",
+       "codes": [
+        "0160014000742"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/sac-nhanh-type-c-iq3-45w-anker-nano-a121d",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000743"
+       ]
+      },
+      {
+       "name": "Xanh da trời",
+       "url": "adapter-sac/sac-nhanh-type-c-iq3-45w-anker-nano-a121d",
+       "color": "#007FFF",
+       "codes": [
+        "0160014000748"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "code": "0160014000747",
+   "model_id": "192514",
+   "cms_id": "367413",
+   "name": "Sạc nhanh Xmobile DC06",
+   "model_name": "Sạc nhanh Type-C PD GaN 30W Xmobile DC06",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-nhanh-type-c-pd-gan-30w-xmobile-dc06",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000747-thumb530-20261116-091221f2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Công nghệ GaN"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6027,
+   "sold": "Đã bán 6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0160014000646",
+   "model_id": "199977",
+   "cms_id": "336363",
+   "name": "Bộ sạc nhanh 4 cổng USB Type-C 140W Anker Zolo B2697 kèm Cáp Type C - Type C",
+   "model_name": "Bộ sạc nhanh 4 cổng USB Type-C 140W Anker Zolo B2697 kèm Cáp Type C - Type C",
+   "variant": "Đen",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-4-cong-usb-type-c-iq3-gan-140w-ai-led-display-anker-zolo-b2697",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000646-thumb530-20261116-a1841353.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1150000,
+   "original": 1790000,
+   "discount_pct": 35,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 140W",
+    "4 cổng",
+    "Type-C/USB",
+    "PD",
+    "Sạc được laptop"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1150000,
+     "original": 1790000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 7721,
+   "sold": "Đã bán 7,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "adapter-sac/adapter-sac-4-cong-usb-type-c-iq3-gan-140w-ai-led-display-anker-zolo-b2697",
+       "color": "#000000",
+       "codes": [
+        "0160014000646"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "url": "adapter-sac/adapter-sac-4-cong-usb-type-c-iq3-gan-140w-ai-led-display-anker-zolo-b2697",
+       "color": "#F0F0F0",
+       "codes": [
+        "0160014000636"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "code": "0160014000661",
+   "model_id": "199983",
+   "cms_id": "340156",
+   "name": "Sạc nhanh 2 cổng Type-C QC3.0 PD 45W Xmobile DS052EA",
+   "model_name": "Sạc nhanh 2 cổng Type-C QC3.0 PD 45W Xmobile DS052EA",
+   "variant": "Trắng",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-2-cong-type-c-pd-qc30-gan-45w-xmobile-ds052ea",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000661-thumb530-20261116-78d1a9d9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 350000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 45W",
+    "2 cổng",
+    "Type-C",
+    "PD/QC 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 350000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9262,
+   "sold": "Đã bán 9,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-2-cong-type-c-pd-qc30-gan-45w-xmobile-ds052ea",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000661"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "adapter-sac/adapter-sac-2-cong-type-c-pd-qc30-gan-45w-xmobile-ds052ea",
+       "color": "#7B7B7B",
+       "codes": [
+        "0160014000662"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "code": "0160014000535",
+   "model_id": "192411",
+   "cms_id": "325099",
+   "name": "Bộ  sạc nhanh Type-C PD 45W Samsung EP-T4511 kèm cáp Type C - Type C",
+   "model_name": "Bộ sạc nhanh Type-C PD 45W Samsung EP-T4511 kèm cáp Type C - Type C",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/adapter-sac/bo-adapter-sac-kem-cap-type-c-type-c-pd-45w-samsung-ep-t4511",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000535-thumb530-20261116-c9810467.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 850000,
+   "original": 1170000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 45W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 850000,
+     "original": 1170000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 238725,
+   "sold": "Đã bán 238,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0160014000680",
+   "model_id": "192471",
+   "cms_id": "358688",
+   "name": "Sạc nhanh 4 cổng USB Type-C PD 100W Ugreen Robot Uno X688 45515B",
+   "model_name": "Sạc nhanh 4 cổng USB Type-C PD 100W Ugreen Robot Uno X688 45515B",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-4-cong-type-c-pd-qc3-0-gan-100w-ugreen-robot-uno-x688-45515b",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000680-thumb530-20261116-4c5e2e6b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1090000,
+   "original": 1490000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 100W",
+    "4 cổng",
+    "Type-C/USB",
+    "PD",
+    "Công nghệ GaN"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1090000,
+     "original": 1490000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 104,
+   "sold": "Đã bán 104",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0160014000590",
+   "model_id": "199970",
+   "cms_id": "331886",
+   "name": "Sạc nhanh Type-C PD 45W Baseus PicoGo CCGAN45CS",
+   "model_name": "Sạc nhanh Type-C PD 45W Baseus PicoGo CCGAN45CS",
+   "variant": "Đen",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-gan6-pro-45w-baseus-picogo-ccgan45cs",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000590-thumb530-20261116-25251a61.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 350000,
+   "original": 490000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 45W",
+    "1 cổng",
+    "Type-C",
+    "PD 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 350000,
+     "original": 490000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 18488,
+   "sold": "Đã bán 18,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "adapter-sac/adapter-sac-type-c-pd-gan6-pro-45w-baseus-picogo-ccgan45cs",
+       "color": "#000000",
+       "codes": [
+        "0160014000590"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-type-c-pd-gan6-pro-45w-baseus-picogo-ccgan45cs",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000591"
+       ]
+      },
+      {
+       "name": "Xanh da trời",
+       "url": "adapter-sac/adapter-sac-type-c-pd-gan6-pro-45w-baseus-picogo-ccgan45cs",
+       "color": "#96DBF0",
+       "codes": [
+        "0160014000592"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "code": "0160014000586",
+   "model_id": "199967",
+   "cms_id": "330636",
+   "name": "Sạc nhanh Type-C PD 30W Anker Zolo A2698",
+   "model_name": "Sạc nhanh Type-C PD 30W Anker Zolo A2698",
+   "variant": "Trắng",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-iq3-30w-anker-zolo-a2698",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000586-thumb530-20261116-4ce91970.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 295000,
+   "original": 390000,
+   "discount_pct": 24,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "1 cổng",
+    "Type-C",
+    "PowerIQ 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 295000,
+     "original": 390000,
+     "discount_pct": 24,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 34727,
+   "sold": "Đã bán 34,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-type-c-iq3-30w-anker-zolo-a2698",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000586"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "adapter-sac/adapter-sac-type-c-iq3-30w-anker-zolo-a2698",
+       "color": "#000000",
+       "codes": [
+        "0160014000639"
+       ]
+      },
+      {
+       "name": "Xanh Lam Nhạt",
+       "url": "adapter-sac/adapter-sac-type-c-iq3-30w-anker-zolo-a2698",
+       "color": "#C7EFF5",
+       "codes": [
+        "0160014000658"
+       ]
+      },
+      {
+       "name": "Hồng ruốc",
+       "url": "adapter-sac/adapter-sac-type-c-iq3-30w-anker-zolo-a2698",
+       "color": "#FFB6C1",
+       "codes": [
+        "0160014000659"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "code": "0160014000814",
+   "model_id": "208881",
+   "cms_id": "367901",
+   "name": "Sạc nhanh 4 cổng Xmobile CS-65W-AW",
+   "model_name": "Sạc nhanh 4 cổng USB Type C PD GaN 65W Xmobile CS-65W-AW kèm cáp dây rút Type C và sạc Apple Watch",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/xmobile-cs-65w-aw-kem-cap-day-rut-type-c-va-sac-apple-watch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000814-thumb530-20261116-ec087364.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 890000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 65W",
+    "4 cổng",
+    "Type-C/USB",
+    "PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 890000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 232,
+   "sold": "Đã bán 232",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0160014000600",
+   "model_id": "192430",
+   "cms_id": "332252",
+   "name": "Bộ sạc nhanh 3 cổng USB Type-C QC4.0+ PD 65W Ugreen X755 25870 kèm Cáp Type C - Type C",
+   "model_name": "Bộ sạc nhanh 3 cổng USB Type-C QC4.0+ PD 65W Ugreen X755 25870 kèm Cáp Type C - Type C",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/adapter-sac/bo-adapter-sac-3-cong-type-c-pd-qc-4-0-gan-65w-ugreen-x755-25870",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000600-thumb530-20261116-982f3541.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 820000,
+   "original": 1070000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 65W",
+    "3 cổng",
+    "Type-C/USB",
+    "PD/QC 4.0+",
+    "Sạc được laptop"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 820000,
+     "original": 1070000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 812,
+   "sold": "Đã bán 811",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0160014000520",
+   "model_id": "192403",
+   "cms_id": "322610",
+   "name": "Sạc nhanh Type-C 20W AVA+ CS-CHG078",
+   "model_name": "Sạc nhanh Type-C 20W AVA+ CS-CHG078",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-20w-ava-cs-chg078",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000520-thumb530-20261116-d015f77f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "1 cổng",
+    "Type-C",
+    "PD"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 149558,
+   "sold": "Đã bán 149,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0160014000717",
+   "model_id": "199989",
+   "cms_id": "361289",
+   "name": "Bộ sạc nhanh 3 cổng USB Type C IQ4 GaN 100W Anker B121B kèm Cáp Type C - Type C",
+   "model_name": "Bộ sạc nhanh 3 cổng USB Type C IQ4 GaN 100W Anker B121B kèm Cáp Type C - Type C",
+   "variant": "Bạc",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/adapter-sac/bo-sac-nhanh-3-cong-usb-type-c-iq4-gan-100w-anker-b121b-kem-cap-typec-typec",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000717-thumb530-20261116-4afe7b35.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1590000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 100W",
+    "3 cổng",
+    "Type-C/USB",
+    "PowerIQ 4.0/PPS/PD 3.1",
+    "Sạc được laptop"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1590000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2935,
+   "sold": "Đã bán 2,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "url": "adapter-sac/bo-sac-nhanh-3-cong-usb-type-c-iq4-gan-100w-anker-b121b-kem-cap-typec-typec",
+       "color": "#F0F0F0",
+       "codes": [
+        "0160014000717"
+       ]
+      },
+      {
+       "name": "Xám đậm",
+       "url": "adapter-sac/bo-sac-nhanh-3-cong-usb-type-c-iq4-gan-100w-anker-b121b-kem-cap-typec-typec",
+       "color": "#303030",
+       "codes": [
+        "0160014000712"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "code": "0160014000876",
+   "model_id": "209064",
+   "cms_id": "368662",
+   "name": "Sạc xe hơi 3 cổng Xmobile SN-C03",
+   "model_name": "Sạc xe hơi 3 cổng USB Type C PD 30W kèm Cáp dây rút Type C 70cm Xmobile SN-C03",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-3-cong-usb-type-c-pd-30w-kem-cap-day-rut-type-c-70cm-xmobile-sn-c03",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000876-thumb530-20261116-1307eb99.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 350000,
+   "original": 390000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "3 cổng",
+    "Type-C",
+    "PD",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 350000,
+     "original": 390000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 963,
+   "sold": "Đã bán 963",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0160014000455",
+   "model_id": "192393",
+   "cms_id": "271813",
+   "name": "Sạc nhanh 3 cổng USB Type-C PD 65W Samsung EP-T6530",
+   "model_name": "Sạc nhanh 3 cổng USB Type-C PD 65W Samsung EP-T6530",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-3-cong-usb-type-c-pd-65w-samsung-ep-t6530n",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000455-thumb530-20261116-f7f666f6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1460000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 65W",
+    "3 cổng",
+    "Type-C/USB",
+    "PD",
+    "Sạc được laptop"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1460000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1140,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0160014000650",
+   "model_id": "199984",
+   "cms_id": "341472",
+   "name": "Sạc nhanh 3 cổng USB Type-C QC3.0 PD 65W Xmobile YC-524ACC",
+   "model_name": "Sạc nhanh 3 cổng USB Type-C QC3.0 PD 65W Xmobile YC-524ACC",
+   "variant": "Trắng",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-3-cong-usb-type-c-pd-qc-3-0-gan-65w-xmobile-yc-524acc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000650-thumb530-20261116-c5e215a0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 450000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 65W",
+    "3 cổng",
+    "Type-C/USB",
+    "QC 3.0/PD 3.0",
+    "Sạc được laptop"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 450000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3028,
+   "sold": "Đã bán 3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-3-cong-usb-type-c-pd-qc-3-0-gan-65w-xmobile-yc-524acc",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000650"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "adapter-sac/adapter-sac-3-cong-usb-type-c-pd-qc-3-0-gan-65w-xmobile-yc-524acc",
+       "color": "#000000",
+       "codes": [
+        "0160014000651"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "code": "0160014000614",
+   "model_id": "192433",
+   "cms_id": "332325",
+   "name": "Bộ  sạc nhanh USB PD 120W Xiaomi Charging kèm cáp Type C",
+   "model_name": "Bộ sạc nhanh USB PD 120W Xiaomi Charging kèm cáp Type C",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/adapter-sac/bo-adapter-sac-120w-kem-cap-type-c-1m-xiaomi-charging-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000614-thumb530-20261116-3f5fe0c7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000,
+   "original": 1470000,
+   "discount_pct": 39,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 120W",
+    "1 cổng",
+    "USB",
+    "PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 890000,
+     "original": 1470000,
+     "discount_pct": 39,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6491,
+   "sold": "Đã bán 6,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0160014000688",
+   "model_id": "199986",
+   "cms_id": "358484",
+   "name": "Sạc nhanh 4 cổng USB Type-C PD 70W Anker Zolo A121C",
+   "model_name": "Sạc nhanh 4 cổng USB Type-C PD 70W Anker Zolo A121C",
+   "variant": "Trắng",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-4-cong-usb-type-c-iq3-gan-70w-anker-zolo-a121c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000688-thumb530-20261116-47a0faff.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 610000,
+   "original": 850000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 70W",
+    "4 cổng",
+    "Type-C/USB",
+    "PD",
+    "Công nghệ GaN"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 610000,
+     "original": 850000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4652,
+   "sold": "Đã bán 4,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-4-cong-usb-type-c-iq3-gan-70w-anker-zolo-a121c",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000688"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "adapter-sac/adapter-sac-4-cong-usb-type-c-iq3-gan-70w-anker-zolo-a121c",
+       "color": "#000000",
+       "codes": [
+        "0160014000677"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "code": "0160014000519",
+   "model_id": "192402",
+   "cms_id": "322609",
+   "name": "Sạc USB 12W AVA+ CS-CHG076",
+   "model_name": "Sạc USB 12W AVA+ CS-CHG076",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-usb-12w-ava-cs-chg076",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000519-thumb530-20261116-bd8a73f5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 120000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 12W",
+    "1 cổng",
+    "USB",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 120000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 211980,
+   "sold": "Đã bán 212k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0160014000746",
+   "model_id": "192513",
+   "cms_id": "367412",
+   "name": "Sạc nhanh Xmobile DC05",
+   "model_name": "Sạc nhanh Type-C PD GaN 20W Xmobile DC05",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-nhanh-type-c-pd-gan-20w-xmobile-dc05",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000746-thumb530-20261116-4d33aa79.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 180000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Công nghệ GaN"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 180000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 23281,
+   "sold": "Đã bán 23,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0160014000407",
+   "model_id": "192391",
+   "cms_id": "264378",
+   "name": "Sạc USB 12W AVA+ CS-TC021",
+   "model_name": "Sạc USB 12W AVA+ CS-TC021",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-usb-24a-ava-cs-tc021-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000407-thumb530-20261116-c666aaf5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 130000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 12W",
+    "1 cổng",
+    "USB",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 130000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 421014,
+   "sold": "Đã bán 420,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0160014000515",
+   "model_id": "192400",
+   "cms_id": "318155",
+   "name": "Bộ  sạc nhanh Type-C PD 25W Samsung EP-T2510XW kèm cáp Type C - Type C",
+   "model_name": "Bộ sạc nhanh Type-C PD 25W Samsung EP-T2510XW kèm cáp Type C - Type C",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/adapter-sac/bo-adapter-sac-kem-cap-type-c-type-c-pd-25w-samsung-ep-t2510xw",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000515-thumb530-20261116-50f269d2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 780000,
+   "discount_pct": 24,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 25W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 780000,
+     "discount_pct": 24,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 48413,
+   "sold": "Đã bán 48,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0160014000548",
+   "model_id": "192412",
+   "cms_id": "328314",
+   "name": "Sạc nhanh 2 cổng USB Type-C QC3.0 PD 20W Xmobile DC02",
+   "model_name": "Sạc nhanh 2 cổng USB Type-C QC3.0 PD 20W Xmobile DC02",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-2-cong-type-c-pd-qc-3-0-20w-xmobile-dc02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000548-thumb530-20261116-021eabd8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 220000,
+   "original": 250000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "2 cổng",
+    "Type-C/USB",
+    "PD/QC 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 220000,
+     "original": 250000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 78648,
+   "sold": "Đã bán 78,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0160014000669",
+   "model_id": "192461",
+   "cms_id": "354311",
+   "name": "Sạc nhanh Type-C PD 30W Xmobile Bling DS051AL",
+   "model_name": "Sạc nhanh Type-C PD 30W Xmobile Bling DS051AL",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-30w-xmobile-bling-ds051al",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000669-thumb530-20261116-6db59f19.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Công nghệ GaN"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 24555,
+   "sold": "Đã bán 24,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0160014000687",
+   "model_id": "192474",
+   "cms_id": "358699",
+   "name": "Adapter Sạc 2 cổng Type C PD QC3.0 30W Xmobile DS052AC",
+   "model_name": "Adapter Sạc 2 cổng Type C PD QC3.0 30W Xmobile DS052AC",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-2-cong-type-c-pd-qc3-0-30w-xmobile-ds052ac",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000687-thumb530-20261116-c306051e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 270000,
+   "original": 290000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "2 cổng",
+    "Type-C/USB",
+    "PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 270000,
+     "original": 290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 30079,
+   "sold": "Đã bán 30,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0160014000482",
+   "model_id": "192398",
+   "cms_id": "309742",
+   "name": "Sạc nhanh Type-C PD 20W Xmobile DS602A",
+   "model_name": "Sạc nhanh Type-C PD 20W Xmobile DS602A",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-20w-xmobile-ds602a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000482-thumb530-20261116-6494363b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 180000,
+   "original": 220000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "1 cổng",
+    "Type-C",
+    "PD"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 180000,
+     "original": 220000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 226556,
+   "sold": "Đã bán 226,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0162691000277",
+   "model_id": "199965",
+   "cms_id": "329895",
+   "name": "Sạc USB 10W Hydrus ZC103",
+   "model_name": "Sạc USB 10W Hydrus ZC103",
+   "variant": "Trắng",
+   "brand": "Hydrus",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-10w-hydrus-zc103",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162691000277-thumb530-20261116-bfae6f76.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 60000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 10W",
+    "1 cổng",
+    "USB",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 60000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 54687,
+   "sold": "Đã bán 54,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-10w-hydrus-zc103",
+       "color": "#FBF7F4",
+       "codes": [
+        "0162691000277"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "adapter-sac/adapter-sac-10w-hydrus-zc103",
+       "color": "#000000",
+       "codes": [
+        "0162691000278"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "code": "0160014000593",
+   "model_id": "199971",
+   "cms_id": "331889",
+   "name": "Bộ sạc nhanh Type-C 30W Baseus Palm CCZC30CS kèm Cáp Type C - Type C",
+   "model_name": "Bộ sạc nhanh Type-C 30W Baseus Palm CCZC30CS kèm Cáp Type C - Type C",
+   "variant": "Đen",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/adapter-sac/bo-adapter-sac-type-c-pd-30w-kem-cap-type-c-type-c-1m-baseus-palm-cczc30cs",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000593-thumb530-20261116-eef198f3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 290000,
+   "original": 360000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "1 cổng",
+    "Type-C",
+    "PD 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 290000,
+     "original": 360000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 32386,
+   "sold": "Đã bán 32,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "adapter-sac/bo-adapter-sac-type-c-pd-30w-kem-cap-type-c-type-c-1m-baseus-palm-cczc30cs",
+       "color": "#000000",
+       "codes": [
+        "0160014000593"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/bo-adapter-sac-type-c-pd-30w-kem-cap-type-c-type-c-1m-baseus-palm-cczc30cs",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000692"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "code": "0160014000643",
+   "model_id": "199982",
+   "cms_id": "339112",
+   "name": "Sạc nhanh Type-C 45W Anker Nano A2692",
+   "model_name": "Sạc nhanh Type-C 45W Anker Nano A2692",
+   "variant": "Đen",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-iq3-gan-45w-anker-nano-a2692",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000643-thumb530-20261116-e88476e1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 550000,
+   "discount_pct": 29,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 45W",
+    "1 cổng",
+    "Type-C",
+    "PowerIQ 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 550000,
+     "discount_pct": 29,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 16353,
+   "sold": "Đã bán 16,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "adapter-sac/adapter-sac-type-c-iq3-gan-45w-anker-nano-a2692",
+       "color": "#000000",
+       "codes": [
+        "0160014000643"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-type-c-iq3-gan-45w-anker-nano-a2692",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000644"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "code": "0160014000588",
+   "model_id": "199968",
+   "cms_id": "330637",
+   "name": "Sạc nhanh Type-C 20W Anker Zolo A2699",
+   "model_name": "Sạc nhanh Type-C 20W Anker Zolo A2699",
+   "variant": "Trắng",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-iq3-20w-anker-zolo-a2699",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000588-thumb530-20261116-0dfbe138.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": 320000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "1 cổng",
+    "Type-C",
+    "PowerIQ 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": 320000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 19643,
+   "sold": "Đã bán 19,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-type-c-iq3-20w-anker-zolo-a2699",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000588"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "adapter-sac/adapter-sac-type-c-iq3-20w-anker-zolo-a2699",
+       "color": "#000000",
+       "codes": [
+        "0160014000587"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "code": "0160014000576",
+   "model_id": "192423",
+   "cms_id": "331887",
+   "name": "Sạc nhanh Type-C PD 20W Baseus Palm CCZC20CS",
+   "model_name": "Sạc nhanh Type-C PD 20W Baseus Palm CCZC20CS",
+   "variant": null,
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-20w-baseus-palm-cczc20cs",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000576-thumb530-20261116-2aa8d26c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 200000,
+   "original": 240000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "1 cổng",
+    "Type-C",
+    "PD 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 200000,
+     "original": 240000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 32594,
+   "sold": "Đã bán 32,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "0160014000571",
+   "model_id": "192420",
+   "cms_id": "329484",
+   "name": "Sạc nhanh 2 cổng USB Type-C QC3.0 PD 30W Xmobile ACL100-QP30",
+   "model_name": "Sạc nhanh 2 cổng USB Type-C QC3.0 PD 30W Xmobile ACL100-QP30",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-2-cong-usb-type-c-pd-qc-3-0-gan-pps-30w-xmobile-acl100-qp30",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000571-thumb530-20261116-a2a0a55a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 270000,
+   "original": 320000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "2 cổng",
+    "Type-C/USB",
+    "PPS/QC 3.0/PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 270000,
+     "original": 320000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 75051,
+   "sold": "Đã bán 75k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0160014000615",
+   "model_id": "192434",
+   "cms_id": "334095",
+   "name": "Sạc nhanh Type-C PD 45W Samsung EP-T4511NB",
+   "model_name": "Sạc nhanh Type-C PD 45W Samsung EP-T4511NB",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-45w-samsung-ep-t4511nb-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000615-thumb530-20261116-c797a1bd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 870000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 45W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 870000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 30957,
+   "sold": "Đã bán 30,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0160014000552",
+   "model_id": "192415",
+   "cms_id": "327220",
+   "name": "Bộ  sạc nhanh 2 cổng USB Type-C 20W Anker B2348 kèm Cáp Type C - Type C",
+   "model_name": "Bộ sạc nhanh 2 cổng USB Type-C 20W Anker B2348 kèm Cáp Type C - Type C",
+   "variant": null,
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-2-cong-usb-type-c-iq3-kem-cap-type-c-type-c-1-5m-20w-anker-b2348",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000552-thumb530-20261116-5f35af46.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 260000,
+   "original": 350000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "2 cổng",
+    "Type-C",
+    "PowerIQ 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 260000,
+     "original": 350000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 22314,
+   "sold": "Đã bán 22,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0160014000551",
+   "model_id": "192414",
+   "cms_id": "330049",
+   "name": "Sạc nhanh xe hơi 2 cổng USB Type-C QC3.0 PD 30W Xmobile SN-571",
+   "model_name": "Sạc nhanh xe hơi 2 cổng USB Type-C QC3.0 PD 30W Xmobile SN-571",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-2-cong-usb-type-c-pd-qc-3-0-30w-xmobile-sn-571",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000551-thumb530-20261116-5227d373.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": 290000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "2 cổng",
+    "Type-C/USB",
+    "PD/QC 3.0",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": 290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 39720,
+   "sold": "Đã bán 39,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0160014000813",
+   "model_id": "208880",
+   "cms_id": "367900",
+   "name": "Sạc nhanh Xmobile CS-20W01",
+   "model_name": "Sạc nhanh Type C PD 20W Xmobile CS-20W01",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-nhanh-type-c-pd-20w-xmobile-cs-20w01",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000813-thumb530-20261116-b70b8eb4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 180000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 180000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11448,
+   "sold": "Đã bán 11,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0160014000671",
+   "model_id": "192463",
+   "cms_id": "359211",
+   "name": "Sạc nhanh Type-C PD 20W Xmobile DC03",
+   "model_name": "Sạc nhanh Type-C PD 20W Xmobile DC03",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-20w-xmobile-dc03",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000671-thumb530-20261116-91e21662.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": 180000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Công nghệ GaN"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": 180000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 55457,
+   "sold": "Đã bán 55,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0160014000594",
+   "model_id": "192428",
+   "cms_id": "332245",
+   "name": "Sạc nhanh Type-C QC4.0+ PD 20W Ugreen CD137 60450",
+   "model_name": "Sạc nhanh Type-C QC4.0+ PD 20W Ugreen CD137 60450",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-qc-4-0-20w-ugreen-cd317-60450",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000594-thumb530-20261116-d7f96442.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": 220000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "1 cổng",
+    "Type-C",
+    "PD/QC 4.0+",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": 220000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 471,
+     "scenario": 4,
+     "price": 140000,
+     "original": 220000,
+     "discount_pct": 36,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 18873,
+   "sold": "Đã bán 18,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "0162691000282",
+   "model_id": "192528",
+   "cms_id": "329595",
+   "name": "Sạc USB 12W Hydrus JLC-333",
+   "model_name": "Sạc USB 12W Hydrus JLC-333",
+   "variant": null,
+   "brand": "Hydrus",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-2-4a-hydrus-jlc-333",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162691000282-thumb530-20261116-52048483.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 60000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 12W",
+    "1 cổng",
+    "USB",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 60000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 26956,
+   "sold": "Đã bán 27k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "0160014000514",
+   "model_id": "199960",
+   "cms_id": "318158",
+   "name": "Sạc nhanh Type-C PD 30W Baseus CCGAN30S5-S",
+   "model_name": "Sạc nhanh Type-C PD 30W Baseus CCGAN30S5-S",
+   "variant": "Trắng",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-gan5s-30w-baseus-ccgan30s5-s",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000514-thumb530-20261116-9dc6a4f6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 270000,
+   "original": 420000,
+   "discount_pct": 35,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 270000,
+     "original": 420000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 69648,
+   "sold": "Đã bán 69,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-type-c-pd-gan5s-30w-baseus-ccgan30s5-s",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000514"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "adapter-sac/adapter-sac-type-c-pd-gan5s-30w-baseus-ccgan30s5-s",
+       "color": "#000000",
+       "codes": [
+        "0160014000513"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "code": "0160014000461",
+   "model_id": "192394",
+   "cms_id": "286272",
+   "name": "Sạc nhanh Type-C PD 20W Xmobile CS-TC041",
+   "model_name": "Sạc nhanh Type-C PD 20W Xmobile CS-TC041",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-20w-xmobile-cs-tc041-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000461-thumb530-20261116-462f45ca.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": 180000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "1 cổng",
+    "Type-C",
+    "PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": 180000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 214658,
+   "sold": "Đã bán 214,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0160014000874",
+   "model_id": "208884",
+   "cms_id": "367907",
+   "name": "Sạc nhanh 2 cổng Xmobile YC-348AC",
+   "model_name": "Sạc nhanh 2 cổng USB Type C PD GaN 30W Xmobile YC-348AC",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-nhanh-2-cong-usb-type-c-pd-gan-30w-xmobile-yc-348ac",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000874-thumb530-20261116-24036ff5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 270000,
+   "original": 290000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "2 cổng",
+    "Type-C/USB",
+    "Điện thoại/Tablet",
+    "Công nghệ GaN"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 270000,
+     "original": 290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1221,
+   "sold": "Đã bán 1,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "0160014000523",
+   "model_id": "192405",
+   "cms_id": "322993",
+   "name": "Sạc nhanh 2 cổng USB Type-C QC3.0 PD 20W Baseus Cube CCXFK20UE",
+   "model_name": "Sạc nhanh 2 cổng USB Type-C QC3.0 PD 20W Baseus Cube CCXFK20UE",
+   "variant": null,
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-2-cong-type-c-pd-qc-3-0-20w-baseus-cube-ccxfk20ue",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000523-thumb530-20261116-79caf44f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 220000,
+   "original": 320000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "2 cổng",
+    "Type-C/USB",
+    "QC 3.0/PD",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 220000,
+     "original": 320000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 55506,
+   "sold": "Đã bán 55,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "0160014000741",
+   "model_id": "192512",
+   "cms_id": "362999",
+   "name": "Sạc nhanh Type-C PD 60W Samsung EP-T6010NB",
+   "model_name": "Sạc nhanh Type-C PD 60W Samsung EP-T6010NB",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-nhanh-type-c-pd-60w-samsung-ep-t6010nb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000741-thumb530-20261116-a7b1b67d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 690000,
+   "original": 1090000,
+   "discount_pct": 36,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 60W",
+    "1 cổng",
+    "Type-C",
+    "PPS/PD 3.1"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 690000,
+     "original": 1090000,
+     "discount_pct": 36,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8848,
+   "sold": "Đã bán 8,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "0160014000596",
+   "model_id": "199974",
+   "cms_id": "332246",
+   "name": "Sạc nhanh Type-C QC4.0+ PD 20W Ugreen Nexode CD318",
+   "model_name": "Sạc nhanh Type-C QC4.0+ PD 20W Ugreen Nexode CD318",
+   "variant": "Trắng",
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-qc-4-0-gan-20w-ugreen-nexode-cd318",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000596-thumb530-20261116-614f70bd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 200000,
+   "original": 290000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "1 cổng",
+    "Type-C",
+    "PD/QC 4.0+",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 200000,
+     "original": 290000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 22709,
+   "sold": "Đã bán 22,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "adapter-sac/adapter-sac-type-c-pd-qc-4-0-gan-20w-ugreen-nexode-cd318",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160014000596"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "adapter-sac/adapter-sac-type-c-pd-qc-4-0-gan-20w-ugreen-nexode-cd318",
+       "color": "#7B7B7B",
+       "codes": [
+        "0160014000595"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "code": "0160014000623",
+   "model_id": "199981",
+   "cms_id": "338028",
+   "name": "Sạc nhanh Type-C PD 30W Ugreen X513",
+   "model_name": "Sạc nhanh Type-C PD 30W Ugreen X513",
+   "variant": "Trắng",
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-type-c-pd-gan-30w-ugreen-x513",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000623-thumb530-20261116-9da18e54.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": 280000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "1 cổng",
+    "Type-C",
+    "PD 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": 280000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4244,
+   "sold": "Đã bán 4,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0160014000577",
+   "model_id": "192424",
+   "cms_id": "331888",
+   "name": "Sạc nhanh 2 cổng USB Type-C PD 20W Baseus Palm CCZC20US",
+   "model_name": "Sạc nhanh 2 cổng USB Type-C PD 20W Baseus Palm CCZC20US",
+   "variant": null,
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/adapter-sac/adapter-sac-2-cong-type-c-pd-qc-3-0-20w-baseus-palm-cczc20us",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000577-thumb530-20261116-aa5851ec.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": 270000,
+   "discount_pct": 29,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 20W",
+    "2 cổng",
+    "Type-C/USB",
+    "PD 3.0",
+    "Điện thoại/Tablet"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": 270000,
+     "discount_pct": 29,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 15925,
+   "sold": "Đã bán 15,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

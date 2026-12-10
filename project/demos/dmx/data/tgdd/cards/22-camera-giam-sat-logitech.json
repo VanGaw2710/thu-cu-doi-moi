@@ -1,0 +1,209 @@
+{
+ "slug": "camera-giam-sat-logitech",
+ "name": "Camera giám sát",
+ "cate_id": "61",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  },
+  {
+   "filterId": 122,
+   "filterTypeId": 4,
+   "attrbuteCode": "",
+   "sortName": "",
+   "priceFilterModel": [],
+   "url": "logitech",
+   "name": "Logitech",
+   "relatedFilterId": 0
+  }
+ ],
+ "url": "https://www.thegioididong.com/camera-giam-sat-logitech",
+ "total_on_site": 3,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0162899000152",
+   "model_id": "202070",
+   "cms_id": "367870",
+   "name": "Webcam 1MP Logitech HD C270",
+   "model_name": "Webcam 1MP Logitech HD C270",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/camera-giam-sat/webcam-logitech-hd-c270",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000152-thumb530-20261116-5bbffea8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 420000,
+   "original": 750000,
+   "discount_pct": 44,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "1 mắt 1MP"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 420000,
+     "original": 750000,
+     "discount_pct": 44,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 414,
+   "sold": "Đã bán 414",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0162899000153",
+   "model_id": "202111",
+   "cms_id": "367877",
+   "name": "Webcam 2MP Logitech Brio 100 Full HD",
+   "model_name": "Webcam Logitech Brio 100 Full HD",
+   "variant": "Đen",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/camera-giam-sat/webcam-logitech-brio-100-full-hd",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000153-thumb530-20261116-779948aa.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 695000,
+   "original": 1040000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "1 mắt 2MP"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 695000,
+     "original": 1040000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 497,
+   "sold": "Đã bán 497",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "camera-giam-sat/webcam-logitech-brio-100-full-hd",
+       "color": "#000000",
+       "codes": [
+        "0162899000153"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "camera-giam-sat/webcam-logitech-brio-100-full-hd",
+       "color": "#FFE3E3",
+       "codes": [
+        "0162899000155"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "camera-giam-sat/webcam-logitech-brio-100-full-hd",
+       "color": "#FBF7F4",
+       "codes": [
+        "0162899000154"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "code": "0162899000156",
+   "model_id": "202071",
+   "cms_id": "367869",
+   "name": "Webcam 2MP Logitech C922 Full HD",
+   "model_name": "Webcam 2MP Logitech C922 Full HD",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/camera-giam-sat/webcam-logitech-c922-full-hd",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000156-thumb530-20261116-00c3354f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2190000,
+   "original": 2650000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "1 mắt 2MP"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2190000,
+     "original": 2650000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 39,
+   "sold": "Đã bán 39",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

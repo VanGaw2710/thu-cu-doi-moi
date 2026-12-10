@@ -1,0 +1,379 @@
+{
+ "slug": "airtag-thiet-bi-dinh-vi",
+ "name": "Thiết bị định vị, phụ kiện",
+ "cate_id": "82",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  },
+  {
+   "filterId": 60,
+   "filterTypeId": 1,
+   "attrbuteCode": "product_type_filter_master",
+   "sortName": "",
+   "url": "thiet-bi-dinh-vi",
+   "name": "Thiết bị định vị",
+   "priceFilterModel": []
+  }
+ ],
+ "url": "https://www.thegioididong.com/airtag-thiet-bi-dinh-vi",
+ "total_on_site": 7,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0160079000046",
+   "model_id": "196243",
+   "cms_id": "364198",
+   "name": "Thiết bị định vị thông minh Xiaomi Tag Dual 4 Pack BHR08SKGL",
+   "model_name": "Thiết bị định vị thông minh Xiaomi Tag Dual 4 Pack BHR08SKGL",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-xiaomi-tag-dual-4-pack-bhr08skgl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000046-thumb530-20261116-05445885.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1450000,
+   "original": 1690000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1450000,
+     "original": 1690000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 51,
+   "sold": "Đã bán 51",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0160079000030",
+   "model_id": "196238",
+   "cms_id": "356827",
+   "name": "Thiết bị định vị thông minh Smart Finder Ugreen CM816 45297",
+   "model_name": "Thiết bị định vị thông minh Smart Finder Ugreen CM816 45297",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-smart-finder-ugreen-cm816-45297",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000030-thumb530-20261116-567f8dee.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 200000,
+   "original": 250000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 200000,
+     "original": 250000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2604,
+   "sold": "Đã bán 2,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0160079000041",
+   "model_id": "196239",
+   "cms_id": "361705",
+   "name": "Thiết bị định vị thông minh Smart Finder Ugreen CM520 60387",
+   "model_name": "Thiết bị định vị thông minh Smart Finder Ugreen CM520 60387",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-smart-finder-ugreen-cm520-60387",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000041-thumb530-20261116-9e0408c3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 210000,
+   "original": 290000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 210000,
+     "original": 290000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1894,
+   "sold": "Đã bán 1,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0160079000045",
+   "model_id": "196242",
+   "cms_id": "364197",
+   "name": "Thiết bị định vị thông minh Xiaomi Tag Dual 1 Pack BHR08SPGL",
+   "model_name": "Thiết bị định vị thông minh Xiaomi Tag Dual 1 Pack BHR08SPGL",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-xiaomi-tag-dual-1-pack-bhr08spgl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000045-thumb530-20261116-6e446fd7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 590000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 590000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 734,
+   "sold": "Đã bán 734",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0160079000042",
+   "model_id": "196240",
+   "cms_id": "361704",
+   "name": "Thiết bị định vị thông minh Smart Finder Dual Slim Pro Ugreen CM915 75644",
+   "model_name": "Thiết bị định vị thông minh Smart Finder Dual Slim Pro Ugreen CM915 75644",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-smart-finder-dual-slim-pro-ugreen-cm915-75644",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000042-thumb530-20261116-ae310228.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 550000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 550000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 463,
+   "sold": "Đã bán 462",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0164659000100",
+   "model_id": "196249",
+   "cms_id": "363620",
+   "name": "Thiết bị định vị thông minh AirTag 2 1 Cái MFE94",
+   "model_name": "Thiết bị định vị thông minh AirTag 2 1 Cái MFE94",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-airtag-2-1-cai-mfe94",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/10618/363620/thiet-bi-dinh-vi-thong-minh-airtag-2-1-cai-mfe94-thumb-639083906201749819-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 890000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1070,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0160079000043",
+   "model_id": "196241",
+   "cms_id": "361380",
+   "name": "Thiết bị định vị thông minh IDMIX",
+   "model_name": "Thiết bị định vị thông minh IDMIX",
+   "variant": null,
+   "brand": "Idmix",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-idmix",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000043-thumb530-20261116-cbf1440b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 680000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 680000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 462,
+     "scenario": 4,
+     "price": 450000.0,
+     "original": 680000.0,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12,
+   "sold": "Đã bán 12",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

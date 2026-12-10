@@ -1,0 +1,5237 @@
+{
+ "dien-thoai": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Samsung",
+    "iPhone (Apple)",
+    "OPPO",
+    "Xiaomi",
+    "Motorola",
+    "vivo",
+    "realme",
+    "HONOR",
+    "Nothing Phone",
+    "Tecno",
+    "Nubia",
+    "Nokia",
+    "Masstel",
+    "Mobell",
+    "XPhone"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 2 triệu",
+    "Từ 2 - 4 triệu",
+    "Từ 4 - 7 triệu",
+    "Từ 7 - 13 triệu",
+    "Từ 13 - 20 triệu",
+    "Trên 20 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     1999999
+    ],
+    [
+     2000000,
+     4000000
+    ],
+    [
+     4000001,
+     7000000
+    ],
+    [
+     7000001,
+     13000000
+    ],
+    [
+     13000001,
+     20000000
+    ],
+    [
+     20000001,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Chọn theo dòng",
+   "type": 1,
+   "attr": "select_by_row_filter_master",
+   "opts": [
+    "N Series",
+    "Dòng 18 Series",
+    "X Series",
+    "Dòng 17 Series",
+    "Play Series",
+    "Find N Series",
+    "Redmi Note 17",
+    "iPhone Duo",
+    "iPhone 18 (Pro Max/Pro)",
+    "Redmi Note 15",
+    "iPhone 17 (Pro Max/Pro/e)",
+    "Redmi Series",
+    "iPhone Air",
+    "Galaxy S26 series",
+    "iPhone 16 (Plus/Pro/Pro Max/e)",
+    "Galaxy AI",
+    "POCO Series",
+    "Galaxy S25 series",
+    "Galaxy Z (Màn hình gập)",
+    "iPhone 15 (Plus, Pro, Pro Max)",
+    "Galaxy S",
+    "Galaxy A",
+    "X Series",
+    "V Series",
+    "Y Series",
+    "A Series",
+    "Find X Series",
+    "Reno Series"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Android",
+    "iPhone (iOS)",
+    "Điện thoại AI",
+    "Điện thoại gập",
+    "Điện thoại phổ thông"
+   ]
+  },
+  {
+   "name": "Nhu cầu",
+   "type": 1,
+   "attr": "demand_filter_master",
+   "opts": [
+    "Chơi game / Cấu hình cao",
+    "Pin khủng trên 7000 mAh",
+    "Chụp ảnh, quay phim",
+    "Livestream",
+    "Mỏng nhẹ"
+   ]
+  },
+  {
+   "name": "RAM",
+   "type": 1,
+   "attr": "ram_filter_master",
+   "opts": [
+    "3 GB",
+    "4 GB",
+    "6 GB",
+    "8 GB",
+    "12 GB",
+    "16 GB"
+   ]
+  },
+  {
+   "name": "Độ phân giải",
+   "type": 1,
+   "attr": "resolution_filter_master",
+   "opts": [
+    "QQVGA",
+    "QVGA",
+    "HD+",
+    "Full HD+",
+    "1.5K",
+    "1.5K+",
+    "2K+",
+    "QXGA+",
+    "Retina (iPhone)"
+   ]
+  },
+  {
+   "name": "Tần số quét",
+   "type": 1,
+   "attr": "scanning_frequency_filter_master",
+   "opts": [
+    "60 Hz",
+    "90 Hz",
+    "120 Hz",
+    "144 Hz",
+    "165 Hz",
+    "185 Hz"
+   ]
+  },
+  {
+   "name": "Dung lượng lưu trữ",
+   "type": 1,
+   "attr": "storage_capacity_filter_master",
+   "opts": [
+    "64 GB",
+    "128 GB",
+    "256 GB",
+    "512 GB",
+    "1 TB"
+   ]
+  },
+  {
+   "name": "Pin & sạc",
+   "type": 1,
+   "attr": "batteries_chargers_filter_master",
+   "opts": [
+    "Sạc nhanh (từ 20W)",
+    "Sạc siêu nhanh (từ 60W)",
+    "Sạc không dây"
+   ]
+  },
+  {
+   "name": "Tính năng đặc biệt",
+   "type": 1,
+   "attr": "special_features_filter_master",
+   "opts": [
+    "Chỉnh ảnh AI",
+    "Hỗ trợ 5G",
+    "Kháng nước, bụi",
+    "Bảo mật khuôn mặt 3D",
+    "Công nghệ NFC"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Mới",
+    "Bán chạy",
+    "% giảm giá ",
+    "Giá giảm dần",
+    "Giá tăng dần"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Điện thoại"
+   ]
+  }
+ ],
+ "laptop": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "HP",
+    "Asus",
+    "Acer",
+    "Lenovo",
+    "Dell",
+    "MSI",
+    "MacBook",
+    "GIGABYTE",
+    "SingPC",
+    "Thunderobot"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "10 - 15 triệu",
+    "15 - 20 triệu",
+    "20 - 25 triệu",
+    "25 - 30 triệu",
+    "Trên 30 triệu"
+   ],
+   "prices": [
+    [
+     10000000,
+     15000000
+    ],
+    [
+     15000001,
+     20000000
+    ],
+    [
+     20000001,
+     25000000
+    ],
+    [
+     25000001,
+     30000000
+    ],
+    [
+     30000001,
+     10000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Chọn theo dòng",
+   "type": 1,
+   "attr": "select_by_row_filter_master",
+   "opts": [
+    "MacBook Pro PROLED XDR",
+    "Aspire",
+    "IdeaPad",
+    "Inspiron",
+    "VivoBook",
+    "MacBook Neo",
+    "MacBook Pro M6",
+    "Modern",
+    "TUF Gaming",
+    "MacBook Air M5",
+    "Aspire Gaming",
+    "VivoBook S",
+    "OmniBook 5",
+    "ZenBook",
+    "Nitro",
+    "LOQ Gaming",
+    "MacBook Pro M5 Max",
+    "A-Series",
+    "OmniBook 7",
+    "ROG",
+    "Yoga",
+    "XPS",
+    "Sword/Katana",
+    "MacBook Pro M5 Pro",
+    "OmniBook X",
+    "ThinkBook",
+    "Prestige",
+    "Swift",
+    "MacBook Pro M5",
+    "Nitro ProPanel",
+    "Omnibook Ultra",
+    "Alienware",
+    "ExpertBook",
+    "Pavilion",
+    "Predator",
+    "V Series",
+    "Stealth",
+    "Dell 15",
+    "Cơ bản (15, 240, 245)",
+    "Legion Gaming",
+    "Victus",
+    "Dell 16",
+    "ProBook",
+    "ThinkPad",
+    "EliteBook",
+    "Essential",
+    "Eagle",
+    "Venture",
+    "Omen",
+    "AERO",
+    "MacBook Pro",
+    "MacBook Air",
+    "Dell Pro/Pro Plus",
+    "Dell 14",
+    "Asus Gaming",
+    "TUF Gaming A15",
+    "ProArt",
+    "OmniBook"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Laptop AI",
+    "Gaming",
+    "Học tập, văn phòng",
+    "Đồ hoạ",
+    "Kỹ thuật",
+    "Mỏng nhẹ",
+    "Cao cấp"
+   ]
+  },
+  {
+   "name": "Kích thước màn hình",
+   "type": 1,
+   "attr": "screen_size_filter_master",
+   "opts": [
+    "Dưới 14 inch",
+    "Từ 14 - 15 inch",
+    "Từ 15 - 16 inch",
+    "Trên 16 inch"
+   ]
+  },
+  {
+   "name": "Intel Core Ultra (mới nhất)",
+   "type": 1,
+   "attr": "intel_core_ultra_filter_master",
+   "opts": [
+    "Ultra 9",
+    "Ultra 7",
+    "Ultra 5",
+    "Ultra X7",
+    "Ultra X9"
+   ]
+  },
+  {
+   "name": "Intel Core i/Core/Celeron/Pentium",
+   "type": 1,
+   "attr": "intel_core_icoreceleronpentium_filter_master",
+   "opts": [
+    "Core i9",
+    "Core i7",
+    "Core i5",
+    "Core i3",
+    "Core 3",
+    "Core 5",
+    "Core 7",
+    "Core 9"
+   ]
+  },
+  {
+   "name": "AMD",
+   "type": 1,
+   "attr": "amd_filter_master",
+   "opts": [
+    "Ryzen 9",
+    "Ryzen 7",
+    "Ryzen 5",
+    "Ryzen 3",
+    "Ryzen AI 300 series",
+    "Ryzen AI Max 300 Series",
+    "Ryzen AI 200 Series",
+    "Ryzen AI 400 Series"
+   ]
+  },
+  {
+   "name": "Qualcomm",
+   "type": 1,
+   "attr": "qualcomm_filter_master",
+   "opts": [
+    "Snapdragon X Elite",
+    "Snapdragon X Plus",
+    "Snapdragon X"
+   ]
+  },
+  {
+   "name": "NVIDIA",
+   "type": 1,
+   "attr": "nvidia_chip_filter_master",
+   "opts": [
+    "RTX Spark"
+   ]
+  },
+  {
+   "name": "Card đồ hoạ (GPU)",
+   "type": 1,
+   "attr": "graphics_card_filter_master",
+   "opts": [
+    "Card tích hợp",
+    "Card rời"
+   ]
+  },
+  {
+   "name": "Dòng GPU rời",
+   "type": 1,
+   "attr": "dedicated_graphics_card_filter_master",
+   "opts": [
+    "RTX 50 series",
+    "RTX 40 series",
+    "RTX 30 series",
+    "MX Series"
+   ]
+  },
+  {
+   "name": "RAM",
+   "type": 1,
+   "attr": "ram_filter_master",
+   "opts": [
+    "8 GB",
+    "12 GB",
+    "16 GB",
+    "24 GB",
+    "32 GB",
+    "36 GB",
+    "48 GB",
+    "64 GB",
+    "128 GB",
+    "192 GB"
+   ]
+  },
+  {
+   "name": "Ổ cứng",
+   "type": 1,
+   "attr": "hard_drive_filter_master",
+   "opts": [
+    "SSD 256 GB",
+    "SSD 512 GB",
+    "SSD 1 TB",
+    "SSD 2 TB",
+    "SSD 3 TB",
+    "SSD 6 TB"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Cảm ứng",
+    "Gập 360 độ",
+    "100% sRGB",
+    "Chống chói (Anti Glare)",
+    "Màn hình OLED",
+    "Bảo mật vân tay",
+    "Bảo mật khuôn mặt",
+    "Có bàn phím số",
+    "Có đèn bàn phím"
+   ]
+  },
+  {
+   "name": "Độ phân giải",
+   "type": 1,
+   "attr": "resolution_filter_master",
+   "opts": [
+    "4K",
+    "2K",
+    "Retina",
+    "Full HD",
+    "HD"
+   ]
+  },
+  {
+   "name": "Tần số quét",
+   "type": 1,
+   "attr": "scanning_frequency_filter_master",
+   "opts": [
+    "90 Hz",
+    "120 Hz",
+    "144 Hz",
+    "165 Hz",
+    "180 Hz",
+    "240 Hz",
+    "250 Hz",
+    "300 Hz"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Laptop"
+   ]
+  }
+ ],
+ "may-tinh-bang": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "iPad (Apple)",
+    "Samsung",
+    "Xiaomi",
+    "OPPO",
+    "motorola",
+    "HONOR",
+    "Lenovo"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Từ 3 - 8 triệu",
+    "Từ 8 - 15 triệu",
+    "Trên 15 triệu"
+   ],
+   "prices": [
+    [
+     3000000,
+     8000000
+    ],
+    [
+     8000000,
+     15000000
+    ],
+    [
+     15000001,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Chọn theo dòng",
+   "type": 1,
+   "attr": "select_by_row_filter_master",
+   "opts": [
+    "iPad Mini (A20 Pro)",
+    "Galaxy Tab S12 Series",
+    "iPad Pro M5",
+    "Galaxy Tab S",
+    "iPad Air M4",
+    "Galaxy Tab A",
+    "iPad Mini",
+    "iPad A16",
+    "iPad Pro",
+    "iPad Air"
+   ]
+  },
+  {
+   "name": "Hệ điều hành",
+   "type": 1,
+   "attr": "operating_system_filter_master",
+   "opts": [
+    "Android",
+    "iPadOS"
+   ]
+  },
+  {
+   "name": "Kích thước màn hình",
+   "type": 1,
+   "attr": "screen_size_filter_master",
+   "opts": [
+    "Khoảng 9 inch",
+    "Khoảng 10 - 11 inch",
+    "Khoảng 11 - 12 inch",
+    "Khoảng 12 inch trở lên"
+   ]
+  },
+  {
+   "name": "Tần số quét",
+   "type": 1,
+   "attr": "scanning_frequency_filter_master",
+   "opts": [
+    "60 Hz",
+    "90 Hz",
+    "120 Hz",
+    "144 Hz",
+    "165 Hz"
+   ]
+  },
+  {
+   "name": "RAM",
+   "type": 1,
+   "attr": "ram_filter_master",
+   "opts": [
+    "4 GB",
+    "6 GB",
+    "8 GB",
+    "12 GB",
+    "16 GB"
+   ]
+  },
+  {
+   "name": "Dung lượng lưu trữ",
+   "type": 1,
+   "attr": "storage_capacity_filter_master",
+   "opts": [
+    "64 GB",
+    "128 GB",
+    "256 GB",
+    "512 GB",
+    "1 TB",
+    "2 TB"
+   ]
+  },
+  {
+   "name": "Hiệu năng & Pin",
+   "type": 1,
+   "attr": "batteries_chargers_filter_master",
+   "opts": [
+    "Chơi game / Cấu hình cao",
+    "Pin khủng trên 7000 mAh",
+    "Sạc nhanh (từ 20W)",
+    "Sạc siêu nhanh (từ 33W)"
+   ]
+  },
+  {
+   "name": "Tính năng đặc biệt",
+   "type": 1,
+   "attr": "special_features_filter_master",
+   "opts": [
+    "Hỗ trợ 5G",
+    "Hỗ trợ nghe gọi",
+    "Chế độ cho trẻ em",
+    "Bảo mật khuôn mặt",
+    "Bảo mật vân tay",
+    "Tablet AI"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy tính bảng"
+   ]
+  }
+ ],
+ "may-doc-sach": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Boox",
+    "Kindle"
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Màu màn hình",
+   "type": 1,
+   "attr": "screen_color_filter_master",
+   "opts": [
+    "Màn hình đen trắng",
+    "Màn hình màu"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy đọc sách"
+   ]
+  }
+ ],
+ "dong-ho-thong-minh": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Xiaomi",
+    "Apple",
+    "Huawei",
+    "Samsung",
+    "Garmin",
+    "Kidcare",
+    "Mykid",
+    "Amazfit",
+    "Realme",
+    "Masstel",
+    "imoo",
+    "Oppo",
+    "Zwatch",
+    "Zobo",
+    "Tammi",
+    "Suunto"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 1 triệu",
+    "Từ 1 - 2 triệu",
+    "Từ 2 - 4 triệu",
+    "Từ 4 - 7 triệu",
+    "Từ 7 - 10 triệu",
+    "Từ 10 - 15 triệu",
+    "Trên 15 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     999999
+    ],
+    [
+     1000000,
+     2000000
+    ],
+    [
+     2000001,
+     4000000
+    ],
+    [
+     4000001,
+     7000000
+    ],
+    [
+     7000001,
+     10000000
+    ],
+    [
+     10000001,
+     15000000
+    ],
+    [
+     15000000,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Thời trang sành điệu",
+    "Thể thao chuyên nghiệp",
+    "Định vị trẻ em",
+    "Vòng đeo tay thông minh",
+    "Đồng hồ đa tiện ích"
+   ]
+  },
+  {
+   "name": "Môn thể thao",
+   "type": 1,
+   "attr": "sports_filter_master",
+   "opts": [
+    "Chạy bộ",
+    "Bơi lội",
+    "Đạp xe",
+    "Ba môn phối hợp",
+    "Bóng đá",
+    "Golf",
+    "Yoga"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Màn hình luôn hiển thị",
+    "Màn hình AMOLED/OLED (màu đen sâu, tiết kiệm pin)",
+    "GPS độc lập",
+    "Tích hợp AI",
+    "Phát hiện té ngã",
+    "Nghe nhạc",
+    "Kết nối bluetooth với tai nghe",
+    "Hỗ trợ eSIM",
+    "Hỗ trợ SIM 4G/LTE",
+    "Nghe gọi ngay trên đồng hồ"
+   ]
+  },
+  {
+   "name": "Kích thước mặt",
+   "type": 1,
+   "attr": "face_size_filter_master",
+   "opts": [
+    "Dưới 40 mm",
+    "40 - 42 mm",
+    "42 - 45 mm",
+    "Trên 45 mm"
+   ]
+  },
+  {
+   "name": "Hình dáng mặt",
+   "type": 1,
+   "attr": "face_shape_filter_master",
+   "opts": [
+    "Chữ nhật",
+    "Vuông",
+    "Tròn"
+   ]
+  },
+  {
+   "name": "Thời lượng pin",
+   "type": 1,
+   "attr": "usage_time_filter_master",
+   "opts": [
+    "Dưới 2 ngày",
+    "Từ 2 - 5 ngày",
+    "Từ 5 - 7 ngày",
+    "Từ 7 - 14 ngày",
+    "Trên 14 ngày"
+   ]
+  },
+  {
+   "name": "Theo dõi sức khoẻ",
+   "type": 1,
+   "attr": "health_monitoring_filter_master",
+   "opts": [
+    "Đo lượng tiêu thụ oxy tối đa (VO2 max)",
+    "Đo nồng độ oxy trong máu (SpO2)",
+    "Đo huyết áp",
+    "Tính quãng đường chạy",
+    "Tính lượng calories tiêu thụ",
+    "Theo dõi giấc ngủ",
+    "Đo nhịp tim",
+    "Đếm số bước chân",
+    "Điện tâm đồ (ECG)"
+   ]
+  },
+  {
+   "name": "Kháng nước",
+   "type": 1,
+   "attr": "water_and_dust_resistant_filter_master",
+   "opts": [
+    "IP67 / 3 ATM (Đi mưa)",
+    "IP68 / 5 ATM (Tắm)",
+    "5 ATM ISO 22810:2010 (Bơi)",
+    "10 ATM (Lặn)"
+   ]
+  },
+  {
+   "name": "Dòng sản phẩm",
+   "type": 1,
+   "attr": "product_line_filter_master",
+   "opts": [
+    "Apple Watch Series 12",
+    "Galaxy Watch9",
+    "Mi Watch",
+    "Apple Watch Ultra 4",
+    "Smart Hero",
+    "Mi Band",
+    "Watch 6",
+    "Apple Watch Series 11",
+    "Watch GT 6 Pro",
+    "Watch 6 Pro",
+    "Apple Watch Ultra 3",
+    "Watch GT 6",
+    "Apple Watch SE 3",
+    "Watch 5",
+    "Huawei Band",
+    "Watch GT 7",
+    "Watch Ultimate",
+    "Watch GT 5 Pro",
+    "Watch Fit",
+    "Huawei Kid",
+    "GT Runner 2",
+    "Galaxy Watch8",
+    "Galaxy Watch8 Classic",
+    "Galaxy Watch Ultra",
+    "Galaxy Ring",
+    "Galaxy Watch7",
+    "Galaxy Fit3",
+    "Forerunner",
+    "Fenix",
+    "Venu",
+    "Lily",
+    "Instinct",
+    "Approach",
+    "Vivoactive",
+    "Balance",
+    "Active",
+    "T-rex",
+    "Cheetah",
+    "Amazfit Bip"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Đồng hồ thông minh"
+   ]
+  }
+ ],
+ "dong-ho-deo-tay": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "CITIZEN",
+    "ORIENT",
+    "CASIO",
+    "G-SHOCK",
+    "BABY-G",
+    "EDIFICE CASIO",
+    "MVW",
+    "ELIO",
+    "SMILE KID",
+    "Q&Q",
+    "TOMMY HILFIGER",
+    "CANDINO",
+    "EYKI",
+    "FESTINA",
+    "FERRARI",
+    "TITAN",
+    "MOVADO",
+    "CERTINA",
+    "ERNEST BOREL",
+    "BULOVA",
+    "LACOSTE",
+    "COACH",
+    "KORLEX",
+    "EDOX",
+    "CASIO PROTREK"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 200,000đ",
+    "Dưới 300,000đ",
+    "Dưới 400.000đ",
+    "Dưới 500.000đ",
+    "Dưới 1 triệu",
+    "Từ 1 - 3 triệu",
+    "Từ 3 - 5 triệu",
+    "Từ 5 - 7 triệu",
+    "Từ 7 - 15 triệu",
+    "Từ 15 - 30 triệu",
+    "Từ 30 - 50 triệu",
+    "Trên 50 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     199999
+    ],
+    [
+     200000,
+     299999
+    ],
+    [
+     300000,
+     399999
+    ],
+    [
+     400000,
+     499999
+    ],
+    [
+     0,
+     999999
+    ],
+    [
+     1000000,
+     3000000
+    ],
+    [
+     3000001,
+     5000000
+    ],
+    [
+     5000001,
+     7000000
+    ],
+    [
+     7000001,
+     15000000
+    ],
+    [
+     15000001,
+     30000000
+    ],
+    [
+     30000001,
+     50000000
+    ],
+    [
+     50000001,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Bộ sưu tập",
+   "type": 1,
+   "attr": "collection_filter_master",
+   "opts": [
+    "Elite",
+    "Lucky Gold",
+    "BST MVW UT",
+    "Tsuyosa",
+    "BST Starlight",
+    "BST Flower",
+    "Citizen C7",
+    "BST Nắng Xuân",
+    "BST Ngày có em",
+    "BST Xmas",
+    "BST Nàng Thơ",
+    "BST Sunshine",
+    "BST Elegant Lady",
+    "Citizen Series 8",
+    "BST Galaxy",
+    "BST Delfin",
+    "BST Skydiver",
+    "BST Bambino",
+    "BST MVW Star",
+    "BST Sun & Moon",
+    "Pacman",
+    "BST Elegant",
+    "Timeless",
+    "BST G-Squad",
+    "BST Sport",
+    "BST Forgotten Future",
+    "Vintage",
+    "BST Orient Star",
+    "BST Hồn Việt",
+    "BST Mako",
+    "Urban",
+    "BST 2100",
+    "BST Contemporary",
+    "BST Color Pop",
+    "Vietnam Special Edition",
+    "Happiness Blossoms",
+    "Mechanical",
+    "Citizen L",
+    "Kuroshio 64",
+    "Sunshine and Luna",
+    "Mother Earth",
+    "BST Glory",
+    "BST Orient SK",
+    "Classic",
+    "Standard",
+    "BST BGA-320",
+    "BST Moonlight",
+    "BST Golden",
+    "BST 5600",
+    "BST BA-110",
+    "BST BG-169",
+    "BST BGA-280",
+    "BST BGA-290"
+   ]
+  },
+  {
+   "name": "Đối tượng sử dụng",
+   "type": 1,
+   "attr": "target_users_filter_master",
+   "opts": [
+    "Nam",
+    "Nữ",
+    "Cặp đôi",
+    "Trẻ em",
+    "Unisex"
+   ]
+  },
+  {
+   "name": "Loại mặt số",
+   "type": 1,
+   "attr": "dial_type_filter_master",
+   "opts": [
+    "Kim (Analog)",
+    "Điện tử (Digital)",
+    "Kim - Điện tử (Ana-Digi)"
+   ]
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "type_of_machine_filter_master",
+   "opts": [
+    "Cơ tự động",
+    "Dùng pin",
+    "Năng lượng ánh sáng"
+   ]
+  },
+  {
+   "name": "Phong cách",
+   "type": 1,
+   "attr": "style_filter_master",
+   "opts": [
+    "Siêu mỏng",
+    "Cơ lộ máy",
+    "Tối giản",
+    "Thể thao",
+    "Dây lắc"
+   ]
+  },
+  {
+   "name": "Đường kính mặt",
+   "type": 1,
+   "attr": "diameter_filter_master",
+   "opts": [
+    "Dưới 29 mm",
+    "29 - 33 mm",
+    "42 - 45 mm",
+    "33 - 37 mm",
+    "37 - 40 mm",
+    "40 - 42 mm",
+    "Trên 45 mm"
+   ]
+  },
+  {
+   "name": "Chất liệu mặt kính",
+   "type": 1,
+   "attr": "surface_material_filter_master",
+   "opts": [
+    "Kính khoáng (Mineral)",
+    "Kính Sapphire",
+    "Nhựa Resin"
+   ]
+  },
+  {
+   "name": "Kiểu mặt",
+   "type": 1,
+   "attr": "face_shape_filter_master",
+   "opts": [
+    "Trơn",
+    "Họa tiết"
+   ]
+  },
+  {
+   "name": "Hình dáng mặt",
+   "type": 1,
+   "attr": "face_form_filter_master",
+   "opts": [
+    "Vuông",
+    "Tròn",
+    "Chữ nhật"
+   ]
+  },
+  {
+   "name": "Chất liệu dây",
+   "type": 1,
+   "attr": "wire_material_filter_master",
+   "opts": [
+    "Hợp kim",
+    "Silicone / Cao su",
+    "Nhựa",
+    "Da thật",
+    "Lụa",
+    "Kim loại",
+    "Vải",
+    "Thép không gỉ",
+    "Da tổng hợp"
+   ]
+  },
+  {
+   "name": "Phong thủy",
+   "type": 1,
+   "attr": "feng_shui_filter_master",
+   "opts": [
+    "Mệnh hỏa",
+    "Mệnh thổ",
+    "Mệnh kim",
+    "Mệnh thủy",
+    "Mệnh mộc"
+   ]
+  },
+  {
+   "name": "Màu mặt",
+   "type": 1,
+   "attr": "facial_color_filter_master",
+   "opts": [
+    "Bạc",
+    "Cam",
+    "Đen",
+    "Đỏ",
+    "Hồng",
+    "Kem",
+    "Nâu",
+    "Tím",
+    "Trắng",
+    "Vàng",
+    "Vàng hồng",
+    "Xà cừ",
+    "Xám",
+    "Xanh bộ đội",
+    "Xanh dương",
+    "Xanh lá",
+    "Xanh navy",
+    "Phối màu"
+   ]
+  },
+  {
+   "name": "Màu dây",
+   "type": 1,
+   "attr": "wire_color_filter_master",
+   "opts": [
+    "Bạc",
+    "Cam",
+    "Đen",
+    "Đỏ",
+    "Hồng",
+    "Kem",
+    "Nâu",
+    "Tím",
+    "Trắng",
+    "Vàng",
+    "Vàng hồng",
+    "Xám",
+    "Xanh bộ đội",
+    "Xanh dương",
+    "Xanh lá",
+    "Phối màu"
+   ]
+  },
+  {
+   "name": "Kháng nước",
+   "type": 1,
+   "attr": "water_resistant_filter_master",
+   "opts": [
+    "3 ATM - Đi mưa",
+    "5 ATM - Tắm",
+    "10 ATM - Bơi",
+    "20 ATM - Lặn"
+   ]
+  },
+  {
+   "name": "Loại đồng hồ cao cấp",
+   "type": 1,
+   "attr": "highend_watches_filter_master",
+   "opts": [
+    "Đính kim cương",
+    "Mạ vàng",
+    "Dây da cá sấu, da bò",
+    "Đồng hồ Thuỵ Sĩ",
+    "Phiên bản giới hạn"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Bluetooth",
+    "Lịch ngày",
+    "Báo thức",
+    "Bấm giờ",
+    "Hẹn giờ (đếm ngược)",
+    "Đèn nền",
+    "Kim dạ quang"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Đồng hồ thời trang"
+   ]
+  }
+ ],
+ "sac-dtdd": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Hyper",
+    "Xmobile",
+    "Anker",
+    "Ugreen",
+    "Baseus",
+    "AVA+",
+    "Xiaomi",
+    "Mazer",
+    "Samsung",
+    "Innostyle",
+    "DEKEY",
+    "Golf",
+    "IDMIX",
+    "MicroPack",
+    "BMX",
+    "AUKEY",
+    "Hydrus"
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Dung lượng pin",
+   "type": 1,
+   "attr": "battery_capacity_filter_master",
+   "opts": [
+    "Dưới 10.000mAh",
+    "10.000mAh",
+    "15.000mAh",
+    "20.000mAh",
+    "Trên 20.000mAh"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Sạc nhanh",
+    "Sạc kèm cáp",
+    "Sạc Magsafe/ Magnetic",
+    "Chứng nhận CCC",
+    "Chứng nhận CE",
+    "Chứng nhận FCC",
+    "Màn hình hiển thị pin",
+    "Sạc dự phòng cho laptop",
+    "Pin thể rắn (Solid State)"
+   ]
+  },
+  {
+   "name": "Công suất sạc",
+   "type": 1,
+   "attr": "charging_power_filter_master",
+   "opts": [
+    "Dưới 20W",
+    "20W - 25W",
+    "26W - 45W",
+    "46W - 100W",
+    "Trên 100W"
+   ]
+  },
+  {
+   "name": "Cổng vào (Input)",
+   "type": 1,
+   "attr": "gateway_filter_master",
+   "opts": [
+    "Lightning",
+    "Type-C",
+    "Micro USB"
+   ]
+  },
+  {
+   "name": "Cổng ra (Output)",
+   "type": 1,
+   "attr": "exit_gate_filter_master",
+   "opts": [
+    "Type-C",
+    "USB",
+    "Lightning",
+    "Không dây",
+    "Micro USB"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Sạc dự phòng"
+   ]
+  }
+ ],
+ "sac-cap": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Apple",
+    "Xmobile",
+    "Samsung",
+    "AVA+",
+    "Baseus",
+    "Anker",
+    "Ugreen",
+    "Hyper",
+    "Hydrus",
+    "Mazer",
+    "Belkin",
+    "Innostyle",
+    "Oppo",
+    "DEKEY",
+    "MicroPack",
+    "MOCOLL",
+    "TORRAS",
+    "Divoom",
+    "Xiaomi",
+    "AUKEY",
+    "Mbest",
+    "eValu",
+    "Golf",
+    "Dekey",
+    "JINYA",
+    "Beats",
+    "Totolink"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 100.000đ",
+    "Từ 100.000đ - 300.000đ",
+    "Từ 300.000đ - 500.000đ",
+    "Trên 500.000đ"
+   ],
+   "prices": [
+    [
+     0,
+     99999
+    ],
+    [
+     100000,
+     299999
+    ],
+    [
+     300000,
+     500000
+    ],
+    [
+     500001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Sạc điện thoại / tablet",
+    "Sạc laptop (Type-C)",
+    "Sạc không dây",
+    "Sạc xe hơi",
+    "Adapter chuyển đổi",
+    "Sạc giá rẻ"
+   ]
+  },
+  {
+   "name": "Cổng sạc",
+   "type": 1,
+   "attr": "charging_port_filter_master",
+   "opts": [
+    "Type-C",
+    "USB"
+   ]
+  },
+  {
+   "name": "Công suất sạc",
+   "type": 1,
+   "attr": "charging_power_filter_master",
+   "opts": [
+    "Sạc dưới 20W",
+    "Sạc nhanh từ 20 - dưới 45W",
+    "Sạc nhanh từ 45 - dưới 70W",
+    "Sạc nhanh trên 70W",
+    "Dưới 15 W",
+    "Từ 15 - 25 W",
+    "Từ 26 - 60 W",
+    "Trên 60 W"
+   ]
+  },
+  {
+   "name": "Số cổng sạc",
+   "type": 1,
+   "attr": "number_of_charging_ports_filter_master",
+   "opts": [
+    "1 cổng",
+    "2 cổng",
+    "3 cổng",
+    "4 cổng",
+    "6 cổng"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Tự điều chỉnh dòng điện",
+    "Sạc nhanh",
+    "Có thể gấp gọn",
+    "Đạt chuẩn MFi bởi Apple",
+    "Dây bọc dù chống đứt gãy"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Adapter sạc",
+    "Phụ kiện ô tô",
+    "Cáp sạc"
+   ]
+  },
+  {
+   "name": "Sạc cho",
+   "type": 1,
+   "attr": "charging_filter_master",
+   "opts": [
+    "Điện thoại / tablet",
+    "Laptop (Type-C)",
+    "Apple Watch"
+   ]
+  },
+  {
+   "name": "Đầu cáp sạc",
+   "type": 1,
+   "attr": "charging_cable_filter_master",
+   "opts": [
+    "Micro USB",
+    "USB A - Lightning",
+    "USB A - Type-C",
+    "Type-C - Type-C",
+    "Type-C - Lightning",
+    "3 in 1"
+   ]
+  },
+  {
+   "name": "Loại cáp khác",
+   "type": 1,
+   "attr": "other_types_of_cables_filter_master",
+   "opts": [
+    "Cáp 3 đầu sạc",
+    "Cáp chuyển đổi",
+    "Cáp sạc giá rẻ",
+    "Cáp sạc và truyền dữ liệu",
+    "Cáp 2 đầu sạc"
+   ]
+  },
+  {
+   "name": "Độ dài dây",
+   "type": 1,
+   "attr": "long_cord_filter_master",
+   "opts": [
+    "Ngắn (0.2 m)",
+    "Vừa (0.8 - 1.25 m)",
+    "Dài (1.5 - 2 m)"
+   ]
+  }
+ ],
+ "op-lung-flipcover": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Apple",
+    "Beats",
+    "Samsung",
+    "UNIQ",
+    "Jinya",
+    "ARAREE",
+    "Slimcase",
+    "Mipow",
+    "AVA+",
+    "NOMAD",
+    "XTREM INNO",
+    "JCPAL",
+    "SKINARMA",
+    "ESR",
+    "AVANA",
+    "Laut",
+    "Spigen",
+    "Anker",
+    "DEKEY",
+    "TGVIS",
+    "Itskins",
+    "SwitchEasy",
+    "JM",
+    "Jincase",
+    "OSMIA",
+    "COSANO",
+    "Kingxbar",
+    "PITAKA",
+    "Innostyle",
+    "TORRAS",
+    "Akko",
+    "Hydrus"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 50.000đ",
+    "Từ 50.000 - 100.000đ",
+    "Từ 100.000 - 200.000đ"
+   ],
+   "prices": [
+    [
+     0,
+     49999
+    ],
+    [
+     50000,
+     100000
+    ],
+    [
+     100000,
+     200000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "iPhone Duo",
+   "type": 1,
+   "attr": "iphone_duo_filter_master",
+   "opts": [
+    "iPhone Duo"
+   ]
+  },
+  {
+   "name": "iPhone 18 Series",
+   "type": 1,
+   "attr": "iphone_18_series_filter_master",
+   "opts": [
+    "iPhone 18 Pro",
+    "iPhone 18 Pro Max"
+   ]
+  },
+  {
+   "name": "iPhone 17 Series",
+   "type": 1,
+   "attr": "iphone_17_series_filter_master",
+   "opts": [
+    "iPhone 17 Pro Max",
+    "iPhone 17 Pro",
+    "iPhone 17",
+    "iPhone 17e"
+   ]
+  },
+  {
+   "name": "iPhone Air",
+   "type": 1,
+   "attr": "air_iphone_filter_master",
+   "opts": [
+    "iPhone Air"
+   ]
+  },
+  {
+   "name": "iPhone 16 Series",
+   "type": 1,
+   "attr": "iphone_16_series_filter_master",
+   "opts": [
+    "iPhone 16 Pro Max",
+    "iPhone 16 Pro",
+    "iPhone 16 Plus",
+    "iPhone 16",
+    "iPhone 16e"
+   ]
+  },
+  {
+   "name": "iPhone 15 Series",
+   "type": 1,
+   "attr": "iphone_15_series_filter_master",
+   "opts": [
+    "iPhone 15 Pro Max",
+    "iPhone 15 Pro",
+    "iPhone 15 Plus",
+    "iPhone 15"
+   ]
+  },
+  {
+   "name": "iPhone 14 Series",
+   "type": 1,
+   "attr": "iphone_14_series_filter_master",
+   "opts": [
+    "iPhone 14 Pro Max",
+    "iPhone 14 Pro",
+    "iPhone 14 Plus",
+    "iPhone 14"
+   ]
+  },
+  {
+   "name": "iPhone 13 Series",
+   "type": 1,
+   "attr": "iphone_13_series_filter_master",
+   "opts": [
+    "iPhone 13 Pro Max",
+    "iPhone 13 Pro",
+    "iPhone 13"
+   ]
+  },
+  {
+   "name": "iPhone 12 Series",
+   "type": 1,
+   "attr": "iphone_12_series_filter_master",
+   "opts": [
+    "iPhone 12 Pro Max",
+    "iPhone 12/12 Pro"
+   ]
+  },
+  {
+   "name": "iPhone 11 Series",
+   "type": 1,
+   "attr": "iphone_11_series_filter_master",
+   "opts": [
+    "iPhone 11"
+   ]
+  },
+  {
+   "name": "Galaxy Z",
+   "type": 1,
+   "attr": "galaxy_z_filter_master",
+   "opts": [
+    "Galaxy Z Fold 8 Ultra",
+    "Galaxy Z Fold 8",
+    "Galaxy Z FLip 8",
+    "Galaxy Z Fold7",
+    "Galaxy Z Flip7",
+    "Galaxy Z Flip7 FE/Z Flip6",
+    "Galaxy Z Flip5"
+   ]
+  },
+  {
+   "name": "Galaxy S",
+   "type": 1,
+   "attr": "galaxy_s_filter_master",
+   "opts": [
+    "Galaxy S26 FE",
+    "Galaxy S26 Ultra",
+    "Galaxy S26 Plus",
+    "Galaxy S26",
+    "Galaxy S25 Ultra",
+    "Galaxy S25 Plus",
+    "Galaxy S25",
+    "Galaxy S25 Edge",
+    "Galaxy S25 FE",
+    "Galaxy S24 Ultra",
+    "Galaxy S24",
+    "Galaxy S24 FE",
+    "Galaxy S23 Ultra",
+    "Galaxy S23 FE",
+    "Galaxy S21 FE"
+   ]
+  },
+  {
+   "name": "Galaxy A",
+   "type": 1,
+   "attr": "galaxy_a_filter_master",
+   "opts": [
+    "Galaxy A27",
+    "Galaxy A18",
+    "Galaxy A05",
+    "Galaxy A05s",
+    "Galaxy A06",
+    "Galaxy A06 5G",
+    "Galaxy A07/A07s",
+    "Galaxy A14",
+    "Galaxy A15",
+    "Galaxy A16",
+    "Galaxy A17",
+    "Galaxy A24",
+    "Galaxy A25",
+    "Galaxy A26",
+    "Galaxy A34",
+    "Galaxy A35",
+    "Galaxy A36",
+    "Galaxy A37",
+    "Galaxy A54",
+    "Galaxy A55",
+    "Galaxy A56",
+    "Galaxy A57"
+   ]
+  },
+  {
+   "name": "Galaxy M",
+   "type": 1,
+   "attr": "galaxy_m_filter_master",
+   "opts": [
+    "Galaxy M35",
+    "Galaxy M15"
+   ]
+  },
+  {
+   "name": "Chất liệu",
+   "type": 1,
+   "attr": "body_material_filter_master",
+   "opts": [
+    "Da tổng hợp",
+    "Nhựa dẻo/Silicone",
+    "Nhựa cứng",
+    "Mặt lưng kính",
+    "Vải",
+    "Mặt lưng cứng viền dẻo (PC+TPU)",
+    "Sợi Aramid"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "MagSafe",
+    "Tích hợp giá đỡ",
+    "Khe đựng thẻ",
+    "Mỏng nhẹ",
+    "Không viền"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Ốp lưng đ.thoại"
+   ]
+  }
+ ],
+ "mieng-dan-man-hinh": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Mipow",
+    "JCPAL",
+    "UniQ",
+    "Innostyle",
+    "AVA+",
+    "Jincase",
+    "BESTCUT",
+    "O-Tech",
+    "Unibest",
+    "DEKEY",
+    "Samsung",
+    "Panzer",
+    "ZAGG",
+    "LeArmor",
+    "Goldspin",
+    "TORRAS",
+    "Hãng khác"
+   ]
+  },
+  {
+   "name": "Dùng cho",
+   "type": 1,
+   "attr": "use_for_filter_master",
+   "opts": [
+    "Điện thoại",
+    "Laptop",
+    "MacBook",
+    "Tablet",
+    "iPad",
+    "Apple Watch"
+   ]
+  },
+  {
+   "name": "Loại miếng dán",
+   "type": 1,
+   "attr": "type_of_sticker_filter_master",
+   "opts": [
+    "Dán mặt trước",
+    "Dán mặt sau",
+    "Dán cường lực",
+    "Bộ dán MacBook",
+    "Miếng dán máy cắt",
+    "Chống nhìn trộm",
+    "Chống ánh sáng xanh",
+    "Papertech",
+    "Chống bám vân tay"
+   ]
+  },
+  {
+   "name": "iPhone Duo",
+   "type": 1,
+   "attr": "iphone_duo_filter_master",
+   "opts": [
+    "iPhone Duo"
+   ]
+  },
+  {
+   "name": "iPhone 18 Series",
+   "type": 1,
+   "attr": "iphone_18_series_filter_master",
+   "opts": [
+    "iPhone 18 Pro Max",
+    "iPhone 18 Pro"
+   ]
+  },
+  {
+   "name": "iPhone 17 Series",
+   "type": 1,
+   "attr": "iphone_17_series_filter_master",
+   "opts": [
+    "iPhone 17 Pro Max",
+    "iPhone 17 Pro",
+    "iPhone 17",
+    "iPhone 17e"
+   ]
+  },
+  {
+   "name": "iPhone Air",
+   "type": 1,
+   "attr": "air_iphone_filter_master",
+   "opts": [
+    "iPhone Air"
+   ]
+  },
+  {
+   "name": "iPhone 16 Series",
+   "type": 1,
+   "attr": "iphone_16_series_filter_master",
+   "opts": [
+    "iPhone 16 Pro Max",
+    "iPhone 16 Pro",
+    "iPhone 16 Plus",
+    "iPhone 16",
+    "iPhone 16e"
+   ]
+  },
+  {
+   "name": "iPhone 15 Series",
+   "type": 1,
+   "attr": "iphone_15_series_filter_master",
+   "opts": [
+    "iPhone 15 Pro Max",
+    "iPhone 15 Pro",
+    "iPhone 15 Plus",
+    "iPhone 15"
+   ]
+  },
+  {
+   "name": "iPhone 14 Series",
+   "type": 1,
+   "attr": "iphone_14_series_filter_master",
+   "opts": [
+    "iPhone 14 Pro Max",
+    "iPhone 14 Pro",
+    "iPhone 14 Plus",
+    "iPhone 14"
+   ]
+  },
+  {
+   "name": "iPhone 13 Series",
+   "type": 1,
+   "attr": "iphone_13_series_filter_master",
+   "opts": [
+    "iPhone 13 Pro Max",
+    "iPhone 13",
+    "iPhone 13 mini"
+   ]
+  },
+  {
+   "name": "iPhone 12 Series",
+   "type": 1,
+   "attr": "iphone_12_series_filter_master",
+   "opts": [
+    "iPhone 12 Pro Max",
+    "iPhone 12 Pro"
+   ]
+  },
+  {
+   "name": "iPhone 11 Series",
+   "type": 1,
+   "attr": "iphone_11_series_filter_master",
+   "opts": [
+    "iPhone 11 Pro Max",
+    "iPhone 11 Pro",
+    "iPhone 11"
+   ]
+  },
+  {
+   "name": "iPhone X | 6 | 7 | 8 Series",
+   "type": 1,
+   "attr": "iphone_x_6_7_8_series_filter_master",
+   "opts": [
+    "iPhone XS Max",
+    "iPhone Xr",
+    "iPhone X",
+    "iPhone X / XS / Xr Series"
+   ]
+  },
+  {
+   "name": "Galaxy Z",
+   "type": 1,
+   "attr": "galaxy_z_filter_master",
+   "opts": [
+    "Galaxy Z Fold8 Ultra",
+    "Galaxy Z Fold8",
+    "Galaxy Z FLip8",
+    "Galaxy Z Fold5"
+   ]
+  },
+  {
+   "name": "Galaxy S",
+   "type": 1,
+   "attr": "galaxy_s_filter_master",
+   "opts": [
+    "Cho Galaxy S26",
+    "Cho Galaxy S26 Plus",
+    "Cho Galaxy S26 Ultra",
+    "Galaxy S25 FE/S26 FE",
+    "Galaxy S25",
+    "Galaxy S25 Plus",
+    "Galaxy S25 Ultra",
+    "Galaxy S25 Edge",
+    "Galaxy S24",
+    "Galaxy S24+",
+    "Galaxy S24 Ultra",
+    "Galaxy S22 Ultra",
+    "Galaxy S24 FE"
+   ]
+  },
+  {
+   "name": "Galaxy A",
+   "type": 1,
+   "attr": "galaxy_a_filter_master",
+   "opts": [
+    "Galaxy A07",
+    "Galaxy A18",
+    "Galaxy A18",
+    "Galaxy A17",
+    "Galaxy A37",
+    "Galaxy A57",
+    "Cho Galaxy A17 5G",
+    "Galaxy A05s",
+    "Galaxy A35",
+    "Galaxy A15",
+    "Galaxy A25",
+    "Galaxy A34",
+    "Galaxy A24",
+    "Galaxy A14",
+    "Galaxy A06",
+    "Galaxy A05",
+    "Galaxy A16",
+    "Galaxy A18 5G"
+   ]
+  },
+  {
+   "name": "Galaxy Tab",
+   "type": 1,
+   "attr": "government_tab_filter_master",
+   "opts": [
+    "Galaxy Tab S10 Lite/S10 FE",
+    "Galaxy Tab S11",
+    "Galaxy Tab A11 Plus",
+    "Galaxy Tab A11/A9"
+   ]
+  },
+  {
+   "name": "MacBook",
+   "type": 1,
+   "attr": "urban_filter_master",
+   "opts": [
+    "MacBook Pro",
+    "MacBook Air",
+    "MacBook Neo"
+   ]
+  },
+  {
+   "name": "iPad",
+   "type": 1,
+   "attr": "ipad_filter_master",
+   "opts": [
+    "iPad Air M2/M3/M4 11\"",
+    "iPad Pro M4/M5 11\"",
+    "iPad Air M2/M3/M4 13\"",
+    "iPad Pro M4/M5 13\"",
+    "iPad Gen 10/iPad A16"
+   ]
+  },
+  {
+   "name": "Xiaomi Mi",
+   "type": 1,
+   "attr": "xiaomi_mi_filter_master",
+   "opts": [
+    "Xiaomi 15T Pro",
+    "Xiaomi 15T"
+   ]
+  },
+  {
+   "name": "Xiaomi Redmi",
+   "type": 1,
+   "attr": "xiaomi_redmi_filter_master",
+   "opts": [
+    "Xiaomi Redmi 12/Redmi A3",
+    "Xiaomi Redmi Note 15 Pro",
+    "Xiaomi Redmi Note 15",
+    "Xiaomi Redmi Note 15 Pro Plus"
+   ]
+  },
+  {
+   "name": "Xiaomi Pad",
+   "type": 1,
+   "attr": "smart_pad_filter_master",
+   "opts": [
+    "Xiaomi Redmi Pad 2",
+    "Xiaomi Pad 7/Pad 8",
+    "Xiaomi Pad 7 Pro/Pad 8 Pro",
+    "Xiaomi Redmi Pad 2 Pro"
+   ]
+  },
+  {
+   "name": "OPPO Reno",
+   "type": 1,
+   "attr": "oppo_reno_filter_master",
+   "opts": [
+    "OPPO Reno 15F",
+    "OPPO Reno 16",
+    "OPPO Reno 16 Pro",
+    "OPPO Reno 16F"
+   ]
+  },
+  {
+   "name": "OPPO Pad",
+   "type": 1,
+   "attr": "oppo_pad_filter_master",
+   "opts": [
+    "OPPO Pad SE"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Miếng dán"
+   ]
+  }
+ ],
+ "do-choi-dien-thoai": [
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Túi đựng AirPods",
+    "Giá đỡ điện thoại, máy tính bảng, laptop",
+    "Thiết bị định vị, phụ kiện",
+    "Gậy chụp ảnh, Gimbal"
+   ]
+  }
+ ],
+ "ong-kinh-tele": [
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Ống kính tele"
+   ]
+  }
+ ],
+ "quat-mini": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Hydrus",
+    "AVA+",
+    "Lock&Lock",
+    "Totolink"
+   ]
+  },
+  {
+   "name": "Loại quạt",
+   "type": 1,
+   "attr": "type_of_fan_filter_master",
+   "opts": [
+    "Quạt cầm tay",
+    "Quạt để bàn",
+    "Quạt kẹp"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Quạt mini"
+   ]
+  }
+ ],
+ "hub-chuyen-doi": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Apple",
+    "Xmobile",
+    "Ugreen",
+    "Hyper",
+    "Mazer",
+    "MicroPack",
+    "TP-Link"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Hub Type C",
+    "Đầu đọc thẻ nhớ",
+    "Cáp âm thanh",
+    "Cáp HDMI, DP",
+    "Cáp chuyển đổi",
+    "Cáp mạng LAN"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Hub, cáp kết nối"
+   ]
+  }
+ ],
+ "chuot-may-tinh": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Innostyle",
+    "Logitech",
+    "Rapoo",
+    "Razer",
+    "Asus",
+    "DareU",
+    "Aula",
+    "Philips",
+    "Edra",
+    "HyperWork",
+    "Apple",
+    "MICROPACK",
+    "Machenike",
+    "Ugreen",
+    "Akko",
+    "HP",
+    "Zadez",
+    "Hyper",
+    "Corsair",
+    "Dell",
+    "AULA",
+    "EDRA",
+    "Xiaomi",
+    "UNIQ",
+    "Typecase",
+    "Veekos",
+    "Keychron",
+    "Samsung"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 300,000đ",
+    "Từ 300,000đ - 500,000đ",
+    "Từ 500,000đ - 1,000,000đ"
+   ],
+   "prices": [
+    [
+     0,
+     299999
+    ],
+    [
+     300000,
+     500000
+    ],
+    [
+     500000,
+     1000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại chuột",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Không dây",
+    "Gaming",
+    "Bluetooth",
+    "Có dây"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Chuột sạc",
+    "Kết nối nhiều thiết bị",
+    "Silent (không tiếng ồn)",
+    "Có đèn LED"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Chuột máy tính",
+    "Bàn phím"
+   ]
+  },
+  {
+   "name": "Loại bàn phím",
+   "type": 1,
+   "attr": "keyboard_type_filter_master",
+   "opts": [
+    "Bàn phím không dây",
+    "Bàn phím gaming",
+    "Bàn phím có dây",
+    "Bàn phím cho Tablet",
+    "Bàn phím cơ"
+   ]
+  }
+ ],
+ "thiet-bi-mang": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "TP-Link",
+    "Mercusys",
+    "Tenda",
+    "Asus",
+    "Totolink",
+    "Xiaomi",
+    "Linksys",
+    "D-Link"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 200.000đ",
+    "Từ 200.000 - 300.000đ",
+    "Từ 300.000 - 500.000đ",
+    "Từ 500.000 - 1.000.000đ",
+    "Từ 1.000.000 - 2.000.000đ",
+    "Trên 2.000.000đ"
+   ],
+   "prices": [
+    [
+     0,
+     199999
+    ],
+    [
+     200000,
+     299999
+    ],
+    [
+     300000,
+     499999
+    ],
+    [
+     500000,
+     999999
+    ],
+    [
+     1000000,
+     1999999
+    ],
+    [
+     2000000,
+     500000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại thiết bị",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "USB Wifi",
+    "Router",
+    "Bộ phát Wifi",
+    "Repeater (Bộ mở rộng sóng Wifi)",
+    "Bộ chia mạng"
+   ]
+  },
+  {
+   "name": "Chuẩn mạng",
+   "type": 1,
+   "attr": "wifi_filter_master",
+   "opts": [
+    "Chuẩn Wifi 7 Mới",
+    "Chuẩn Wifi 6 Mới",
+    "Chuẩn AC",
+    "Chuẩn N"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Thiết bị mạng"
+   ]
+  }
+ ],
+ "tui-chong-soc": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "TOMTOC",
+    "Tucano",
+    "Innostyle",
+    "Targus",
+    "Togo",
+    "Arctic Hunter",
+    "Zadez",
+    "JCPAL",
+    "UNIQ",
+    "Jinya",
+    "Hyper",
+    "Topo Designs",
+    "THULE",
+    "Divoom",
+    "Jansport"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 500.000đ",
+    "Từ 500.000đ đến 1 triệu",
+    "Trên 1 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     499999
+    ],
+    [
+     500000,
+     1000000
+    ],
+    [
+     1000001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Kích thước",
+   "type": 1,
+   "attr": "size_filter_master",
+   "opts": [
+    "13 inch",
+    "13.3 inch",
+    "13.5 inch",
+    "14 inch",
+    "15 inch",
+    "15.6 inch",
+    "16 inch",
+    "16.2 inch",
+    "17 inch",
+    "17.3 inch"
+   ]
+  },
+  {
+   "name": "Loại",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Balo Laptop",
+    "Túi chống sốc",
+    "Túi xách, túi đeo",
+    "Balo Tablet"
+   ]
+  },
+  {
+   "name": "Chất liệu",
+   "type": 1,
+   "attr": "body_material_filter_master",
+   "opts": [
+    "Vải dù xốp",
+    "Vải 600PU",
+    "Da cao cấp",
+    "Vải 600PVC",
+    "Vải tái chế",
+    "Vải 8688PVC",
+    "Vải cao su tổng hợp",
+    "Vải Polyster",
+    "Vải X-Pac",
+    "Vải Melange",
+    "Da nhân tạo",
+    "Vải Nylon",
+    "Vải Neoprene",
+    "Vải 900D",
+    "Vải Terra",
+    "Vải 600 Denier Polyester"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Chống nước"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Balo, túi chống sốc"
+   ]
+  }
+ ],
+ "phan-mem": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Malata",
+    "Microsoft",
+    "ESET",
+    "Kaspersky",
+    "VieON",
+    "Umbalena",
+    "Airalo",
+    "Galaxy Play",
+    "Elsa",
+    "Zalo",
+    "Mango+",
+    "Viettel",
+    "Bluecom",
+    "Vietmap"
+   ]
+  },
+  {
+   "name": "Loại phần mềm/Ứng dụng",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Office",
+    "Galaxy Play",
+    "Diệt Virus",
+    "eSIM du lịch",
+    "Giải trí",
+    "Windows",
+    "Vietmap"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Phần mềm"
+   ]
+  }
+ ],
+ "gia-treo-man-hinh": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "North Bayou",
+    "WARRIOR",
+    "Human Motion",
+    "HyperWork",
+    "EDRA",
+    "Brateck"
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Giá treo màn hình"
+   ]
+  }
+ ],
+ "camera-giam-sat-logitech": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Imou",
+    "EZVIZ",
+    "TP-Link",
+    "Dahua",
+    "TIANDY",
+    "Sony",
+    "365 Selection",
+    "Mercusys",
+    "Logitech",
+    "Hãng Khác"
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Camera trong nhà",
+    "Camera ngoài trời",
+    "Camera năng lượng mặt trời",
+    "Camera 4G",
+    "Camera AI",
+    "Webcam",
+    "Camera quan sát thú cưng"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Phát hiện chuyển động",
+    "Phát hiện con người",
+    "Phát hiện tiếng khóc",
+    "Theo dõi chuyển động",
+    "Gửi cảnh báo đến điện thoại",
+    "Đàm thoại 2 chiều",
+    "Chế độ quan sát ban đêm có màu",
+    "Cuộc gọi 1 chạm",
+    "Băng tần wifi 2.4 GHz & 5 GHz",
+    "Camera nhiều ống kính",
+    "Chế độ quan sát ban đêm như ban ngày"
+   ]
+  },
+  {
+   "name": "Độ phân giải",
+   "type": 1,
+   "attr": "resolution_filter_master",
+   "opts": [
+    "HD 720p",
+    "Full HD 1080p",
+    "2 MP",
+    "4 MP",
+    "3 MP",
+    "5 MP",
+    "6 MP",
+    "8 MP",
+    "10 MP",
+    "11 MP",
+    "13 MP"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Camera giám sát",
+    "Chuông cửa camera"
+   ]
+  }
+ ],
+ "den-thong-minh": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "HyperWork",
+    "Xiaomi",
+    "Ulanzi"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Đèn bàn thông minh",
+    "Đèn treo màn hình thông minh",
+    "Đèn đọc sách thông minh",
+    "Đèn ngủ thông minh",
+    "Đèn Livestream"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Đèn thông minh",
+    "Phụ kiện livestream"
+   ]
+  }
+ ],
+ "tai-nghe": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "EDRA",
+    "Apple",
+    "AVA+",
+    "Xiaomi",
+    "OPPO",
+    "Samsung",
+    "HAVIT",
+    "Baseus",
+    "JBL",
+    "realme",
+    "Sony",
+    "Marshall",
+    "Soundpeats",
+    "Soul",
+    "Asus",
+    "HP HyperX",
+    "Zadez",
+    "Shokz",
+    "MONSTER",
+    "SOUNARC",
+    "Denon",
+    "Beats",
+    "Earfun",
+    "KZ",
+    "ONEODIO",
+    "AUKEY",
+    "Razer",
+    "Dareu",
+    "Akko",
+    "Kieslect",
+    "Philips",
+    "Amazfit",
+    "Machenike",
+    "Dell",
+    "Ugreen",
+    "Alpha Works",
+    "Sennheiser",
+    "Corsair",
+    "Rezo",
+    "Logitech",
+    "Hydrus",
+    "Bowers & Wilkins",
+    "Huawei",
+    "soundcore"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 200.000đ",
+    "Từ 200.000đ - 500.000đ",
+    "Từ 500.000đ - 1 triệu",
+    "Từ 1 - 2 triệu",
+    "Từ 2 - 4 triệu",
+    "Trên 4 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     199999
+    ],
+    [
+     200000,
+     500000
+    ],
+    [
+     500001,
+     1000000
+    ],
+    [
+     1000001,
+     2000000
+    ],
+    [
+     2000001,
+     4000000
+    ],
+    [
+     4000001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Bluetooth",
+    "1 bên",
+    "True Wireless",
+    "Chụp tai",
+    "Gaming",
+    "Thể thao",
+    "Có dây"
+   ]
+  },
+  {
+   "name": "Công nghệ",
+   "type": 1,
+   "attr": "technology_filter_master",
+   "opts": [
+    "Dẫn truyền qua xương",
+    "Dẫn truyền qua khí",
+    "AI - Phiên dịch"
+   ]
+  },
+  {
+   "name": "Thời lượng pin tai nghe",
+   "type": 1,
+   "attr": "usage_time_filter_master",
+   "opts": [
+    "Dưới 4 tiếng",
+    "4 - 6 tiếng",
+    "6 - 8 tiếng",
+    "8 tiếng trở lên"
+   ]
+  },
+  {
+   "name": "Cổng sạc",
+   "type": 1,
+   "attr": "charging_port_filter_master",
+   "opts": [
+    "Type-C"
+   ]
+  },
+  {
+   "name": "Jack cắm",
+   "type": 1,
+   "attr": "headphone_jack_filter_master",
+   "opts": [
+    "3.5 mm",
+    "Type-C",
+    "Lightning",
+    "USB"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Âm thanh 7.1",
+    "Sạc không dây",
+    "Chống nước",
+    "Có mic đàm thoại",
+    "Chống ồn ANC",
+    "Chống ồn ENC"
+   ]
+  },
+  {
+   "name": "Dòng sản phẩm",
+   "type": 1,
+   "attr": "product_line_filter_master",
+   "opts": [
+    "AirPods",
+    "Có dây"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Tai nghe"
+   ]
+  }
+ ],
+ "loa-laptop": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "JBL",
+    "Marshall",
+    "Harman Kardon",
+    "Alpha Works",
+    "Xiaomi",
+    "Sony",
+    "Rezo",
+    "AVA+",
+    "Enkor",
+    "Microlab",
+    "HAVIT",
+    "soundcore",
+    "Thonet & Vander",
+    "Hyundai",
+    "MONSTER",
+    "SoundMax",
+    "JAMMY",
+    "Sumico",
+    "SOUNARC",
+    "PARAMAX",
+    "Dalton",
+    "Birici",
+    "Samsung",
+    "Mobell",
+    "Nanomax",
+    "Zenbos",
+    "KADMA",
+    "Hydrus",
+    "Divoom",
+    "Beats",
+    "LG",
+    "BOBOS",
+    "Easy & Perfect"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 1 triệu",
+    "Từ 1 đến 2 triệu",
+    "Từ 2 đến 5 triệu",
+    "Từ 5 đến 7 triệu",
+    "Từ 7 đến 10 triệu",
+    "Trên 10 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     999999
+    ],
+    [
+     1000000,
+     2000000
+    ],
+    [
+     2000000,
+     5000000
+    ],
+    [
+     5000000,
+     7000000
+    ],
+    [
+     7000000,
+     10000000
+    ],
+    [
+     10000000,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Loa kéo",
+    "Loa bluetooth",
+    "Loa điện",
+    "Loa vi tính",
+    "Loa thanh, soundbar",
+    "Dàn âm thanh",
+    "Loa bluetooth karaoke",
+    "Loa siêu trầm"
+   ]
+  },
+  {
+   "name": "Công suất",
+   "type": 1,
+   "attr": "output_power_filter_master",
+   "opts": [
+    "Từ 10W trở xuống",
+    "10W - 40W",
+    "40W - 100W",
+    "100W - 500W",
+    "500W - 1000W",
+    "1000W trở lên"
+   ]
+  },
+  {
+   "name": "Thời lượng pin",
+   "type": 1,
+   "attr": "usage_time_filter_master",
+   "opts": [
+    "Dưới 5 tiếng",
+    "5 - 8 tiếng",
+    "Trên 8 tiếng"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Nhỏ gọn",
+    "Chống nước",
+    "Kết nối nhiều loa cùng lúc",
+    "Có đèn Led",
+    "Kèm theo micro không dây",
+    "Xách tay"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Loa"
+   ]
+  }
+ ],
+ "micro-cac-loai": [
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Micro thu âm điện thoại",
+    "Micro karaoke"
+   ]
+  }
+ ],
+ "may-chieu": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Wanbo",
+    "Xiaomi",
+    "Xgimi",
+    "Eroc"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 3 triệu",
+    "3 triệu - 5 triệu",
+    "5 triệu - 8 triệu",
+    "Trên 8 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     3000000
+    ],
+    [
+     3000000,
+     5000000
+    ],
+    [
+     5000000,
+     8000000
+    ],
+    [
+     8000000,
+     500000000
+    ]
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy chiếu"
+   ]
+  }
+ ],
+ "mat-kinh": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Xiaomi",
+    "Rokid",
+    "XREAL",
+    "JBL"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Từ 500.000đ - 1 triệu",
+    "Từ 1 triệu - 2 triệu",
+    "Từ 2 triệu - 3 triệu"
+   ],
+   "prices": [
+    [
+     500000,
+     999999
+    ],
+    [
+     1000000,
+     1999999
+    ],
+    [
+     2000000,
+     2999999
+    ]
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Mắt kính"
+   ]
+  }
+ ],
+ "camera": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Imou",
+    "EZVIZ",
+    "TP-Link",
+    "Dahua",
+    "TIANDY",
+    "Sony",
+    "365 Selection",
+    "Mercusys",
+    "Logitech",
+    "Hãng Khác"
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Camera trong nhà",
+    "Camera ngoài trời",
+    "Camera năng lượng mặt trời",
+    "Camera 4G",
+    "Camera AI",
+    "Webcam",
+    "Camera quan sát thú cưng"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Phát hiện chuyển động",
+    "Phát hiện con người",
+    "Phát hiện tiếng khóc",
+    "Theo dõi chuyển động",
+    "Gửi cảnh báo đến điện thoại",
+    "Đàm thoại 2 chiều",
+    "Chế độ quan sát ban đêm có màu",
+    "Cuộc gọi 1 chạm",
+    "Băng tần wifi 2.4 GHz & 5 GHz",
+    "Camera nhiều ống kính",
+    "Chế độ quan sát ban đêm như ban ngày"
+   ]
+  },
+  {
+   "name": "Độ phân giải",
+   "type": 1,
+   "attr": "resolution_filter_master",
+   "opts": [
+    "HD 720p",
+    "Full HD 1080p",
+    "2 MP",
+    "4 MP",
+    "3 MP",
+    "5 MP",
+    "6 MP",
+    "8 MP",
+    "10 MP",
+    "11 MP",
+    "13 MP"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Camera giám sát",
+    "Chuông cửa camera"
+   ]
+  }
+ ],
+ "chuong-cua-camera": [
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Chuông cửa camera",
+    "Camera giám sát"
+   ]
+  }
+ ],
+ "den-nang-luong-mat-troi": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Modi",
+    "Goneo",
+    "SUNTEK",
+    "Hotwell"
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Đèn pha",
+    "Đèn đường",
+    "Đèn ốp trần",
+    "Đèn kẹp",
+    "Đèn trụ cổng",
+    "Đèn hắt tường",
+    "Đèn tích điện",
+    "Đèn tuýp",
+    "Đèn dây trang trí",
+    "Đèn đường liền thể",
+    "Đèn đa năng",
+    "Đèn an ninh chống trộm",
+    "Đèn ứng cấp",
+    "Đèn tường thể",
+    "Đèn cắm cỏ"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Chế độ ngày mưa"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Đèn năng lượng mặt trời"
+   ]
+  }
+ ],
+ "may-anh": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Sony",
+    "Fujifilm",
+    "Kodak"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 2 triệu",
+    "Dưới 5 triệu",
+    "Dưới 7 triệu",
+    "Dưới 10 triệu",
+    "Trên 10 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     2000000
+    ],
+    [
+     0,
+     5000000
+    ],
+    [
+     0,
+     7000000
+    ],
+    [
+     0,
+     10000000
+    ],
+    [
+     10000000,
+     500000000
+    ]
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Máy ảnh kỹ thuật số",
+    "Máy ảnh film",
+    "Máy chụp ảnh lấy liền"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy ảnh"
+   ]
+  }
+ ],
+ "camera-hanh-trinh-hanh-dong": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "DJI",
+    "Vietmap",
+    "Insta360"
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Dòng sản phẩm",
+   "type": 1,
+   "attr": "product_line_filter_master",
+   "opts": [
+    "Osmo Pocket",
+    "Osmo Action",
+    "Osmo 360",
+    "Osmo Nano",
+    "Insta360 GO",
+    "Insta360 X",
+    "Insta360 Luna",
+    "Insta360 Ace"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Camera hành động",
+    "Camera hành trình ô tô"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Camera hành trình / hành động",
+    "Phụ kiện ô tô"
+   ]
+  }
+ ],
+ "flycam": [
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Flycam"
+   ]
+  }
+ ],
+ "chuot-may-tinh-chuot-gaming": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Innostyle",
+    "Logitech",
+    "Rapoo",
+    "Razer",
+    "Asus",
+    "DareU",
+    "Aula",
+    "Philips",
+    "Edra",
+    "HyperWork",
+    "Apple",
+    "MICROPACK",
+    "Machenike",
+    "Ugreen",
+    "Akko",
+    "HP",
+    "Zadez",
+    "Hyper",
+    "Corsair",
+    "Dell"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 300,000đ",
+    "Từ 300,000đ - 500,000đ",
+    "Từ 500,000đ - 1,000,000đ"
+   ],
+   "prices": [
+    [
+     0,
+     299999
+    ],
+    [
+     300000,
+     500000
+    ],
+    [
+     500000,
+     1000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại chuột",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Không dây",
+    "Gaming",
+    "Bluetooth",
+    "Có dây"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Chuột sạc",
+    "Kết nối nhiều thiết bị",
+    "Silent (không tiếng ồn)",
+    "Có đèn LED"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Chuột máy tính"
+   ]
+  }
+ ],
+ "tai-nghe-gaming": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "EDRA",
+    "Apple",
+    "AVA+",
+    "Xiaomi",
+    "OPPO",
+    "Samsung",
+    "HAVIT",
+    "Baseus",
+    "JBL",
+    "realme",
+    "Sony",
+    "Marshall",
+    "Soundpeats",
+    "Soul",
+    "Asus",
+    "HP HyperX",
+    "Zadez",
+    "Shokz",
+    "MONSTER",
+    "SOUNARC",
+    "Denon",
+    "Beats",
+    "Earfun",
+    "KZ",
+    "ONEODIO",
+    "AUKEY",
+    "Razer",
+    "Dareu",
+    "Akko",
+    "Kieslect",
+    "Philips",
+    "Amazfit",
+    "Machenike",
+    "Dell",
+    "Ugreen",
+    "Alpha Works",
+    "Sennheiser",
+    "Corsair",
+    "Rezo",
+    "Logitech",
+    "Hydrus",
+    "Bowers & Wilkins",
+    "Huawei",
+    "soundcore"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 200.000đ",
+    "Từ 200.000đ - 500.000đ",
+    "Từ 500.000đ - 1 triệu",
+    "Từ 1 - 2 triệu",
+    "Từ 2 - 4 triệu",
+    "Trên 4 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     199999
+    ],
+    [
+     200000,
+     500000
+    ],
+    [
+     500001,
+     1000000
+    ],
+    [
+     1000001,
+     2000000
+    ],
+    [
+     2000001,
+     4000000
+    ],
+    [
+     4000001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Bluetooth",
+    "1 bên",
+    "True Wireless",
+    "Chụp tai",
+    "Gaming",
+    "Thể thao",
+    "Có dây"
+   ]
+  },
+  {
+   "name": "Công nghệ",
+   "type": 1,
+   "attr": "technology_filter_master",
+   "opts": [
+    "Dẫn truyền qua xương",
+    "Dẫn truyền qua khí",
+    "AI - Phiên dịch"
+   ]
+  },
+  {
+   "name": "Thời lượng pin tai nghe",
+   "type": 1,
+   "attr": "usage_time_filter_master",
+   "opts": [
+    "Dưới 4 tiếng",
+    "4 - 6 tiếng",
+    "6 - 8 tiếng",
+    "8 tiếng trở lên"
+   ]
+  },
+  {
+   "name": "Cổng sạc",
+   "type": 1,
+   "attr": "charging_port_filter_master",
+   "opts": [
+    "Type-C"
+   ]
+  },
+  {
+   "name": "Jack cắm",
+   "type": 1,
+   "attr": "headphone_jack_filter_master",
+   "opts": [
+    "3.5 mm",
+    "Type-C",
+    "Lightning",
+    "USB"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Âm thanh 7.1",
+    "Sạc không dây",
+    "Chống nước",
+    "Có mic đàm thoại",
+    "Chống ồn ANC",
+    "Chống ồn ENC"
+   ]
+  },
+  {
+   "name": "Dòng sản phẩm",
+   "type": 1,
+   "attr": "product_line_filter_master",
+   "opts": [
+    "AirPods",
+    "Có dây"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Tai nghe"
+   ]
+  }
+ ],
+ "tay-cam-choi-game": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "DareU",
+    "MSI",
+    "Machenike"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Máy chơi game",
+    "Tay cầm chơi game"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy chơi game"
+   ]
+  }
+ ],
+ "bang-treo-do-pegboard": [
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Bảng treo đồ Pegboard"
+   ]
+  }
+ ],
+ "phu-kien-choi-game": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "MEMO",
+    "Black Shark"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Quạt tản nhiệt điện thoại",
+    "Nút bấm chơi game"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Phụ kiện chơi game"
+   ]
+  }
+ ],
+ "ghe-gaming-ghe-cong-thai-hoc": [
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Ghế gaming, ghế công thái học"
+   ]
+  }
+ ],
+ "robot-thong-minh": [
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Robot thông minh"
+   ]
+  }
+ ],
+ "airtag-thiet-bi-dinh-vi": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Apple",
+    "JM",
+    "Ugreen",
+    "IDMIX",
+    "Xiaomi"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Vỏ bảo vệ AirTag",
+    "Thiết bị định vị"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Thiết bị định vị, phụ kiện"
+   ]
+  }
+ ],
+ "phu-kien-oto": [
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Phụ kiện ô tô",
+    "Camera hành trình / hành động",
+    "Adapter sạc"
+   ]
+  }
+ ],
+ "bang-ve-dien-tu": [
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Bảng vẽ điện tử"
+   ]
+  },
+  {
+   "name": "Dòng sản phẩm",
+   "type": 1,
+   "attr": "product_line_filter_master",
+   "opts": [
+    "Wacom Intuos",
+    "Wacom One"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Bảng vẽ điện tử",
+    "Bảng vẽ tự xoá"
+   ]
+  }
+ ],
+ "pin": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Energizer",
+    "Panasonic",
+    "Philips",
+    "IDMIX",
+    "Hi-Watt",
+    "Maxell"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Pin AA",
+    "Pin AAA",
+    "Bộ sạc pin"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Pin tiểu"
+   ]
+  }
+ ],
+ "day-dong-ho": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Samsung",
+    "MVW",
+    "Native Union",
+    "Xiaomi",
+    "Amazfit",
+    "Laut",
+    "UniQ",
+    "Switch Easy"
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại dây",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Dây Apple Watch",
+    "Dây Samsung Watch",
+    "Dây Mi Band/Mi Watch",
+    "Dây Amazfit Watch",
+    "Dây đồng hồ thông minh"
+   ]
+  },
+  {
+   "name": "Phù hợp với mặt",
+   "type": 1,
+   "attr": "compatibility_filter_master",
+   "opts": [
+    "38 mm",
+    "40 mm",
+    "41 mm",
+    "42 mm",
+    "44 mm",
+    "45 mm",
+    "49 mm"
+   ]
+  },
+  {
+   "name": "Độ rộng dây",
+   "type": 1,
+   "attr": "wire_width_filter_master",
+   "opts": [
+    "20 mm",
+    "22 mm"
+   ]
+  },
+  {
+   "name": "Chất liệu dây",
+   "type": 1,
+   "attr": "wire_material_filter_master",
+   "opts": [
+    "Dây da tổng hợp",
+    "Dây silicone",
+    "Dây nylon",
+    "Dây thép không gỉ"
+   ]
+  },
+  {
+   "name": "Màu dây",
+   "type": 1,
+   "attr": "wire_color_filter_master",
+   "opts": [
+    "Xanh bạc hà",
+    "Combo",
+    "Nâu",
+    "Xanh dương",
+    "Vàng"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Dây đồng hồ"
+   ]
+  }
+ ],
+ "quat-suoi": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Hydrus"
+   ]
+  },
+  {
+   "name": "Công suất",
+   "type": 1,
+   "attr": "power_filter_master",
+   "opts": [
+    "Dưới 1000W",
+    "Từ 1000 - 2000W",
+    "2000W trở lên"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Quạt sưởi"
+   ]
+  }
+ ],
+ "may-tinh-de-ban": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Apple",
+    "Asus",
+    "HP",
+    "ROSA",
+    "MSI",
+    "SingPC"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 10 triệu",
+    "Từ 10tr - 15tr",
+    "Trên 15 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     10000000
+    ],
+    [
+     10000000,
+     15000000
+    ],
+    [
+     15000000,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Dòng sản phẩm",
+   "type": 1,
+   "attr": "product_line_filter_master",
+   "opts": [
+    "iMac M6",
+    "Mac mini M6",
+    "Mac mini M4",
+    "Mac mini M5 Pro",
+    "iMac M4",
+    "Mac Mini",
+    "iMac"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "All-in-One",
+    "PC",
+    "Mini PC"
+   ]
+  },
+  {
+   "name": "Nhu cầu",
+   "type": 1,
+   "attr": "demand_filter_master",
+   "opts": [
+    "Học tập - văn phòng",
+    "Đồ hoạ",
+    "Gaming",
+    "Kỹ thuật"
+   ]
+  },
+  {
+   "name": "CPU",
+   "type": 1,
+   "attr": "processor_cpu_filter_master",
+   "opts": [
+    "Intel Core 5",
+    "Intel Core 7",
+    "Apple M4 Pro",
+    "Apple M6",
+    "Apple M4",
+    "Intel Core i7",
+    "Intel Core i5",
+    "Intel Core i3",
+    "Intel Core Ultra 5",
+    "Intel Core Ultra 7",
+    "AMD Ryzen 5",
+    "AMD Ryzen 3"
+   ]
+  },
+  {
+   "name": "RAM",
+   "type": 1,
+   "attr": "ram_filter_master",
+   "opts": [
+    "RAM 8 GB",
+    "RAM 16 GB",
+    "RAM 24 GB",
+    "RAM 48 GB"
+   ]
+  },
+  {
+   "name": "Ổ cứng",
+   "type": 1,
+   "attr": "hard_drive_filter_master",
+   "opts": [
+    "SSD 256 GB",
+    "SSD 500 GB",
+    "SSD 512 GB"
+   ]
+  },
+  {
+   "name": "Card đồ họa rời",
+   "type": 1,
+   "attr": "dedicated_graphics_card_filter_master",
+   "opts": [
+    "NVIDIA GeForce RTX 3050",
+    "NVIDIA GeForce RTX 5050",
+    "NVIDIA GeForce RTX 5060"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy tính để bàn"
+   ]
+  }
+ ],
+ "man-hinh-may-tinh": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Asus",
+    "Samsung",
+    "MSI",
+    "Xiaomi",
+    "Viewsonic",
+    "VSP",
+    "Dell",
+    "Lenovo",
+    "SingPC",
+    "Acer",
+    "AOC",
+    "Philips",
+    "GIGABYTE"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 3 triệu",
+    "Từ 3 - 5 triệu",
+    "Từ 5 - 7 triệu",
+    "Từ 7 - 10 triệu",
+    "Trên 10 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     2999999
+    ],
+    [
+     3000000,
+     5000000
+    ],
+    [
+     5000001,
+     7000000
+    ],
+    [
+     7000001,
+     10000000
+    ],
+    [
+     10000001,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Dòng theo hãng",
+   "type": 1,
+   "attr": "screen_manufacturer_filter_master",
+   "opts": [
+    "AiVision",
+    "TUF Gaming",
+    "ROG",
+    "ProArt"
+   ]
+  },
+  {
+   "name": "Nhu cầu",
+   "type": 1,
+   "attr": "demand_filter_master",
+   "opts": [
+    "Văn phòng",
+    "Gaming",
+    "Đồ hoạ",
+    "Màn hình di dộng"
+   ]
+  },
+  {
+   "name": "Kích thước màn hình",
+   "type": 1,
+   "attr": "screen_size_filter_master",
+   "opts": [
+    "15.6 inch",
+    "16 inch",
+    "21.45 inch",
+    "21.5 inch",
+    "23.8 inch",
+    "24 inch",
+    "24.1 inch",
+    "24.5 inch",
+    "27 inch",
+    "31.5 inch",
+    "32 inch",
+    "34 inch",
+    "49 inch"
+   ]
+  },
+  {
+   "name": "Độ phân giải",
+   "type": 1,
+   "attr": "resolution_filter_master",
+   "opts": [
+    "Full HD",
+    "2K",
+    "4K",
+    "5K",
+    "8K"
+   ]
+  },
+  {
+   "name": "Tấm nền",
+   "type": 1,
+   "attr": "panel_filter_master",
+   "opts": [
+    "OLED",
+    "Fast IPS",
+    "IPS",
+    "Rapid IPS",
+    "VA",
+    "WOLED",
+    "QD-OLED"
+   ]
+  },
+  {
+   "name": "Tần số quét",
+   "type": 1,
+   "attr": "scanning_frequency_filter_master",
+   "opts": [
+    "60 Hz",
+    "75 Hz",
+    "100 Hz",
+    "120 Hz",
+    "144 Hz",
+    "146 Hz",
+    "165 Hz",
+    "175 Hz",
+    "180 Hz",
+    "200 Hz",
+    "210 Hz",
+    "220 Hz",
+    "240 Hz",
+    "244 Hz",
+    "255 Hz",
+    "280 Hz",
+    "500 Hz"
+   ]
+  },
+  {
+   "name": "Tính năng đặc biệt",
+   "type": 1,
+   "attr": "special_features_filter_master",
+   "opts": [
+    "Màn hình cong",
+    "Điều chỉnh được độ cao màn hình",
+    "Xoay 90 độ",
+    "Công nghệ FreeSync",
+    "Có tích hợp loa",
+    "Gắn được ARM chuẩn VESA",
+    "Sạc laptop bằng Type-C"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Màn hình máy tính"
+   ]
+  }
+ ],
+ "may-choi-game-cam-tay": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "DareU",
+    "MSI",
+    "Machenike"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Máy chơi game",
+    "Tay cầm chơi game"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy chơi game"
+   ]
+  }
+ ],
+ "bo-luu-dien": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Ecoflow",
+    "DJI",
+    "Schneider Electric"
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Bộ lưu điện"
+   ]
+  }
+ ],
+ "thiet-bi-ma-vach": [
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Thiết bị mã vạch"
+   ]
+  }
+ ],
+ "may-in": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "HP",
+    "Brother",
+    "Canon",
+    "EPSON",
+    "SingPC",
+    "Pantum",
+    "HPRT"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 3 triệu",
+    "Từ 3 - 5 triệu",
+    "Trên 5 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     2999999
+    ],
+    [
+     3000000,
+     5000000
+    ],
+    [
+     5000001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "In laser trắng đen",
+    "In phun màu",
+    "In nhiệt trắng đen",
+    "Máy scan",
+    "Máy in nhãn"
+   ]
+  },
+  {
+   "name": "Chức năng",
+   "type": 1,
+   "attr": "function_filter_master",
+   "opts": [
+    "Copy",
+    "In wifi",
+    "In 1 mặt",
+    "In 2 mặt tự động",
+    "In hóa đơn"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy in"
+   ]
+  }
+ ],
+ "muc-in": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Brother",
+    "HP",
+    "Epson",
+    "Canon"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Mực in"
+   ]
+  }
+ ]
+}

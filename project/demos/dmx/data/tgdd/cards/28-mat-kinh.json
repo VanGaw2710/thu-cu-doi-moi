@@ -1,0 +1,1399 @@
+{
+ "slug": "mat-kinh",
+ "name": "Mắt kính",
+ "cate_id": "37",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/mat-kinh",
+ "total_on_site": 25,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0162111000140",
+   "model_id": "194636",
+   "cms_id": "364496",
+   "name": "Kính thông minh Rokid Glasses AI & AR RV101",
+   "model_name": "Mắt kính thông minh Rokid Glasses AI & AR RV101",
+   "variant": null,
+   "brand": "Rokid",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-thong-minh-rokid-glasses-rv101",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000140-thumb530-20261116-1ec370fa.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16990000,
+   "original": 17500000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16990000,
+     "original": 17500000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 56,
+   "sold": "Đã bán 56",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0233419000259",
+   "model_id": "206970",
+   "cms_id": "357537",
+   "name": "Kính phát nhạc JBL Soundgear Frames Vàng hổ phách",
+   "model_name": "Mắt kính phát nhạc JBL Soundgear Frames Vàng hổ phách",
+   "variant": null,
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-tai-nghe-jbl-soundgear-frames-vang-ho-phach",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000259-thumb530-20261116-c36ae5f8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 3990000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 3990000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1990000,
+     "original": 3990000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1990000,
+     "original": 3990000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0233419000260",
+   "model_id": "194640",
+   "cms_id": "357617",
+   "name": "Kính phát nhạc JBL Soundgear Frames Đen đá Onyx",
+   "model_name": "Mắt kính phát nhạc JBL Soundgear Frames Đen đá Onyx",
+   "variant": null,
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-tai-nghe-jbl-soundgear-frames-den-da-onyx",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000260-thumb530-20261116-486150a4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 3990000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 3990000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1990000,
+     "original": 3990000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1990000,
+     "original": 3990000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12,
+   "sold": "Đã bán 12",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0237439000007",
+   "model_id": "223140",
+   "cms_id": "370096",
+   "name": "Dây Sạc Dùng Cho Kính Thông Minh Rokid RMC101",
+   "model_name": "Dây Sạc Dùng Cho Kính Thông Minh Rokid RMC101",
+   "variant": null,
+   "brand": "Rokid",
+   "url": "https://www.thegioididong.com/mat-kinh/day-sac-dung-cho-kinh-thong-minh-rokid-rmc101",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0237439000007-thumb530-20261116-2836838a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 500000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 500000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0237439000005",
+   "model_id": "223138",
+   "cms_id": "370094",
+   "name": "Gọng Kính XREAL 1S",
+   "model_name": "Gọng Kính XREAL 1S",
+   "variant": null,
+   "brand": "XREAL",
+   "url": "https://www.thegioididong.com/mat-kinh/gong-kinh-xreal-1s",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0237439000005-thumb530-20261116-e3822631.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0162111000143",
+   "model_id": "194639",
+   "cms_id": "365954",
+   "name": "Kính thông minh XREAL Glasses AI & AR 1S",
+   "model_name": "Mắt kính thông minh XREAL Glasses AI & AR 1S",
+   "variant": null,
+   "brand": "XREAL",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-thong-minh-xreal-1s",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000143-thumb530-20261116-ec2a4647.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 15990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 15990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0162111000141",
+   "model_id": "194637",
+   "cms_id": "365952",
+   "name": "Kính thông minh XREAL Glasses AI & AR One Pro-M",
+   "model_name": "Mắt kính thông minh XREAL Glasses AI & AR One Pro-M",
+   "variant": null,
+   "brand": "XREAL",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-thong-minh-xreal-one-pro-m",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000141-thumb530-20261116-85dc96f5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 20990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 20990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0162111000124",
+   "model_id": "194635",
+   "cms_id": "362153",
+   "name": "Kính phát nhạc Xiaomi Mijia Smart Audio Glasses Browline BHR08VXGL",
+   "model_name": "Mắt kính phát nhạc Xiaomi Mijia Smart Audio Glasses Browline BHR08VXGL",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/mat-kinh/kinh-phat-nhac-xiaomi-mijia-smart-audio-glasses-browline-bhr08vxgl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000124-thumb530-20261116-d85cf474.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5990000,
+   "original": 6490000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5990000,
+     "original": 6490000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 5190000,
+     "original": 6490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 5190000,
+     "original": 6490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0237439000001",
+   "model_id": "294412",
+   "cms_id": "99999",
+   "name": "Kính phát nhạc JBL Soundgear Frames Gọng tròn Trắng ngọc trai",
+   "model_name": "Mắt kính phát nhạc JBL Soundgear Frames Gọng tròn Trắng ngọc trai",
+   "variant": null,
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-phat-nhac-jbl-soundgear-frames-gong-tron-trang-ngoc-trai",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202611/jbl-soundgear-frames-jblsndgearfmsrprl-thumb202402.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 3990000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 3990000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0237439100011",
+   "model_id": "294410",
+   "cms_id": "99999",
+   "name": "Kính phát nhạc JBL Soundgear Frames Gọng tròn Vàng hổ phách",
+   "model_name": "Mắt kính phát nhạc JBL Soundgear Frames Gọng tròn Vàng hổ phách",
+   "variant": null,
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-phat-nhac-jbl-soundgear-frames-gong-tron-vang-ho-phach",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202611/jbl-soundgear-frames-jblsndgearfmsrabr-thumb195058.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 3990000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 3990000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0237439100010",
+   "model_id": "294408",
+   "cms_id": "99999",
+   "name": "Kính phát nhạc JBL Soundgear Frames Gọng tròn Đen đá Onyx",
+   "model_name": "Mắt kính phát nhạc JBL Soundgear Frames Gọng tròn Đen đá Onyx",
+   "variant": null,
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-phat-nhac-jbl-soundgear-frames-gong-tron-den-da-onyx",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202611/jbl-soundgear-frames-jblsndgearfmsronx-thumb195056.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 3990000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 3990000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0237439000009",
+   "model_id": "223648",
+   "cms_id": "370584",
+   "name": "Rokid Station Dùng Cho Kính Rokid AR Glasses RES102",
+   "model_name": "Rokid Station Dùng Cho Kính Rokid AR Glasses RES102",
+   "variant": null,
+   "brand": "Rokid",
+   "url": "https://www.thegioididong.com/mat-kinh/rokid-station-dung-cho-kinh-rokid-ar-glasses-res102",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0237439000009-thumb530-20261116-b89734a3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5000000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5000000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0237439000002",
+   "model_id": "223222",
+   "cms_id": "370089",
+   "name": "Kính thông minh XREAL XBX A01+",
+   "model_name": "Kính Thông Minh AR XREAL XBX A01+ Đen",
+   "variant": null,
+   "brand": "XREAL",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-thong-minh-xreal-xbx-a01",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0237439000002-thumb530-20261116-d674bece.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0237439000008",
+   "model_id": "223141",
+   "cms_id": "370097",
+   "name": "Hộp Sạc Dùng Cho Kính Thông Minh Rokid RVC101",
+   "model_name": "Hộp Sạc Dùng Cho Kính Thông Minh Rokid RVC101",
+   "variant": null,
+   "brand": "Rokid",
+   "url": "https://www.thegioididong.com/mat-kinh/hop-sac-dung-cho-kinh-thong-minh-rokid-rvc101",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0237439000008-thumb530-20261116-e023e5fa.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2690000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2690000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0237439000006",
+   "model_id": "223139",
+   "cms_id": "370095",
+   "name": "Gọng Kính XREAL XBX A01+",
+   "model_name": "Gọng Kính XREAL XBX A01+",
+   "variant": null,
+   "brand": "XREAL",
+   "url": "https://www.thegioididong.com/mat-kinh/gong-kinh-xreal-xbx-a01",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0237439000006-thumb530-20261116-7a162202.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0237439000004",
+   "model_id": "223137",
+   "cms_id": "370093",
+   "name": "Camera Rời Gắn Ngoài Dùng Cho Kính Thông Minh XREAL",
+   "model_name": "Camera Rời Gắn Ngoài Dùng Cho Kính Thông Minh XREAL",
+   "variant": null,
+   "brand": "XREAL",
+   "url": "https://www.thegioididong.com/mat-kinh/camera-roi-gan-ngoai-dung-cho-kinh-thong-minh-xreal",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0237439000004-thumb530-20261116-8846e48b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0237439000003",
+   "model_id": "223136",
+   "cms_id": "370091",
+   "name": "Hub Chuyển Đổi Dùng Cho Kính Thông Minh XREAL",
+   "model_name": "Hub Chuyển Đổi Dùng Cho Kính Thông Minh XREAL",
+   "variant": null,
+   "brand": "XREAL",
+   "url": "https://www.thegioididong.com/mat-kinh/hub-chuyen-doi-dung-cho-kinh-thong-minh-xreal",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0237439000003-thumb530-20261116-0c3680d9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0162111000152",
+   "model_id": "202023",
+   "cms_id": "367610",
+   "name": "Kính thông minh Rokid Glasses RV203",
+   "model_name": "Mắt kính thông minh Rokid Glasses RV203",
+   "variant": null,
+   "brand": "Rokid",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-thong-minh-rokid-glasses-rv203",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000152-thumb530-20261116-a2915354.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 13,
+   "sold": "Đã bán 13",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0162111000153",
+   "model_id": "202022",
+   "cms_id": "367612",
+   "name": "Kính thông minh Rokid Glasses AI & AR Max 2 RA301",
+   "model_name": "Mắt kính thông minh Rokid Glasses AI & AR Max 2 RA301",
+   "variant": null,
+   "brand": "Rokid",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-thong-minh-rokid-ar-max-2-ra301",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000153-thumb530-20261116-c444a7db.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 15990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 15990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0162111000154",
+   "model_id": "202021",
+   "cms_id": "367613",
+   "name": "Gọng kính Rokid Glasses RV101",
+   "model_name": "Gọng kính Rokid Glasses RV101",
+   "variant": null,
+   "brand": "Rokid",
+   "url": "https://www.thegioididong.com/mat-kinh/gong-kinh-rokid-glasses",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000154-thumb530-20261116-7c6e2ab2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 17,
+   "sold": "Đã bán 17",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0162111000155",
+   "model_id": "202020",
+   "cms_id": "367614",
+   "name": "Hộp sạc dự phòng di động Rokid BT01",
+   "model_name": "Hộp sạc dự phòng di động Rokid BT01",
+   "variant": null,
+   "brand": "Rokid",
+   "url": "https://www.thegioididong.com/mat-kinh/hop-sac-du-phong-di-dong-rokid-bt01",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000155-thumb530-20261116-a0bfeef1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2690000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2690000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5,
+   "sold": "Đã bán 5",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0233419000261",
+   "model_id": "194641",
+   "cms_id": "357626",
+   "name": "Kính phát nhạc JBL Soundgear Frames Trắng ngọc trai",
+   "model_name": "Mắt kính phát nhạc JBL Soundgear Frames Trắng ngọc trai",
+   "variant": null,
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-tai-nghe-jbl-soundgear-frames-trang-ngoc-trai",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000261-thumb530-20261116-da2319cd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 3990000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 3990000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1990000,
+     "original": 3990000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1990000,
+     "original": 3990000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0162111000142",
+   "model_id": "194638",
+   "cms_id": "365953",
+   "name": "Kính thông minh XREAL Glasses AI & AR One Pro-L",
+   "model_name": "Mắt kính thông minh XREAL Glasses AI & AR One Pro-L",
+   "variant": null,
+   "brand": "XREAL",
+   "url": "https://www.thegioididong.com/mat-kinh/mat-kinh-thong-minh-xreal-one-pro-l",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000142-thumb530-20261116-85dc96f5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 20990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 20990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0162111000123",
+   "model_id": "194634",
+   "cms_id": "362154",
+   "name": "Kính phát nhạc Xiaomi Mijia Smart Audio Glasses Titanium BHR08VZGL",
+   "model_name": "Mắt kính phát nhạc Xiaomi Mijia Smart Audio Glasses Titanium BHR08VZGL",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/mat-kinh/kinh-phat-nhac-xiaomi-mijia-smart-audio-glasses-titanium-bhr08vzgl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000123-thumb530-20261116-0e73c75c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6990000,
+   "original": 7490000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6990000,
+     "original": 7490000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 6390000.0,
+     "original": 7490000.0,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 6390000.0,
+     "original": 7490000.0,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 26,
+   "sold": "Đã bán 26",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0162111000122",
+   "model_id": "194633",
+   "cms_id": "362152",
+   "name": "Kính phát nhạc Xiaomi Mijia Smart Audio Glasses Aviator BHR08VYGL",
+   "model_name": "Mắt kính phát nhạc Xiaomi Mijia Smart Audio Glasses Aviator BHR08VYGL",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/mat-kinh/kinh-phat-nhac-xiaomi-mijia-smart-audio-glasses-aviator-bhr08vygl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000122-thumb530-20261116-48bd4eb1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5990000,
+   "original": 6490000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5990000,
+     "original": 6490000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 5190000.0,
+     "original": 6490000.0,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 5190000.0,
+     "original": 6490000.0,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 17,
+   "sold": "Đã bán 17",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

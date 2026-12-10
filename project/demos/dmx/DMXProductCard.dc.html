@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/typography.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/base.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <style>@keyframes dmx-ai-ring { to { stroke-dashoffset:0 } } @keyframes dmx-ai-in-up { from { opacity:0; transform:translateY(16px) } to { opacity:1; transform:none } } @keyframes dmx-ai-fade { from { opacity:0 } to { opacity:1 } } @keyframes dmx-ai-in-right { from { opacity:0; transform:translateX(-8px) } to { opacity:1; transform:none } } @keyframes dmx-ai-in-left { from { opacity:0; transform:translateX(8px) } to { opacity:1; transform:none } } @keyframes dmx-ai-pulse { 50% { opacity:.5 } } @keyframes dmx-deal-pop { 0% { opacity:0; transform:scale(.4) rotate(-25deg) } 60% { opacity:1; transform:scale(1.18) rotate(6deg) } 100% { opacity:1; transform:none } } @media (prefers-reduced-motion: reduce) { [data-id^="product-card-price-"] { animation:none !important } } /* QC 2026-11-09 (#15): card đang mở khung AI tóm tắt nổi lên trên card bên cạnh — card z-index 1 tạo stacking context nên khung fixed z-500 bên trong vẫn bị card sau (cùng z 1, đứng sau trong DOM) đè */ [data-id="product-card"][data-ai-open="true"] { z-index:40 !important } /* QC 2026-11-09: 60 → 40 — vẫn trên card bên cạnh (z 1) nhưng DƯỚI lớp chấm Note rule (z 45) */
+    /* QC 2026-10-21: checkbox so sánh góc trên-phải card — hiện khi rê card / đang chọn / focus bàn phím; màn cảm ứng luôn hiện */
+    .dmx-cmp { opacity:0; transition:opacity 120ms ease; }
+    [data-id="product-card"]:hover .dmx-cmp, .dmx-cmp[aria-checked="true"], .dmx-cmp:focus-visible { opacity:1; }
+    @media (hover:none) { .dmx-cmp { opacity:1; } }
+    /* QC 2026-10-21: hàng "6 giờ" hẹp (< 190px) → bỏ chữ "đã bán", giữ số. Đợt 4: CHỈ khi hàng có badge 6 giờ — card không badge luôn đủ chỗ cho "đã bán" */
+    @container (max-width: 167px) { [data-six="true"] .dmx-sold-suf { display:none; } } /* QC 2026-10-21 (đợt 5): khoảng cách hàng 6h thu lại → card 175px+ đã đủ chỗ chữ "đã bán" (trước 190px)
+       QC 2026-10-22: đo listing tivi 2560px — hàng 171px: badge 6h 53 + gap 4 + "★ 4.x · 20k+ đã bán" 111 = 168 → vẫn đủ chỗ, không đụng badge 6h. Ngưỡng 174 → 167 */
+    /* QC 2026-11-04: biến thể Product-card-Feature — khối "Tính năng nổi bật" nằm NGOÀI card, trượt xuống từ dưới mép card (card đè lên trên) */
+    @keyframes dmx-feat-down { from { transform:translateY(-100%); } to { transform:none; } }
+    .dmx-feat-slide { animation:dmx-feat-down 300ms cubic-bezier(0,0,.2,1) both; } /* QC 2026-11-10: cùng nhịp 300ms với khung giãn (trước 320ms .2,.8,.2,1 — bật nhanh đầu, giật) */
+    /* QC 2026-11-06: tắt công tắc cũng có animation — khối trượt ngược lên rồi mới gỡ khỏi DOM */
+    @keyframes dmx-feat-up { from { transform:none; } to { transform:translateY(-100%); } }
+    .dmx-feat-slide-out { animation:dmx-feat-up 300ms cubic-bezier(.4,0,1,1) both; }
+    /* QC 2026-11-09: tắt "Xem điểm nổi bật" — khung chứa thu chiều cao DẦN (1fr → 0fr + margin -16 → 0) cùng lúc khối trượt lên,
+       để thẻ / hàng lưới co theo suốt animation (trước: chiều cao giữ nguyên tới lúc gỡ khối → lưới nhảy đột ngột ở cuối) */
+    /* QC 2026-11-09: dải ảnh card chuyển mượt — ảnh mới hiện dần (380ms) ĐÈ lên ảnh cũ (ảnh cũ giữ nguyên bên dưới → không lộ nền trắng / ảnh đại diện giữa chừng).
+       Ảnh chưa tải xong (chưa có data-ok) không hiện → ảnh cũ đứng yên, tải xong mới hiện dần. Rời chuột: cả lớp mờ dần về ảnh đại diện */
+    .dmx-shot { position:absolute; inset:0; z-index:0; opacity:0; background:var(--zen-bg); transition:opacity 380ms cubic-bezier(.4,0,.2,1); pointer-events:none; }
+    .dmx-shot[data-prev="1"][data-ok] { z-index:1; opacity:1; transition:none; }
+    .dmx-shot[data-on="1"][data-ok] { z-index:2; opacity:1; }
+    [data-out="1"] > .dmx-shot { opacity:0 !important; transition:opacity 380ms cubic-bezier(.4,0,.2,1) !important; }
+    @media (prefers-reduced-motion:reduce) { .dmx-shot, [data-out="1"] > .dmx-shot { transition:none !important; } }
+    @keyframes dmx-feat-collapse { from { grid-template-rows:1fr; margin-top:-16px; } to { grid-template-rows:0fr; margin-top:0; } }
+    .dmx-feat-collapse { animation:dmx-feat-collapse 300ms cubic-bezier(.4,0,.2,1) both; }
+    /* QC 2026-11-10: BẬT "Xem điểm nổi bật" mượt như lúc tắt — khung chứa giãn chiều cao DẦN (0fr → 1fr) cùng lúc khối trượt xuống
+       (trước: khung bung đủ cao ngay frame đầu → thẻ / hàng lưới nhảy, chỉ khối bên trong là trượt) */
+    @keyframes dmx-feat-expand { from { grid-template-rows:0fr; margin-top:0; } to { grid-template-rows:1fr; margin-top:-16px; } }
+    .dmx-feat-expand { animation:dmx-feat-expand 300ms cubic-bezier(.4,0,.2,1) both; }
+    /* Trong khung Product-card-Feature: card cao theo nội dung + giãn lấp ô lưới (không ép height:100%, nếu không khối tính năng bị đẩy tràn khỏi ô) */
+    [data-id="product-card-feature"][data-feat="on"] > [data-id="product-card"] { height:auto !important; }
+    @media (prefers-reduced-motion:reduce) { .dmx-feat-slide, .dmx-feat-slide-out, .dmx-feat-collapse, .dmx-feat-expand { animation:none; } }
+    /* QC 2026-12-07 (đợt 9 #1 #11 #12): ô SP cao bằng ô cao nhất cùng hàng — khung bọc dc-import (div block) không giãn theo ô rail / lưới → card height:100% hụt (374 trong ô 404). Cho khung bọc cao 100% ô */
+    :has(> [data-id="product-card-feature"]) { height:100%; }
+    .dmx-cmp::before { content:""; position:absolute; top:50%; left:50%; width:36px; height:36px; transform:translate(-50%,-50%); } /* vùng bấm 36px quanh ô 16px */</style>
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+  
+</helmet>
+<sc-if value="{{ isMini }}" hint-placeholder-val="{{ false }}">
+  <div data-id="product-card-mini" data-ds="ProductCard" onClick="{{ open }}" style="display:flex;gap:12px;align-items:center;padding:8px 0;cursor:pointer;min-height:64px;font-family:Inter,sans-serif;color:var(--zen-fg)" style-hover="background:var(--zen-bg-pale)">
+    <div style="width:56px;height:56px;border-radius:12px;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border-pale);overflow:hidden;flex:none"><img src="{{ product.image }}" alt="{{ product.name }}" loading="lazy" crossOrigin="anonymous" style="width:100%;height:100%;object-fit:contain"></div>
+    <div style="flex:1;min-width:0">
+      <div style="font-size:14px;line-height:20px;letter-spacing:-0.28px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical">{{ displayName }}</div>
+      <div style="display:flex;gap:8px;align-items:baseline;margin-top:2px"><sc-if value="{{ priceHot }}" hint-placeholder-val="{{ false }}"><span style="font-size:16px;font-weight:600;letter-spacing:-0.32px;color:var(--dmx-red)">{{ priceText }}</span></sc-if><sc-if value="{{ priceNormal }}" hint-placeholder-val="{{ true }}"><span style="font-size:16px;font-weight:600;letter-spacing:-0.32px;color:var(--zen-fg)">{{ priceText }}</span></sc-if><span style="font-size:12px;color:var(--zen-negative);font-weight:500">{{ discountText }}</span></div>
+    </div>
+    <!-- QC 2026-12-09 (DS-Snowflake #6): IconChevronRight01Line là tam giác đặc → chevron nét IconChevronRightLineMedium --><span style="display:inline-flex;flex:none;color:var(--zen-fg-light)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRightLineMedium" size="20" hint-size="20px,20px"></x-import></span>
+  </div>
+</sc-if>
+<sc-if value="{{ isRow }}" hint-placeholder-val="{{ false }}">
+  <!-- Biến thể ngang "Sản phẩm đã xem" (QC 2026-10-14, Figma New Core 11757:66718): ảnh trái (nhãn Giảm + chip 10.10/Voucher/Quà),
+       phải: tên 1 dòng · 1 hàng badge (đếm ngược Flash / #tag) · giá + đã bán. KHÔNG có AI tóm tắt.
+       PO (lần 2): card cao 80, nhãn Giảm + hàng chip thu tỉ lệ theo ô ảnh. Lần 3: ảnh tràn sát mép trái/trên/dưới card (80×80, không padding);
+       nút X góc phải bỏ SP khỏi "Sản phẩm đã xem" (prop `remove`).
+       Lần 4: bo 12 · chỉ giữ badge đếm ngược Flash (bỏ #tag) · nút X nổi đè (không chiếm chỗ) · viền vẽ lớp trên cùng để đủ quanh card (ảnh tràn mép che viền inset) -->
+  <!-- QC 2026-10-21 (đợt 5): height 100% → các thẻ trong cùng rail cao bằng nhau (theo thẻ tên 2 dòng); ảnh nằm trong khung đệm 4px -->
+  <div data-id="product-card-row" data-ds="ProductCard" onClick="{{ open }}" style="display:flex;position:relative;overflow:hidden;gap:10px;align-items:stretch;height:100%;min-height:80px;padding:8px 8px 8px 0;background:var(--zen-bg);border-radius:12px;font-family:Inter,sans-serif;color:var(--zen-fg);cursor:pointer;box-sizing:border-box;min-width:0" style-hover="box-shadow:var(--zen-shadow-secondary)">
+    <div data-id="product-card-media" style="flex:none;width:80px;min-height:80px;margin:-8px 0;position:relative;overflow:hidden;background:var(--zen-bg)">
+      <img src="{{ product.image }}" alt="{{ product.name }}" loading="lazy" crossOrigin="anonymous" style="display:block;width:100%;height:100%;object-fit:contain;padding:4px;box-sizing:border-box">
+      <!-- QC 2026-10-14 (lần 5): bỏ hàng chip 10.10/Voucher/Quà dưới ảnh -->
+      <sc-if value="{{ hasDiscount }}" hint-placeholder-val="{{ true }}">
+        <span data-id="product-card-discount" style="transform:scale(.8);transform-origin:left top;position:absolute;left:0;top:0;display:flex;align-items:center;height:22px;padding:3px 9px;box-sizing:border-box;background:var(--color-cf-discount-bg);color:var(--color-cf-discount);border-bottom-right-radius:8px;font-weight:500;white-space:nowrap"><span style="font-size:10px;line-height:15px">Giảm</span><span style="font-size:12px;line-height:16px;padding-left:2px">{{ discountPct }}</span></span>
+      </sc-if>
+    </div>
+    <div style="flex:1;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:2px">
+      <div data-id="product-card-name" title="{{ product.name }}" style="flex:none;padding-right:22px;font-size:14px;line-height:20px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical">{{ displayName }}</div><!-- QC 2026-10-19: card ngang — tên tối đa 2 dòng (trước: 1 dòng "…"); card cao tối thiểu 80 (trước cố định 80) để đủ chỗ 2 dòng -->
+      <sc-if value="{{ hasTags }}" hint-placeholder-val="{{ true }}">
+        <!-- Hàng badge (QC 2026-10-14, SVG PO gửi Downloads/Logo-DS): LUÔN 1 hàng, tối đa 2 badge.
+             QC 2026-10-21 (đợt 7): badge GIỮ kích thước gốc (bỏ co 80% / rơi dòng ẩn) — thiếu chỗ thì cuộn ngang xem tiếp -->
+        <div data-id="{{ tagsId }}" class="dmx-noscroll" style="display:flex;flex-wrap:nowrap;gap:4px;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;height:18px">
+          <sc-if value="{{ isFlash }}" hint-placeholder-val="{{ false }}">
+            <span data-id="product-card-flash" aria-label="{{ flashAria }}" data-flash-end="{{ flashEnd }}" style="flex:none;display:inline-flex;align-items:center;gap:2px;height:18px;padding:0 4px 0 3px;box-sizing:border-box;border-radius:4px;background:var(--color-cf-flash);color:var(--zen-fg-inverse);font-size:11px;line-height:16px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconBell01Solid" size="14" hint-size="14px,14px"></x-import>{{ flashCd }}</span>
+          </sc-if>
+          <!-- QC 2026-12-09 (DS-Snowflake #5, user chọn "thêm cả prototype"): lật QC 2026-10-14 lần 4 — thẻ row có lại tag Proof (#Top 5 bán chạy / #Sản phẩm mới).
+               Chỉ tag Proof: cột chữ thẻ row ~160px chỉ vừa 1 tag (2 tag 90 + 89px bị cắt — Phân tích UX "Tag thứ 2 bị cắt chữ") -->
+          <sc-for list="{{ rowBadges }}" as="b" hint-placeholder-count="1">
+            <img data-id="{{ b.id }}" src="{{ b.src }}" alt="{{ b.alt }}" data-tip="{{ b.tip }}" width="{{ b.w }}" height="18" style="{{ b.style }}">
+          </sc-for>
+        </div>
+      </sc-if>
+      <div data-id="product-card-price-row" style="display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;white-space:nowrap">
+        <!-- 2026-11-05: ô ngang (Đã xem) cũng có icon cạnh giá như ô lưới (QC 2026-11-04 Promotion · Voucher · BundleDeals) -->
+        <span style="display:inline-flex;align-items:center;gap:4px;min-width:0">
+          <span data-id="product-card-price" style="{{ priceStyle }}">{{ priceText }}</span>
+          <sc-if value="{{ priceDealOn }}" hint-placeholder-val="{{ false }}"><img data-id="{{ priceDealId }}" src="{{ priceDealSrc }}" alt="{{ priceDealLabel }}" width="18" height="18" style="{{ priceDealStyle }}"></sc-if>
+        </span>
+        <!-- QC 2026-10-21 (đợt 8): card ngang "Sản phẩm đã xem" bỏ số đã bán -->
+      </div>
+    </div>
+    <span aria-hidden="true" data-id="product-card-row-border" style="position:absolute;inset:0;z-index:2;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--zen-border-pale);pointer-events:none"></span>
+    <sc-if value="{{ hasRemove }}" hint-placeholder-val="{{ false }}">
+      <button type="button" data-id="product-card-remove" onClick="{{ removeClick }}" aria-label="{{ removeAria }}" style="position:absolute;z-index:3;top:4px;right:4px;width:24px;height:24px;padding:0;border:0;border-radius:1000px;background:transparent;color:var(--zen-fg-base);box-shadow:none;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background-color .15s ease,box-shadow .15s ease,color .15s ease" style-hover="background:var(--zen-bg);color:var(--zen-fg);box-shadow:0 1px 3px rgba(16,24,40,.18)"><!-- QC 2026-10-14: nền + bóng chỉ hiện khi hover --><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" style="display:block"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg></button>
+    </sc-if>
+  </div>
+</sc-if>
+<sc-if value="{{ isGrid }}" hint-placeholder-val="{{ true }}">
+  <!-- QC 2026-11-04: biến thể Product-card-Feature = 1. Product-card  2. Feature (khối Tính năng nổi bật NGOÀI card, trượt từ dưới card xuống). Không bật tính năng → khung display:contents -->
+  <div data-id="product-card-feature" data-feat="{{ featAttr }}" style="{{ featWrapStyle }}">
+  <!-- Card mới theo Figma New Core 2026 › Inspiration (14/10/2026, PO chọn kết hợp): bản B 11720:29919 (badge hồng · sticker chiến dịch · tag xếp hạng · giá + đã bán cùng hàng)
+       + bản C 11720:29956 (tag đếm ngược Flash Sale · tag "#Sản phẩm mới"). Bản A 11719:28939 PO loại. -->
+  <!-- QC 2026-10-21 (đợt 8): mobile — đè giữ card 0,45s mở khung AI tóm tắt (như rê chuột trên desktop); nhả tay không tính là bấm -->
+  <div data-id="product-card" data-ds="ProductCard" ref="{{ aiRef }}" onMouseEnter="{{ cardEnter }}" onMouseLeave="{{ aiLeave }}" onTouchStart="{{ aiTouchStart }}" onTouchMove="{{ aiTouchMove }}" onTouchEnd="{{ aiTouchEnd }}" onTouchCancel="{{ aiTouchEnd }}" onContextMenu="{{ aiCtx }}" onClickCapture="{{ aiClickCap }}" data-ai-open="{{ aiState }}" style="-webkit-touch-callout:none;display:flex;flex-direction:column;background:var(--zen-bg);border-radius:16px;box-shadow:inset 0 0 0 1px var(--zen-border-pale);overflow:hidden;font-family:Inter,sans-serif;color:var(--zen-fg);height:100%;position:relative;z-index:1;flex:1 1 auto" style-hover="box-shadow:inset 0 0 0 1px var(--zen-border-pale),var(--zen-shadow-secondary)">
+    <!-- QC 2026-12-09 (DS-Snowflake #8): viền 1px vẽ lớp trên ảnh — nền trắng của khung ảnh (product-card-media) che mất viền inset của ô ở mép trên / trái / phải (giống product-card-row-border) -->
+    <span aria-hidden="true" data-id="product-card-border" style="position:absolute;inset:0;z-index:3;border-radius:inherit;box-shadow:inset 0 0 0 1px var(--zen-border-pale);pointer-events:none"></span>
+    <!-- QC 2026-10-21: so sánh = checkbox góc trên-phải (thay hàng "So sánh" cuối card). Đã chọn → viền xanh 2px + checkbox xanh luôn hiện -->
+    <sc-if value="{{ showCompare }}" hint-placeholder-val="{{ true }}">
+      <sc-if value="{{ compared }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" data-id="product-card-selected-ring" style="position:absolute;inset:0;z-index:4;border-radius:inherit;box-shadow:inset 0 0 0 2px var(--zen-brand);pointer-events:none"></span></sc-if>
+      <!-- QC 2026-11-16 (#16): ô có nút chữ "So sánh" cuối thẻ (cmpTextOn) → ẩn checkbox góc ảnh (trùng lối vào). Ô không có nút chữ (trang chủ…) giữ checkbox -->
+      <sc-if value="{{ cmpBoxOn }}" hint-placeholder-val="{{ false }}">      <button type="button" class="dmx-cmp" data-id="product-card-compare" role="checkbox" aria-checked="{{ compared }}" aria-label="{{ compareAria }}" onClick="{{ compare }}" style="{{ compareBoxStyle }}"><sc-if value="{{ compared }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconCheckLine" size="12" hint-size="12px,12px"></x-import></sc-if></button></sc-if>
+    </sc-if>
+    <div data-id="product-card-media" ref="{{ shotWatch }}" onClick="{{ mediaClick }}" onTouchStart="{{ shotTouch }}" onMouseEnter="{{ shotEnter }}" onMouseLeave="{{ shotLeave }}" style="cursor:pointer;aspect-ratio:{{ mediaAR }};background:var(--zen-bg);position:relative;overflow:hidden"><!-- QC 2026-12-08 (đợt 1): TGDĐ khung 10:9 — cắt dải trắng dưới ảnh thu 80% -->
+      <img data-id="product-card-image" src="{{ shotSrc }}" alt="{{ product.name }}" loading="lazy" crossOrigin="anonymous" style="{{ mediaImgStyle }}">
+      <!-- QC 2026-11-09: lớp ảnh dải ảnh (crossfade) — ảnh đại diện bên dưới giữ nguyên, các ảnh dải nạp sẵn cùng lúc khi bắt đầu chạy -->
+      <sc-if value="{{ shotLayersOn }}" hint-placeholder-val="{{ false }}">
+        <span data-id="product-card-shots" data-out="{{ shotOutAttr }}" aria-hidden="true" style="position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none"><sc-for list="{{ shotLayers }}" as="l" hint-placeholder-count="5"><img class="dmx-shot" data-id="{{ l.id }}" src="{{ l.src }}" alt="" ref="{{ l.ref }}" onLoad="{{ l.onLoad }}" data-on="{{ l.on }}" data-prev="{{ l.prev }}" crossOrigin="anonymous" style="{{ l.style }}"></sc-for></span>
+      </sc-if>
+      <!-- QC 2026-11-06: chấm chỉ vị trí dải ảnh — chỉ hiện lúc ảnh đang tự chạy -->
+      <sc-if value="{{ shotOn }}" hint-placeholder-val="{{ false }}">
+        <span data-id="product-card-shot-dots" aria-hidden="true" style="position:absolute;left:0;right:0;bottom:28px;z-index:2;display:flex;justify-content:center;gap:3px;pointer-events:none"><sc-for list="{{ shotDots }}" as="d" hint-placeholder-count="5"><span style="{{ d.style }}"></span></sc-for></span>
+      </sc-if>
+      <!-- QC 2026-10-20: video trên card lưới listing — SP đầu tự phát; rê card khác → card đó phát, card trước dừng + về ảnh thumb.
+           Video DỰNG: chỉ có 1 video demo tivi (public/videos/tivi-samsung.mp4) → chỉ ngành tivi có video -->
+      <sc-if value="{{ vidOn }}" hint-placeholder-val="{{ false }}">
+        <video data-id="product-card-video" ref="{{ vidRef }}" src="/videos/tivi-samsung-sm.mp4" loop="{{ true }}" playsInline="{{ true }}" preload="none" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--zen-bg);pointer-events:none"></video>
+      </sc-if>
+      <!-- Hàng chip chiến dịch (Figma bản C 11720:29956, SVG PO gửi 14/10/2026): 10.10 · Voucher · Quà — đè đáy-trái ảnh, giữ nguyên kích thước gốc SVG -->
+      <sc-if value="{{ hasChips }}" hint-placeholder-val="{{ true }}">
+        <div data-id="product-card-chips" style="{{ chipsStyle }}">
+          <sc-for list="{{ chips }}" as="c" hint-placeholder-count="3"><img data-id="{{ c.id }}" src="{{ c.src }}" alt="{{ c.alt }}" width="{{ c.w }}" height="24" style="{{ c.style }}"></sc-for>
+        </div>
+      </sc-if>
+      <sc-if value="{{ hasSticker }}" hint-placeholder-val="{{ false }}">
+        <img data-id="product-card-sticker" src="/assets/bc57745cf1ff6f8d-663.webp" alt="{{ stickerAlt }}" style="position:absolute;z-index:3;left:0;bottom:0;display:block;width:100%;height:30px;object-fit:contain;pointer-events:none">
+      </sc-if>
+      <sc-if value="{{ hasDiscount }}" hint-placeholder-val="{{ true }}">
+        <span data-id="product-card-discount" style="position:absolute;z-index:3;left:0;top:0;display:flex;align-items:center;height:22px;padding:3px 9px;box-sizing:border-box;background:var(--color-cf-discount-bg);color:var(--color-cf-discount);border-bottom-right-radius:8px;font-weight:500;white-space:nowrap"><span style="font-size:10px;line-height:15px">Giảm</span><span style="font-size:12px;line-height:16px;padding-left:2px">{{ discountPct }}</span></span>
+      </sc-if>
+      <!-- AI tóm tắt khi hover (QC 2026-10-14, giống card /v2): icon mascot + vòng tải 3s ở góc dưới-phải ảnh rồi mới mở khung -->
+      <sc-if value="{{ aiLoading }}" hint-placeholder-val="{{ false }}">
+        <span data-id="product-card-ai-loading" role="status" aria-label="AI đang tóm tắt sản phẩm" style="position:absolute;right:8px;bottom:8px;z-index:2;width:24px;height:24px;border-radius:50%;background:var(--zen-bg);box-shadow:0 0 10px rgba(0,0,0,.06),0 4px 20px -8px rgba(0,0,0,.11);display:flex;align-items:center;justify-content:center;pointer-events:none">
+          <img loading="lazy" src="{{ mascot }}" alt="" aria-hidden="true" width="24" height="24" style="display:block;width:24px;height:24px;animation:dmx-ai-pulse 1.2s ease-in-out infinite">
+          <svg viewBox="0 0 24 24" aria-hidden="true" style="position:absolute;inset:0;width:24px;height:24px;transform:rotate(-90deg)"><circle cx="12" cy="12" r="11" pathLength="100" fill="none" stroke="var(--zen-bg-accent-subtle)" stroke-width="2"></circle><circle cx="12" cy="12" r="11" pathLength="100" fill="none" stroke="var(--zen-brand)" stroke-width="2" stroke-linecap="round" stroke-dasharray="100" stroke-dashoffset="100" style="animation:dmx-ai-ring 3s linear forwards"></circle></svg>
+        </span>
+      </sc-if>
+    </div>
+    <div style="padding:8px;display:flex;flex-direction:column;gap:6px;flex:1;min-width:0">
+      <!-- QC 2026-12-07 (đợt 3): bản go-live — nhãn xám như live dienmayxanh.com/may-loc-nuoc (nền #F2F4F7 · chữ #667085 · 12/18 · bo 4), thay nhãn đè ảnh -->
+      <sc-if value="{{ greyTagsOn }}" hint-placeholder-val="{{ false }}"><div data-id="product-card-grey-tags" style="display:flex;flex-wrap:wrap;gap:4px;min-width:0"><sc-for list="{{ greyTags }}" as="t" hint-placeholder-count="2"><span style="max-width:100%;padding:4px;border-radius:4px;background:#F2F4F7;color:#667085;font-size:12px;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ t }}</span></sc-for></div></sc-if>
+      <div data-id="product-card-name" onClick="{{ open }}" style="{{ nameStyle }}"><!-- QC 2026-10-22: tên mặc định chiếm 2 dòng (min-height 40) — thay QC 2026-10-19 "ôm theo chiều cao chữ" · QC 2026-11-29: điện thoại TGDĐ 1 dòng, chỉ tên máy -->{{ displayName }}</div>
+      <sc-if value="{{ hasVariantRow }}" hint-placeholder-val="{{ false }}">
+        <!-- QC 2026-11-29 (TGDĐ): biến thể dung lượng (r.vs THẬT staging — chỉ 1 bản thì hiện bản đang xem) + chấm màu (r.cl THẬT staging) -->
+        <div data-id="product-card-variants" style="display:flex;flex-direction:column;gap:6px;min-width:0">
+          <sc-if value="{{ hasStorage }}" hint-placeholder-val="{{ true }}">
+            <!-- QC 2026-11-30: đủ các bản, cuộn ngang (trước overflow:hidden cắt 2–3 chip) · chip = nút đổi bản (giá đổi theo) -->
+            <div data-id="product-card-variants-storage" class="dmx-noscroll" style="display:flex;flex-wrap:wrap;gap:4px;min-width:0"><!-- QC 2026-12-07 (đợt 9 #13): chip dung lượng chạm mép ô thì XUỐNG HÀNG (trước QC 2026-11-30: 1 hàng cuộn ngang) -->
+              <sc-for list="{{ storageChips }}" as="v" hint-placeholder-count="2"><button type="button" data-id="product-card-variant-chip" aria-pressed="{{ v.pressed }}" onClick="{{ v.pick }}" style="{{ v.style }}">{{ v.label }}</button></sc-for>
+            </div>
+          </sc-if>
+          <sc-if value="{{ hasColors }}" hint-placeholder-val="{{ true }}">
+            <div data-id="product-card-variants-color" role="img" aria-label="{{ colorAria }}" style="display:flex;align-items:center;gap:6px;min-width:0;height:14px;padding-left:2px"><!-- QC 2026-11-30: gap 4 → 6 · QC 2026-11-30 (đợt 23, PO chốt "chỉ để xem"): chấm màu là span trình bày — KHÔNG bấm chọn, không viền đang chọn, không focus (đảo lại "chấm màu = nút chọn màu" cùng ngày) -->
+              <sc-for list="{{ colorDots }}" as="c" hint-placeholder-count="3"><span data-id="product-card-color-dot" title="{{ c.name }}" aria-hidden="true" style="{{ c.style }}"></span></sc-for>
+              <sc-if value="{{ colorMore }}" hint-placeholder-val="{{ false }}"><span style="font-size:11px;line-height:14px;color:var(--zen-fg-light)">{{ colorMore }}</span></sc-if>
+            </div>
+          </sc-if>
+        </div>
+      </sc-if>
+      <sc-if value="{{ hasSpecLine }}" hint-placeholder-val="{{ false }}">
+        <div data-id="product-card-spec-line" style="display:flex;align-items:center;gap:4px;font-size:12px;line-height:16px;color:var(--zen-fg);font-weight:500">
+          <span style="display:inline-flex;flex:none;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconMonitor01Line" size="14" hint-size="14px,14px"></x-import></span>
+          <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ specLine }}</span>
+        </div>
+      </sc-if>
+      <sc-if value="{{ hasInstall }}" hint-placeholder-val="{{ false }}">
+        <div data-id="product-card-install" style="display:flex;align-items:center;gap:4px;font-size:12px;line-height:16px;color:var(--zen-fg-base)">
+          <span style="display:inline-flex;flex:none;color:var(--zen-positive)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconClockFastForwardLine" size="14" hint-size="14px,14px"></x-import></span>
+          <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ installText }}</span>
+        </div>
+      </sc-if>
+      <!-- QC 2026-11-05 (QC UI đợt 4 #1 #2): BỎ nhãn "Đã trừ PMH x" (product-card-tier) — thay bằng icon loại ưu đãi cạnh giá (DS PromoKindIcon, cùng icon dòng "Đã áp dụng …" PDP):
+           Voucher = giá đã trừ phiếu theo mức giỏ · Promotion = giá đã trừ khuyến mãi giảm tiền · BundleDeals = cả hai. Chỉ khi Cấu hình › PMH theo giỏ bật -->
+      <!-- QC 2026-11-30: hàng nào cố định vị trí hàng đó — bỏ margin-top:auto (giá bị đẩy xuống đáy khi hàng trên trống); hàng badge trống vẫn giữ chỗ 18px, chỗ thừa dồn xuống đáy thẻ -->
+      <div data-id="product-card-price-row" style="display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;white-space:nowrap">
+        <span style="display:inline-flex;align-items:center;gap:4px;min-width:0">
+          <span data-id="product-card-price" style="{{ priceStyle }}">{{ priceText }}</span>
+          <!-- QC 2026-11-12: chỉ còn icon Voucher (giá cuối chỉ trừ voucher), không tooltip. Lịch sử QC 2026-11-04: icon cạnh giá — Promotion (KM trừ tiền thẳng khi đủ điều kiện) · Voucher (khách có PMH / coupon áp được) · BundleDeals (cả 2). Icon SVG nhiều màu PO gửi (assets/price-deal-*.svg) → <img>. [Mock] băm theo id — chờ data PE / ví -->
+          <!-- QC 2026-11-05 (cổng /demo-voucher-level): chế độ PMH theo giỏ bật → icon theo nhóm ưu đãi demo (assets/price-deal-*, 16px); tắt → icon QC 11-04 ở trên -->
+          <sc-if value="{{ dealIconOn }}" hint-placeholder-val="{{ false }}"><img data-id="product-card-deal-icon" data-kind="{{ dealKind }}" src="{{ dealIconSrc }}" alt="" aria-hidden="true" width="16" height="16" style="display:block;flex:none;width:16px;height:16px"></sc-if>
+          <sc-if value="{{ priceDealOn }}" hint-placeholder-val="{{ false }}"><img data-id="{{ priceDealId }}" src="{{ priceDealSrc }}" alt="{{ priceDealLabel }}" width="18" height="18" style="{{ priceDealStyle }}"></sc-if>
+        </span>
+      </div>
+      <sc-if value="{{ hasTags }}" hint-placeholder-val="{{ true }}"><!-- QC 2026-11-30: hàng badge dời xuống DƯỚI hàng giá (trước nằm trên giá) -->
+        <!-- Hàng badge (QC 2026-10-14, SVG PO gửi Downloads/Logo-DS): LUÔN 1 hàng, tối đa 2 badge.
+             QC 2026-10-21 (đợt 7): badge GIỮ kích thước gốc (bỏ co 80% / rơi dòng ẩn) — thiếu chỗ thì cuộn ngang xem tiếp -->
+        <div data-id="{{ tagsId }}" class="dmx-noscroll" style="display:flex;flex-wrap:nowrap;gap:4px;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;height:18px">
+          <sc-if value="{{ isFlash }}" hint-placeholder-val="{{ false }}">
+            <span data-id="product-card-flash" aria-label="{{ flashAria }}" data-flash-end="{{ flashEnd }}" style="flex:none;display:inline-flex;align-items:center;gap:2px;height:18px;padding:0 4px 0 3px;box-sizing:border-box;border-radius:4px;background:var(--color-cf-flash);color:var(--zen-fg-inverse);font-size:11px;line-height:16px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconBell01Solid" size="14" hint-size="14px,14px"></x-import>{{ flashCd }}</span>
+          </sc-if>
+          <sc-for list="{{ badges }}" as="b" hint-placeholder-count="1">
+            <img data-id="{{ b.id }}" src="{{ b.src }}" alt="{{ b.alt }}" data-tip="{{ b.tip }}" width="{{ b.w }}" height="18" style="{{ b.style }}"><!-- QC 2026-12-01: title → data-tip (tooltip giải thích) -->
+          </sc-for>
+        </div>
+      </sc-if>
+      <sc-if value="{{ noTags }}" hint-placeholder-val="{{ false }}"><div aria-hidden="true" style="flex:none;height:18px"></div></sc-if><!-- QC 2026-11-30: giữ chỗ hàng badge khi không có badge -->
+      <!-- QC 2026-10-27: số đã bán rời hàng giá → hàng riêng dưới giá, thêm đánh giá (★ 4,x · 46k+ đã bán) -->
+      <sc-if value="{{ soldInPriceRowOn }}" hint-placeholder-val="{{ true }}"><!-- QC 2026-12-07 (đợt 9 #2): hàng sao · đã bán dính đáy ô (margin-top:auto) — như hàng 6h ở listing (đợt 5) -->
+        <div data-id="product-card-meta" style="margin-top:auto;display:flex;align-items:center;gap:2px;min-width:0;font-size:12px;line-height:16px;color:var(--zen-fg-base);white-space:nowrap">
+          <sc-if value="{{ hasRating }}" hint-placeholder-val="{{ true }}"><span data-id="product-card-rating" style="display:inline-flex;align-items:center;gap:2px;flex:none;color:var(--zen-fg);font-weight:500"><span style="display:inline-flex;color:var(--color-cf-star)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconStar01Solid" size="12" hint-size="12px,12px"></x-import></span>{{ ratingText }}</span></sc-if><sc-if value="{{ metaDot }}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="color:var(--zen-border)">·</span></sc-if>
+          <sc-if value="{{ hasSold }}" hint-placeholder-val="{{ true }}"><span data-id="product-card-sold" style="min-width:0;overflow:hidden;text-overflow:ellipsis">{{ soldText }}</span></sc-if>
+        </div>
+      </sc-if>
+      <sc-if value="{{ show6h }}" hint-placeholder-val="{{ false }}">
+        <!-- QC 2026-10-16: badge giao "6 giờ" (cùng badge buybox PDP) — CHỈ card ở listing + Khám phá. QC 2026-10-21: bỏ "So sánh" khỏi hàng này (chuyển lên checkbox góc trên-phải) -->
+        <!-- QC 2026-12-07 (đợt 5): hàng sao · đã bán dính đáy ô (margin-top:auto) — ô cùng hàng thẳng đáy dù tên / nhãn dài ngắn khác nhau -->
+        <div data-six="{{ has6hAttr }}" style="display:flex;align-items:center;gap:4px;height:24px;min-width:0;container-type:inline-size;margin-top:auto">
+          <sc-if value="{{ has6h }}" hint-placeholder-val="{{ true }}"><span data-id="{{ sixHId }}" role="img" aria-label="Giao hàng 6 giờ" style="display:inline-flex;align-items:stretch;height:16px;flex:none"><svg viewBox="0 0 32 18" aria-hidden="true" style="display:block;width:28.44px;height:16px;flex:none;color:var(--color-delivery-from)"><path fill="currentColor" d="M64 3.62045V14.3795C64 16.38 62.3326 18 60.2737 18H16.6653C16.3874 18 16.1179 17.9959 15.8568 17.9795C13.2253 17.865 11.3389 17.1982 10.0884 16.5314C10.1811 16.4782 10.2695 16.4168 10.3579 16.3595C10.9305 15.9668 11.1663 15.3409 10.9684 14.7273C10.7747 14.13 10.2147 13.7045 9.50316 13.6227C8.36211 13.4918 7.22526 13.0868 6.37895 12.5059C5.89053 12.1745 5.46526 11.7859 5.01053 11.3768C4.58105 10.9841 4.13053 10.5791 3.62526 10.2232C2.82105 9.65864 1.67579 8.85682 0 9.15136C0.926316 7.56818 2.01263 6.49636 3.17053 6.02182C5.10316 5.23227 6.27789 5.51045 7.64211 5.83364C8.4 6.01364 9.18737 6.19773 10.1347 6.19773C10.9053 6.19773 11.6 5.85409 11.9916 5.27727C12.4 4.68 12.4084 3.93955 12.0168 3.33409C11.5874 2.68364 10.8337 2.21727 10.2989 1.94727C11.0147 1.40318 12.7326 0.380455 15.8568 0.0859091C16.4168 0.0286364 17.0189 0 17.6716 0H60.2737C62.3326 0 64 1.62 64 3.62045Z"/><path fill="var(--zen-bg)" fill-rule="evenodd" clip-rule="evenodd" d="M20.861 10.8885C21.6296 10.893 22.2012 11.5484 22.1374 12.3524C22.0731 13.1563 21.398 13.8048 20.6296 13.8007C19.8609 13.7962 19.2892 13.1399 19.3532 12.3358C19.4176 11.532 20.0926 10.8843 20.861 10.8885ZM27.1051 10.8885C27.8737 10.893 28.4444 11.5484 28.3805 12.3524C28.3163 13.1565 27.6414 13.8051 26.8727 13.8007C26.1041 13.7962 25.5334 13.1398 25.5973 12.3358C25.6617 11.5319 26.3366 10.8841 27.1051 10.8885ZM25.5065 4.20007C25.8982 4.20007 26.1932 4.5572 26.1198 4.94226L25.9684 5.73425H28.4909C28.6771 5.73543 28.846 5.84645 28.9206 6.01746L29.9626 8.37878C29.9969 8.4539 30.0087 8.53745 29.9958 8.61902L29.6325 11.9237C29.606 12.1639 29.4022 12.3451 29.1608 12.3436H28.737C28.7663 11.8567 28.6095 11.4011 28.2946 11.0575C27.9881 10.7232 27.566 10.5367 27.1071 10.5341H27.0973C26.6352 10.5341 26.1878 10.7198 25.8385 11.0565C25.4933 11.3896 25.2826 11.8341 25.2448 12.3075C25.2439 12.3195 25.2434 12.3317 25.2428 12.3436H22.4919C22.5212 11.8567 22.3657 11.4011 22.0505 11.0575C21.7439 10.7229 21.3222 10.5367 20.863 10.5341H20.8532C20.3908 10.5341 19.9436 10.7199 19.5944 11.0565C19.2491 11.3896 19.0384 11.8341 19.0007 12.3075C18.9998 12.3195 18.9996 12.3317 18.9987 12.3436H17.9362C17.4567 12.3436 17.0833 11.9265 17.1364 11.4491L17.3395 9.61218H19.6813C20.1576 9.61218 20.5423 9.21989 20.5299 8.74011C20.518 8.27674 20.1259 7.91305 19.6628 7.91296H17.528L17.6364 6.94226H21.0778C21.5808 6.94226 21.9871 6.54959 21.9743 6.07019C21.9616 5.60638 21.5475 5.2431 21.0583 5.24304H17.8249L17.902 4.72156C17.9466 4.42203 18.2041 4.20029 18.5065 4.20007H25.5065ZM19.6618 8.26746C19.9382 8.26746 20.1697 8.48402 20.1764 8.74988C20.1799 8.88452 20.1297 9.0119 20.0358 9.10828C19.9418 9.20506 19.816 9.25866 19.6813 9.25867H15.2956C15.1609 9.25864 15.0351 9.20474 14.9411 9.10828C14.8473 9.01191 14.797 8.88479 14.8005 8.74988C14.8075 8.48403 15.0384 8.26747 15.3151 8.26746H19.6618ZM27.0817 6.68347C26.8419 6.6817 26.6388 6.86031 26.61 7.09851L26.4538 8.5155C26.4388 8.64936 26.4818 8.78342 26.5719 8.88367C26.6609 8.98237 26.7875 9.03853 26.9206 9.03894H29.0055L29.0622 8.64246L28.1803 6.68347H27.0817ZM21.0583 5.60632C21.3559 5.60637 21.6039 5.81885 21.611 6.07996C21.6145 6.2032 21.5668 6.32165 21.4772 6.41394C21.3758 6.5181 21.2299 6.578 21.0778 6.578H16.5085C16.3562 6.57795 16.2114 6.51795 16.11 6.41394C16.0205 6.32194 15.9731 6.20321 15.9762 6.07996C15.9833 5.81912 16.231 5.60632 16.529 5.60632H21.0583Z"/></svg><span style="display:flex;align-items:center;white-space:nowrap;padding:0 4px 0 2px;border-radius:0 4px 4px 0;background:linear-gradient(to right,var(--color-delivery-from),var(--color-delivery-mid),var(--color-delivery-to));color:var(--zen-fg-inverse);font-size:11px;line-height:16px;font-weight:700">6h</span><!-- QC 2026-10-21: "6 giờ" → "6h" đậm --><!-- QC 2026-11-30: badge 6h cao 18 → 16px, scale cả ngang (icon 32 → 28.44px, chữ 12 → 11px) --></span></sc-if>
+          <!-- QC 2026-10-21: đánh giá + số đã bán dời xuống hàng "6 giờ" (bên phải) -->
+          <span data-id="product-card-meta" style="margin-left:auto;display:flex;align-items:center;gap:2px;min-width:0;font-size:12px;line-height:16px;color:var(--zen-fg-base);white-space:nowrap">
+            <sc-if value="{{ hasRating }}" hint-placeholder-val="{{ true }}"><span data-id="product-card-rating" style="display:inline-flex;align-items:center;gap:2px;flex:none;color:var(--zen-fg);font-weight:500"><span style="display:inline-flex;color:var(--color-cf-star)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconStar01Solid" size="12" hint-size="12px,12px"></x-import></span>{{ ratingText }}</span></sc-if><sc-if value="{{ metaDot }}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="color:var(--zen-border)">·</span></sc-if>
+            <!-- QC 2026-10-21 (đợt 7): chưa bán (0) thì ẩn số đã bán -->
+            <sc-if value="{{ hasSold }}" hint-placeholder-val="{{ true }}"><span data-id="product-card-sold" aria-label="{{ soldText }}" style="min-width:0;overflow:hidden;text-overflow:ellipsis">{{ soldNum }}<span class="dmx-sold-suf" aria-hidden="true"> đã bán</span></span></sc-if>
+          </span>
+        </div>
+      </sc-if>
+      <!-- QC 2026-11-10: lưới trang ngành hàng — thêm nút chữ "So sánh" cuối ô SP (checkbox góc ảnh chỉ hiện khi rê chuột, khách không biết để hover). Cùng thao tác với checkbox -->
+      <sc-if value="{{ cmpTextOn }}" hint-placeholder-val="{{ false }}">
+        <button type="button" data-id="product-card-compare-text" aria-pressed="{{ compared }}" aria-label="{{ compareAria }}" onClick="{{ compare }}" style="{{ cmpTextStyle }}" style-hover="color:var(--zen-brand-hover)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ cmpTextIcon }}" size="16" hint-size="16px,16px"></x-import>{{ cmpTextLabel }}</button>
+      </sc-if>
+    </div>
+    <!-- Khung AI tóm tắt (QC 2026-10-14, giống AiOverviewCard /v2): position fixed theo toạ độ card → không bị rail cuộn ngang cắt.
+         Skeleton 3s khi bấm ảnh lần đầu · card đã tải trong phiên mở ngay. Dải đệm 12px nối card ↔ khung để rê chuột không đóng giữa chừng -->
+    <sc-if value="{{ aiOpen }}" hint-placeholder-val="{{ false }}">
+      <sc-if value="{{ aiMobile }}" hint-placeholder-val="{{ false }}"><div data-id="product-card-ai-backdrop" onClick="{{ aiClose }}" onTouchMove="{{ aiClose }}" aria-hidden="true" style="position:fixed;inset:0;z-index:499;background:var(--color-cf-scrim-soft);animation:dmx-ai-fade .2s ease both"></div></sc-if>
+      <div data-id="product-card-ai-layer" data-pill-ok="true" onMouseEnter="{{ aiPanelEnter }}" onMouseLeave="{{ aiLeave }}" style="{{ aiLayerStyle }}">
+        <sc-if value="{{ aiSkeleton }}" hint-placeholder-val="{{ false }}">
+          <section data-id="product-card-ai-skeleton" data-ds="ProductCardAiPeek" role="status" aria-label="{{ aiBusyLabel }}" style="{{ aiBoxStyle }}">
+            <div style="display:flex;gap:8px;align-items:flex-start"><img loading="lazy" src="{{ mascot }}" alt="" aria-hidden="true" width="32" height="32" style="display:block;width:32px;height:32px;flex:none;transform:scaleX(-1);animation:dmx-ai-pulse 1.2s ease-in-out infinite"><div style="flex:1;display:flex;flex-direction:column;gap:8px;padding-top:4px"><span style="height:12px;width:96px;border-radius:6px;background:var(--zen-bg-subtle);animation:dmx-shimmer 1.2s ease-in-out infinite"></span><span style="height:12px;width:80%;border-radius:6px;background:var(--zen-bg-subtle);animation:dmx-shimmer 1.2s ease-in-out infinite"></span></div></div>
+            <sc-for list="{{ aiSkelGroups }}" as="g" hint-placeholder-count="3">
+              <div style="display:flex;flex-direction:column;gap:8px"><span style="height:12px;width:128px;border-radius:6px;background:var(--zen-bg-subtle);animation:dmx-shimmer 1.2s ease-in-out infinite"></span><sc-for list="{{ g.rows }}" as="w" hint-placeholder-count="3"><span style="{{ w }}"></span></sc-for></div>
+            </sc-for>
+            <div style="display:flex;gap:8px;padding-top:12px;box-shadow:inset 0 1px 0 var(--zen-border-pale)"><span style="flex:1;height:44px;border-radius:1000px;background:var(--zen-bg-subtle);animation:dmx-shimmer 1.2s ease-in-out infinite"></span><span style="width:112px;height:44px;border-radius:1000px;background:var(--zen-bg-subtle);animation:dmx-shimmer 1.2s ease-in-out infinite"></span></div>
+          </section>
+        </sc-if>
+        <sc-if value="{{ aiReady }}" hint-placeholder-val="{{ false }}">
+          <!-- QC 2026-10-19: mascot lật ngang (quay vào nội dung) — cả skeleton lẫn panel -->
+          <section data-id="product-card-ai-panel" data-ds="ProductCardAiPeek" aria-label="{{ aiAria }}" style="{{ aiBoxStyle }}">
+            <div style="display:flex;gap:8px;align-items:flex-start">
+              <img loading="lazy" src="{{ mascot }}" alt="" aria-hidden="true" width="32" height="32" style="display:block;width:32px;height:32px;flex:none;transform:scaleX(-1)">
+              <div style="min-width:0"><div data-id="product-card-ai-title" style="font-weight:600">AI tóm tắt</div><div data-id="product-card-ai-name" style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ product.name }}</div><!-- QC 2026-10-21 (đợt 5): khung AI ghi đủ tên + mã SP (trước: tên rút gọn 1 dòng) --></div>
+            </div>
+            <div>
+              <div style="margin-bottom:8px;font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg-light)">5 điểm phù hợp với nhà bạn</div>
+              <div data-id="product-card-ai-strengths" style="display:flex;flex-direction:column;gap:6px">
+                <sc-for list="{{ aiStrengths }}" as="t" hint-placeholder-count="5"><div style="display:flex;gap:8px"><span style="flex:none;width:5px;height:5px;border-radius:50%;background:var(--zen-brand);margin-top:8px"></span><span>{{ t }}</span></div></sc-for>
+              </div>
+            </div>
+            <sc-if value="{{ aiHasPromos }}" hint-placeholder-val="{{ true }}">
+              <div>
+                <div style="margin-bottom:8px;font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg-light)">Khuyến mãi nổi bật</div>
+                <div data-id="product-card-ai-promos" style="display:flex;flex-direction:column;gap:6px">
+                  <sc-for list="{{ aiPromos }}" as="t" hint-placeholder-count="2"><div style="display:flex;gap:8px"><span style="display:inline-flex;flex:none;margin-top:2px;color:var(--zen-negative)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ t.icon }}" size="16" hint-size="16px,16px"></x-import></span><span>{{ t.text }}</span></div></sc-for><!-- QC 2026-10-21 (đợt 5): dòng voucher dùng icon vé voucher, dòng quà giữ icon quà -->
+                </div>
+              </div>
+            </sc-if>
+            <!-- QC 2026-10-21: bỏ mục "Dịch vụ đi kèm" khỏi khung AI tóm tắt -->
+            <div style="display:flex;gap:8px;padding-top:12px;box-shadow:inset 0 1px 0 var(--zen-border-pale)">
+              <button type="button" data-id="product-card-ai-add-cart" onClick="{{ aiAdd }}" disabled="{{ aiAdded }}" aria-live="polite" style="{{ aiAddStyle }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ aiAddIcon }}" size="16" hint-size="16px,16px"></x-import>{{ aiAddText }}</button>
+              <button type="button" data-id="product-card-ai-compare" onClick="{{ compare }}" aria-pressed="{{ compared }}" style="height:44px;padding:0 16px;border:0;border-radius:1000px;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border);display:flex;align-items:center;justify-content:center;gap:6px;font:500 14px Inter,sans-serif;color:var(--zen-fg);cursor:pointer"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ aiCompareIcon }}" size="16" hint-size="16px,16px"></x-import>So sánh</button>
+            </div>
+          </section>
+        </sc-if>
+      </div>
+    </sc-if>
+  </div>
+  <sc-if value="{{ hasFeats }}" hint-placeholder-val="{{ false }}">
+    <!-- Khung cắt: khối tính năng chui từ dưới mép card ra (card z-index 1 đè lên) · nền xanh nhạt primary-50 · tiêu đề + gạch đầu dòng (QC 2026-11-03) -->
+    <div data-id="product-card-feats-clip" class="{{ featsClipClass }}" style="display:grid;grid-template-rows:1fr;margin-top:-16px;overflow:hidden;border-radius:0 0 16px 16px">
+      <div style="min-height:0"><!-- grid item KHÔNG padding: track 0fr co được về 0 (padding nằm trên item thì track không co dưới 34px) -->
+      <div data-id="product-card-feats-box" class="{{ featsBoxClass }}" style="padding:24px 12px 10px;border-radius:0 0 16px 16px;background:var(--zen-bg-accent-subtle);min-width:0">
+        <div data-id="product-card-feats-title" style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg)">Tính năng nổi bật</div>
+        <ul data-id="product-card-feats" style="margin:4px 0 0;padding:0 0 0 16px;list-style:disc;display:flex;flex-direction:column;gap:2px;min-width:0;color:var(--zen-fg-base)">
+          <sc-for list="{{ feats }}" as="f" hint-placeholder-count="3">
+            <li data-id="{{ f.id }}" data-tip="{{ f.tip }}" title="{{ f.titleAttr }}" style="min-width:0;font-size:12px;line-height:16px"><span style="display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ f.label }}<b style="font-weight:500;color:var(--zen-fg)">{{ f.value }}</b></span></li><!-- cắt chữ ở span, KHÔNG ở li — overflow:hidden trên li cắt mất chấm đầu dòng -->
+          </sc-for>
+        </ul>
+      </div>
+      </div>
+    </div>
+  </sc-if>
+  </div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:220,&quot;height&quot;:380},&quot;product&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;Product&quot;},&quot;app&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;App&quot;},&quot;variant&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;grid&quot;,&quot;options&quot;:[&quot;grid&quot;,&quot;mini&quot;],&quot;tsType&quot;:&quot;'grid'|'mini'&quot;},&quot;showCompare&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;showEdge&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Nhãn xếp hạng&quot;},&quot;edge&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Nhãn xếp hạng&quot;},&quot;section&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;listing-grid&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Nhãn xếp hạng&quot;},&quot;video&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Video&quot;},&quot;autoplayId&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Video&quot;}}">
+class Component extends DCLogic {
+  state = { now: Date.now(), ai: 'idle', aiSkel: false, aiSide: 'right', aiX: 0, aiY: 0, aiAdded: false };
+  // AI tóm tắt khi hover (QC 2026-10-14, cùng tương tác card /v2 — AiOverviewCard): CHỈ desktop có chuột, bản lưới.
+  // Rê card → vòng tải 3s → khung 360px bên phải card (hết chỗ thì bên trái). Bấm ảnh → mở ngay (không sang PDP): chưa tải → skeleton 3s.
+  // Card đã tải trong phiên (aiLoaded, theo id SP) → rê / bấm đều mở ngay. Nội dung [Mock] suy từ dữ liệu SP, chưa có API AI.
+  static aiLoaded = new Set();
+  static AI_W = 372; // khung 360 + dải đệm 12 nối card
+  static AI_MS = 3000;
+  aiRef = React.createRef();
+  // QC 2026-10-21 (đợt 8): mobile / màn cảm ứng — đè giữ card mở khung AI (khung nổi đáy màn hình + lớp phủ, chạm lớp phủ để đóng)
+  aiTouchOk() { const v = this.props.variant; return !this.aiOk() && v !== 'mini' && v !== 'row'; }
+  aiTouchStart = (e) => {
+    if (!this.aiTouchOk() || this.state.ai !== 'idle' || (this.props.app && this.props.app.cardAi === false)) return;
+    const t = e.touches && e.touches[0]; if (!t) return;
+    this._lpX = t.clientX; this._lpY = t.clientY; this._lp = false; clearTimeout(this._lpT);
+    this._lpT = setTimeout(() => { this._lp = true; if (navigator.vibrate) try { navigator.vibrate(10); } catch (er) {} this.aiShowMobile(); }, 450);
+  };
+  aiTouchMove = (e) => { const t = e.touches && e.touches[0]; if (t && Math.hypot(t.clientX - this._lpX, t.clientY - this._lpY) > 10) clearTimeout(this._lpT); };
+  aiTouchEnd = (e) => { clearTimeout(this._lpT); if (this._lp) { this._lp = false; this._lpAt = Date.now(); if (e.cancelable) e.preventDefault(); } };
+  aiClickCap = (e) => { if (Date.now() - (this._lpAt || 0) < 700) { e.preventDefault(); e.stopPropagation(); } };
+  aiCtx = (e) => { if (this.aiTouchOk()) e.preventDefault(); };
+  aiShowMobile = () => {
+    clearTimeout(this._aiLoad);
+    const k = this.props.product.id, cached = Component.aiLoaded.has(k);
+    this.setState({ ai: 'open', aiSkel: !cached, aiMobile: true });
+    if (!cached) this._aiLoad = setTimeout(() => { Component.aiLoaded.add(k); this.setState({ aiSkel: false }); }, Component.AI_MS);
+  };
+  aiClose = (e) => { if (e) { e.stopPropagation(); if (e.cancelable) e.preventDefault(); } clearTimeout(this._aiLoad); clearTimeout(this._aiClose); this.setState({ ai: 'idle', aiSkel: false, aiMobile: false }); };
+  // QC 2026-11-02: tắt được "AI tóm tắt" trên card ở menu tài khoản › Cấu hình (app.cardAi, mặc định TẮT từ QC 2026-11-10)
+  aiOk() { const app = this.props.app; return !!(app && app.cardAi !== false && app.isDesktop && this.props.variant !== 'mini' && this.props.variant !== 'row' && window.matchMedia('(hover: hover) and (pointer: fine)').matches); }
+  aiPlace = () => {
+    const el = this.aiRef.current; if (!el) return;
+    const r = el.getBoundingClientRect(), W = Component.AI_W, room = window.innerWidth - r.right, left = room < W + 16 && r.left > room;
+    this.setState({ aiSide: left ? 'left' : 'right', aiX: left ? r.left - W : r.right, aiY: r.top });
+  };
+  aiBind() { if (this._aiBound) return; this._aiBound = true; window.addEventListener('scroll', this.aiPlace, true); window.addEventListener('resize', this.aiPlace); }
+  aiUnbind() { if (!this._aiBound) return; this._aiBound = false; window.removeEventListener('scroll', this.aiPlace, true); window.removeEventListener('resize', this.aiPlace); }
+  aiShow = () => {
+    clearTimeout(this._aiLoad);
+    const k = this.props.product.id, cached = Component.aiLoaded.has(k);
+    this.aiPlace(); this.aiBind();
+    this.setState({ ai: 'open', aiSkel: !cached });
+    if (!cached) this._aiLoad = setTimeout(() => { Component.aiLoaded.add(k); this.setState({ aiSkel: false }); }, Component.AI_MS);
+  };
+  aiEnter = () => {
+    clearTimeout(this._aiClose);
+    if (!this.aiOk() || this.state.ai !== 'idle') return;
+    const k = this.props.product.id;
+    if (Component.aiLoaded.has(k)) return this.aiShow();
+    this.setState({ ai: 'loading' });
+    this._aiLoad = setTimeout(() => { Component.aiLoaded.add(k); this.aiShow(); }, Component.AI_MS);
+  };
+  aiLeave = () => {
+    this.shotStop(); // QC 2026-11-06: rời chuột khỏi thẻ thì dải ảnh dừng, về ảnh đại diện
+    if (this.props.app && this.props.app.isDesktop) window.dispatchEvent(new CustomEvent('dmx-card-shots-idle')); // QC 2026-11-09: SP đầu lưới chạy lại
+    if (this.state.aiMobile) return; // khung mobile chỉ đóng khi chạm lớp phủ
+    clearTimeout(this._aiClose);
+    this._aiClose = setTimeout(() => { clearTimeout(this._aiLoad); this.aiUnbind(); this.setState({ ai: 'idle', aiSkel: false }); }, 150);
+  };
+  aiPanelEnter = () => clearTimeout(this._aiClose);
+  // 5 điểm · 1–2 khuyến mãi · gói dịch vụ — cùng cấu trúc homeV2AiOverview (/v2), suy từ dữ liệu SP THẬT của catalog
+  aiData(p, app) {
+    const S = p.specs || {}, pick = (...ks) => ks.map((k) => (S[k] ? [k, S[k]] : null)).find(Boolean);
+    const size = pick('Kích thước màn hình', 'Dung tích tổng', 'Khối lượng giặt', 'Khối lượng sấy', 'Công suất làm lạnh', 'Phạm vi làm lạnh hiệu quả', 'Dung tích', 'Công suất');
+    const strengths = [];
+    if (size) strengths.push(size[0] + ' ' + size[1] + ' — vừa nhu cầu gia đình bạn');
+    if (/inverter/i.test(p.name)) strengths.push('Công nghệ Inverter tiết kiệm điện, vận hành êm');
+    if (p.rating >= 4.5 && p.reviewCount) strengths.push('Đánh giá ' + String(p.rating).replace('.', ',') + '/5 từ ' + p.reviewCount.toLocaleString('vi-VN') + ' khách đã mua');
+    if (p.sold) strengths.push('Được nhiều gia đình chọn — ' + String(p.soldText || 'đã bán ' + p.sold).replace(/^Đã bán/i, 'đã bán'));
+    if (p.brand) strengths.push('Thương hiệu ' + p.brand + ' — linh kiện, bảo hành chính hãng toàn quốc');
+    strengths.push(/tivi|may-lanh|may-giat|tu-lanh|tu-dong|may-nuoc-nong|may-say|may-rua-chen|bep|may-loc-nuoc/.test(p.cate || '') ? 'Giao và lắp đặt tận nhà, hướng dẫn sử dụng ngay khi bàn giao' : 'Gọn nhẹ, dễ dùng — nhận hàng là dùng được ngay');
+    for (const t of ['Thiết kế hiện đại, hợp nhiều không gian nhà Việt', 'Vận hành ổn định, dễ vệ sinh và bảo trì', 'Bảng điều khiển tiếng Việt, dễ dùng cho cả nhà']) if (strengths.length < 5) strengths.push(t);
+    // DỰNG (QC 2026-10-21): "Khuyến mãi nổi bật" nêu thứ hấp dẫn — số voucher áp được + quà tặng có trị giá (trước: giảm % / trả góp)
+    const promos = [{ icon: 'IconTicket01Line', text: 'Có 2 voucher áp dụng được cho sản phẩm này' }, { icon: 'IconGift01Line', text: 'Quà tặng trị giá ' + app.fmt([...String(p.id)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % 2 ? 1000000 : 650000) }];
+    const care = (p.pkgs || []).find((k) => /an tâm/i.test(k.name || ''));
+    return { strengths: strengths.slice(0, 5), promos, serviceName: care ? care.name : 'Gói An tâm sử dụng', serviceItem: (care && care.benefits && care.benefits[0]) || 'Bảo hành 1 đổi 1 trong 12 tháng' };
+  }
+  // Flash Sale = 6 SP giảm sâu nhất toàn catalog — cùng cách chọn với khối Flash Sale trang chủ (DMXHome); tính 1 lần cho mỗi bộ data
+  static flashCache = new WeakMap();
+  flashIds(D) {
+    let ids = Component.flashCache.get(D);
+    // QC 2026-10-21: cùng bộ 12 SP Flash Sale mới của trang chủ (DMXHome)
+    if (!ids) { const ALL = D.ALL_PRODUCTS; ids = new Set((() => { const top6 = new Set([...ALL].sort((a, b) => b.discount - a.discount).slice(0, 6).map((p) => p.id)); const pool = ALL.filter((p) => !top6.has(p.id) && p.discount >= 10).sort((a, b) => b.discount - a.discount || b.sold - a.sold); const out = [], seen = new Set(); for (const p of pool) if (out.length < 12 && !seen.has(p.cate)) { seen.add(p.cate); out.push(p); } for (const p of pool) if (out.length < 12 && out.indexOf(p) < 0) out.push(p); return out; })().map((p) => p.id)); Component.flashCache.set(D, ids); }
+    return ids;
+  }
+  // ── Video card (QC 2026-10-20) — 1 video phát tại 1 thời điểm trên toàn trang, điều phối qua sự kiện window 'dmx-card-video'
+  vidKey() { return (this.props.section || '') + ':' + (this.props.product && this.props.product.id); }
+  // QC 2026-11-06: TẠM NGỪNG phát video trên thẻ SP — thay bằng dải ảnh tự chạy (shots) bên dưới.
+  // Giữ nguyên code video để bật lại: bỏ `false &&` là chạy lại như cũ.
+  hasVid() { const p = this.props.product; return !!(false && p && this.props.video && (this.props.variant || 'grid') === 'grid' && /tivi/.test(p.cate || '')); }
+  vidPlay = () => { if (!this.hasVid() || this.state.vid) return; window.dispatchEvent(new CustomEvent('dmx-card-video', { detail: this.vidKey() })); this.setState({ vid: true }); };
+  onVidOther = (e) => { if (e.detail !== this.vidKey() && this.state.vid) this.setState({ vid: false }); };
+  vidRef = (el) => { if (!el) return; el.muted = true; const t = el.play(); if (t && t.catch) t.catch(() => {}); };
+  cardEnter = () => { this.vidPlay(); this.aiEnter(); }; // QC 2026-11-09 (#4): dải ảnh chạy khi rê vào ẢNH (shotEnter), không còn theo cả thẻ
+  // QC 2026-11-09 (#4): desktop — rê chuột vào ảnh thì ảnh cuộn, rời ảnh thì dừng; SP đầu lưới (autoplayId) tự cuộn mặc định, chạy lại khi không còn thẻ nào được rê
+  shotEnter = () => { const app = this.props.app; if (app && app.isDesktop) this.shotStart(); };
+  shotLeave = () => { const app = this.props.app; if (!app || !app.isDesktop) return; this.shotStop(); window.dispatchEvent(new CustomEvent('dmx-card-shots-idle')); };
+  isAutoShot() { const app = this.props.app, p = this.props.product; return !!(app && app.isDesktop && p && this.props.autoplayId === p.id && !matchMedia('(prefers-reduced-motion: reduce)').matches); }
+  onShotIdle = () => { if (!this.isAutoShot()) return; clearTimeout(this._idleT); this._idleT = setTimeout(() => this.shotStart(), 300); };
+  // QC 2026-11-06: thay video bằng dải ảnh sản phẩm tự chạy — tối đa 5 ảnh (ảnh trắng / lifestyle / ảnh nổi bật), lặp lại.
+  // Desktop: rê chuột vào thẻ · Mobile: chạm vào ảnh, HOẶC tự chạy khi thẻ đi ngang vạch giữa màn hình (50%) ở cột trái.
+  shots() { const p = this.props.product; if (!p || (this.props.variant || 'grid') !== 'grid') return []; const g = (p.gallery || []).filter(Boolean); return g.length > 1 ? g.slice(0, 5) : []; }
+  shotKey() { return 'shots:' + (this.props.section || '') + ':' + (this.props.product && this.props.product.id); }
+  shotStart = () => { const n = this.shots().length; if (n < 2 || this.state.shotOn) return;
+    window.dispatchEvent(new CustomEvent('dmx-card-shots', { detail: this.shotKey() })); // mỗi lúc chỉ 1 thẻ chạy
+    clearTimeout(this._shotOutT); this.setState({ shotOn: true, shotOut: false, shot: 0, shotPrev: -1 });
+    // QC 2026-11-09: 1,2s / ảnh (trước 0,9s) — đủ chỗ cho 380ms hiện dần + thời gian nhìn ảnh
+    clearInterval(this._shotT); this._shotT = setInterval(() => this.setState((st) => ({ shotPrev: st.shot || 0, shot: ((st.shot || 0) + 1) % n })), 1200); };
+  // QC 2026-11-09: dừng = lớp ảnh mờ dần 380ms về ảnh đại diện rồi mới gỡ (trước: cắt cụt)
+  shotStop = () => { clearInterval(this._shotT); this._shotT = null; if (!this.state.shotOn) return;
+    this.setState({ shotOn: false, shotOut: true }); clearTimeout(this._shotOutT); this._shotOutT = setTimeout(() => this.setState({ shotOut: false, shot: 0, shotPrev: -1 }), 400); };
+  shotOk = (el) => { if (el && el.complete && el.naturalWidth) el.setAttribute('data-ok', ''); };
+  onShotOther = (e) => { if (e.detail !== this.shotKey()) this.shotStop(); };
+  // Vạch giữa màn hình: rootMargin -50% trên / dưới → chỉ giao nhau đúng lúc thẻ nằm ở 50% chiều cao thiết bị
+  shotWatch = (el) => { if (this._shotIO) { this._shotIO.disconnect(); this._shotIO = null; }
+    const app = this.props.app; if (!el || !app || app.isDesktop || typeof IntersectionObserver === 'undefined' || this.shots().length < 2) return;
+    const root = document.querySelector('[data-phone-scroll]') || null;
+    this._shotIO = new IntersectionObserver((es) => es.forEach((x) => {
+      if (!x.isIntersecting) return this.shotStop();
+      const r = x.boundingClientRect, vw = (root ? root.getBoundingClientRect().width : window.innerWidth);
+      const left = root ? r.left - root.getBoundingClientRect().left : r.left;
+      if (left + r.width / 2 < vw / 2) this.shotStart(); // chỉ cột SP bên trái
+    }), { root, rootMargin: '-50% 0px -50% 0px' });
+    this._shotIO.observe(el); };
+  // 2026-11-24 (tăng tốc): tag Flash chỉ hiện ở 2 giờ cuối ngày → ngoài khung đó KHÔNG vẽ lại thẻ mỗi giây (trước: mọi thẻ Flash setState 1s/lần cả ngày)
+  componentDidMount() { this._tick = setInterval(() => { if (!this._flash || document.hidden) return; const now = Date.now(), end = new Date(now); end.setHours(24, 0, 0, 0);
+      const on = end - now <= 2 * 3600000; if (!on && !this._cdOn) { this.state.now = now; return; } this._cdOn = on; this.setState({ now }); }, 1000);
+    window.addEventListener('dmx-card-shots', this.onShotOther);
+    window.addEventListener('dmx-card-shots-idle', this.onShotIdle); if (this.isAutoShot()) this._idleT = setTimeout(() => this.shotStart(), 600);
+    window.addEventListener('dmx-card-video', this.onVidOther);
+    if (this.props.autoplayId && this.props.product && this.props.autoplayId === this.props.product.id) this._vidT = setTimeout(this.vidPlay, 300); }
+  componentWillUnmount() { window.removeEventListener('dmx-card-shots-idle', this.onShotIdle); clearTimeout(this._idleT); window.removeEventListener('dmx-card-video', this.onVidOther); window.removeEventListener('dmx-card-shots', this.onShotOther); clearInterval(this._shotT); clearTimeout(this._shotOutT); if (this._shotIO) this._shotIO.disconnect(); clearTimeout(this._vidT); clearInterval(this._tick); clearTimeout(this._aiLoad); clearTimeout(this._aiClose); this.aiUnbind(); }
+  aiVals(p, app) {
+    const st = this.state, open = st.ai === 'open', ready = open && !st.aiSkel, d = ready ? this.aiData(p, app) : null, sk = 'height:12px;border-radius:6px;background:var(--zen-bg-subtle);animation:dmx-shimmer 1.2s ease-in-out infinite;width:';
+    return { mascot: (window.dmxBrand || {}).mascot || '/assets/6ea605e9de993016.svg', /* QC 2026-11-25: mascot trợ lý theo brand.js */
+      aiRef: this.aiRef, aiEnter: this.aiEnter, aiLeave: this.aiLeave, aiPanelEnter: this.aiPanelEnter, aiState: st.ai !== 'idle' ? 'true' : 'false',
+      aiLoading: st.ai === 'loading', aiOpen: open, aiSkeleton: open && st.aiSkel, aiReady: ready,
+      aiMobile: !!st.aiMobile, aiClose: this.aiClose, aiTouchStart: this.aiTouchStart, aiTouchMove: this.aiTouchMove, aiTouchEnd: this.aiTouchEnd, aiClickCap: this.aiClickCap, aiCtx: this.aiCtx,
+      aiLayerStyle: st.aiMobile ? 'position:fixed;z-index:500;left:12px;right:12px;bottom:16px;max-width:420px;margin:0 auto;max-height:calc(100vh - 96px);overflow-y:auto;border-radius:16px;box-sizing:border-box;cursor:default' : 'position:fixed;z-index:500;top:' + st.aiY + 'px;left:' + st.aiX + 'px;width:' + Component.AI_W + 'px;box-sizing:border-box;cursor:default;' + (st.aiSide === 'right' ? 'padding-left:12px' : 'padding-right:12px'),
+      aiBoxStyle: 'display:flex;flex-direction:column;gap:16px;padding:16px;border-radius:16px;background:var(--zen-bg);box-shadow:var(--shadow-cf-ai-peek);font:400 14px/20px Inter,sans-serif;color:var(--zen-fg);text-align:left;animation:' + (st.aiMobile ? 'dmx-ai-in-up' : st.aiSide === 'right' ? 'dmx-ai-in-right' : 'dmx-ai-in-left') + ' .3s cubic-bezier(.22,1,.36,1) both',
+      aiSkelGroups: [5, 2, 3].map((n) => ({ rows: Array.from({ length: n }, (_, i) => sk + (i % 2 ? '75%' : '100%')) })),
+      aiBusyLabel: 'AI đang tóm tắt ' + p.name, aiAria: 'AI tóm tắt ' + p.name,
+      aiStrengths: d ? d.strengths : [], aiPromos: d ? d.promos : [], aiHasPromos: !!(d && d.promos.length), aiServiceName: d ? d.serviceName : '', aiServiceItem: d ? d.serviceItem : '',
+      aiAdded: st.aiAdded, aiAddText: st.aiAdded ? 'Đã thêm vào giỏ' : 'Thêm vào giỏ', aiAddIcon: st.aiAdded ? 'IconCheckLine' : 'IconShoppingCartLine',
+      aiAddStyle: 'flex:1;height:44px;border:0;border-radius:1000px;display:flex;align-items:center;justify-content:center;gap:6px;font:500 14px Inter,sans-serif;color:var(--zen-fg-inverse);cursor:' + (st.aiAdded ? 'default' : 'pointer') + ';background:' + (st.aiAdded ? 'var(--zen-fg-disabled)' : 'var(--zen-brand)'),
+      aiCompareIcon: app.isCompared(p.id) ? 'IconCheckLine' : 'IconPlusCircleLine',
+      aiAdd: (e) => { e.stopPropagation(); const c = app.cart; if (!c || st.aiAdded) return; c.addLine({ productId: p.id, vi: p.selected || 0, qty: 1, serviceId: 'standard', serviceItems: [] }); this.setState({ aiAdded: true }); app.toast('Đã thêm ' + p.name + ' vào giỏ hàng', 'positive'); },
+      // Bấm ảnh: desktop có chuột → mở khung AI ngay; còn lại sang PDP như cũ
+      mediaClick: (e) => { if (!this.aiOk()) return app.go('#/pdp/' + p.id); e.stopPropagation(); clearTimeout(this._aiClose); if (st.ai !== 'open') this.aiShow(); },
+    };
+  }
+  renderVals() {
+    const { product: p, app, variant = 'grid', showCompare = true } = this.props;
+    if (!p || !app) return {};
+    const hIdx = (s) => { let h = 0; for (let i = 0; i < String(s).length; i++) h = (h * 31 + String(s).charCodeAt(i)) >>> 0; return h; };
+    // QC 2026-10-23 — RULE B (tag OSP): tối đa 2 tag = 1 Promo + 1 Proof, mỗi loại lấy 1 theo ưu tiên (thay cách bốc ngẫu nhiên tối đa 2 badge bất kỳ, QC 2026-10-14/16):
+    //   Promo: Flash Sale đếm ngược (chỉ khi còn ≤ 2 giờ) › Quà [trị giá] › #Top 5 Deal HOT
+    //   Proof: #Top 5 bán chạy › #Sản phẩm mới
+    // Dữ liệu thật trước: SP Flash Sale (flashIds) · giảm > 20% → Deal HOT (QC 2026-10-16) · nhãn catalog p.edge (khuyến mãi → HOT, ra mắt → Mới, còn lại → Bán chạy).
+    // Quà và Proof khi không có nhãn thật là [Mock] — băm theo id SP → cố định từng card, không nhảy khi đồng hồ render lại mỗi giây.
+    const BADGE = {
+      new: { src: '/assets/4ff650af60e0ab2a.svg', alt: '#Sản phẩm mới', w: 83 },
+      best: { src: '/assets/746accf6820d6fff.svg', alt: '#Top 5 bán chạy', w: 89 }, // QC 2026-10-21: màu chữ + viền #FFAB00 → cam #F57C00 (vàng chói khó đọc)
+      hot: { src: '/assets/c518d4adeac1ab9b.svg', alt: '#Top 5 deal HOT', w: 90 },
+      gift: { src: '/assets/fd35276d11473121.svg', alt: 'Quà 500k', w: 73 }, // QC 2026-10-23: "Quà + [giá trị]" (trước: "Quà tặng trị giá 500k" 127px) — SVG ghép lại từ glyph outline của bản cũ
+    };
+    // QC 2026-10-23: quà / deal HOT / proof lấy từ app.osp (Core Flow) — cùng 1 nguồn với rule D trang chủ. Trang host không có app.osp → tính tại chỗ y hệt
+    const T = app.osp ? app.osp(p, this.props.edge) : (() => { const e = this.props.edge || p.edge || '', ed = !e ? null : /khuyến mãi/i.test(e) ? 'hot' : /ra mắt/i.test(e) ? 'new' : 'best';
+      return { gift: hIdx('gift' + p.id) % 3 === 0, hot: p.discount > 20 || ed === 'hot', proof: ed === 'best' || ed === 'new' ? ed : ['best', 'new', null][hIdx('proof' + p.id) % 3] }; })();
+    // QC 2026-10-22: no-flash (trang chủ — đã có khối Flash Sale riêng) → không gắn tag Flash Sale
+    // QC 2026-12-02 (#8 #12): DỰNG — ~1/10 SP trên lưới listing có kịch bản Flash Sale ĐANG đếm ngược (DMXListing truyền prop flash-ids = SP ở vị trí 4, 14, 24… của danh sách đang lọc).
+    // Khung flash 2 giờ (kết thúc giờ chẵn kế tiếp) → tag luôn hiện. Đồng hồ ghi thẳng DOM (ticker chung data-flash-end), không setState mỗi giây
+    const demoFlash = !this.props.noFlash && !!(this.props.flashIds && this.props.flashIds.has && this.props.flashIds.has(p.id)); // lưới listing truyền flash-ids (vị trí 4, 14, 24…)
+    const flashOn = (!!(app.D && this.flashIds(app.D).has(p.id)) || demoFlash) && !this.props.noFlash; this._flash = flashOn && !demoFlash; // đồng hồ chạy để tag hiện đúng lúc còn 2 giờ
+    // Đếm ngược tới 0h như trang chủ ("Ưu đãi HOT mỗi ngày reset lúc 0h") · flash DỰNG: tới giờ chẵn kế tiếp
+    const now0 = demoFlash ? Date.now() : this.state.now, end = new Date(now0); if (demoFlash) end.setHours(Math.floor(end.getHours() / 2) * 2 + 2, 0, 0, 0); else end.setHours(24, 0, 0, 0);
+    const left = Math.max(0, end - now0), pad = (n) => String(n).padStart(2, '0');
+    // QC 2026-10-16: SP giảm > 20% → Deal HOT (giá đỏ cùng ngưỡng ở priceStyle)
+    const bigDeal = p.discount > 20;
+    const promo = app.golive ? (T.hot ? 'hot' : null) /* QC 2026-12-07 (đợt 9 #3): bản go-live 4/1 ẩn badge Flash Sale + Quà 500k — sau 4/1 dựng lại */ : flashOn && (demoFlash || left <= 2 * 3600000) ? 'flash' : T.gift ? 'gift' : T.hot ? 'hot' : null, proof = T.proof;
+    // QC 2026-12-08 (đợt 2): force-hot (khối Gợi ý cho bạn trang chủ) → tag khuyến mãi luôn là "#Top 5 deal HOT"
+    const picks = [this.props.forceHot ? 'hot' : promo, proof].filter(Boolean);
+    const isFlash = promo === 'flash';
+    const flashCd = pad(Math.floor(left / 3600000)) + ':' + pad(Math.floor(left / 60000) % 60) + ':' + pad(Math.floor(left / 1000) % 60);
+    const flashEnd = demoFlash ? String(end.getTime()) : '';
+    if (demoFlash && !window.__dmxFlashTick) window.__dmxFlashTick = setInterval(() => { if (document.hidden) return; const now = Date.now(), pd = (n) => String(n).padStart(2, '0'); // QC 2026-12-02 (#8 #12): 1 ticker chung cho mọi tag flash DỰNG
+      for (const el of document.querySelectorAll('[data-flash-end]')) { const e = +el.getAttribute('data-flash-end'); if (!e) continue; let l = e - now; if (l <= 0) l += 7200000; const t = pd(Math.floor(l / 3600000)) + ':' + pd(Math.floor(l / 60000) % 60) + ':' + pd(Math.floor(l / 1000) % 60), n = el.lastChild;
+        if (n && n.nodeType === 3 && n.nodeValue !== t) { n.nodeValue = t; el.setAttribute('aria-label', 'Flash Sale còn ' + t); } } }, 1000);
+    const sec = this.props.section || 'listing-grid';
+    // QC 2026-11-03: 3 tính năng nổi bật — ngành chính lấy đúng 3 thông số theo thứ tự ưu tiên; ngành khác lấy 3 thông số đầu (bỏ thông số hành chính / kích thước)
+    const FEAT_KEYS = { tivi: ['Độ phân giải', 'Tần số quét', 'Hệ điều hành', 'Tấm nền'], 'may-lanh': ['Phạm vi sử dụng', 'Loại Inverter', 'Điện năng tiêu thụ', 'Độ ồn'],
+      'may-giat': ['Khối lượng tải chính', 'Tốc độ quay vắt tối đa', 'Lồng giặt', 'Số người sử dụng'], 'tu-lanh': ['Công nghệ tiết kiệm điện', 'Công nghệ làm lạnh', 'Công nghệ bảo quản thực phẩm', 'Công nghệ kháng khuẩn, khử mùi'],
+      // QC 2026-11-05: 3 ngành ICT crawl TGDĐ (data/ict-live.json)
+      'dien-thoai': ['Chip xử lý (CPU)', 'RAM', 'Dung lượng pin', 'Tần số quét'], 'tai-nghe': ['Công nghệ kết nối', 'Thời lượng pin tai nghe', 'Thời gian sử dụng', 'Công nghệ âm thanh'], camera: ['Độ phân giải', 'Góc nhìn', 'Tầm nhìn xa hồng ngoại', 'Kết nối'] };
+    const FEAT_UNIT = { 'Điện năng tiêu thụ': ' kW/h' }; // data staging chỉ ghi số
+    const FEAT_SHORT = { 'Điện năng tiêu thụ': 'Điện năng', 'Công suất tiêu thụ công bố theo TCVN': 'Tiêu thụ điện', 'Tốc độ quay vắt tối đa': 'Vắt',
+      'Chip xử lý (CPU)': 'Chip', 'Dung lượng pin': 'Pin', 'Công nghệ kết nối': 'Kết nối', 'Thời gian sử dụng': 'Pin', 'Thời lượng pin tai nghe': 'Pin', 'Công nghệ âm thanh': 'Âm thanh', 'Tầm nhìn xa hồng ngoại': 'Nhìn đêm', 'Jack cắm': 'Jack' }; // QC 2026-11-05: nhãn ngắn ICT // nhãn ngắn cho card hẹp (nhãn đủ ở title)
+    const featVal = (k) => String(sp[k]).replace(/\s*\([^)]*\)\s*$/, '') + (/^[\d.,]+$/.test(sp[k]) ? FEAT_UNIT[k] || '' : ''); // bỏ ngoặc phụ cuối: "Từ 30 - 40m² (từ 80 đến 120m³)" → "Từ 30 - 40m²"
+    const FEAT_SKIP = /^(sản xuất tại|thời gian ra mắt|năm ra mắt|khối lượng máy|khối lượng (có|không)|cao|ngang|sâu|kích thước|chất liệu|loại sản phẩm|bảo hành|hãng|dòng điện|dòng sản phẩm)/i;
+    // giá trị tự rõ nghĩa → chỉ hiện giá trị (card hẹp, nhãn chiếm chỗ làm cắt chữ); nhãn đầy đủ trong title
+    const FEAT_BARE = /^(công nghệ kết nối|độ phân giải|tần số quét|hệ điều hành|tấm nền|phạm vi sử dụng|loại inverter|khối lượng tải chính|tốc độ quay vắt tối đa|lồng giặt|dung tích sử dụng|công nghệ tiết kiệm điện|công nghệ làm lạnh|công nghệ bảo quản thực phẩm|công nghệ kháng khuẩn, khử mùi)$/i;
+    const sp = p.specs || {}, okV = (v) => typeof v === 'string' && v.trim() && v.length <= 60;
+    const featKeys = (FEAT_KEYS[p.cate] || []).filter((k) => okV(sp[k]) && !/^không$/i.test(sp[k].trim())); // 2026-11-05: bỏ giá trị "Không" (tai nghe có dây: Thời gian sử dụng = Không)
+    const featAll = (featKeys.length >= 3 ? featKeys : featKeys.concat(Object.keys(sp).filter((k) => /^[A-ZÀ-Ỹ]/.test(k) && !FEAT_SKIP.test(k) && okV(sp[k]) && !/^không$/i.test(sp[k].trim()) && !featKeys.includes(k)))).slice(0, 3);
+    // QC 2026-11-05: ngành có key selling point (máy lọc nước — data/may-loc-nuoc-live.json) → Tính năng nổi bật = 3 KSP, không ghép nhãn thông số
+    const featsExit = !!this.props.featsExit; // QC 2026-11-06: đang chạy animation tắt — vẫn render để trượt ngược lên
+    // QC 2026-12-07 (đợt 21): Laptop = đúng các chip dưới tên SP trên ô SP thegioididong.com (data THẬT tgdd-catalog.json › kc → sellChips, khớp live 07/12):
+    //   "14 inch · RAM 16 GB · SSD 512 GB" (+ card rời / nhãn AI ở 17/48 máy, hiện đủ như web) — thay CPU · RAM · Card đồ hoạ của đợt 20
+    // QC 2026-12-07 (đợt 22): cắt còn đúng 3 cục màn hình · RAM · ổ cứng (user) — bỏ chip card rời / nhãn AI ở 17/48 máy
+    const lpPick = (c) => { const by = (re) => c.find((t) => re.test(t)); const k = [by(/inch$/i), by(/^RAM /i), by(/^(SSD|HDD) /i)].filter(Boolean); return k.length === 3 ? k : c.slice(0, 3); };
+    const lpChips = p.cate === 'laptop' && p.sellChips && p.sellChips.length ? lpPick(p.sellChips) : null;
+    const feats = (this.props.showFeats || featsExit) && variant === 'grid' && lpChips ? lpChips.map((t, i) => ({ id: 'product-card-feat-' + (i + 1), label: '', value: t, full: t }))
+      : (this.props.showFeats || featsExit) && variant === 'grid' && p.ksp && p.ksp.length ? p.ksp.slice(0, 3).map((t, i) => ({ id: 'product-card-feat-' + (i + 1), label: '', value: t, full: t }))
+      // QC 2026-12-02 (#7): bỏ nhãn phân loại ("Pin:", "Âm thanh:") — chỉ ghi đặc điểm nổi bật; rê chuột hiện tooltip tên thông số đầy đủ
+      : (this.props.showFeats || featsExit) && variant === 'grid' ? featAll.map((k, i) => ({ id: 'product-card-feat-' + (i + 1), label: '', value: featVal(k), full: k + ': ' + sp[k] + (/^[\d.,]+$/.test(sp[k]) ? FEAT_UNIT[k] || '' : '') })) : [];
+    // Họp SEO 2026-11-10: KSP trên ô (4K, 120Hz, OLED…) — hover / chạm hiện giải thích thuật ngữ (eval-data.js › termTip, benefit-tip.js đọc data-tip). Không khớp thuật ngữ → giữ title gốc
+    const tE = this.props.app && this.props.app.E;
+    for (const f of feats) { const t = tE && tE.termTip ? tE.termTip(p.cate, f.full) : ''; f.tip = t ? (t.indexOf(f.full) === 0 ? t : f.full + ' — ' + t) : f.full; f.titleAttr = ''; } // QC 2026-12-02 (#7): mọi mục đều có tooltip (benefit-tip.js)
+    // QC 2026-12-01: tag ở mọi vị trí (ô SP + dưới tên PDP) rê chuột / chạm hiện tooltip giải thích ngắn (benefit-tip.js đọc data-tip) — câu DỰNG, chờ PO duyệt. Sửa câu nhớ sửa cả DMXPDP
+    const BADGE_TIP = { new: 'Sản phẩm vừa ra mắt, mới lên kệ', best: 'Nằm trong top 5 sản phẩm bán chạy nhất của ngành hàng trong tháng', hot: 'Nằm trong top 5 sản phẩm có khuyến mãi sâu nhất của ngành hàng', gift: 'Mua kèm quà tặng trị giá 500.000đ' };
+    const badges = picks.filter((k) => k !== 'flash').map((k) => ({ id: sec + '-card-badge-' + k, ...BADGE[k], tip: BADGE_TIP[k] || '',
+      style: 'display:block;flex:none;width:' + BADGE[k].w + 'px;height:18px' })); // QC 2026-10-21 (đợt 7): kích thước gốc, hàng badge cuộn ngang
+    // Lớp chiến dịch đáy ảnh — CHỈ 1 trong 2, không đồng thời (PO 14/10/2026):
+    // sticker banner (bản B) — [Mock] chưa có dữ liệu chiến dịch: 10% SP (nhóm không voucher) · còn lại hàng chip (bản C)
+    // Voucher có ở 90% SP (QC 2026-10-14) [Mock]. Sticker chỉ rơi vào 10% SP không có voucher (trước ~1/5 SP) để chip voucher thật sự hiện trên 90% card
+    const hasVoucher = hIdx('voucher' + p.id) % 10 !== 0;
+    // QC 2026-10-23: SP có quà LUÔN hiện label Quà (hàng chip) → không rơi vào sticker chương trình riêng
+    const hasSticker = !hasVoucher && !T.gift, hasChips = !hasSticker;
+    // Hàng chip (PO 14/10/2026): 10.10 BẮT BUỘC · Voucher 90% SP (QC 2026-10-14) · Quà = SP có quà (app.osp, QC 2026-10-23 — trước: ngẫu nhiên riêng, lệch với tag Quà) · LUÔN theo thứ tự 10.10 › Voucher › Quà.
+    // "Ngẫu nhiên" băm theo id SP → cố định từng card, không nhảy mỗi lần render (đồng hồ Flash Sale render lại mỗi giây)
+    // QC 2026-11-06: chip trả chậm 0% cuối hàng (SVG PO gửi) — CHỈ 1 trạng thái: SP nào có trả chậm thì hiện (bản "trả trước 0đ" đã bỏ).
+    // [Mock] băm theo id SP: ~70% SP có trả chậm. id SP cùng tiền tố nên hIdx(...) % 10 bị dồn cục → trộn lại bằng avalanche (murmur3 finalizer) mới rải đều.
+    const CHIP = { voucher: { id: 'product-card-chip-voucher', src: '/assets/4352be65fee0cfad.svg', alt: 'Có voucher', w: 42 }, gift: { id: 'product-card-chip-gift', src: '/assets/df2bc511d3764a9d.svg', alt: 'Có quà tặng', w: 43 },
+      bnpl: { id: 'product-card-chip-bnpl', src: '/assets/781414cb0c9e0421.svg', alt: 'Trả chậm 0%', w: 43 } };
+    const mix = (n) => { n = Math.imul(n ^ (n >>> 16), 2246822507); n = Math.imul(n ^ (n >>> 13), 3266489909); return (n ^ (n >>> 16)) >>> 0; };
+    const hasBnpl = mix(hIdx('bnpl' + p.id)) % 10 < 7;
+    const extra = [hasVoucher ? CHIP.voucher : null, T.gift ? CHIP.gift : null, hasBnpl ? CHIP.bnpl : null].filter(Boolean);
+    // QC 2026-11-11: chip co theo bề rộng ảnh với CÙNG tỉ lệ cho mọi SP — tính như hàng đủ 4 chip (171px gốc), không phụ thuộc số chip đang có.
+    // Trước: hàng 3 chip vừa ô 149px nên giữ cỡ gốc, hàng 4 chip bị co → 2 ô cạnh nhau lệch cỡ (máy nước nóng = cỡ đúng). Ảnh rộng ≥ 171px giữ cỡ gốc 24px
+    const CHIP_FULL = 43 + CHIP.voucher.w + CHIP.gift.w + CHIP.bnpl.w;
+    const chips = [{ id: 'product-card-chip-1010', src: '/assets/be7599114492c369.svg', alt: 'Sale 10.10', w: 43 }, ...extra]
+      .map((c) => ({ ...c, style: 'display:block;flex:none;width:min(' + c.w + 'px, ' + (c.w / CHIP_FULL * 100).toFixed(3) + '%);height:auto' }));
+    const compared = app.isCompared(p.id);
+    // Kịch bản mua hàng: thẻ bỏ những gì khách đã chốt, thêm thứ giúp chốt nhanh (flow-data.js)
+    const FL = app.flow && app.flow.byCate ? app.flow.byCate[p.cate] : null, FC = (FL && FL.card) || {};
+    const nearOk = hIdx(p.sku || p.id) % 5 !== 0 && (((p.stores || [])[0] || {}).stock || 0) > 0 && hIdx('slot' + (p.sku || p.id)) % 10 < 7;
+    const specLine = FC.showPanel ? [p.specs.panel, p.specs.resolution].filter(Boolean).join(' · ') : FC.purposeLine ? ['Quét ' + (p.specs.refresh || '—'), p.specs.panel].filter(Boolean).join(' · ') : '';
+    // QC 2026-10-22: ảnh ô SP lấy từ 2 nguồn (thumb vuông cắt sát · gallery 1020×680 thừa trắng) → vật thể to nhỏ lệch nhau giữa các card.
+    // Phóng + canh giữa theo khung vật thể đã đo (catalog `fb`) để mọi vật thể chiếm cùng cỡ với mẫu PO duyệt (Máy giặt LG AI DD 14 kg = 0,648 cạnh khung).
+    // Ảnh không đo được / nền không trắng (lifestyle) / ảnh bị thay khác ảnh catalog → giữ nguyên như cũ.
+    // QC 2026-11-09 (#4): ảnh nhỏ → vật thể chiếm 90% khung chứa (trước 0,648)
+    // QC 2026-12-07 (đợt 5): TGDĐ — MỌI ô SP (trừ ô Flash Sale) thu ảnh về 80% như điện thoại; ảnh chưa đo khung vật thể (laptop, tablet, phụ kiện…) → scale(0.8)
+    const tg80 = (window.dmxBrand || {}).id === 'tgdd' && !isFlash;
+    const FIT = tg80 ? 0.8 : 0.9 /* QC 2026-12-07 (đợt 3): TGDĐ vật thể chiếm 80% khung (trước 90%) */, fit = p.imageFit && p.imageFit.src === p.image ? p.imageFit.box : null;
+    const fitK = fit ? FIT / fit[2] : 1, fitT = (c) => 'calc((100% - 12px) * ' + ((0.5 - c) * fitK).toFixed(4) + ')';
+    // QC 2026-11-02 (đợt 5): ảnh lifestyle (p.imageLife — khối Mùa mưa trang chủ) phủ kín khung, không padding; imageLifePos canh vùng có máy
+    // QC 2026-12-08 (đợt 1): TGDĐ thu ảnh 80% quanh tâm → trống 10% trên + 10% dưới khung vuông. Cắt riêng phần trống DƯỚI: khung 10:9,
+    //   ảnh vẫn là hình vuông neo mép trên (height:auto + aspect-ratio 1/1) → vật thể giữ nguyên cỡ / vị trí, chỉ mất dải trắng đáy. Giữ dải trên cho nhãn "Giảm x%"
+    const tgCut = tg80 && !p.imageLife;
+    const mediaAR = tgCut ? '10/9' : '1/1';
+    const mediaImgStyle0 = p.imageLife ? 'display:block;width:100%;height:100%;object-fit:cover;object-position:' + (p.imageLifePos || 'center') + ';padding:0;box-sizing:border-box' : 'display:block;width:100%;height:100%;object-fit:contain;padding:6px;box-sizing:border-box' + (fit ? ';transform:translate(' + fitT(fit[0]) + ',' + fitT(fit[1]) + ') scale(' + fitK.toFixed(4) + ')' : tg80 ? ';transform:scale(0.8)' : /^tai-nghe/.test(p.cate || '') ? ';transform:scale(0.9)' /* QC 2026-12-02 (#9): ngành tai nghe + tai nghe gaming chưa đo khung vật thể (fb) → thu ảnh về 90% khung */ : '');
+    const mediaImgStyle = tgCut ? mediaImgStyle0.replace('height:100%', 'height:auto;aspect-ratio:1/1;bottom:auto') : mediaImgStyle0;
+    // QC 2026-11-29 (TGDĐ · điện thoại): tên card = tên máy (cắt từ cụm RAM/ROM trở đi: "Samsung Galaxy A57 5G 12GB/256GB Xám" → "Samsung Galaxy A57 5G"),
+    // viết hoa chữ đầu mỗi từ (vivo → Vivo) trừ iPhone / iPad (đặc thù), 1 dòng. Dung lượng + màu chuyển xuống hàng biến thể
+    const tgPhone = (window.dmxBrand || {}).id === 'tgdd' && p.cate === 'dien-thoai' && variant === 'grid';
+    const phoneName = tgPhone ? p.name.replace(/\u200b/g, '').split(/\s+(?=\d+\s*(GB|TB)\b)/i)[0].split(/\s+/).map((w) => /^i[A-Z]/.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1)).join(' ') : '';
+    // QC 2026-12-02 (#1): laptop không thuộc Apple → tên ô = "Laptop [hãng] [dòng] [x inch] [chip]" ("HP 15 R5" → "Laptop HP 15.6 inch Ryzen 5").
+    // Dòng = chữ trong tên tới trước số / mã đầu tiên · inch lấy thông số "Kích thước màn hình" THẬT · chip đọc từ "Công nghệ CPU", thiếu thì đọc ký hiệu trong tên (R5, i5, Ultra 5…)
+    const lapName = (() => {
+      if (p.cate !== 'laptop' || /mac|apple/i.test(p.brand || '') || /^macbook/i.test(p.name || '')) return '';
+      const toks = String(p.name).replace(/\u200b/g, '').split(/\s+/), line = [];
+      for (const t of toks) { if (/\d/.test(t) || /^\(/.test(t) || /^(core|ultra|ryzen|celeron|pentium)$/i.test(t)) break; line.push(t); }
+      const sp = p.specs || {}, size = String(sp['Kích thước màn hình'] || '').match(/[\d.]+\s*inch/i);
+      const cpu = String(sp['Công nghệ CPU'] || ''), n = String(p.name);
+      const chip = (cpu.match(/Core Ultra \d|Core i\d|Ryzen AI \d|Ryzen \d|Core \d(?!\d)/i) || [])[0]
+        || ((m) => m && (m[1] ? 'Core Ultra ' + m[1] : m[2] ? 'Core ' + m[2] : m[3] ? 'Core i' + m[3] : m[4] ? 'Ryzen ' + (m[5] ? 'AI ' : '') + m[4] : 'Ryzen ' + m[6]))(n.match(/\bUltra (\d)\b|\bCore (\d)\b|\bi(\d)\b|\bR(\d)( AI)?\b|\bRyzen (\d)\b/)) || '';
+      return ['Laptop', line.join(' '), size ? size[0].replace(/\s+/, ' ') : '', chip].filter(Boolean).join(' ');
+    })();
+    const vs = tgPhone ? (p.variants || []).filter((v) => v && v.label) : [], sel = Math.min(p.selected || 0, Math.max(0, vs.length - 1));
+    const stLabel = (l) => String(l).split('/').filter((t) => /\d\s*(GB|TB)/i.test(t)).join('/').replace(/\s+/g, ''); // "256 GB/Đỏ" → 256GB · "8GB/128GB" giữ RAM/ROM (bản khác nhau theo RAM) · bỏ màu
+    // QC 2026-11-30: khách đổi dung lượng ngay trên ô SP (state vPick; màu chỉ để xem từ đợt 23) — bản đang chọn viền xanh (--zen-brand, trước viền đen); đổi dung lượng → giá theo bản đó (r.vs THẬT staging).
+    //  Hiện ĐỦ các bản, nhiều thì cuộn ngang (trước cắt 2–3 chip). SP chỉ 1 bản (không có r.vs) vẫn hiện 1 chip — lấy dung lượng từ thông số / tên máy
+    // QC 2026-12-01: mặc định chọn bản RẺ NHẤT (giá ô SP = bản này) và chip của nó đứng ĐẦU hàng — trước: bản p.selected của data, chip theo thứ tự data (chip 1 có lúc không được chọn)
+    const cheap = vs.reduce((m, v, k) => (v.price > 0 && (m < 0 || v.price < vs[m].price) ? k : m), -1);
+    const vPick = this.state.vPick != null && this.state.vPick < vs.length ? this.state.vPick : cheap >= 0 ? cheap : sel;
+    const stOne = tgPhone && !vs.some((v) => stLabel(v.label)) ? stLabel(((p.specs || {})['Dung lượng lưu trữ']) || (p.name.match(/\d+\s*(GB|TB)(?!.*\d\s*(GB|TB))/i) || [''])[0]) : '';
+    const stAll = stOne ? [{ label: stOne, on: true, k: -1 }] : vs.map((v, k) => ({ label: stLabel(v.label), on: k === vPick, k, price: v.price > 0 ? v.price : Infinity })).filter((v) => v.label).sort((a, b) => a.price - b.price || a.k - b.k);
+    const pickV = (k) => (e) => { if (e) { e.stopPropagation(); e.preventDefault(); } if (k >= 0) this.setState({ vPick: k }); };
+    const chipBtn = 'flex:none;display:inline-flex;align-items:center;margin:0;cursor:pointer;background:transparent;font-family:inherit;';
+    const storageChips = stAll.map((v) => ({ label: v.label, pressed: v.on ? 'true' : 'false', pick: pickV(v.k),
+      style: chipBtn + /* QC 2026-12-07 (đợt 13 #10): chip dung lượng cao 20 → 24px */ 'height:24px;padding:0 8px;box-sizing:border-box;border-radius:4px;font-size:11px;line-height:14px;font-weight:500;white-space:nowrap;' + (v.on ? 'border:1px solid var(--zen-brand);color:var(--zen-brand)' /* QC 2026-12-01: chữ chip đang chọn cũng màu xanh (trước chữ đen) */ : 'border:1px solid var(--zen-border);color:var(--zen-fg-base)') }));
+    const colors = tgPhone && p.colors ? p.colors : [];
+    // QC 2026-11-30 (đợt 23): chỉ để xem — tên màu đọc qua aria-label của hàng (colorAria) + title từng chấm
+    const colorDots = colors.slice(0, 5).map((c) => ({ name: c.name, style: 'flex:none;display:block;box-sizing:border-box;width:14px;height:14px;border-radius:1000px;background:' + c.hex + ';box-shadow:var(--shadow-cf-color-dot)' }));
+    const vSel = vPick !== sel ? vs[vPick] : null; // bản khách vừa chọn khác bản mặc định
+    return { mascot: (window.dmxBrand || {}).mascot || '/assets/6ea605e9de993016.svg', /* QC 2026-11-25: mascot trợ lý theo brand.js */
+      mediaImgStyle, mediaAR,
+      // QC 2026-11-06: dải ảnh tự chạy thay video
+      ...(() => { const sh = this.shots(), i = this.state.shot || 0, on = !!this.state.shotOn && sh.length > 1, out = !on && !!this.state.shotOut && sh.length > 1, pv = this.state.shotPrev;
+        const layerStyle = mediaImgStyle.replace('display:block;', '');
+        return { shotSrc: p.image, shotOn: on, shotLayersOn: on || out, shotOutAttr: out ? '1' : '0',
+          shotLayers: on || out ? sh.map((src, k) => ({ id: 'product-card-shot-' + (k + 1), src, on: k === i % sh.length ? '1' : '0', prev: k === pv ? '1' : '0', style: layerStyle, ref: this.shotOk, onLoad: (e) => e.currentTarget.setAttribute('data-ok', '') })) : [], shotWatch: this.shotWatch, shotEnter: this.shotEnter, shotLeave: this.shotLeave,
+          shotTouch: () => { if (app.isDesktop) return; if (this.state.shotOn) this.shotStop(); else this.shotStart(); },
+          shotDots: on ? sh.map((_, k) => ({ style: 'display:block;width:' + (k === i ? 10 : 4) + 'px;height:4px;border-radius:1000px;background:' + (k === i ? 'var(--zen-brand)' : 'var(--zen-border)') + ';transition:width 160ms ease' })) : [] }; })(),
+      displayName: app.golive ? p.name : phoneName || lapName || p.shortName || p.name /* QC 2026-12-07 (đợt 3): bản go-live dùng tên đầy đủ, vẫn 2 dòng · đợt 4: cả điện thoại TGDĐ (trang chủ + trang ngành, mọi ngành) */, // QC 2026-10-19: tên trên card bỏ mã sản phẩm (shortName ở catalog-data.js)
+      nameStyle: 'cursor:pointer;font-size:14px;line-height:20px;letter-spacing:-0.28px;overflow:hidden;' + (phoneName && !app.golive ? 'min-height:20px;white-space:nowrap;text-overflow:ellipsis' : 'min-height:40px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical'),
+      hasVariantRow: !(app.golive && app.route && app.route.name === 'home') /* QC 2026-12-07 (đợt 4): bản go-live — ô SP trang chủ không chọn biến thể / màu */ && (storageChips.length > 0 || colorDots.length > 0), hasStorage: storageChips.length > 0, storageChips, hasColors: colorDots.length > 0, colorDots,
+      colorMore: colors.length > 5 ? '+' + (colors.length - 5) : '', colorAria: colors.length + ' màu: ' + colors.map((c) => c.name).join(', '),
+      product: p, isMini: variant === 'mini', isRow: variant === 'row',
+      hasRemove: variant === 'row' && typeof this.props.remove === 'function', removeAria: 'Xóa ' + p.name + ' khỏi danh sách đã xem',
+      removeClick: (e) => { if (e) { e.stopPropagation(); e.preventDefault(); } this.props.remove && this.props.remove(); }, isGrid: variant !== 'mini' && variant !== 'row',
+      // QC 2026-11-05 (QC UI đợt 4): chế độ PMH theo giỏ bật → giá card = "Tổng dự kiến" mặc định của PDP (chưa phí giao / dịch vụ):
+      //  − khuyến mãi giảm tiền nhóm chọn 1 (DMXPDP PICKS_ALL[0] "Giảm 200.000đ", mặc định chọn — DỰNG; kịch bản KM "Chưa chọn" → 0)
+      //  − phiếu theo mức giỏ (đã đăng nhập · trong khung giờ · tivi / tủ lạnh / máy giặt). Icon cạnh giá theo khoản đã trừ. Tắt chế độ → giá card như cũ
+      ...(() => { const Vv = app.V, vl = app.vLevel || 'off', on = !!(app.auth && app.auth.on), demo = !!(Vv && Vv.TIERS && vl !== 'off');
+        // QC 2026-11-05 đợt 5–6: nhóm ưu đãi 40% khuyến mãi + phiếu · 30% chỉ phiếu · 30% chỉ khuyến mãi — CHỈ khối Sản phẩm nổi bật trang chủ (deal-scope="featured", 100%)
+        // và trang ngành hàng (70% SP). Khối khác / trang khác: không ưu đãi
+        const scope = this.props.dealScope === 'featured' ? 'featured' : app.route && app.route.name === 'listing' ? 'listing' : 'none';
+        const bk = demo && Vv.dealOf ? Vv.dealOf(p, scope) : 'none';
+        if (demo && scope === 'featured' && Vv.markFeatured) Vv.markFeatured(p); // PDP / giỏ nhận đúng ưu đãi của SP đã hiện ở khối nổi bật
+        const promoOff = (bk === 'bundle' || bk === 'promo') && (app.promoScene || 'default') !== 'unset' ? 200000 : 0;
+        const vOff = (bk === 'bundle' || bk === 'voucher') && vl === 'in' && on ? (Vv.tierOf(p.price) || { amount: 0 }).amount : 0;
+        const kind = promoOff > 0 && vOff > 0 ? 'bundle' : vOff > 0 ? 'voucher' : promoOff > 0 ? 'promo' : '';
+        const pBase = vSel ? vSel.price : p.price; // QC 2026-11-30: giá theo dung lượng khách chọn trên ô
+        return { priceText: app.fmt(demo ? Math.max(0, pBase - promoOff - vOff) : pBase), dealIconOn: !!kind, dealKind: kind,
+          dealIconSrc: dmxAsset('price-deal-' + (kind === 'bundle' ? 'bundledeals' : kind === 'promo' ? 'promotion' : 'voucher') + '.svg'), /* cùng file icon PO gửi (trùng bản promo-icons cũ) */
+          dealTitle: kind === 'bundle' ? 'Đã áp dụng khuyến mãi và voucher' : kind === 'promo' ? 'Đã áp dụng khuyến mãi' : 'Đã áp dụng voucher' }; })(),
+      // QC 2026-11-04: trạng thái giá — promo = KM trừ tiền trực tiếp (tổng đơn / riêng cate…) · voucher = khách có PMH / coupon áp được · cả 2 = BundleDeals. [Mock] băm theo id
+      // QC 2026-11-05: bật "Khuyến mãi tổng đơn" (Cấu hình › Toàn site, app.orderTiers) → SP có giá đạt bậc thấp nhất (cart-data ORDER_TIERS) tính là có KM trừ tiền thẳng → icon đổi (voucher → bundle · không có → promotion).
+      // Vừa bật / tắt (app.orderTiersAt < 1,2s) mà icon của card đổi → nảy nhẹ (dmx-deal-pop, tắt khi giảm chuyển động)
+      // QC 2026-11-12: giá cuối CHỈ trừ voucher → icon cạnh giá chỉ còn Voucher (bỏ Promotion / Bundle Deals, công tắc "Khuyến mãi tổng đơn" không đổi icon nữa).
+      //  Không có tooltip khi rê chuột — khách vào trang chi tiết để xem ưu đãi. [Mock] băm theo id
+      ...(() => { const vc = hasVoucher && hIdx('voucherFit' + p.id) % 2 === 0;
+        return { priceDealOn: !app.golive /* QC 2026-12-07 (#2): Bản go-live ẩn icon voucher cạnh giá */ && vc && !(app.V && app.V.TIERS && (app.vLevel || 'off') !== 'off'), /* chế độ PMH theo giỏ bật → nhường icon demo */ priceDealId: 'product-card-price-' + (vc ? 'voucher' : 'none'), priceDealLabel: vc ? 'Đã áp dụng voucher' : '', priceDealSrc: vc ? '/assets/ecfc2baf1052c7d7.svg' : '',
+          priceDealStyle: 'display:block;flex:none;width:18px;height:18px' }; })(),
+      featWrapStyle: feats.length > 0 ? 'display:flex;flex-direction:column;height:100%' : 'display:contents', featAttr: feats.length > 0 ? 'on' : 'off',
+      discountText: '-' + p.discount + '%', discountPct: p.discount + '%', hasDiscount: vSel ? vSel.originalPrice > vSel.price : p.discount > 0, /* QC 2026-11-30: bản khác bản mặc định không có giá gạch → ẩn nhãn Giảm */
+      // Cùng rule màu giá với buybox PDP: giảm >20% → đỏ (QC 2026-10-16, trước: >30%), còn lại màu chữ thường (bản mini dùng priceHot/priceNormal)
+      priceHot: bigDeal, priceNormal: !bigDeal,
+      priceStyle: 'flex:none;font-size:16px;line-height:20px;font-weight:600;letter-spacing:-0.45px;color:var(--zen-fg)', // QC 2026-10-22: giá card luôn đen (trước QC 2026-10-16: đỏ khi giảm > 20%)
+      show6h: sec === 'listing-grid' || sec === 'explore-featured', has6h: !app.golive && (!!this.props.forceSix || hIdx('6h' + p.id) % 10 >= 4), has6hAttr: !app.golive && (!!this.props.forceSix || hIdx('6h' + p.id) % 10 >= 4) ? 'true' : 'false', /* QC 2026-12-07 (#4 #5): Bản go-live ẩn badge 6h */ /* QC 2026-10-21: trang chủ (force-six) 100% có badge 6 giờ */ /* QC 2026-10-21: ngẫu nhiên [Mock] ~40% SP KHÔNG có badge 6 giờ (băm theo id → cố định từng card) */ sixHId: sec + '-card-delivery-6h',
+      hasChips: hasChips && !app.golive, chips, /* QC 2026-12-07 (đợt 3): bản go-live tạm tắt nhãn đè ảnh → nhãn xám dưới ảnh (greyTags) */
+      ...(() => { const real = (p.promos || []).map((t) => String(t).replace(/₫/g, 'đ')), mock = [hasBnpl ? 'Trả chậm 0%' : '', T.gift ? 'Quà 500.000đ' : ''].filter(Boolean); /* nhãn THẬT dienmayxanh.com (catalog bd) · thiếu thì DỰNG theo chip */
+        const tags = app.golive ? (real.length ? real : mock).slice(0, 2) : []; return { greyTagsOn: tags.length > 0, greyTags: tags }; })(),
+      // Chip liền nhau, không khoảng cách (PO 14/10/2026)
+      // QC 2026-11-06: thêm chip thứ 4 (trả chậm 0%) — 4×43 = 172px vượt ô ảnh 160px ở 375.
+      // Giới hạn bề ngang theo ô ảnh; chip tự co đều và GIỮ TỈ LỆ (height:auto) khi không đủ chỗ, desktop (ảnh 187) vẫn kích thước gốc.
+      chipsStyle: 'position:absolute;z-index:3;left:0;bottom:0;width:100%;display:flex;pointer-events:none' /* QC 2026-11-09: z-index 3 — nằm trên lớp ảnh hover (product-card-shots z 1, chấm z 2) */,
+      hasSticker: hasSticker && !app.golive, stickerAlt: 'Tuần lễ ASUS — Sắm máy cân bài, giá hời cân ví',
+      badges, rowBadges: badges.filter((b) => /-card-badge-(best|new)$/.test(b.id)), isFlash, flashCd, flashEnd, flashAria: 'Flash Sale còn ' + flashCd, hasTags: picks.length > 0, noTags: picks.length === 0, tagsId: sec + '-card-tags',
+      soldText: app.soldFmt(p.sold), soldNum: app.soldFmt(p.sold).replace(/ đã bán$/, ''), soldInPriceRow: !(sec === 'listing-grid' || sec === 'explore-featured'), hasSold: p.sold > 0, metaDot: p.rating > 0 && p.sold > 0,
+      soldInPriceRowOn: (p.sold > 0 || p.rating > 0) && !(sec === 'listing-grid' || sec === 'explore-featured'), hasRating: p.rating > 0, ratingText: String(p.rating || '').replace('.', ','),
+      hasSpecLine: !!specLine, specLine, hasInstall: false, // QC 2026-10-21: bỏ badge "Giao lắp trong 1–2 ngày" / "Lắp trong hôm nay" trên card (trước: theo FC.showInstall)
+      installText: nearOk ? 'Lắp trong hôm nay · còn hàng gần bạn' : 'Giao lắp trong 1–2 ngày',
+      showCompare: showCompare && !FC.hideCompare, compared, feats, hasFeats: feats.length > 0, featsBoxClass: featsExit ? 'dmx-feat-slide-out' : 'dmx-feat-slide', featsClipClass: featsExit ? 'dmx-feat-collapse' : 'dmx-feat-expand',
+      compareAria: (compared ? 'Bỏ so sánh ' : 'So sánh ') + p.name,
+      cmpTextOn: showCompare && !FC.hideCompare && variant === 'grid' && (this.props.section || 'listing-grid') === 'listing-grid',
+      cmpBoxOn: showCompare && !FC.hideCompare && !(variant === 'grid' && (this.props.section || 'listing-grid') === 'listing-grid'), // QC 2026-11-16 (#16)
+      cmpTextLabel: compared ? 'Đã thêm so sánh' : 'So sánh', cmpTextIcon: compared ? 'IconCheckLine' : 'IconPlusLine',
+      cmpTextStyle: 'align-self:flex-start;display:inline-flex;align-items:center;gap:4px;min-height:32px;margin:-8px 0 -6px;' /* QC 2026-11-10: dòng chữ cách badge 6h 8px (đo: trước 14px) */ + 'padding:0;border:0;background:transparent;font:500 13px/18px Inter,sans-serif;color:var(--zen-fg-accent);cursor:pointer;white-space:nowrap',
+      // QC 2026-10-21 (đợt 3): checkbox so sánh 22px khớp vào góc card (top/right 0) — góc trên-phải bo 16 = bo card, góc dưới-trái bo 8; lúc chọn nền xanh liền khối với viền xanh 2px. Trước (đợt 2): 16px cách mép 2px
+      compareBoxStyle: 'position:absolute;z-index:5;display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:0;cursor:pointer;transition:opacity 120ms ease,background-color 120ms ease;color:var(--zen-fg-inverse);' + (compared ? 'top:0;right:0;width:22px;height:22px;border-radius:0 16px 0 8px;border:0;background:var(--zen-brand)' : 'top:8px;right:8px;width:16px;height:16px;border-radius:4px;border:1.5px solid var(--zen-fg-disabled);background:var(--zen-bg)'), // QC 2026-10-21 (đợt 4): CHƯA chọn = ô 16px cách trên/phải 8px; ĐÃ chọn giữ kiểu khớp góc card (đợt 3)
+      open: () => app.go('#/pdp/' + p.id),
+      ...this.aiVals(p, app),
+      vidOn: !!this.state.vid, vidRef: this.vidRef, cardEnter: this.cardEnter,
+      compare: (e) => { e.stopPropagation(); app.toggleCompare(p); },
+    };
+  }
+}
+</script>
+</body>
+</html>

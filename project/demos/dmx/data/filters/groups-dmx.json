@@ -1,0 +1,4432 @@
+{
+ "tivi": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Samsung",
+    "LG",
+    "Tcl",
+    "Sony",
+    "Toshiba",
+    "Xiaomi",
+    "Aqua",
+    "Hisense",
+    "Haier"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 5 triệu",
+    "Từ 5tr - 7tr",
+    "Từ 7tr - 10tr",
+    "Từ 10tr - 15tr",
+    "Từ 15tr - 30tr",
+    "Từ 30tr - 50tr",
+    "Từ 50tr - 85tr",
+    "Trên 85 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     4999999
+    ],
+    [
+     5000000,
+     7000000
+    ],
+    [
+     7000000,
+     10000000
+    ],
+    [
+     10000000,
+     15000000
+    ],
+    [
+     15000000,
+     30000000
+    ],
+    [
+     30000000,
+     50000000
+    ],
+    [
+     50000000,
+     85000000
+    ],
+    [
+     85000000,
+     10000000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Kích cỡ màn hình",
+   "type": 1,
+   "attr": "screen_size_filter_master",
+   "opts": [
+    "27 inch",
+    "32 inch",
+    "40 inch",
+    "43 inch",
+    "50 inch",
+    "55 inch",
+    "58 inch",
+    "65 inch",
+    "70 inch",
+    "Từ 75 - 85 inch",
+    "Trên 85 inch"
+   ]
+  },
+  {
+   "name": "Độ phân giải",
+   "type": 1,
+   "attr": "resolution_filter_master",
+   "opts": [
+    "HD",
+    "Full HD",
+    "2K",
+    "4K"
+   ]
+  },
+  {
+   "name": "Loại Tivi",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Smart",
+    "Tivi Android",
+    "Google Tivi",
+    "Tivi OLED",
+    "Tivi Mini LED",
+    "Tivi QD-Mini LED",
+    "Tivi Micro LED",
+    "Tivi True RGB",
+    "Tivi Neo QLED",
+    "Tivi QLED",
+    "Tivi Micro RGB",
+    "Tivi ULED",
+    "Tivi NanoCell",
+    "Tivi thiết kế đặc biệt",
+    "Tivi Mini RGB"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Tìm kiếm bằng giọng nói tiếng Việt",
+    "Chơi game trên tivi",
+    "Đ.khiển giọng nói không Remote",
+    "Chia sẻ màn hình điện thoại lên tivi",
+    "Trợ lý ảo Google Assistant",
+    "Điều khiển bằng điện thoại",
+    "Tích hợp AI"
+   ]
+  },
+  {
+   "name": "Hệ điều hành",
+   "type": 1,
+   "attr": "operating_system_filter_master",
+   "opts": [
+    "Android",
+    "webOS",
+    "TizenOS",
+    "Google TV",
+    "VIDAA"
+   ]
+  },
+  {
+   "name": "Dòng tivi",
+   "type": 1,
+   "attr": "select_by_row_filter_master",
+   "opts": [
+    "Bravia XR OLED",
+    "Neo QLED",
+    "OLED evo",
+    "ULED",
+    "QD-Mini LED",
+    "Bravia XR LED",
+    "OLED",
+    "Bravia XR Mini LED",
+    "Bravia",
+    "Crystal UHD",
+    "QNED evo",
+    "QNED",
+    "Lifestyle",
+    "NanoCell",
+    "UHD",
+    "SQD-Mini LED",
+    "Micro RGB",
+    "Mini RGB",
+    "QLED"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Tivi"
+   ]
+  }
+ ],
+ "may-lanh": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Daikin",
+    "Panasonic",
+    "Aqua",
+    "Funiki",
+    "Sharp",
+    "Toshiba",
+    "Nagakawa",
+    "Casper",
+    "Comfee",
+    "Midea",
+    "LG",
+    "Tcl",
+    "Samsung",
+    "Gree",
+    "Kangaroo",
+    "Haier",
+    "Sunhouse",
+    "Hisense",
+    "Aux",
+    "Xiaomi",
+    "Livotec"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 7 triệu",
+    "Từ 7tr - 9tr",
+    "Từ 9tr - 12tr",
+    "Từ 12tr - 15tr",
+    "Từ 15tr - 20tr",
+    "Trên 20 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     7000000
+    ],
+    [
+     7000000,
+     9000000
+    ],
+    [
+     9000000,
+     12000000
+    ],
+    [
+     12000000,
+     15000000
+    ],
+    [
+     15000000,
+     20000000
+    ],
+    [
+     20000000,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Công suất làm lạnh",
+   "type": 1,
+   "attr": "output_power_filter_master",
+   "opts": [
+    "1 HP",
+    "1.5 HP",
+    "2 HP",
+    "2.5 HP",
+    "Trên 2.5 HP"
+   ]
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Máy lạnh 1 chiều (chỉ làm lạnh)",
+    "Máy lạnh 2 chiều (có sưởi ấm)",
+    "Dàn nóng multi",
+    "Dàn lạnh multi"
+   ]
+  },
+  {
+   "name": "Kiểu dáng",
+   "type": 1,
+   "attr": "style_filter_master",
+   "opts": [
+    "Máy lạnh treo tường",
+    "Máy lạnh âm trần",
+    "Máy lạnh tủ đứng",
+    "Máy lạnh multi"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Có Wifi, chỉnh bằng điện thoại",
+    "Tạo ion lọc không khí",
+    "Màn hình hiển thị nhiệt độ trên dàn lạnh",
+    "Đảo gió 4 chiều"
+   ]
+  },
+  {
+   "name": "Công nghệ Inverter",
+   "type": 1,
+   "attr": "inverter_technology_filter_master",
+   "opts": [
+    "Có Inverter",
+    "Mono (Không Inverter)"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy lạnh"
+   ]
+  }
+ ],
+ "may-giat": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Samsung",
+    "LG",
+    "Aqua",
+    "Toshiba",
+    "Panasonic",
+    "Electrolux",
+    "Casper",
+    "Sharp",
+    "Bosch",
+    "Hitachi",
+    "Hisense",
+    "Haier",
+    "Midea",
+    "Xiaomi"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 5 triệu",
+    "Từ 5tr - 7tr",
+    "Từ 7tr - 10tr",
+    "Từ 10tr - 12tr",
+    "Từ 12tr - 15tr",
+    "Trên 15 triệu"
+   ],
+   "prices": [
+    [
+     1,
+     5000000
+    ],
+    [
+     5000000,
+     7000000
+    ],
+    [
+     7000000,
+     10000000
+    ],
+    [
+     10000000,
+     12000000
+    ],
+    [
+     12000000,
+     15000000
+    ],
+    [
+     15000000,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại máy giặt",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Cửa ngang",
+    "Cửa trên",
+    "Tủ chăm sóc quần áo",
+    "Tháp giặt sấy",
+    "Máy giặt sấy"
+   ]
+  },
+  {
+   "name": "Khối lượng giặt",
+   "type": 1,
+   "attr": "main_load_filter_master",
+   "opts": [
+    "Dưới 8 Kg",
+    "Từ 8 - 9 Kg",
+    "Từ 9.5 - 10 Kg",
+    "Từ 10.5 - 11 Kg",
+    "Từ 11.5 - 12.5 Kg",
+    "Từ 13 Kg trở lên",
+    "Trên 10 kg"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Chạy êm và bền (truyền động trực tiếp)",
+    "Inverter tiết kiệm điện",
+    "Giặt nước nóng",
+    "Giặt hơi nước",
+    "Giặt đồ trẻ em",
+    "Thêm đồ khi đang giặt",
+    "Tự động phân bổ nước giặt và nước xả",
+    "Giặt AI thông minh"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy giặt"
+   ]
+  }
+ ],
+ "tu-lanh": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Samsung",
+    "LG",
+    "Aqua",
+    "Toshiba",
+    "Panasonic",
+    "Sharp",
+    "Funiki",
+    "Hitachi",
+    "Midea",
+    "Hisense",
+    "Xiaomi",
+    "Haier"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 8 triệu",
+    "Từ 8 - 12 triệu",
+    "Từ 12 - 15 triệu",
+    "Từ 15 - 20 triệu",
+    "Từ 20 - 30 triệu",
+    "Trên 30 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     8000000
+    ],
+    [
+     8000000,
+     12000000
+    ],
+    [
+     12000000,
+     15000000
+    ],
+    [
+     15000000,
+     20000000
+    ],
+    [
+     20000000,
+     30000000
+    ],
+    [
+     30000000,
+     130000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Dung tích",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "Trên 650 lít",
+    "Từ 551 - 650 lít",
+    "Từ 501 - 550 lít",
+    "Từ 401 - 500 lít",
+    "Từ 351 - 400 lít",
+    "Từ 301 - 350 lít",
+    "Từ 201 - 300 lít",
+    "Dưới 200 lít"
+   ]
+  },
+  {
+   "name": "Kiểu tủ",
+   "type": 1,
+   "attr": "style_filter_master",
+   "opts": [
+    "Side by Side",
+    "Tủ nhiều cửa",
+    "Mini",
+    "Ngăn đá trên",
+    "Ngăn đá dưới",
+    "Tủ âm tường"
+   ]
+  },
+  {
+   "name": "Số cánh cửa",
+   "type": 1,
+   "attr": "number_of_doors_filter_master",
+   "opts": [
+    "6 cánh",
+    "5 cánh",
+    "4 cánh",
+    "3 cánh",
+    "2 cánh",
+    "1 cánh"
+   ]
+  },
+  {
+   "name": "Công nghệ Inverter",
+   "type": 1,
+   "attr": "inverter_type_filter_master",
+   "opts": [
+    "Tủ lạnh Inverter",
+    "Tủ lạnh thường"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Mặt gương sang trọng",
+    "Ngăn bảo quản thịt cá không cần rã đông",
+    "Làm đá tự động",
+    "Lấy đá ngoài",
+    "Lấy nước ngoài tiện lợi",
+    "Hai dàn lạnh độc lập không lẫn mùi thực phẩm",
+    "Bảng điều khiển bên ngoài",
+    "Công nghệ Door in door",
+    "Điều khiển từ xa bằng Wifi",
+    "Chuông báo khi quên đóng cửa",
+    "Tính năng AI thông minh",
+    "Inverter tiết kiệm điện"
+   ]
+  },
+  {
+   "name": "Sản xuất tại",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Thái Lan",
+    "Việt Nam",
+    "Indonesia",
+    "Nhật Bản",
+    "Hàn Quốc",
+    "Trung Quốc"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Tủ lạnh"
+   ]
+  }
+ ],
+ "may-say-quan-ao": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Electrolux",
+    "Toshiba",
+    "LG",
+    "Samsung",
+    "Aqua",
+    "Casper",
+    "Bosch",
+    "Panasonic",
+    "Haier",
+    "Lumias",
+    "Midea",
+    "Hitachi",
+    "Hisense"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Từ 5tr - 7.5tr",
+    "Từ 7.5tr - 10tr",
+    "Từ 10tr - 13tr",
+    "Trên 13 triệu"
+   ],
+   "prices": [
+    [
+     5000000,
+     7500000
+    ],
+    [
+     7500000,
+     10000000
+    ],
+    [
+     10000000,
+     13000000
+    ],
+    [
+     13000000,
+     999999999999999
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Sấy thông hơi",
+    "Sấy bơm nhiệt"
+   ]
+  },
+  {
+   "name": "Khối lượng sấy",
+   "type": 1,
+   "attr": "main_load_filter_master",
+   "opts": [
+    "Dưới 8 kg",
+    "Từ 8 đến 10 kg",
+    "Trên 10 kg"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Úp ngược đặt lên máy giặt",
+    "Có kết nối với điện thoại",
+    "Sấy AI thông minh"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy sấy quần áo"
+   ]
+  }
+ ],
+ "may-loc-nuoc": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Karofi",
+    "Kangaroo",
+    "Sunhouse",
+    "Hòa Phát",
+    "Mutosi",
+    "Sanaky",
+    "Aosmith",
+    "Robot",
+    "Toshiba",
+    "Panasonic",
+    "Korihome",
+    "Stiebel Eltron",
+    "Kangen",
+    "Ionfarms",
+    "Livotec",
+    "Fuji Smart",
+    "Philips",
+    "Shibu",
+    "Fujihome",
+    "Tefal",
+    "Rossi",
+    "FujiE"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 5 triệu",
+    "Từ 5 - 7 triệu",
+    "Từ 7 - 15 triệu",
+    "Trên 15 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     4999999
+    ],
+    [
+     5000000,
+     6999999
+    ],
+    [
+     7000000,
+     15000000
+    ],
+    [
+     15000001,
+     300000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Nóng, lạnh",
+    "Nóng, nguội",
+    "Lọc điện giải ion kiềm",
+    "Lọc Hydrogen",
+    "Bán công nghiệp"
+   ]
+  },
+  {
+   "name": "Công nghệ lọc",
+   "type": 1,
+   "attr": "filtration_technology_filter_master",
+   "opts": [
+    "RO kết hợp điện phân (nước ion kiềm)",
+    "RO (nước tinh khiết)",
+    "Nano (nước tinh khiết có khoáng)",
+    "Điện phân (nước ion kiềm giàu Hydro)",
+    "MF (nước lọc các chất rắn, bụi bẩn lớn)",
+    "UF (nước lọc kim loại nặng, vi khuẩn mầm bệnh)"
+   ]
+  },
+  {
+   "name": "Hệ thống làm lạnh",
+   "type": 1,
+   "attr": "cooling_system_filter_master",
+   "opts": [
+    "Bằng Chip điện tử",
+    "Bằng công nghệ Block"
+   ]
+  },
+  {
+   "name": "Kiểu lắp đặt",
+   "type": 1,
+   "attr": "installation_type_filter_master",
+   "opts": [
+    "Để bàn",
+    "Lắp âm",
+    "Tủ đứng"
+   ]
+  },
+  {
+   "name": "Số lõi lọc",
+   "type": 1,
+   "attr": "number_of_filter_cores_filter_master",
+   "opts": [
+    "3 - 5 lõi",
+    "6 - 8 lõi",
+    "9 - 11 lõi",
+    "Dưới 3 lõi",
+    "Trên 11 lõi"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Tự động báo thay lõi",
+    "Giàu Hydrogen chống oxy hóa",
+    "Khóa vòi nóng an toàn",
+    "Tạo nước kiềm (Alkaline) bổ sung khoáng chất",
+    "Màn hình cảm ứng",
+    "Tự động sục rửa màng lọc RO",
+    "Hiển thị chất lượng nước trước và sau khi lọc"
+   ]
+  },
+  {
+   "name": "Nơi sản xuất",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Nhật Bản",
+    "Hàn Quốc",
+    "Việt Nam"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy lọc nước"
+   ]
+  }
+ ],
+ "may-nuoc-nong": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Ariston",
+    "Ferroli",
+    "Panasonic",
+    "Atlantic",
+    "Electrolux",
+    "Rapido",
+    "Stiebel Eltron",
+    "Rossi",
+    "Kangaroo",
+    "Tân Á ĐạI Thành",
+    "Livotec",
+    "Toshiba",
+    "Aqua"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 3 triệu",
+    "Từ 3 - 4 triệu",
+    "Từ 4 - 5 triệu",
+    "Trên 5 triệu"
+   ],
+   "prices": [
+    [
+     1,
+     2999999
+    ],
+    [
+     3000000,
+     4000000
+    ],
+    [
+     4000001,
+     5000000
+    ],
+    [
+     5000001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Gián tiếp",
+    "Trực tiếp",
+    "Năng lượng mặt trời",
+    "Trực tiếp đa điểm",
+    "Bơm nhiệt"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Bơm trợ lực",
+    "Có vòi sen đi kèm",
+    "Màn hình hiển thị nhiệt độ",
+    "Khử trùng nước bằng ion bạc"
+   ]
+  },
+  {
+   "name": "Dung tích",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "15 lít",
+    "20 lít",
+    "21 - 29 lít",
+    "30 lít",
+    "Trên 30 lít"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy nước nóng"
+   ]
+  }
+ ],
+ "may-loc-khong-khi": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Xiaomi",
+    "LG",
+    "Electrolux",
+    "Sharp",
+    "Philips",
+    "Midea",
+    "Sunhouse",
+    "Levoit",
+    "Samsung",
+    "Hitachi",
+    "Daikin",
+    "Cuckoo",
+    "Fujihome",
+    "Dreame",
+    "Acerpure",
+    "Paveden",
+    "Lock&Lock",
+    "Lumias"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 4 triệu",
+    "Từ 4 - 6 triệu",
+    "Từ 6 - 10 triệu",
+    "Trên 10 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     3999999
+    ],
+    [
+     4000000,
+     6000000
+    ],
+    [
+     6000001,
+     10000000
+    ],
+    [
+     10000001,
+     1118000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Phạm vi lọc hiệu quả",
+   "type": 1,
+   "attr": "effective_range_filter_master",
+   "opts": [
+    "Dưới 20m²",
+    "20 - 30m²",
+    "30 - 40m²",
+    "Trên 40m²"
+   ]
+  },
+  {
+   "name": "Bảng điều khiển",
+   "type": 1,
+   "attr": "control_panel_filter_master",
+   "opts": [
+    "Nút nhấn",
+    "Cảm ứng"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Tạo độ ẩm không khí",
+    "Tạo ion diệt khuẩn, nấm mốc",
+    "Có đèn UV diệt khuẩn (công nghệ UVnano™)",
+    "Sử dụng được cho xe hơi",
+    "Điều khiển bằng điện thoại",
+    "Có tích hợp quạt",
+    "Điều khiển bằng remote",
+    "Có bánh xe di chuyển",
+    "Đèn báo chất lượng không khí",
+    "Cảnh báo thay bộ lọc",
+    "Hẹn giờ",
+    "Công nghệ Inverter"
+   ]
+  },
+  {
+   "name": "Loại bụi lọc được",
+   "type": 1,
+   "attr": "type_of_dust_filter_master",
+   "opts": [
+    "Bụi siêu mịn PM0.003",
+    "Bụi siêu mịn PM0.01",
+    "Bụi siêu mịn PM0.03",
+    "Bụi siêu mịn PM0.1",
+    "Bụi siêu mịn PM0.3",
+    "Bụi mịn PM1.0",
+    "Bụi mịn PM2.5",
+    "Bụi mịn PM10"
+   ]
+  },
+  {
+   "name": "Nơi sản xuất",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Thái Lan",
+    "Hàn Quốc",
+    "Malaysia",
+    "Trung Quốc"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy lọc không khí",
+    "Quạt"
+   ]
+  }
+ ],
+ "lo-vi-song": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Toshiba",
+    "Sharp",
+    "Electrolux",
+    "Bluestone",
+    "Samsung",
+    "Panasonic",
+    "Teka",
+    "Kocher",
+    "LG"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 2 triệu",
+    "Từ 2 - 3 triệu",
+    "Trên 3 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     1999999
+    ],
+    [
+     2000000,
+     2999000
+    ],
+    [
+     3000000,
+     70000000
+    ]
+   ]
+  },
+  {
+   "name": "Loại lò",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Lò có nướng",
+    "Lò không nướng"
+   ]
+  },
+  {
+   "name": "Kiểu lắp đặt",
+   "type": 1,
+   "attr": "installation_type_filter_master",
+   "opts": [
+    "Lắp âm",
+    "Để bàn"
+   ]
+  },
+  {
+   "name": "Dung tích",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "Trên 30 lít",
+    "Từ 25 - 30 lít",
+    "Dưới 25 lít"
+   ]
+  },
+  {
+   "name": "Chức năng khác",
+   "type": 1,
+   "attr": "other_functions_filter_master",
+   "opts": [
+    "Nấu (món canh, kho)",
+    "Rã đông nhanh",
+    "Nướng kết hợp vi sóng (3 chương trình nướng tùy chọn)",
+    "Nướng kết hợp vi sóng",
+    "Hấp"
+   ]
+  },
+  {
+   "name": "Bảng điều khiển",
+   "type": 1,
+   "attr": "control_panel_filter_master",
+   "opts": [
+    "Nút vặn",
+    "Nút nhấn điện tử",
+    "Cảm ứng"
+   ]
+  },
+  {
+   "name": "Ngôn ngữ",
+   "type": 1,
+   "attr": "language_filter_master",
+   "opts": [
+    "Tiếng Việt",
+    "Tiếng Anh"
+   ]
+  },
+  {
+   "name": "Sản xuất tại",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Thái Lan",
+    "Malaysia",
+    "Bồ Đào Nha",
+    "Trung Quốc"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Chuông báo khi nấu xong",
+    "Khóa bảng điều khiển",
+    "Inverter tiết kiệm điện",
+    "Hẹn giờ nấu",
+    "Nấu tự động",
+    "Lò không dùng đĩa xoay"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Lò vi sóng"
+   ]
+  }
+ ],
+ "may-rua-chen": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Bosch",
+    "Electrolux",
+    "Hafele",
+    "Junger",
+    "Comfee",
+    "Hitachi",
+    "Panasonic",
+    "Toshiba",
+    "Haier",
+    "LG",
+    "Aqua"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 10 triệu",
+    "Từ 10 - 20 triệu",
+    "Trên 20 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     10000000
+    ],
+    [
+     10000001,
+     20000000
+    ],
+    [
+     20000001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "type_of_machine_filter_master",
+   "opts": [
+    "Máy rửa chén mini",
+    "Máy rửa chén độc lập",
+    "Máy rửa chén âm tủ"
+   ]
+  },
+  {
+   "name": "Số chén bát rửa được",
+   "type": 1,
+   "attr": "number_of_dishes_washed_filter_master",
+   "opts": [
+    "16 bộ (4 bữa ăn Việt)",
+    "10 - 15 bộ (3 - 5 bữa ăn Việt)",
+    "6 - 8 bộ (2 - 3 bữa ăn Việt)"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Màn hình hiển thị thời gian rửa",
+    "Chế độ rửa nửa tải (Half Load)",
+    "Hoạt động êm (ồn <50dB)",
+    "Có sấy",
+    "Rửa nước nóng",
+    "Khoá trẻ em",
+    "Rửa AI thông minh",
+    "Thay đổi chiều cao khay rửa",
+    "Đèn báo hết muối & chất tẩy rửa",
+    "Có chương trình rửa nhanh",
+    "Điều khiển bằng điện thoại"
+   ]
+  },
+  {
+   "name": "Nơi sản xuất",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Trung Quốc",
+    "Đức",
+    "Thổ Nhĩ Kỳ",
+    "Ba Lan"
+   ]
+  },
+  {
+   "name": "Bảng điều khiển",
+   "type": 1,
+   "attr": "control_panel_filter_master",
+   "opts": [
+    "Cảm ứng",
+    "Nút nhấn"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy rửa chén"
+   ]
+  }
+ ],
+ "robot-hut-bui": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Xiaomi",
+    "Ecovacs",
+    "Dreame",
+    "Samsung",
+    "Roborock",
+    "Lydsto",
+    "Shimono",
+    "Midea",
+    "Hitachi",
+    "Kangaroo",
+    "Eufy"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 5 triệu",
+    "Từ 5 - 10 triệu",
+    "Từ 10 - 15 triệu",
+    "Trên 15 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     4999999
+    ],
+    [
+     5000000,
+     10000000
+    ],
+    [
+     10000001,
+     15000000
+    ],
+    [
+     15000001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Lực hút",
+   "type": 1,
+   "attr": "gravitational_force_filter_master",
+   "opts": [
+    "Trên 20000 Pa",
+    "10001 - 20000 Pa",
+    "5001 - 10000 Pa",
+    "2001 - 5000 Pa",
+    "Từ dưới 2000 Pa"
+   ]
+  },
+  {
+   "name": "Diện tích sử dụng",
+   "type": 1,
+   "attr": "usable_area_filter_master",
+   "opts": [
+    "Trên 500m²",
+    "200 - 500m²",
+    "Dưới 200m²"
+   ]
+  },
+  {
+   "name": "Số bản đồ tối đa",
+   "type": 1,
+   "attr": "maximum_number_of_maps_filter_master",
+   "opts": [
+    "5",
+    "4",
+    "3"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Tự động giặt",
+    "Tự động sấy",
+    "Chống rối tóc",
+    "Vượt vật cản cao",
+    "Tự động đổ bụi",
+    "Hỗ trợ lắp thêm thiết bị cấp nước tự động",
+    "Theo dõi video qua camera trên thiết bị",
+    "Gọi video",
+    "Tích hợp trợ lý giọng nói thông minh",
+    "Vừa hút vừa lau nhà"
+   ]
+  },
+  {
+   "name": "Sản xuất tại",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Việt Nam",
+    "Trung Quốc",
+    "Hồng Kông"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Robot hút bụi"
+   ]
+  }
+ ],
+ "noi-com-dien": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Toshiba",
+    "Sunhouse",
+    "Sharp",
+    "Bluestone",
+    "Panasonic",
+    "Kangaroo",
+    "Cuckoo",
+    "Delites",
+    "Tefal",
+    "Tiger",
+    "Philips",
+    "Midea",
+    "Bear",
+    "Lock&Lock",
+    "Gaabor",
+    "Nagakawa",
+    "Aqua",
+    "Unie",
+    "Paveden",
+    "Fujihome",
+    "Joyoung",
+    "Livotec",
+    "Zojirushi"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 700 ngàn",
+    "700 ngàn - 1 triệu",
+    "Từ 1 - 1.7 triệu",
+    "Từ 1.7 - 2.5 triệu",
+    "Từ 2.5 - 3.5 triệu",
+    "Từ 3.5 - 7 triệu",
+    "Trên 7 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     699999
+    ],
+    [
+     700000,
+     999999
+    ],
+    [
+     1000000,
+     1700000
+    ],
+    [
+     1700001,
+     2500000
+    ],
+    [
+     2500001,
+     3500000
+    ],
+    [
+     3500001,
+     7000000
+    ],
+    [
+     7000001,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại nồi",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Nồi mini",
+    "Nồi điện tử",
+    "Nồi cao tần",
+    "Nồi nắp rời",
+    "Nồi nắp gài",
+    "Nồi điện tử áp suất",
+    "Nồi cơm áp suất cao tần"
+   ]
+  },
+  {
+   "name": "Dung tích",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "Dưới 1 lít (1 - 2 người)",
+    "Từ 1 - 1.5 lít (2 - 4 người)",
+    "Từ 1.8 - 2 lít (4 - 6 người)",
+    "Từ 2.2 - 3.1 lít (6 - 8 người)",
+    "Từ 5 lít trở lên (trên 8 người)"
+   ]
+  },
+  {
+   "name": "Chất liệu lòng nồi",
+   "type": 1,
+   "attr": "inner_material_filter_master",
+   "opts": [
+    "Nhôm phủ chống dính",
+    "Nhôm không chống dính",
+    "Hợp kim chống dính",
+    "Thép phủ chống dính",
+    "Sắt phủ chống dính",
+    "inox không chống dính",
+    "Gốm",
+    "Gang phủ chống dính"
+   ]
+  },
+  {
+   "name": "Nơi sản xuất",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Nhật Bản",
+    "Thái Lan",
+    "Hàn Quốc",
+    "Việt Nam",
+    "Indonesia",
+    "Trung Quốc",
+    "Thái Lan/Việt Nam",
+    "Việt Nam/Trung Quốc"
+   ]
+  },
+  {
+   "name": "Chức năng nấu khác",
+   "type": 1,
+   "attr": "other_cooking_functions_filter_master",
+   "opts": [
+    "Nấu cháo",
+    "Nấu canh",
+    "Luộc trứng",
+    "Làm bánh",
+    "Nấu súp",
+    "Gạo lứt",
+    "Gạo trộn/Cơm trộn",
+    "Bánh mì"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Nồi cơm điện"
+   ]
+  }
+ ],
+ "quat": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Senko",
+    "Asia",
+    "Midea",
+    "Toshiba",
+    "Vinawind",
+    "Sunhouse",
+    "Ac",
+    "Mitsubishi Electric",
+    "Tefal",
+    "Kangaroo",
+    "Lifan",
+    "Sharp",
+    "Philips",
+    "Avan",
+    "Kdk",
+    "Comfee",
+    "Rapido",
+    "Hitachi",
+    "Daikiosan",
+    "Xiaomi",
+    "Aqua",
+    "Magic",
+    "Fujihome",
+    "Gaabor",
+    "Lumias",
+    "Lock&Lock",
+    "Acerpure",
+    "Magic Eco",
+    "Paveden",
+    "Boss",
+    "Duxton",
+    "Levoit",
+    "Livotec",
+    "Deerma",
+    "SUNTEK",
+    "Kalite"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 300 ngàn",
+    "Dưới 2 triệu",
+    "Từ 300 - 500 ngàn",
+    "Từ 500 ngàn - 1 triệu",
+    "Từ 1 - 2 triệu",
+    "Trên 2 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     299999
+    ],
+    [
+     -1,
+     1999999
+    ],
+    [
+     300000,
+     499999
+    ],
+    [
+     500000,
+     999999
+    ],
+    [
+     1000000,
+     1999999
+    ],
+    [
+     2000001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Loại quạt",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Quạt treo tường",
+    "Quạt đứng",
+    "Quạt sạc điện",
+    "Quạt hộp",
+    "Quạt bàn",
+    "Quạt lửng",
+    "Quạt sàn",
+    "Quạt không cánh",
+    "Quạt tuần hoàn",
+    "Quạt tháp",
+    "Quạt năng lượng mặt trời"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Có remote",
+    "Hẹn giờ tắt",
+    "DC Inverter tiết kiệm điện",
+    "Có đèn LED",
+    "Điều chỉnh được chiều cao"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Quạt",
+    "Máy lọc không khí"
+   ]
+  }
+ ],
+ "bep-tu": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Sunhouse",
+    "Hafele",
+    "Pramie",
+    "Junger",
+    "Kangaroo",
+    "Bluestone",
+    "Toshiba",
+    "Electrolux",
+    "Ava",
+    "Bosch",
+    "Hawonkoo",
+    "Midea",
+    "Kaff",
+    "Rapido",
+    "Teka",
+    "Malloca",
+    "Comfee",
+    "Nagakawa",
+    "Makano",
+    "Lock&Lock",
+    "Sakura",
+    "Fujihome",
+    "Kocher",
+    "Torino",
+    "Kalite",
+    "Elmich",
+    "Aqua",
+    "Panasonic",
+    "Magic",
+    "Livotec",
+    "Hòa Phát",
+    "Philips",
+    "Kalpen",
+    "Joyoung"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 1 triệu",
+    "Từ 1 - 2 triệu",
+    "Từ 2 - 5 triệu",
+    "Từ 5 - 10 triệu",
+    "Từ 10 - 15 triệu",
+    "Trên 15 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     999999
+    ],
+    [
+     1000000,
+     2000000
+    ],
+    [
+     2000000,
+     4999999
+    ],
+    [
+     5000000,
+     9999999
+    ],
+    [
+     10000000,
+     14999999
+    ],
+    [
+     15000000,
+     99999999
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại bếp",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Bếp từ đơn",
+    "Bếp từ đôi",
+    "Bếp từ 3 vùng nấu trở lên",
+    "Bếp từ hồng ngoại",
+    "Bếp từ kết hợp ga"
+   ]
+  },
+  {
+   "name": "Kiểu lắp đặt",
+   "type": 1,
+   "attr": "installation_type_filter_master",
+   "opts": [
+    "Lắp âm",
+    "Lắp dương",
+    "Vừa lắp âm vừa lắp dương"
+   ]
+  },
+  {
+   "name": "Số vùng nấu",
+   "type": 1,
+   "attr": "number_of_cooking_zones_filter_master",
+   "opts": [
+    "2 vùng nấu",
+    "1 vùng nấu",
+    "3 vùng nấu",
+    "Từ 4 vùng nấu trở lên"
+   ]
+  },
+  {
+   "name": "Công suất",
+   "type": 1,
+   "attr": "output_power_filter_master",
+   "opts": [
+    "Dưới 2500W",
+    "Từ 2500 - dưới 3500W",
+    "Từ 3500 - dưới 4500W",
+    "Từ 4500 - dưới 5000W",
+    "Từ 5000 - 7000W",
+    "Trên 7000W"
+   ]
+  },
+  {
+   "name": "Sản xuất tại",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Việt Nam",
+    "Tây Ban Nha",
+    "Đức",
+    "Trung Quốc",
+    "Thái Lan",
+    "Malaysia",
+    "Ý"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Công nghệ Inverter tiết kiệm điện",
+    "Bảng điều khiển cảm ứng trượt",
+    "Tặng kèm nồi"
+   ]
+  },
+  {
+   "name": "Tính năng an toàn",
+   "type": 1,
+   "attr": "safety_features_filter_master",
+   "opts": [
+    "Tự ngắt khi bếp nóng quá tải",
+    "Cảnh báo mặt bếp nóng",
+    "Cảnh báo khi không có nồi",
+    "Khóa bảng điều khiển",
+    "Tự ngắt khi nước tràn đến bảng điều khiển"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Bếp từ",
+    "Bếp hồng ngoại"
+   ]
+  }
+ ],
+ "noi-chien-khong-dau": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Rapido",
+    "Sunhouse",
+    "Ava",
+    "Kangaroo",
+    "Ferroli",
+    "Bluestone",
+    "Hafele",
+    "Philips",
+    "Sharp",
+    "Toshiba",
+    "Mishio",
+    "Tefal",
+    "Cuckoo",
+    "Bear",
+    "Magic",
+    "Magic Eco",
+    "Electrolux",
+    "Lock&Lock",
+    "Hawonkoo",
+    "Elmich",
+    "Kalite",
+    "Smartcook",
+    "Joyoung",
+    "Xiaomi",
+    "Gaabor",
+    "Fujihome",
+    "Paveden",
+    "Bosch",
+    "LUMIAS"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 2 triệu",
+    "Từ 2 - 3 triệu",
+    "Từ 3 - 4 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     1999999
+    ],
+    [
+     2000000,
+     2999999
+    ],
+    [
+     3000000,
+     4000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Dung tích sử dụng",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "Trên 10 lít",
+    "Từ 5 - 10 lít",
+    "Dưới 5 lít"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Nồi chiên không dầu",
+    "Lò chiên không dầu",
+    "Nồi chiên không dầu hơi nước"
+   ]
+  },
+  {
+   "name": "Bảng điều khiển",
+   "type": 1,
+   "attr": "control_panel_filter_master",
+   "opts": [
+    "Nút xoay",
+    "Cảm ứng"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Công nghệ gia nhiệt kép",
+    "Có tính năng hấp",
+    "View door (Mặt trước xuyên thấu)",
+    "Nhắc đảo thực phẩm",
+    "Tự động ngắt khi kéo lòng nồi",
+    "Tự ngắt khi quá nhiệt"
+   ]
+  },
+  {
+   "name": "Chức năng nấu khác",
+   "type": 1,
+   "attr": "other_cooking_functions_filter_master",
+   "opts": [
+    "Làm bánh",
+    "Sấy khô",
+    "Hấp",
+    "Rã đông",
+    "Lên men"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Nồi chiên không dầu"
+   ]
+  }
+ ],
+ "may-say-toc": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Panasonic",
+    "Sunhouse",
+    "Flyco",
+    "Philips",
+    "Bluestone",
+    "Xiaomi",
+    "Showsee",
+    "Delites",
+    "Lock&Lock",
+    "Gaabor",
+    "Leafless",
+    "Rapido",
+    "Kalpen",
+    "Nagakawa",
+    "Elmich",
+    "Coclear",
+    "Dreame"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 300 ngàn",
+    "Từ 300 - 500 ngàn",
+    "Từ 500 - 1 triệu",
+    "Từ 1 - 1.5 triệu",
+    "Trên 1.5 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     299999
+    ],
+    [
+     300000,
+     500000
+    ],
+    [
+     500000,
+     1000000
+    ],
+    [
+     1000000,
+     1500000
+    ],
+    [
+     1500001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Công suất",
+   "type": 1,
+   "attr": "output_power_filter_master",
+   "opts": [
+    "Từ 1000 - 2000W",
+    "Trên 2000W"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Sấy ion làm mượt tóc",
+    "Có sấy mát",
+    "Đầu sấy hẹp tạo kiểu tóc",
+    "Sấy nhanh",
+    "Có móc treo",
+    "Sấy tốc độ cao"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy sấy tóc"
+   ]
+  }
+ ],
+ "may-ep-trai-cay": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Hafele",
+    "Sunhouse",
+    "Ava",
+    "Panasonic",
+    "Kangaroo",
+    "Bluestone",
+    "Philips",
+    "Tefal",
+    "Hawonkoo",
+    "Ferroli",
+    "Magic Eco",
+    "Midea",
+    "Kalite",
+    "Hommy",
+    "Elmich",
+    "Rapido",
+    "Lock&Lock",
+    "Fujihome",
+    "Joyoung"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 1 triệu",
+    "Từ 1 triệu - dưới 3 triệu",
+    "Từ 3 triệu - dưới 8 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     999999
+    ],
+    [
+     1000000,
+     2999999
+    ],
+    [
+     3000000,
+     7999999
+    ]
+   ]
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Máy ép chậm",
+    "Máy ép nhanh",
+    "Máy xay ép đa năng"
+   ]
+  },
+  {
+   "name": "Công suất",
+   "type": 1,
+   "attr": "output_power_filter_master",
+   "opts": [
+    "Dưới 200W",
+    "Từ 200 - 400W",
+    "Trên 400W"
+   ]
+  },
+  {
+   "name": "Chức năng",
+   "type": 1,
+   "attr": "function_filter_master",
+   "opts": [
+    "Ép hạt ngũ cốc",
+    "Xay sinh tố",
+    "Xay hạt",
+    "Nghiền trái cây đông lạnh làm kem"
+   ]
+  },
+  {
+   "name": "Nút chỉnh tốc độ",
+   "type": 1,
+   "attr": "speed_adjustment_knob_filter_master",
+   "opts": [
+    "Nút nhấn",
+    "Nút xoay",
+    "Cảm ứng"
+   ]
+  },
+  {
+   "name": "Chế độ an toàn",
+   "type": 1,
+   "attr": "safety_features_filter_master",
+   "opts": [
+    "Tự ngắt khi quá tải",
+    "Chốt khoá lắp đặt máy an toàn",
+    "Chỉ hoạt động khi lắp đúng khớp"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Ống tiếp nguyên liệu lớn (>50 mm)",
+    "Vòi chống nhỏ giọt",
+    "Vòi xoay 120 độ rót nước dễ dàng",
+    "Chân đế chống trượt"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy ép trái cây"
+   ]
+  }
+ ],
+ "may-xay-sinh-to": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Philips",
+    "Toshiba",
+    "Sunhouse",
+    "Panasonic",
+    "Ava",
+    "Kangaroo",
+    "Bluestone",
+    "Dmax",
+    "Crystal",
+    "Hafele",
+    "Tefal",
+    "Nagakawa",
+    "Sharp",
+    "Bear",
+    "Midea",
+    "Happycook",
+    "Bosch",
+    "Electrolux",
+    "Comfee",
+    "Comet",
+    "Lock&Lock",
+    "Gaabor",
+    "Paveden",
+    "Magic",
+    "Fujihome",
+    "Elmich",
+    "Lumias"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 1 triệu",
+    "Từ 1 - 2 triệu",
+    "Trên 2 triệu"
+   ],
+   "prices": [
+    [
+     1,
+     999999
+    ],
+    [
+     1000000,
+     1999999
+    ],
+    [
+     2000000,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Máy xay đa năng",
+    "Máy xay sinh tố",
+    "Máy xay cầm tay"
+   ]
+  },
+  {
+   "name": "Chức năng",
+   "type": 1,
+   "attr": "function_filter_master",
+   "opts": [
+    "Xay đá nhỏ",
+    "Xay sinh tố",
+    "Xay thịt",
+    "Xay hạt",
+    "Xay cháo nóng"
+   ]
+  },
+  {
+   "name": "Công suất",
+   "type": 1,
+   "attr": "output_power_filter_master",
+   "opts": [
+    "Dưới 300W",
+    "Từ 300W - dưới 600W",
+    "Từ 600W - dưới 1000W",
+    "Từ 1000W trở lên"
+   ]
+  },
+  {
+   "name": "Chất liệu cối xay",
+   "type": 1,
+   "attr": "body_material_filter_master",
+   "opts": [
+    "Nhựa",
+    "Thuỷ tinh"
+   ]
+  },
+  {
+   "name": "Dung tích",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "Dưới 1 lít",
+    "Từ 1 đến 1.5 lít",
+    "Trên 1.5 lít"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Có lưới lọc bã",
+    "Có chế độ vệ sinh cối xay nhanh",
+    "Có nắp nhỏ cho nguyên liệu"
+   ]
+  },
+  {
+   "name": "Tính năng an toàn",
+   "type": 1,
+   "attr": "safety_features_filter_master",
+   "opts": [
+    "Tự ngắt khi quá tải",
+    "Chỉ hoạt động khi lắp cối vừa thân máy",
+    "Khoá nắp chống trào khi xay"
+   ]
+  },
+  {
+   "name": "Thương hiệu của",
+   "type": 1,
+   "attr": "brand_of_filter_master",
+   "opts": [
+    "Nhật Bản",
+    "Việt Nam",
+    "Hà Lan",
+    "Trung Quốc"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy xay sinh tố"
+   ]
+  }
+ ],
+ "may-hut-bui": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Electrolux",
+    "Hitachi",
+    "Panasonic",
+    "Samsung",
+    "Deerma",
+    "Midea",
+    "Philips",
+    "Dreame",
+    "Comfee",
+    "Rapido",
+    "Xiaomi",
+    "Shimono",
+    "LG",
+    "Tineco",
+    "Lock&Lock",
+    "Aqua",
+    "Bear",
+    "Fujihome",
+    "Gaabor",
+    "Raf",
+    "Magic",
+    "Unie",
+    "Roborock",
+    "Kalpen",
+    "Kalite",
+    "Sharp",
+    "Bosch",
+    "Paveden"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 1 triệu",
+    "Từ 1 - 2 triệu",
+    "Từ 2 - 3 triệu",
+    "Từ 3 - 5 triệu",
+    "Từ 5 - 7 triệu",
+    "Từ 7 - 10 triệu",
+    "Trên 10 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     999999
+    ],
+    [
+     1000000,
+     1999999
+    ],
+    [
+     2000000,
+     2999999
+    ],
+    [
+     3000000,
+     4999999
+    ],
+    [
+     5000000,
+     6999999
+    ],
+    [
+     7000000,
+     10000000
+    ],
+    [
+     10000001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Máy hút bụi cầm tay",
+    "Máy hút bụi mini",
+    "Máy hút bụi đệm giường",
+    "Máy hút bụi không dây",
+    "Máy hút bụi lau nhà",
+    "Máy hút bụi dạng hộp",
+    "Máy hút bụi cho xe hơi",
+    "Máy hút bụi công nghiệp"
+   ]
+  },
+  {
+   "name": "Công suất hoạt động",
+   "type": 1,
+   "attr": "operating_capacity_filter_master",
+   "opts": [
+    "Trên 2000W",
+    "Từ 1000 - 2000W",
+    "Dưới 1000W"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Có chức năng thổi bụi",
+    "Làm sạch & diệt khuẩn bằng hơi nước nhiệt độ cao",
+    "Chống lông, tóc rối",
+    "Đèn UV diệt khuẩn",
+    "Điều chỉnh sức hút bụi",
+    "Tự đứng"
+   ]
+  },
+  {
+   "name": "Khoang chứa",
+   "type": 1,
+   "attr": "dust_compartment_filter_master",
+   "opts": [
+    "Hộp chứa",
+    "Túi chứa"
+   ]
+  },
+  {
+   "name": "Đầu hút bụi",
+   "type": 1,
+   "attr": "vacuum_cleaner_head_filter_master",
+   "opts": [
+    "Đầu hút hai chiều",
+    "Đầu hút điều chỉnh góc",
+    "Đầu hút cầm tay",
+    "Đầu hút chổi",
+    "Đầu hút khe",
+    "Đầu hút thảm",
+    "Đầu lau sàn",
+    "Đầu hút đệm",
+    "Đầu hút lông thú",
+    "Đầu hút con lăn",
+    "Đầu hút 2 in 1",
+    "Đầu hút 360 độ",
+    "Đầu hút sàn"
+   ]
+  },
+  {
+   "name": "Nơi sản xuất",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Thái Lan",
+    "Malaysia",
+    "Việt Nam",
+    "Đức",
+    "Hungary",
+    "Trung Quốc"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy hút bụi"
+   ]
+  }
+ ],
+ "ban-ui": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Elmich",
+    "Philips",
+    "Bluestone",
+    "Panasonic",
+    "Electrolux",
+    "Tefal",
+    "Sunhouse",
+    "Aqua",
+    "Paveden",
+    "Gaabor",
+    "Fujihome",
+    "Lock&Lock",
+    "Coclear",
+    "Nagakawa"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 500 ngàn",
+    "Từ 500 - 1 triệu",
+    "Từ 1 - 2 triệu",
+    "Trên 2 triệu"
+   ],
+   "prices": [
+    [
+     1,
+     499999
+    ],
+    [
+     500000,
+     1000000
+    ],
+    [
+     1000000,
+     1999999
+    ],
+    [
+     2000001,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Bàn ủi hơi nước đứng",
+    "Bàn ủi hơi nước",
+    "Bàn ủi hơi nước cầm tay",
+    "Bàn ủi khô"
+   ]
+  },
+  {
+   "name": "Công suất",
+   "type": 1,
+   "attr": "output_power_filter_master",
+   "opts": [
+    "Trên 2000W",
+    "Từ 1500 - 2000W",
+    "Dưới 1500W"
+   ]
+  },
+  {
+   "name": "Thương hiệu của",
+   "type": 1,
+   "attr": "brand_of_filter_master",
+   "opts": [
+    "Nhật Bản",
+    "Việt Nam",
+    "Pháp",
+    "Thụy Điển"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Ủi nằm",
+    "Ủi quần áo treo",
+    "Cảm biến nhiệt đóng ngắt an toàn",
+    "Không tạo vết cháy",
+    "Chống nhỏ giọt",
+    "Có rãnh cúc tiện lợi",
+    "Diệt khuẩn và loại bỏ mùi hôi"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Bàn ủi"
+   ]
+  }
+ ],
+ "binh-dun-sieu-toc": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Sunhouse",
+    "Delites",
+    "Toshiba",
+    "Bluestone",
+    "ĐiệN Quang",
+    "Philips",
+    "Midea",
+    "Hafele",
+    "Electrolux",
+    "Sharp",
+    "Ava",
+    "Kangaroo",
+    "Rapido",
+    "Lock&Lock",
+    "Hawonkoo",
+    "Bear",
+    "Hommy",
+    "Crystal",
+    "Delonghi",
+    "Elmich",
+    "Tefal",
+    "Bosch",
+    "Paveden",
+    "Magic",
+    "Nagakawa",
+    "Lumias",
+    "Magic Eco",
+    "Gaabor",
+    "Joyoung"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 300 ngàn",
+    "Từ 300 - 600 ngàn",
+    "Từ 600 - 900 ngàn",
+    "Trên 900 ngàn"
+   ],
+   "prices": [
+    [
+     1,
+     299999
+    ],
+    [
+     300000,
+     599999
+    ],
+    [
+     600000,
+     900000
+    ],
+    [
+     900001,
+     50000000
+    ]
+   ]
+  },
+  {
+   "name": "Ruột bình",
+   "type": 1,
+   "attr": "bottle_lining_filter_master",
+   "opts": [
+    "Thủy tinh",
+    "Inox 304",
+    "Inox",
+    "Inox 201",
+    "Inox 316L",
+    "Nhựa"
+   ]
+  },
+  {
+   "name": "Dung tích",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "Từ 1.8 lít trở lên",
+    "Nhỏ hơn 1.8 lít"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Giữ nhiệt khi cắm điện",
+    "Lưới lọc cặn",
+    "Có cột hiển thị mực nước",
+    "Đèn báo nước sôi",
+    "Có thể cài đặt nhiệt độ sôi của nước"
+   ]
+  },
+  {
+   "name": "Sản xuất tại",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Việt Nam",
+    "Trung Quốc"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Ấm đun siêu tốc"
+   ]
+  }
+ ],
+ "noi-ap-suat": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Philips",
+    "Sunhouse",
+    "Bluestone",
+    "Kangaroo",
+    "Tefal",
+    "Elmich",
+    "Lock&Lock",
+    "Nagakawa",
+    "Rapido",
+    "Joyoung"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 2 triệu",
+    "Từ 2 - 2.5 triệu",
+    "Trên 2.5 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     1999999
+    ],
+    [
+     2000000,
+     2500000
+    ],
+    [
+     2500001,
+     50000000
+    ]
+   ]
+  },
+  {
+   "name": "Loại nồi",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Nồi áp suất"
+   ]
+  },
+  {
+   "name": "Dung tích",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "Dưới 3 lít",
+    "Từ 3 - 5 lít",
+    "Trên 5 lít"
+   ]
+  },
+  {
+   "name": "Chất liệu lòng nồi",
+   "type": 1,
+   "attr": "inner_material_filter_master",
+   "opts": [
+    "Hợp kim nhôm",
+    "Kim loại",
+    "Inox"
+   ]
+  },
+  {
+   "name": "Chức năng nấu",
+   "type": 1,
+   "attr": "function_filter_master",
+   "opts": [
+    "Nấu cơm",
+    "Nấu cháo",
+    "Làm bánh",
+    "Ninh/Hầm"
+   ]
+  },
+  {
+   "name": "Bảng điều khiển",
+   "type": 1,
+   "attr": "control_panel_filter_master",
+   "opts": [
+    "Nút nhấn",
+    "Cảm ứng",
+    "Nút vặn",
+    "Nút nhấn và vặn",
+    "Nút vặn và cảm ứng"
+   ]
+  },
+  {
+   "name": "Chế độ an toàn",
+   "type": 1,
+   "attr": "safety_features_filter_master",
+   "opts": [
+    "Tự ngắt khi quá nhiệt",
+    "Nắp nồi không mở ra được khi có áp suất cao",
+    "Khóa an toàn giữa thân và nắp",
+    "Van xả áp tự động"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Nồi áp suất"
+   ]
+  }
+ ],
+ "lo-nuong": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Sunhouse",
+    "Sanaky",
+    "Electrolux",
+    "Sharp",
+    "Panasonic",
+    "Bosch",
+    "Toshiba",
+    "Teka",
+    "Kaff",
+    "Lock&Lock",
+    "Midea",
+    "Kalite"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 1.5 triệu",
+    "Từ 1.5 - 3 triệu",
+    "Từ 3  - 6 triệu",
+    "Trên 6 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     1499000
+    ],
+    [
+     1500000,
+     2999000
+    ],
+    [
+     3000000,
+     5999000
+    ],
+    [
+     6000000,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Loại lò nướng",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Lò nướng thùng",
+    "Lò nướng âm tủ",
+    "Bếp nướng điện"
+   ]
+  },
+  {
+   "name": "Dung tích",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "Lò nướng trên 35 lít",
+    "Lò nướng 20 - 35 lít",
+    "Dưới 20 lít"
+   ]
+  },
+  {
+   "name": "Công suất nướng",
+   "type": 1,
+   "attr": "grilling_power_filter_master",
+   "opts": [
+    "Từ 1000W - 2000W",
+    "Từ 2000W - 3000W",
+    "Trên 3000W"
+   ]
+  },
+  {
+   "name": "Bảng điều khiển",
+   "type": 1,
+   "attr": "control_panel_filter_master",
+   "opts": [
+    "Nút vặn",
+    "Cảm ứng",
+    "Nút nhấn"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Nướng xiên quay",
+    "Quạt tỏa đều nhiệt trong lò",
+    "Tự động ngắt khi quá nhiệt",
+    "Đèn trong khoang lò",
+    "Khóa bảng điều khiển"
+   ]
+  },
+  {
+   "name": "Sản xuất tại",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Việt Nam",
+    "Tây Ban Nha",
+    "Ba Lan",
+    "Ý",
+    "Trung Quốc"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Lò nướng"
+   ]
+  }
+ ],
+ "lau-dien": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Sunhouse",
+    "Bear",
+    "Kalite",
+    "Kangaroo",
+    "Lock&Lock",
+    "Bluestone",
+    "Gaabor",
+    "Unie",
+    "Elmich",
+    "Magic",
+    "Magic Eco",
+    "Joyoung",
+    "Rapido"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 500 ngàn",
+    "Từ 500 - 1 triệu",
+    "Trên 1 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     499999
+    ],
+    [
+     500000,
+     1000000
+    ],
+    [
+     1000001,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Loại nồi",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Nồi lẩu đa năng"
+   ]
+  },
+  {
+   "name": "Dung tích",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "Trên 3 lít",
+    "Từ 1.5 - 3 lít",
+    "Dưới 1.5 lít"
+   ]
+  },
+  {
+   "name": "Bảng điều khiển",
+   "type": 1,
+   "attr": "control_panel_filter_master",
+   "opts": [
+    "Cảm ứng",
+    "Nút vặn",
+    "Nút gạt"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Có xửng hấp",
+    "Tự động ngắt khi quá nhiệt",
+    "Có tay cầm chống nóng",
+    "Tự ngắt khi nước cạn"
+   ]
+  },
+  {
+   "name": "Sản xuất tại",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Trung Quốc",
+    "Việt Nam"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Lẩu điện"
+   ]
+  }
+ ],
+ "may-lam-sua-hat": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Bluestone",
+    "Tefal",
+    "Kangaroo",
+    "Rapido",
+    "Magic",
+    "Lock&Lock",
+    "Kalite",
+    "Unie",
+    "Midea",
+    "Bear",
+    "Joyoung",
+    "Sunhouse",
+    "Panasonic",
+    "Aqua",
+    "Hafele",
+    "Fujihome",
+    "Elmich",
+    "Lumias"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy làm sữa hạt"
+   ]
+  }
+ ],
+ "may-hut-mui": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Pramie",
+    "Sunhouse",
+    "Hafele",
+    "Kangaroo",
+    "Junger",
+    "Bluestone",
+    "Electrolux",
+    "Bosch",
+    "Hawonkoo",
+    "Sakura",
+    "Malloca",
+    "Kaff",
+    "Teka",
+    "Modena",
+    "Kocher",
+    "Panasonic",
+    "Comfee",
+    "Nagakawa",
+    "Hoà Phát",
+    "Livotec"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 4 triệu",
+    "Từ 4 - 6 triệu",
+    "Từ 6 - 8 triệu",
+    "Từ 8 - 10 triệu",
+    "Trên 10 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     3999999
+    ],
+    [
+     4000000,
+     5999999
+    ],
+    [
+     6000000,
+     7999999
+    ],
+    [
+     8000000,
+     9999999
+    ],
+    [
+     10000000,
+     100000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Máy hút mùi âm tủ",
+    "Máy hút mùi áp tường",
+    "Máy hút mùi kính cong",
+    "Máy hút mùi kính vát"
+   ]
+  },
+  {
+   "name": "Công suất hút",
+   "type": 1,
+   "attr": "suction_power_filter_master",
+   "opts": [
+    "Dưới 500 m³/h",
+    "Từ 500 m³/h trở lên"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Đèn chiếu sáng khi nấu ăn",
+    "Có than hoạt tính khử mùi"
+   ]
+  },
+  {
+   "name": "Bảng điều khiển",
+   "type": 1,
+   "attr": "control_panel_filter_master",
+   "opts": [
+    "Cảm ứng",
+    "Nút nhấn",
+    "Nút gạt cơ"
+   ]
+  },
+  {
+   "name": "Nơi sản xuất",
+   "type": 1,
+   "attr": "made_in_filter_master",
+   "opts": [
+    "Việt Nam",
+    "Đức",
+    "Trung Quốc",
+    "Thái Lan",
+    "Malaysia"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy hút mùi"
+   ]
+  }
+ ],
+ "quat-suoi": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Kangaroo",
+    "Nagakawa",
+    "Rapido",
+    "Bear",
+    "Benny",
+    "Fujihome",
+    "Kalite",
+    "FUJIE",
+    "Hydrus",
+    "Sunhouse",
+    "Lumias"
+   ]
+  },
+  {
+   "name": "Loại quạt",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Quạt sưởi hồng ngoại",
+    "Quạt sưởi đèn halogen",
+    "Quạt sưởi gốm"
+   ]
+  },
+  {
+   "name": "Công suất",
+   "type": 1,
+   "attr": "output_power_filter_master",
+   "opts": [
+    "2000W trở lên",
+    "Từ 1000 - 2000W",
+    "Dưới 1000W"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Điều khiển từ xa",
+    "Công nghệ sưởi ấm không đốt oxy"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Quạt sưởi"
+   ]
+  }
+ ],
+ "may-xay-thit": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Mishio",
+    "Philips",
+    "Delites",
+    "Ava",
+    "Magic Eco",
+    "Bear",
+    "Sunhouse",
+    "Rapido",
+    "Gaabor",
+    "Magic",
+    "Lock&Lock",
+    "Unie",
+    "Elmich",
+    "Kalpen",
+    "Bosch",
+    "Kangaroo",
+    "Inochi"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 600 ngàn",
+    "Từ 600 - 900 ngàn"
+   ],
+   "prices": [
+    [
+     -1,
+     599999
+    ],
+    [
+     600000,
+     899999
+    ]
+   ]
+  },
+  {
+   "name": "Loại máy",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Máy xay thịt đa năng",
+    "Máy xay thịt mini"
+   ]
+  },
+  {
+   "name": "Công suất",
+   "type": 1,
+   "attr": "output_power_filter_master",
+   "opts": [
+    "200W",
+    "250W",
+    "300W",
+    "350W",
+    "400W",
+    "450W",
+    "500W"
+   ]
+  },
+  {
+   "name": "Dung tích",
+   "type": 1,
+   "attr": "capacity_filter_master",
+   "opts": [
+    "Dưới 1.5 lít",
+    "Từ 1.5 đến dưới 2 lít",
+    "Từ 2 lít trở lên"
+   ]
+  },
+  {
+   "name": "Chất liệu cối xay",
+   "type": 1,
+   "attr": "body_material_filter_master",
+   "opts": [
+    "Thủy tinh",
+    "Inox",
+    "Nhựa"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Chân đế chống trượt",
+    "Tự ngắt khi quá tải",
+    "Chỉ hoạt động khi lắp cối vừa thân máy"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Máy xay thịt"
+   ]
+  }
+ ],
+ "dien-thoai": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Samsung",
+    "iPhone (Apple)",
+    "OPPO",
+    "Xiaomi",
+    "Motorola",
+    "vivo",
+    "Xphone",
+    "realme",
+    "HONOR",
+    "Nothing Phone",
+    "Tecno",
+    "Nokia",
+    "Masstel",
+    "Mobell",
+    "Nubia"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 2 triệu",
+    "Từ 2 - 4 triệu",
+    "Từ 4 - 7 triệu",
+    "Từ 7 - 13 triệu",
+    "Từ 13 - 20 triệu",
+    "Trên 20 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     1999999
+    ],
+    [
+     2000000,
+     4000000
+    ],
+    [
+     4000001,
+     7000000
+    ],
+    [
+     7000001,
+     13000000
+    ],
+    [
+     13000001,
+     20000000
+    ],
+    [
+     20000001,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Chọn theo dòng",
+   "type": 1,
+   "attr": "select_by_row_filter_master",
+   "opts": [
+    "N Series",
+    "X Series",
+    "Dòng 17 Series",
+    "Play Series",
+    "Find N Series",
+    "Redmi Note 17",
+    "iPhone Duo",
+    "Redmi Note 15",
+    "iPhone 18 (Pro Max/Pro)",
+    "iPhone 17 (Pro Max/Pro/e)",
+    "Galaxy S26 series",
+    "iPhone Air",
+    "Redmi Series",
+    "POCO Series",
+    "Galaxy AI",
+    "iPhone 16 (Plus/Pro/Pro Max/e)",
+    "Galaxy S25 series",
+    "iPhone 15 (Plus, Pro, Pro Max)",
+    "Galaxy Z (Màn hình gập)",
+    "Galaxy S",
+    "Galaxy A",
+    "X Series",
+    "V Series",
+    "Y Series",
+    "A Series",
+    "Find X Series",
+    "Reno Series"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Android",
+    "iPhone (iOS)",
+    "Điện thoại AI",
+    "Điện thoại gập",
+    "Điện thoại phổ thông"
+   ]
+  },
+  {
+   "name": "Nhu cầu",
+   "type": 1,
+   "attr": "demand_filter_master",
+   "opts": [
+    "Chơi game / Cấu hình cao",
+    "Pin khủng trên 7000 mAh",
+    "Chụp ảnh, quay phim",
+    "Livestream",
+    "Mỏng nhẹ"
+   ]
+  },
+  {
+   "name": "RAM",
+   "type": 1,
+   "attr": "ram_filter_master",
+   "opts": [
+    "3 GB",
+    "4 GB",
+    "6 GB",
+    "8 GB",
+    "12 GB",
+    "16 GB"
+   ]
+  },
+  {
+   "name": "Độ phân giải",
+   "type": 1,
+   "attr": "resolution_filter_master",
+   "opts": [
+    "QQVGA",
+    "QVGA",
+    "HD+",
+    "Full HD+",
+    "1.5K",
+    "1.5K+",
+    "2K+",
+    "QXGA+",
+    "Retina (iPhone)"
+   ]
+  },
+  {
+   "name": "Tần số quét",
+   "type": 1,
+   "attr": "scanning_frequency_filter_master",
+   "opts": [
+    "60 Hz",
+    "90 Hz",
+    "120 Hz",
+    "144 Hz",
+    "165 Hz",
+    "185 Hz"
+   ]
+  },
+  {
+   "name": "Dung lượng lưu trữ",
+   "type": 1,
+   "attr": "storage_capacity_filter_master",
+   "opts": [
+    "1 TB",
+    "64 GB",
+    "128 GB",
+    "256 GB",
+    "512 GB"
+   ]
+  },
+  {
+   "name": "Pin & sạc",
+   "type": 1,
+   "attr": "batteries_chargers_filter_master",
+   "opts": [
+    "Sạc nhanh (từ 20W)",
+    "Sạc siêu nhanh (từ 60W)",
+    "Sạc không dây"
+   ]
+  },
+  {
+   "name": "Tính năng đặc biệt",
+   "type": 1,
+   "attr": "special_features_filter_master",
+   "opts": [
+    "Chỉnh ảnh AI",
+    "Hỗ trợ 5G",
+    "Kháng nước, bụi",
+    "Bảo mật khuôn mặt 3D",
+    "Công nghệ NFC"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Điện thoại"
+   ]
+  }
+ ],
+ "tai-nghe": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Philips",
+    "Apple",
+    "AVA+",
+    "Xiaomi",
+    "OPPO",
+    "Samsung",
+    "HAVIT",
+    "Baseus",
+    "JBL",
+    "realme",
+    "Sony",
+    "Marshall",
+    "Soundpeats",
+    "Soul",
+    "Asus",
+    "HP HyperX",
+    "Zadez",
+    "Shokz",
+    "MONSTER",
+    "SOUNARC",
+    "Denon",
+    "Beats",
+    "MozardX",
+    "Earfun",
+    "KZ",
+    "ONEODIO",
+    "AUKEY",
+    "Razer",
+    "Kieslect",
+    "Akko",
+    "Dareu",
+    "Amazfit",
+    "Machenike",
+    "Dell",
+    "EDRA",
+    "Ugreen",
+    "Alpha Works",
+    "Logitech",
+    "Sennheiser",
+    "Huawei",
+    "Rezo",
+    "Bowers & Wilkins",
+    "Corsair",
+    "Hydrus",
+    "soundcore"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 200.000đ",
+    "Từ 200.000đ - 500.000đ",
+    "Từ 500.000đ - 1 triệu",
+    "Từ 1 - 2 triệu",
+    "Từ 2 - 4 triệu",
+    "Trên 4 triệu"
+   ],
+   "prices": [
+    [
+     -1,
+     199999
+    ],
+    [
+     200000,
+     500000
+    ],
+    [
+     500001,
+     1000000
+    ],
+    [
+     1000001,
+     2000000
+    ],
+    [
+     2000001,
+     30000000
+    ],
+    [
+     4000001,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "1 bên",
+    "Bluetooth",
+    "True Wireless",
+    "Chụp tai",
+    "Gaming",
+    "Thể thao",
+    "Có dây"
+   ]
+  },
+  {
+   "name": "Công nghệ",
+   "type": 1,
+   "attr": "technology_filter_master",
+   "opts": [
+    "Dẫn truyền qua xương",
+    "Dẫn truyền qua khí",
+    "AI - Phiên dịch"
+   ]
+  },
+  {
+   "name": "Thời lượng pin tai nghe",
+   "type": 1,
+   "attr": "usage_time_filter_master",
+   "opts": [
+    "Dưới 4 tiếng",
+    "4 - 6 tiếng",
+    "6 - 8 tiếng",
+    "8 tiếng trở lên"
+   ]
+  },
+  {
+   "name": "Cổng sạc",
+   "type": 1,
+   "attr": "charging_port_filter_master",
+   "opts": [
+    "Type-C"
+   ]
+  },
+  {
+   "name": "Jack cắm",
+   "type": 1,
+   "attr": "headphone_jack_filter_master",
+   "opts": [
+    "3.5 mm",
+    "Type-C",
+    "Lightning",
+    "USB"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Âm thanh 7.1",
+    "Sạc không dây",
+    "Chống nước",
+    "Có mic đàm thoại",
+    "Chống ồn ANC",
+    "Chống ồn ENC"
+   ]
+  },
+  {
+   "name": "Dòng sản phẩm",
+   "type": 1,
+   "attr": "product_line_filter_master",
+   "opts": [
+    "AirPods",
+    "Có dây"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Tai nghe"
+   ]
+  }
+ ],
+ "camera": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Logitech",
+    "Imou",
+    "EZVIZ",
+    "TP-Link",
+    "Dahua",
+    "TIANDY",
+    "Sony",
+    "365 Selection",
+    "Mercusys",
+    "Hãng khác"
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Camera trong nhà",
+    "Camera ngoài trời",
+    "Camera năng lượng mặt trời",
+    "Camera 4G",
+    "Camera AI",
+    "Webcam",
+    "Camera quan sát thú cưng"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Phát hiện chuyển động",
+    "Phát hiện con người",
+    "Phát hiện tiếng khóc",
+    "Theo dõi chuyển động",
+    "Gửi cảnh báo đến điện thoại",
+    "Đàm thoại 2 chiều",
+    "Chế độ quan sát ban đêm có màu",
+    "Cuộc gọi 1 chạm",
+    "Băng tần wifi 2.4 GHz & 5 GHz",
+    "Chế độ quan sát ban đêm như ban ngày",
+    "Camera nhiều ống kính"
+   ]
+  },
+  {
+   "name": "Độ phân giải",
+   "type": 1,
+   "attr": "resolution_filter_master",
+   "opts": [
+    "HD 720p",
+    "Full HD 1080p",
+    "2 MP",
+    "3 MP",
+    "4 MP",
+    "5 MP",
+    "6 MP",
+    "8 MP",
+    "10 MP",
+    "11 MP",
+    "13 MP"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Camera giám sát"
+   ]
+  }
+ ],
+ "phan-mem": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Microsoft",
+    "ESET",
+    "Kaspersky",
+    "VieON",
+    "Zalo",
+    "Umbalena",
+    "Airalo",
+    "Galaxy Play",
+    "Elsa",
+    "MANGO PLUS",
+    "Bluecom",
+    "Vietmap",
+    "Viettel"
+   ]
+  },
+  {
+   "name": "Loại phần mềm/Ứng dụng",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Office",
+    "Galaxy Play",
+    "Diệt Virus",
+    "eSIM du lịch",
+    "Giải trí",
+    "Windows",
+    "Vietmap"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Phần mềm"
+   ]
+  }
+ ],
+ "dich-vu-bao-duong": []
+}

@@ -1,0 +1,4442 @@
+{
+ "slug": "dong-ho-thong-minh",
+ "name": "Đồng hồ thông minh",
+ "cate_id": "55",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/dong-ho-thong-minh",
+ "total_on_site": 172,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0232391002807",
+   "model_id": "200472",
+   "cms_id": "358003",
+   "name": "Kidcare Sight S25 44.5mm dây cao su",
+   "model_name": "Đồng hồ định vị trẻ em Kidcare Sight S25",
+   "variant": "Hồng",
+   "brand": "Kidcare",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-kidcare-sight-s25",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002807-thumb530-20261116-245187ca.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1890000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 2.5 ngày",
+    "Kính cường lực",
+    "Camera 0.3MP",
+    "Kháng nước IP68"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1890000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1590000,
+     "original": 1890000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1590000,
+     "original": 1890000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 34402,
+   "sold": "Đã bán 34,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-kidcare-sight-s25",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391002807"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-kidcare-sight-s25",
+       "color": "#000000",
+       "codes": [
+        "0232391002806"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-kidcare-sight-s25",
+       "color": "#A3C3FF",
+       "codes": [
+        "0232391002808"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "code": "0232391002837",
+   "model_id": "200469",
+   "cms_id": "354255",
+   "name": "Kidcare K25 42.5mm dây silicone",
+   "model_name": "Đồng hồ định vị trẻ em Kidcare K25 4G",
+   "variant": "Đen",
+   "brand": "Kidcare",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/kidcare-k25",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002837-thumb530-20261116-93b70136.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 2.5 ngày",
+    "Kính cường lực",
+    "Camera 0.3MP",
+    "Kháng nước IPX8"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1490000,
+     "original": 1990000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1490000,
+     "original": 1990000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9177,
+   "sold": "Đã bán 9,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/kidcare-k25",
+       "color": "#000000",
+       "codes": [
+        "0232391002837"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "dong-ho-thong-minh/kidcare-k25",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391002775"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/kidcare-k25",
+       "color": "#A3C3FF",
+       "codes": [
+        "0232391002776"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "code": "0232391002883",
+   "model_id": "193425",
+   "cms_id": "366952",
+   "name": "Huawei Watch Fit 5 42.9mm dây Fluoro",
+   "model_name": "Huawei Watch Fit 5 42.9mm dây Fluoro",
+   "variant": "Dây Fluoro/Đen",
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-fit-5-42-9mm-day-fluoro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002883-thumb530-20261116-b70f579c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": 3690000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED",
+    "Kính cường lực",
+    "Nghe gọi trực tiếp",
+    "Pin ~7 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": 3690000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9167,
+   "sold": "Đã bán 9,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Dây Fluoro",
+       "url": "dong-ho-thong-minh/huawei-watch-fit-5-42-9mm-day-fluoro",
+       "codes": [
+        "0232391002883",
+        "0232391002885",
+        "0232391002884",
+        "0232391002886"
+       ]
+      },
+      {
+       "name": "Dây Nylon",
+       "url": "dong-ho-thong-minh/huawei-watch-fit-5-42-9mm-day-nylon",
+       "codes": [
+        "0232391002887"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0232391002883"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0232391002885"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0232391002884"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "color": "#A7CC8E",
+       "codes": [
+        "0232391002886"
+       ]
+      },
+      {
+       "name": "Xanh - Xám",
+       "color": "#BBC2BC",
+       "codes": [
+        "0232391002887"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "code": "0232391002888",
+   "model_id": "193426",
+   "cms_id": "366956",
+   "name": "Huawei Watch Fit 5 Pro 44.5mm dây Fluoro",
+   "model_name": "Huawei Watch Fit 5 Pro 44.5mm dây Fluoro",
+   "variant": "Dây Fluoro/Đen",
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-fit-5-pro-44-5mm-day-flour",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002888-thumb530-20261116-dff3e495.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4990000,
+   "original": 5490000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED 1.92\"",
+    "Kính Sapphire",
+    "Nghe gọi trực tiếp",
+    "Pin ~7 ngày",
+    "Điện tâm đồ ECG",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4990000,
+     "original": 5490000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2583,
+   "sold": "Đã bán 2,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Dây Fluoro",
+       "url": "dong-ho-thong-minh/huawei-watch-fit-5-pro-44-5mm-day-flour",
+       "codes": [
+        "0232391002888"
+       ]
+      },
+      {
+       "name": "Viền Titanium dây Fluoro",
+       "url": "dong-ho-thong-minh/huawei-watch-fit-5-pro-44-5mm-day-fluoro-vien-titanium-micro-arc-oxidation",
+       "codes": [
+        "0232391002890"
+       ]
+      },
+      {
+       "name": "Dây Nylon",
+       "url": "dong-ho-thong-minh/huawei-watch-fit-5-pro-44-5mm-day-nylon",
+       "codes": [
+        "0232391002889"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0232391002888"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0232391002890"
+       ]
+      },
+      {
+       "name": "Cam",
+       "color": "#FFA500",
+       "codes": [
+        "0232391002889"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "code": "0232391002701",
+   "model_id": "200459",
+   "cms_id": "340066",
+   "name": "Samsung Galaxy Watch8 LTE 40mm dây silicone",
+   "model_name": "Samsung Galaxy Watch8 LTE 40mm dây silicone",
+   "variant": "Đen",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/samsung-galaxy-watch8-lte-40mm",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002701-thumb530-20261116-ae43680a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6990000,
+   "original": 9990000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Super AMOLED 1.34\"",
+    "Kính Sapphire",
+    "Nghe gọi eSIM",
+    "Pin ~40 giờ (Khi tắt AOD)",
+    "Điện tâm đồ ECG",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6990000,
+     "original": 9990000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 6490000,
+     "original": 9990000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 6490000,
+     "original": 9990000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1151,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/samsung-galaxy-watch8-lte-40mm",
+       "color": "#000000",
+       "codes": [
+        "0232391002701"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "dong-ho-thong-minh/samsung-galaxy-watch8-lte-40mm",
+       "color": "#FBF7F4",
+       "codes": [
+        "0232391002702"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "code": "0232391002871",
+   "model_id": "200487",
+   "cms_id": "364509",
+   "name": "Huawei Watch GT Runner 2 43.5mm dây Nylon",
+   "model_name": "Huawei Watch GT Runner 2 43.5mm dây Nylon",
+   "variant": "Xanh Dương",
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-gt-runner-2-43-5mm-day-nylon",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002871-thumb530-20261116-5f135b59.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6290000,
+   "original": 8990000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "AMOLED 1.32\"",
+    "Kính cường lực Kunlun",
+    "Nghe gọi trực tiếp",
+    "Pin ~7 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6290000,
+     "original": 8990000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 484,
+   "sold": "Đã bán 481",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-runner-2-43-5mm-day-nylon",
+       "color": "#A3C3FF",
+       "codes": [
+        "0232391002871"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-runner-2-43-5mm-day-nylon",
+       "color": "#000000",
+       "codes": [
+        "0232391002873"
+       ]
+      },
+      {
+       "name": "Màu combo",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-runner-2-43-5mm-day-nylon",
+       "color": "#663DA8",
+       "codes": [
+        "0232391002872"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "code": "0232391002916",
+   "model_id": "208895",
+   "cms_id": "367947",
+   "name": "Amazfit Bip Max 49.5mm dây silicone",
+   "model_name": "Amazfit Bip Max 49.5mm dây silicone",
+   "variant": null,
+   "brand": "Amazfit",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/amazfit-bip-max-49-5mm-day-silicone",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002916-thumb530-20261116-f12686b8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": 3190000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 449.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": 3190000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 449.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 2790000,
+     "original": 3190000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 2790000,
+     "original": 3190000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 161,
+   "sold": "Đã bán 159",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0232391003001",
+   "model_id": "233738",
+   "cms_id": "371332",
+   "name": "Apple Watch SE 3 GPS 40mm viền nhôm dây thể thao 2026",
+   "model_name": "Apple Watch SE 3 GPS 40mm viền nhôm dây thể thao 2026",
+   "variant": "Viền nhôm/Ánh sao",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/apple-watch-se-3-gps-40mm-vien-nhom-day-the-thao-2026",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391003001-thumb530-20261116-f0c23ee7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "OLED",
+    "Kính Ion-X",
+    "Nghe gọi trực tiếp",
+    "Pin ~18 giờ",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 6690000,
+     "original": 6990000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 673,
+   "sold": "Đã bán 673",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Viền nhôm",
+       "url": "dong-ho-thong-minh/apple-watch-se-3-gps-40mm-vien-nhom-day-the-thao-2026",
+       "codes": [
+        "0232391003001",
+        "0232391003000"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Ánh sao",
+       "color": "#E5DDCB",
+       "codes": [
+        "0232391003001"
+       ]
+      },
+      {
+       "name": "Đêm xanh thẳm",
+       "color": "#202C3D",
+       "codes": [
+        "0232391003000"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "code": "0232391002655",
+   "model_id": "201349",
+   "cms_id": "334436",
+   "name": "Huawei Watch Fit 4 43mm dây silicone",
+   "model_name": "Huawei Watch Fit 4 43mm dây silicone",
+   "variant": "Fit 4/Đen",
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-fit-4",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002655-thumb530-20261116-37b28693.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2540000,
+   "original": 3030000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED 1.82\"",
+    "Kính cường lực",
+    "Nghe gọi trực tiếp",
+    "Pin ~7 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2540000,
+     "original": 3030000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 28787,
+   "sold": "Đã bán 28,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Fit 4",
+       "url": "dong-ho-thong-minh/huawei-watch-fit-4",
+       "codes": [
+        "0232391002655",
+        "0232391002656",
+        "0232391002657"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0232391002655"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0232391002656"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0232391002657"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "code": "0232391002844",
+   "model_id": "200480",
+   "cms_id": "362941",
+   "name": "Huawei Band 11 viền nhôm dây Fluor",
+   "model_name": "Vòng đeo tay thông minh Huawei Band 11 viền nhôm dây Fluor",
+   "variant": "Đen",
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-vien-nhom-day-cao-su",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002844-thumb530-20261116-45ef6cb2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1090000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED",
+    "Kính cường lực",
+    "Pin ~8 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1090000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5048,
+   "sold": "Đã bán 5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-vien-nhom-day-cao-su",
+       "color": "#000000",
+       "codes": [
+        "0232391002844"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-vien-nhom-day-cao-su",
+       "color": "#FBF7F4",
+       "codes": [
+        "0232391002845"
+       ]
+      },
+      {
+       "name": "Tím",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-vien-nhom-day-cao-su",
+       "color": "#A17ECC",
+       "codes": [
+        "0232391002846"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-vien-nhom-day-cao-su",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391002847"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-vien-nhom-day-cao-su",
+       "color": "#A7CC8E",
+       "codes": [
+        "0232391002848"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "code": "0232391002962",
+   "model_id": "232802",
+   "cms_id": "371218",
+   "name": "Apple Watch Series 12 GPS 42mm viền nhôm dây silicone",
+   "model_name": "Apple Watch Series 12 GPS 42mm viền nhôm dây silicone",
+   "variant": "Đồng đậm",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/apple-watch-series-12-gps-42mm-vien-nhom-day-silicone",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002962-thumb530-20261116-6a44afaf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "OLED",
+    "Nghe gọi trực tiếp",
+    "Pin ~24 giờ",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 10490000,
+     "original": 11490000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 557,
+   "sold": "Đã bán 557",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đồng đậm",
+       "url": "dong-ho-thong-minh/apple-watch-series-12-gps-42mm-vien-nhom-day-silicone",
+       "color": "#705447",
+       "codes": [
+        "0232391002962"
+       ]
+      },
+      {
+       "name": "Vàng nhạt",
+       "url": "dong-ho-thong-minh/apple-watch-series-12-gps-42mm-vien-nhom-day-silicone",
+       "color": "#FEFCF5",
+       "codes": [
+        "0232391002963"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/apple-watch-series-12-gps-42mm-vien-nhom-day-silicone",
+       "color": "#3C4042",
+       "codes": [
+        "0232391002964"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "code": "0232391002849",
+   "model_id": "193421",
+   "cms_id": "362939",
+   "name": "Vòng đeo tay thông minh Huawei Band 11 Pro dây Fluor",
+   "model_name": "Vòng đeo tay thông minh Huawei Band 11 Pro dây nylon dệt",
+   "variant": "Dây Fluoro/Đen",
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-pro-day-cao-su",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002849-thumb530-20261116-428b0d94.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1440000,
+   "original": 1790000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED",
+    "Kính cường lực",
+    "Pin ~8 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1440000,
+     "original": 1790000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1511,
+   "sold": "Đã bán 1,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Dây Fluoro",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-pro-day-cao-su",
+       "codes": [
+        "0232391002849",
+        "0232391002850"
+       ]
+      },
+      {
+       "name": "Dây Nylon",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-pro-day-nylon-det",
+       "codes": [
+        "0232391002851"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0232391002849"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "0232391002850"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "color": "#A7CC8E",
+       "codes": [
+        "0232391002851"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "code": "0232391002966",
+   "model_id": "232803",
+   "cms_id": "371219",
+   "name": "Apple Watch Series 12 GPS 46mm viền nhôm dây silicone",
+   "model_name": "Apple Watch Series 12 GPS 46mm viền nhôm dây silicone",
+   "variant": "Đồng đậm",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/apple-watch-series-12-gps-46mm-vien-nhom-day-silicone",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002966-thumb530-20261116-6a44afaf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "OLED",
+    "Nghe gọi trực tiếp",
+    "Pin ~24 giờ",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 11990000,
+     "original": 12990000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 237,
+   "sold": "Đã bán 237",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đồng đậm",
+       "url": "dong-ho-thong-minh/apple-watch-series-12-gps-46mm-vien-nhom-day-silicone",
+       "color": "#705447",
+       "codes": [
+        "0232391002966"
+       ]
+      },
+      {
+       "name": "Vàng nhạt",
+       "url": "dong-ho-thong-minh/apple-watch-series-12-gps-46mm-vien-nhom-day-silicone",
+       "color": "#FEFCF5",
+       "codes": [
+        "0232391002967"
+       ]
+      },
+      {
+       "name": "Xám không gian",
+       "url": "dong-ho-thong-minh/apple-watch-series-12-gps-46mm-vien-nhom-day-silicone",
+       "color": "#66666A",
+       "codes": [
+        "0232391002969"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/apple-watch-series-12-gps-46mm-vien-nhom-day-silicone",
+       "color": "#3C4042",
+       "codes": [
+        "0232391002968"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "code": "0232391002898",
+   "model_id": "202150",
+   "cms_id": "367408",
+   "name": "Xiaomi Mi Band 10 Pro dây TPU",
+   "model_name": "Vòng đeo tay thông minh Mi Band 10 Pro",
+   "variant": "Dây TPU/Đen",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/vong-deo-tay-thong-minh-mi-band-10-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002898-thumb530-20261116-b87d9960.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000,
+   "original": 2190000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED",
+    "Kính cường lực 2.5D",
+    "Pin ~21 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1990000,
+     "original": 2190000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-09T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1349,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Dây TPU",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-mi-band-10-pro",
+       "codes": [
+        "0232391002898",
+        "0232391002900",
+        "0232391002899"
+       ]
+      },
+      {
+       "name": "Dây cao su",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-mi-band-10-pro-vien-gom",
+       "codes": [
+        "0232391002901"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0232391002898"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391002900"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "0232391002899"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0232391002901"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "code": "0232391002950",
+   "model_id": "201354",
+   "cms_id": "344751",
+   "name": "Apple Watch Series 11 GPS 46mm viền nhôm dây thể thao",
+   "model_name": "Apple Watch Series 11 GPS viền nhôm dây thể thao",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/apple-watch-series-11-46mm-vien-nhom-day-the-thao",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002726-thumb530-20261116-161bfb1e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11990000,
+   "original": 12350000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "OLED",
+    "Kính Ion-X",
+    "Nghe gọi trực tiếp",
+    "Pin ~24 giờ",
+    "Điện tâm đồ ECG",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11990000,
+     "original": 12350000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-23T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 7350,
+   "sold": "Đã bán 7,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "42 mm",
+       "url": "dong-ho-thong-minh/apple-watch-series-11-42mm-vien-nhom-day-the-thao",
+       "codes": [
+        "0232391002721"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen bóng",
+       "color": "#100C08",
+       "codes": [
+        "0232391002721"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "code": "0232391002990",
+   "model_id": "232810",
+   "cms_id": "371232",
+   "name": "Apple Watch Ultra 4 GPS + Cellular 49mm viền Titanium dây Ocean",
+   "model_name": "Apple Watch Ultra 4 GPS + Cellular 49mm viền Titanium",
+   "variant": "Dây Ocean/Tự nhiên",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/apple-watch-ultra-4-gps-cellular-49mm-vien-titanium-day-ocean",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002990-thumb530-20261116-0c46997e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 23990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "OLED",
+    "Kính Sapphire",
+    "Nghe gọi eSIM",
+    "Pin ~50 giờ khi",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 23990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 143,
+   "sold": "Đã bán 143",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Dây Ocean",
+       "url": "dong-ho-thong-minh/apple-watch-ultra-4-gps-cellular-49mm-vien-titanium-day-ocean",
+       "codes": [
+        "0232391002990",
+        "0232391002994"
+       ]
+      },
+      {
+       "name": "Dây Alpine",
+       "url": "dong-ho-thong-minh/apple-watch-ultra-4-gps-cellular-49mm-vien-titanium-day-alpine",
+       "codes": [
+        "0232391002995"
+       ]
+      },
+      {
+       "name": "Dây Trail",
+       "url": "dong-ho-thong-minh/apple-watch-ultra-4-gps-cellular-49mm-vien-titanium-day-trail",
+       "codes": [
+        "0232391002996"
+       ]
+      },
+      {
+       "name": "Dây Milan",
+       "url": "dong-ho-thong-minh/apple-watch-ultra-4-gps-cellular-49mm-vien-titanium-day-milan",
+       "codes": [
+        "0232391002993",
+        "0232391002997"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Tự nhiên",
+       "codes": [
+        "0232391002990",
+        "0232391002993"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#363839",
+       "codes": [
+        "0232391002995",
+        "0232391002994",
+        "0232391002996",
+        "0232391002997"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "code": "0232391002842",
+   "model_id": "200481",
+   "cms_id": "362942",
+   "name": "Huawei Band 11 dây Fluor",
+   "model_name": "Vòng đeo tay thông minh Huawei Band 11 dây Fluor",
+   "variant": "Đen",
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-day-cao-su",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002842-thumb530-20261116-7495cb2b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000,
+   "original": 990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED 1.62\"",
+    "Kính cường lực",
+    "Pin ~8 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 890000,
+     "original": 990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1259,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-day-cao-su",
+       "color": "#000000",
+       "codes": [
+        "0232391002842"
+       ]
+      },
+      {
+       "name": "Tím",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-huawei-band-11-day-cao-su",
+       "color": "#A17ECC",
+       "codes": [
+        "0232391002843"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "code": "0232391002691",
+   "model_id": "200453",
+   "cms_id": "338267",
+   "name": "Samsung Galaxy Watch Ultra LTE 47mm (2025) dây silicone",
+   "model_name": "Samsung Galaxy Watch Ultra LTE 47mm (2025) dây silicone",
+   "variant": "Xanh dương đậm",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/samsung-galaxy-watch-ultra-2025",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002691-thumb530-20261116-ea5acf0e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12490000,
+   "original": 16990000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Super AMOLED 1.47\"",
+    "Kính Sapphire",
+    "Nghe gọi eSIM",
+    "Pin ~80 giờ (Khi tắt AOD)",
+    "Điện tâm đồ ECG",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12490000,
+     "original": 16990000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10890000,
+     "original": 16990000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10890000,
+     "original": 16990000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 887,
+   "sold": "Đã bán 887",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh dương đậm",
+       "url": "dong-ho-thong-minh/samsung-galaxy-watch-ultra-2025",
+       "color": "#001F61",
+       "codes": [
+        "0232391002691"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "dong-ho-thong-minh/samsung-galaxy-watch-ultra-2025",
+       "color": "#FBF7F4",
+       "codes": [
+        "0232391002689"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "dong-ho-thong-minh/samsung-galaxy-watch-ultra-2025",
+       "color": "#FFA500",
+       "codes": [
+        "0232391002690"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/samsung-galaxy-watch-ultra-2025",
+       "color": "#000000",
+       "codes": [
+        "0232391002692"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "code": "0232391002875",
+   "model_id": "200486",
+   "cms_id": "364290",
+   "name": "Amazfit Active 3 Premium 46mm dây silicone",
+   "model_name": "Amazfit Active 3 Premium 46mm dây silicone",
+   "variant": "Đen",
+   "brand": "Amazfit",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/amazfit-active-3-premium-46mm-day-silicone",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002875-thumb530-20261116-da8f37c6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4390000,
+   "original": 5990000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED 1.32\"",
+    "Kính cường lực",
+    "Nghe gọi trực tiếp",
+    "Pin ~12 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4390000,
+     "original": 5990000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-06T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 3890000,
+     "original": 5990000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 3890000,
+     "original": 5990000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 364,
+   "sold": "Đã bán 363",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/amazfit-active-3-premium-46mm-day-silicone",
+       "color": "#000000",
+       "codes": [
+        "0232391002875"
+       ]
+      },
+      {
+       "name": "Xanh",
+       "url": "dong-ho-thong-minh/amazfit-active-3-premium-46mm-day-silicone",
+       "color": "#DDF0FC",
+       "codes": [
+        "0232391002882"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "dong-ho-thong-minh/amazfit-active-3-premium-46mm-day-silicone",
+       "color": "#FBF7F4",
+       "codes": [
+        "0232391002930"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "code": "0232391002719",
+   "model_id": "201359",
+   "cms_id": "344770",
+   "name": "Apple Watch SE 3 GPS + Cellular 44mm viền nhôm dây thể thao",
+   "model_name": "Apple Watch SE 3 GPS + Cellular 40mm viền nhôm dây thể thao",
+   "variant": "44 mm/Trắng Starlight",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/apple-watch-se-3-gps-cellular-44mm-vien-nhom-day-the-thao",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002719-thumb530-20261116-15ba5008.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9190000,
+   "original": 9350000,
+   "discount_pct": 1,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9190000,
+     "original": 9350000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-23T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 8890000,
+     "original": 9350000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1147,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "44 mm",
+       "url": "dong-ho-thong-minh/apple-watch-se-3-gps-cellular-44mm-vien-nhom-day-the-thao",
+       "codes": [
+        "0232391002719"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng Starlight",
+       "color": "#F8F9EC",
+       "codes": [
+        "0232391002719"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "code": "0232391002828",
+   "model_id": "193414",
+   "cms_id": "361814",
+   "name": "Amazfit Active Max 46mm dây silicone",
+   "model_name": "Amazfit Active Max 46mm dây silicone",
+   "variant": null,
+   "brand": "Amazfit",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/amazfit-active-max-46mm-day-silicone",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002828-thumb530-20261116-7cd53903.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4390000,
+   "original": 5190000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 449.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4390000,
+     "original": 5190000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 449.000₫"
+     ],
+     "start": "2026-11-06T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 223,
+   "sold": "Đã bán 223",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0232391002684",
+   "model_id": "193389",
+   "cms_id": "339492",
+   "name": "Huawei Watch 5 46mm viền Titanium dây composite",
+   "model_name": "Huawei Watch 5 46mm viền Titanium dây composite",
+   "variant": null,
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-5-46mm-day-composite",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002684-thumb530-20261116-d17d7fed.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8990000,
+   "original": 10790000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.000.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8990000,
+     "original": 10790000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 465,
+   "sold": "Đã bán 464",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0232391002683",
+   "model_id": "193388",
+   "cms_id": "337872",
+   "name": "Huawei Watch 5 46mm viền thép dây cao su",
+   "model_name": "Huawei Watch 5 46mm viền thép dây cao su",
+   "variant": null,
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-5-46mm",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002683-thumb530-20261116-de8e2e84.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8990000,
+   "original": 9810000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.000.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8990000,
+     "original": 9810000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 897,
+   "sold": "Đã bán 895",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0232391002855",
+   "model_id": "193422",
+   "cms_id": "364292",
+   "name": "Amazfit T-Rex Ultra 2 51mm dây silicone",
+   "model_name": "Amazfit T-Rex Ultra 2 51mm dây silicone",
+   "variant": null,
+   "brand": "Amazfit",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/amazfit-t-rex-ultra-2-51mm-day-silicone",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002855-thumb530-20261116-2eef6406.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14490000,
+   "original": 16990000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 14490000,
+     "original": 16990000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-06T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10,
+   "sold": "Đã bán 10",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0232391002671",
+   "model_id": "193385",
+   "cms_id": "336899",
+   "name": "Vòng đeo tay thông minh Mi Band 10 viền nhôm",
+   "model_name": "Vòng đeo tay thông minh Mi Band 10",
+   "variant": "Viền nhôm/Đen",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/mi-band-10",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002671-thumb530-20261116-b8ceb207.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1090000,
+   "original": 1170000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED 1.72\"",
+    "Kính cường lực 2.5D",
+    "Pin ~21 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1090000,
+     "original": 1170000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-09T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 33099,
+   "sold": "Đã bán 33,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Viền nhôm",
+       "url": "dong-ho-thong-minh/mi-band-10",
+       "codes": [
+        "0232391002671",
+        "0232391002674",
+        "0232391002670"
+       ]
+      },
+      {
+       "name": "Viền gốm",
+       "url": "dong-ho-thong-minh/mi-band-10-vien-gom",
+       "codes": [
+        "0232391002673"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0232391002671"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391002674"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "0232391002670"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0232391002673"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "code": "0232391002782",
+   "model_id": "193404",
+   "cms_id": "341453",
+   "name": "Huawei Watch GT 6 Pro 46mm viền Titanium dây cao su",
+   "model_name": "Huawei Watch GT 6 Pro 46mm viền Titanium dây cao su",
+   "variant": null,
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-gt-6-pro-46mm-vien-titanium-day-cao-su",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002782-thumb530-20261116-3ffbfa74.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5890000,
+   "original": 8490000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.000.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5890000,
+     "original": 8490000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4203,
+   "sold": "Đã bán 4,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0232391002699",
+   "model_id": "200461",
+   "cms_id": "340068",
+   "name": "Samsung Galaxy Watch8 44mm dây silicone",
+   "model_name": "Samsung Galaxy Watch8 44mm dây silicone",
+   "variant": "Đen",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/samsung-galaxy-watch8-44mm",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002699-thumb530-20261116-ae43680a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6990000,
+   "original": 9990000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Super AMOLED 1.47\"",
+    "Kính Sapphire",
+    "Nghe gọi trực tiếp",
+    "Pin ~40 giờ (Khi tắt AOD)",
+    "Điện tâm đồ ECG",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6990000,
+     "original": 9990000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 6490000,
+     "original": 9990000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 6490000,
+     "original": 9990000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 812,
+   "sold": "Đã bán 812",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/samsung-galaxy-watch8-44mm",
+       "color": "#000000",
+       "codes": [
+        "0232391002699"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "dong-ho-thong-minh/samsung-galaxy-watch8-44mm",
+       "color": "#FBF7F4",
+       "codes": [
+        "0232391002700"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "code": "0232391002433",
+   "model_id": "200418",
+   "cms_id": "327697",
+   "name": "Samsung Galaxy Watch7 44mm dây silicone",
+   "model_name": "Samsung Galaxy Watch7 44mm dây silicone",
+   "variant": "Xanh rêu",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/samsung-galaxy-watch7-44mm",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002433-thumb530-20261116-ee9fd8e6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4240000,
+   "original": 8340000,
+   "discount_pct": 49,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Super AMOLED 1.47\"",
+    "Kính Sapphire",
+    "Nghe gọi trực tiếp",
+    "Pin ~40 giờ (Khi tắt AOD)",
+    "Điện tâm đồ ECG",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4240000,
+     "original": 8340000,
+     "discount_pct": 49,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2835,
+   "sold": "Đã bán 2,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh rêu",
+       "url": "dong-ho-thong-minh/samsung-galaxy-watch7-44mm",
+       "color": "#557853",
+       "codes": [
+        "0232391002433"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "url": "dong-ho-thong-minh/samsung-galaxy-watch7-44mm",
+       "color": "#F0F0F0",
+       "codes": [
+        "0232391002432"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "code": "0232391002653",
+   "model_id": "200450",
+   "cms_id": "337643",
+   "name": "Amazfit Bip 6 46.3mm dây silicone",
+   "model_name": "Amazfit Bip 6 46.3mm dây silicone",
+   "variant": "Đen",
+   "brand": "Amazfit",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/amazfit-bip-6",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002653-thumb530-20261116-80069517.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED 1.97\"",
+    "Kính cường lực",
+    "Nghe gọi trực tiếp",
+    "Pin ~14 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1215,
+   "sold": "Đã bán 1,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/amazfit-bip-6",
+       "color": "#000000",
+       "codes": [
+        "0232391002653"
+       ]
+      },
+      {
+       "name": "Đỏ",
+       "url": "dong-ho-thong-minh/amazfit-bip-6",
+       "color": "#F8203E",
+       "codes": [
+        "0232391002651"
+       ]
+      },
+      {
+       "name": "Xám xanh",
+       "url": "dong-ho-thong-minh/amazfit-bip-6",
+       "color": "#7B8B97",
+       "codes": [
+        "0232391002654"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "dong-ho-thong-minh/amazfit-bip-6",
+       "color": "#7B7B7B",
+       "codes": [
+        "0232391002652"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "code": "0232391002705",
+   "model_id": "193394",
+   "cms_id": "340844",
+   "name": "Amazfit Active 2 Square Sapphire 43.3mm dây da",
+   "model_name": "Amazfit Active 2 Square Sapphire 43.3mm dây da",
+   "variant": null,
+   "brand": "Amazfit",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/amazfit-active-2-square-sapphire",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002705-thumb530-20261116-396aa8f1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3490000,
+   "original": 3990000,
+   "discount_pct": 12,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3490000,
+     "original": 3990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 159,
+   "sold": "Đã bán 159",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0232391002437",
+   "model_id": "200417",
+   "cms_id": "327693",
+   "name": "Samsung Galaxy Watch Ultra LTE 47mm dây silicone",
+   "model_name": "Samsung Galaxy Watch Ultra LTE 47mm dây silicone",
+   "variant": "Trắng",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/samsung-galaxy-watch-ultra",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002437-thumb530-20261116-3ed13a00.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10890000,
+   "original": 16690000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Super AMOLED 1.47\"",
+    "Kính Sapphire",
+    "Nghe gọi eSIM",
+    "Pin ~100 giờ (tiết kiệm pin)",
+    "Điện tâm đồ ECG",
+    "Phát hiện té ngã"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10890000,
+     "original": 16690000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10790000,
+     "original": 16690000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10790000,
+     "original": 16690000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 761,
+   "sold": "Đã bán 761",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0232391002679",
+   "model_id": "200457",
+   "cms_id": "339434",
+   "name": "Masstel Smart Hero Star 47mm dây silicone",
+   "model_name": "Đồng hồ định vị trẻ em Masstel Smart Hero Star",
+   "variant": "Hồng",
+   "brand": "Masstel",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/masstel-smart-hero-star",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002679-thumb530-20261116-34561be3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1140000,
+   "original": 1190000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 3-4 ngày",
+    "Kính thường",
+    "Camera 0.3MP",
+    "Kháng nước IP67"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1140000,
+     "original": 1190000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 940000,
+     "original": 1190000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 940000,
+     "original": 1190000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 38926,
+   "sold": "Đã bán 38,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "dong-ho-thong-minh/masstel-smart-hero-star",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391002679"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/masstel-smart-hero-star",
+       "color": "#A3C3FF",
+       "codes": [
+        "0232391002680"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "code": "0232391002614",
+   "model_id": "200439",
+   "cms_id": "333790",
+   "name": "Kidcare Sight S1 47.5mm dây silicone",
+   "model_name": "Đồng hồ định vị trẻ em Kidcare Sight S1",
+   "variant": "Hồng",
+   "brand": "Kidcare",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/kidcare-sight-s1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002614-thumb530-20261116-a0541627.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2150000,
+   "original": 2250000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 2 ngày",
+    "Kính cường lực",
+    "Camera 5MP",
+    "Kháng nước IPX8"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2150000,
+     "original": 2250000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1890000,
+     "original": 2250000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1890000,
+     "original": 2250000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 69108,
+   "sold": "Đã bán 69k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "dong-ho-thong-minh/kidcare-sight-s1",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391002614"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/kidcare-sight-s1",
+       "color": "#A3C3FF",
+       "codes": [
+        "0232391002612"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "dong-ho-thong-minh/kidcare-sight-s1",
+       "color": "#A7CC8E",
+       "codes": [
+        "0232391002613"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/kidcare-sight-s1",
+       "color": "#000000",
+       "codes": [
+        "0232391002818"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "code": "0232391002878",
+   "model_id": "200488",
+   "cms_id": "365217",
+   "name": "Xiaomi Redmi Watch 6",
+   "model_name": "Xiaomi Redmi Watch 6",
+   "variant": "Đen",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/xiaomi-redmi-watch-6",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002878-thumb530-20261116-84245363.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2590000,
+   "original": 3190000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "AMOLED 2.07\"",
+    "Kính cường lực 2.5D",
+    "Nghe gọi trực tiếp",
+    "Pin ~12 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2590000,
+     "original": 3190000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 17686,
+   "sold": "Đã bán 17,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-6",
+       "color": "#000000",
+       "codes": [
+        "0232391002878"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-6",
+       "color": "#7B7B7B",
+       "codes": [
+        "0232391002879"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-6",
+       "color": "#A3C3FF",
+       "codes": [
+        "0232391002880"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "code": "0232391002839",
+   "model_id": "200478",
+   "cms_id": "362629",
+   "name": "Kidcare Sight S26 4G 44.5mm dây cao su",
+   "model_name": "Đồng hồ định vị trẻ em Kidcare Sight S26 4G",
+   "variant": "Hồng",
+   "brand": "Kidcare",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/kidcare-sight-s26-4g-44-5mm-day-cao-su",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002839-thumb530-20261116-501c4d69.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1590000,
+   "original": 1690000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 2 ngày",
+    "Kính cường lực",
+    "Camera 0.3MP",
+    "Kháng nước IP68"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1590000,
+     "original": 1690000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1390000,
+     "original": 1690000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1390000,
+     "original": 1690000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 19126,
+   "sold": "Đã bán 19,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "dong-ho-thong-minh/kidcare-sight-s26-4g-44-5mm-day-cao-su",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391002839"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/kidcare-sight-s26-4g-44-5mm-day-cao-su",
+       "color": "#000000",
+       "codes": [
+        "0232391002838"
+       ]
+      },
+      {
+       "name": "Tím",
+       "url": "dong-ho-thong-minh/kidcare-sight-s26-4g-44-5mm-day-cao-su",
+       "color": "#A17ECC",
+       "codes": [
+        "0232391002840"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "dong-ho-thong-minh/kidcare-sight-s26-4g-44-5mm-day-cao-su",
+       "color": "#FFA500",
+       "codes": [
+        "0232391002841"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "code": "0232391003036",
+   "model_id": "233806",
+   "cms_id": "371613",
+   "name": "Xiaomi Mi Band 11 viền nhôm dây TPU",
+   "model_name": "Vòng đeo tay thông minh Mi Band 11 viền nhôm",
+   "variant": "Viền nhôm - Dây TPU/Bạc",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/vong-deo-tay-thong-minh-mi-band-11-vien-nhom",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391003036-thumb530-20261116-a1b21f83.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1490000,
+   "original": 1690000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED 1.72\"",
+    "Kính cường lực",
+    "Pin ~21 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1490000,
+     "original": 1690000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2441,
+   "sold": "Đã bán 2,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Viền nhôm - Dây TPU",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-mi-band-11-vien-nhom",
+       "codes": [
+        "0232391003035",
+        "0232391003036",
+        "0232391003037"
+       ]
+      },
+      {
+       "name": "Viền nhôm - Dây Nylon",
+       "url": "dong-ho-thong-minh/vong-deo-tay-thong-minh-mi-band-11-vien-nhom-day-nylon",
+       "codes": [
+        "0232391103047"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0232391003035"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "0232391003036"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391003037"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "color": "#FCF9A9",
+       "codes": [
+        "0232391103047"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "code": "0232391002931",
+   "model_id": "222884",
+   "cms_id": "369986",
+   "name": "Xiaomi Redmi Watch 6 Lite 48 mm dây TPU",
+   "model_name": "Xiaomi Redmi Watch 6 Lite 48 mm dây TPU",
+   "variant": "Đen",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/xiaomi-redmi-watch-6-lite-48-mm-day-tpu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002931-thumb530-20261116-ad38a9a2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1490000,
+   "original": 1990000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED 1.96\"",
+    "Nghe gọi trực tiếp",
+    "Pin ~12 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1490000,
+     "original": 1990000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-09T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1290000.0,
+     "original": 1990000.0,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1290000.0,
+     "original": 1990000.0,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2934,
+   "sold": "Đã bán 2,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-6-lite-48-mm-day-tpu",
+       "color": "#000000",
+       "codes": [
+        "0232391002931"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-6-lite-48-mm-day-tpu",
+       "color": "#7B7B7B",
+       "codes": [
+        "0232391002932"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "code": "0237259000003",
+   "model_id": "202129",
+   "cms_id": "367385",
+   "name": "Kidcare Sight S5 4G 47mm dây cao su",
+   "model_name": "Đồng hồ định vị trẻ em Kidcare Sight S5 4G",
+   "variant": "Tím",
+   "brand": "Kidcare",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-kidcare-sight-s5-4g",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0237259000003-thumb530-20261116-712a649f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1590000,
+   "original": 1690000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 2 ngày",
+    "Kính cường lực",
+    "Camera 0.3MP",
+    "Kháng nước IP68"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1590000,
+     "original": 1690000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1390000.0,
+     "original": 1690000.0,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1390000.0,
+     "original": 1690000.0,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 10225,
+   "sold": "Đã bán 10,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Tím",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-kidcare-sight-s5-4g",
+       "color": "#A17ECC",
+       "codes": [
+        "0237259000003"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-kidcare-sight-s5-4g",
+       "color": "#FFE3E3",
+       "codes": [
+        "0237259000002"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-kidcare-sight-s5-4g",
+       "color": "#000000",
+       "codes": [
+        "0237259000001"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-kidcare-sight-s5-4g",
+       "color": "#A3C3FF",
+       "codes": [
+        "0237259000004"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "code": "0232391002933",
+   "model_id": "223212",
+   "cms_id": "370087",
+   "name": "Xiaomi Redmi Watch 6 Active 47 mm dây TPU",
+   "model_name": "Xiaomi Redmi Watch 6 Active 47 mm dây TPU",
+   "variant": "Đen",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/xiaomi-redmi-watch-6-active-47-mm-day-tpu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002933-thumb530-20261116-d53e1663.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": 1390000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "AMOLED 1.85\"",
+    "Nghe gọi trực tiếp",
+    "Pin ~18 ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": 1390000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3622,
+   "sold": "Đã bán 3,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-6-active-47-mm-day-tpu",
+       "color": "#000000",
+       "codes": [
+        "0232391002933"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-6-active-47-mm-day-tpu",
+       "color": "#F0F0F0",
+       "codes": [
+        "0232391002934"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-6-active-47-mm-day-tpu",
+       "color": "#FFA500",
+       "codes": [
+        "0232391002935"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "code": "0232391002610",
+   "model_id": "200436",
+   "cms_id": "332069",
+   "name": "Xiaomi Redmi Watch 5 47.5 mm dây TPU",
+   "model_name": "Xiaomi Redmi Watch 5 47.5 mm dây TPU",
+   "variant": "Đen",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/xiaomi-redmi-watch-5",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002610-thumb530-20261116-64d6e75c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000,
+   "original": 2940000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "AMOLED 2.07\"",
+    "Kính cường lực",
+    "Nghe gọi trực tiếp",
+    "Pin ~24 ngày (Khi tắt AOD)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1990000,
+     "original": 2940000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-09T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1790000,
+     "original": 2940000,
+     "discount_pct": 39,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1790000,
+     "original": 2940000,
+     "discount_pct": 39,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 44072,
+   "sold": "Đã bán 44k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-5",
+       "color": "#000000",
+       "codes": [
+        "0232391002610"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-5",
+       "color": "#F0F0F0",
+       "codes": [
+        "0232391002608"
+       ]
+      },
+      {
+       "name": "Tím",
+       "url": "dong-ho-thong-minh/xiaomi-redmi-watch-5",
+       "color": "#A17ECC",
+       "codes": [
+        "0232391002609"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "code": "0232391003023",
+   "model_id": "233289",
+   "cms_id": "370346",
+   "name": "Huawei Watch GT 7 Pro 46mm dây Fluor",
+   "model_name": "Huawei Watch GT 7 Pro 46mm dây Fluor",
+   "variant": "Đen",
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-gt-7",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391003023-thumb530-20261116-92c9fdca.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7990000,
+   "original": 9490000,
+   "discount_pct": 15,
+   "labels": [
+    "Quà 1.000.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7990000,
+     "original": 9490000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1229,
+   "sold": "Đã bán 1,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-7",
+       "color": "#000000",
+       "codes": [
+        "0232391003023"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-7",
+       "color": "#F4E8CF",
+       "codes": [
+        "0232391003024"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-7",
+       "color": "#A7CC8E",
+       "codes": [
+        "0232391003025"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "code": "0232391003020",
+   "model_id": "233293",
+   "cms_id": "371506",
+   "name": "Huawei Watch GT 7 46mm dây Fluor",
+   "model_name": "Huawei Watch GT 7 46mm dây Fluor",
+   "variant": "Đen",
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-gt-7-46mm-day-fluor",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391003020-thumb530-20261116-b00b15a1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5090000,
+   "original": 6490000,
+   "discount_pct": 21,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5090000,
+     "original": 6490000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 849,
+   "sold": "Đã bán 849",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-7-46mm-day-fluor",
+       "color": "#000000",
+       "codes": [
+        "0232391003020"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-7-46mm-day-fluor",
+       "color": "#F4E8CF",
+       "codes": [
+        "0232391003021"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-7-46mm-day-fluor",
+       "color": "#A3C3FF",
+       "codes": [
+        "0232391003022"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "code": "0232391002288",
+   "model_id": "200394",
+   "cms_id": "316992",
+   "name": "imoo Z1 41mm dây TPU Xanh dương",
+   "model_name": "Đồng Hồ Định Vị Trẻ Em imoo Z1 41mm Hồng",
+   "variant": "Xanh Dương",
+   "brand": "Imoo",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-imoo-z1-41-mm-xanh-duong",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002288-thumb530-20261116-e1fb5964.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 2590000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 20.000₫"
+   ],
+   "chips": [
+    "Dùng 2 ngày",
+    "Kính thường",
+    "Camera 2MP",
+    "Kháng nước IPX8"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 2590000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 20.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 2090000,
+     "original": 2590000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 2090000,
+     "original": 2590000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 26696,
+   "sold": "Đã bán 26,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-imoo-z1-41-mm-xanh-duong",
+       "color": "#A3C3FF",
+       "codes": [
+        "0232391002288"
+       ]
+      },
+      {
+       "name": "Hồng nhạt",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-imoo-z1-41-mm-hong-nhat",
+       "color": "#EBD0D2",
+       "codes": [
+        "0232391002289"
+       ]
+      },
+      {
+       "name": "Xanh ngọc",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-imoo-z1-41-mm-xanh-ngoc",
+       "color": "#A6FCE2",
+       "codes": [
+        "0232391002091"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "code": "0232391002419",
+   "model_id": "200414",
+   "cms_id": "326906",
+   "name": "Masstel Smart Hero 6 56mm dây silicone",
+   "model_name": "Đồng hồ định vị trẻ em Masstel Smart Hero 6",
+   "variant": "Xanh Dương",
+   "brand": "Masstel",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/masstel-smart-hero-6",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002419-thumb530-20261116-28227048.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": 1390000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 3 ngày",
+    "Kính thường",
+    "Camera 0.3MP",
+    "Kháng nước IP68"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": 1390000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 890000,
+     "original": 1390000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 890000,
+     "original": 1390000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 29466,
+   "sold": "Đã bán 29,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/masstel-smart-hero-6",
+       "color": "#A3C3FF",
+       "codes": [
+        "0232391002419"
+       ]
+      },
+      {
+       "name": "Tím",
+       "url": "dong-ho-thong-minh/masstel-smart-hero-6",
+       "color": "#A17ECC",
+       "codes": [
+        "0232391002420"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "code": "0237259000015",
+   "model_id": "215204",
+   "cms_id": "369501",
+   "name": "Zobo K2 44mm dây silicone",
+   "model_name": "Đồng hồ định vị trẻ em Zobo K2",
+   "variant": "Hồng",
+   "brand": "Zobo",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-zobo-k2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0237259000015-thumb530-20261116-aed16a05.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000,
+   "original": 1090000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 3-4 ngày",
+    "ABS+PC",
+    "Camera 0.08MP",
+    "Kháng nước IP67"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 890000,
+     "original": 1090000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1133,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-zobo-k2",
+       "color": "#FFE3E3",
+       "codes": [
+        "0237259000015"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "dong-ho-thong-minh/dong-ho-dinh-vi-tre-em-zobo-k2",
+       "color": "#A3C3FF",
+       "codes": [
+        "0237259000014"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "code": "0232391002649",
+   "model_id": "200448",
+   "cms_id": "337061",
+   "name": "Masstel Smart Hero 30 49mm dây silicone",
+   "model_name": "Đồng hồ định vị trẻ em Masstel Smart Hero 30",
+   "variant": "Đen",
+   "brand": "Masstel",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/masstel-smart-hero-30",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002649-thumb530-20261116-d15dbf4b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000,
+   "original": 2190000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 1-2 ngày",
+    "Kính nhựa",
+    "Camera 0.3MP",
+    "Kháng nước IP68"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1990000,
+     "original": 2190000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1790000,
+     "original": 2190000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 1790000,
+     "original": 2190000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9954,
+   "sold": "Đã bán 9,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dong-ho-thong-minh/masstel-smart-hero-30",
+       "color": "#000000",
+       "codes": [
+        "0232391002649"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "dong-ho-thong-minh/masstel-smart-hero-30",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391002648"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "code": "0232391002777",
+   "model_id": "193399",
+   "cms_id": "341452",
+   "name": "Huawei Watch GT 6 46mm viền thép dây cao su",
+   "model_name": "Huawei Watch GT 6 46mm viền thép dây cao su",
+   "variant": null,
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-gt-6",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391002777-thumb530-20261116-fc3400e8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3990000,
+   "original": 5490000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3990000,
+     "original": 5490000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5015,
+   "sold": "Đã bán 5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0232391003026",
+   "model_id": "233295",
+   "cms_id": "371507",
+   "name": "Huawei Watch GT 7 41mm dây Fluor",
+   "model_name": "Huawei Watch GT 7 41mm dây Fluor",
+   "variant": "Dây Fluor/Hồng",
+   "brand": "Huawei",
+   "url": "https://www.thegioididong.com/dong-ho-thong-minh/huawei-watch-gt-7-41mm-day-fluor",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391003026-thumb530-20261116-06ed93ad.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5090000,
+   "original": 6490000,
+   "discount_pct": 21,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5090000,
+     "original": 6490000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 846,
+   "sold": "Đã bán 846",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Dây Fluor",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-7-41mm-day-fluor",
+       "codes": [
+        "0232391003026",
+        "0232391003027"
+       ]
+      },
+      {
+       "name": "Dây da",
+       "url": "dong-ho-thong-minh/huawei-watch-gt-7-41mm-day-da",
+       "codes": [
+        "0232391003028"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "color": "#FFE3E3",
+       "codes": [
+        "0232391003026"
+       ]
+      },
+      {
+       "name": "Xanh da trời",
+       "color": "#007FFF",
+       "codes": [
+        "0232391003027"
+       ]
+      },
+      {
+       "name": "Trắng - Xanh",
+       "color": "#D0FAF4",
+       "codes": [
+        "0232391003028"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

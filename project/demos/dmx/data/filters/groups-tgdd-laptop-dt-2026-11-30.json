@@ -1,0 +1,530 @@
+{
+ "laptop": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "HP",
+    "Asus",
+    "Dell",
+    "Lenovo",
+    "MacBook",
+    "Acer",
+    "MSI",
+    "GIGABYTE",
+    "SingPC",
+    "Thunderobot"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "10 - 15 triệu",
+    "15 - 20 triệu",
+    "20 - 25 triệu",
+    "25 - 30 triệu",
+    "Trên 30 triệu"
+   ],
+   "prices": [
+    [
+     10000000,
+     15000000
+    ],
+    [
+     15000001,
+     20000000
+    ],
+    [
+     20000001,
+     25000000
+    ],
+    [
+     25000001,
+     30000000
+    ],
+    [
+     30000001,
+     10000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Chọn theo dòng",
+   "type": 1,
+   "attr": "select_by_row_filter_master",
+   "opts": [
+    "MacBook Pro PROLED XDR",
+    "Aspire",
+    "IdeaPad",
+    "Inspiron",
+    "VivoBook",
+    "MacBook Neo",
+    "MacBook Pro M6",
+    "Modern",
+    "TUF Gaming",
+    "MacBook Air M5",
+    "Aspire Gaming",
+    "VivoBook S",
+    "OmniBook 5",
+    "ZenBook",
+    "Nitro",
+    "LOQ Gaming",
+    "MacBook Pro M5 Max",
+    "A-Series",
+    "OmniBook 7",
+    "ROG",
+    "Yoga",
+    "XPS",
+    "Sword/Katana",
+    "MacBook Pro M5 Pro",
+    "OmniBook X",
+    "ThinkBook",
+    "Prestige",
+    "Swift",
+    "MacBook Pro M5",
+    "Nitro ProPanel",
+    "Omnibook Ultra",
+    "Alienware",
+    "ExpertBook",
+    "Pavilion",
+    "Predator",
+    "V Series",
+    "Stealth",
+    "Dell 15",
+    "Cơ bản (15, 240, 245)",
+    "Legion Gaming",
+    "Victus",
+    "Dell 16",
+    "ProBook",
+    "ThinkPad",
+    "EliteBook",
+    "Essential",
+    "Eagle",
+    "Omen",
+    "AERO",
+    "MacBook Pro",
+    "MacBook Air",
+    "Dell Pro/Pro Plus",
+    "Dell 14",
+    "Asus Gaming",
+    "TUF Gaming A15",
+    "ProArt",
+    "OmniBook"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Laptop AI",
+    "Gaming",
+    "Văn phòng",
+    "Đồ hoạ",
+    "Kỹ thuật",
+    "Mỏng nhẹ",
+    "Cao cấp"
+   ]
+  },
+  {
+   "name": "Kích thước màn hình",
+   "type": 1,
+   "attr": "screen_size_filter_master",
+   "opts": [
+    "Dưới 14 inch",
+    "Từ 14 - 15 inch",
+    "Từ 15 - 16 inch",
+    "Trên 16 inch"
+   ]
+  },
+  {
+   "name": "Intel",
+   "type": 1,
+   "attr": "intel_core_icoreceleronpentium_filter_master",
+   "opts": [
+    "Core 3",
+    "Core 5",
+    "Core 7",
+    "Core 9",
+    "Ultra 5",
+    "Ultra 7",
+    "Ultra 9"
+   ]
+  },
+  {
+   "name": "AMD",
+   "type": 1,
+   "attr": "amd_filter_master",
+   "opts": [
+    "Ryzen 3",
+    "Ryzen 5",
+    "Ryzen 7",
+    "Ryzen 9"
+   ]
+  },
+  {
+   "name": "Qualcomm",
+   "type": 1,
+   "attr": "qualcomm_filter_master",
+   "opts": [
+    "Snapdragon X Elite",
+    "Snapdragon X Plus",
+    "Snapdragon X"
+   ]
+  },
+  {
+   "name": "NVIDIA",
+   "type": 1,
+   "attr": "nvidia_chip_filter_master",
+   "opts": [
+    "RTX Spark"
+   ]
+  },
+  {
+   "name": "Card đồ hoạ (GPU)",
+   "type": 1,
+   "attr": "graphics_card_filter_master",
+   "opts": [
+    "Card tích hợp",
+    "Card rời"
+   ]
+  },
+  {
+   "name": "Dòng GPU rời",
+   "type": 1,
+   "attr": "dedicated_graphics_card_filter_master",
+   "opts": [
+    "RTX 3050",
+    "RTX 4050",
+    "RTX 4060",
+    "RTX 5050",
+    "RTX 5060",
+    "RTX 5070"
+   ]
+  },
+  {
+   "name": "RAM",
+   "type": 1,
+   "attr": "ram_filter_master",
+   "opts": [
+    "8 GB",
+    "12 GB",
+    "16 GB",
+    "24 GB",
+    "32 GB",
+    "Trên 32 GB"
+   ]
+  },
+  {
+   "name": "Ổ cứng",
+   "type": 1,
+   "attr": "hard_drive_filter_master",
+   "opts": [
+    "SSD 256 GB",
+    "SSD 512 GB",
+    "SSD 1 TB",
+    "Trên 1 TB"
+   ]
+  },
+  {
+   "name": "Công nghệ màn hình",
+   "type": 1,
+   "attr": "display_technology_filter_master",
+   "opts": [
+    "Màn hình OLED",
+    "100% sRGB",
+    "Chống chói"
+   ]
+  },
+  {
+   "name": "Tiện ích",
+   "type": 1,
+   "attr": "utilities_filter_master",
+   "opts": [
+    "Cảm ứng",
+    "Gập 360 độ",
+    "Có đèn bàn phím",
+    "Có bàn phím số",
+    "Bảo mật vân tay/khuôn mặt"
+   ]
+  },
+  {
+   "name": "Độ phân giải",
+   "type": 1,
+   "attr": "resolution_filter_master",
+   "opts": [
+    "Full HD",
+    "2K - 3K",
+    "4K"
+   ]
+  },
+  {
+   "name": "Tần số quét",
+   "type": 1,
+   "attr": "scanning_frequency_filter_master",
+   "opts": [
+    "Dưới 90 Hz",
+    "90 - 120 Hz",
+    "144 - 180 Hz",
+    "Trên 180 Hz"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Bán chạy",
+    "Mới nhất",
+    "% Giảm giá",
+    "Giá cao",
+    "Giá thấp"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Laptop"
+   ]
+  }
+ ],
+ "dien-thoai": [
+  {
+   "name": "Thương hiệu",
+   "type": 4,
+   "attr": "",
+   "opts": [
+    "Samsung",
+    "iPhone (Apple)",
+    "OPPO",
+    "Xiaomi",
+    "Motorola",
+    "vivo",
+    "realme",
+    "HONOR",
+    "Nothing Phone",
+    "Tecno",
+    "Nubia",
+    "Nokia",
+    "Masstel",
+    "Mobell",
+    "XPhone"
+   ]
+  },
+  {
+   "name": "Khoảng giá",
+   "type": 3,
+   "attr": "PriceRange",
+   "opts": [
+    "Dưới 2 triệu",
+    "Từ 2 - 4 triệu",
+    "Từ 4 - 7 triệu",
+    "Từ 7 - 13 triệu",
+    "Từ 13 - 20 triệu",
+    "Trên 20 triệu"
+   ],
+   "prices": [
+    [
+     0,
+     1999999
+    ],
+    [
+     2000000,
+     4000000
+    ],
+    [
+     4000001,
+     7000000
+    ],
+    [
+     7000001,
+     13000000
+    ],
+    [
+     13000001,
+     20000000
+    ],
+    [
+     20000001,
+     1000000000
+    ]
+   ]
+  },
+  {
+   "name": "Mức giá phù hợp",
+   "type": 3,
+   "attr": "PriceJump",
+   "opts": [],
+   "prices": []
+  },
+  {
+   "name": "Chọn theo dòng",
+   "type": 1,
+   "attr": "select_by_row_filter_master",
+   "opts": [
+    "N Series",
+    "Dòng 18 Series",
+    "X Series",
+    "Dòng 17 Series",
+    "Play Series",
+    "Find N Series",
+    "Redmi Note 17",
+    "iPhone Duo",
+    "iPhone 18 (Pro Max/Pro)",
+    "Redmi Note 15",
+    "iPhone 17 (Pro Max/Pro/e)",
+    "Redmi Series",
+    "iPhone Air",
+    "Galaxy S26 series",
+    "iPhone 16 (Plus/Pro/Pro Max/e)",
+    "Galaxy AI",
+    "POCO Series",
+    "Galaxy S25 series",
+    "Galaxy Z (Màn hình gập)",
+    "iPhone 15 (Plus, Pro, Pro Max)",
+    "Galaxy S",
+    "Galaxy A",
+    "X Series",
+    "V Series",
+    "Y Series",
+    "A Series",
+    "Find X Series",
+    "Reno Series"
+   ]
+  },
+  {
+   "name": "Loại sản phẩm",
+   "type": 1,
+   "attr": "product_type_filter_master",
+   "opts": [
+    "Android",
+    "iPhone (iOS)",
+    "Điện thoại AI",
+    "Điện thoại gập",
+    "Điện thoại phổ thông"
+   ]
+  },
+  {
+   "name": "Nhu cầu",
+   "type": 1,
+   "attr": "demand_filter_master",
+   "opts": [
+    "Chơi game / Cấu hình cao",
+    "Pin khủng trên 7000 mAh",
+    "Chụp ảnh, quay phim",
+    "Livestream",
+    "Mỏng nhẹ"
+   ]
+  },
+  {
+   "name": "RAM",
+   "type": 1,
+   "attr": "ram_filter_master",
+   "opts": [
+    "3 GB",
+    "4 GB",
+    "6 GB",
+    "8 GB",
+    "12 GB",
+    "16 GB"
+   ]
+  },
+  {
+   "name": "Độ phân giải",
+   "type": 1,
+   "attr": "resolution_filter_master",
+   "opts": [
+    "QQVGA",
+    "QVGA",
+    "HD+",
+    "Full HD+",
+    "1.5K",
+    "1.5K+",
+    "2K+",
+    "QXGA+",
+    "Retina (iPhone)"
+   ]
+  },
+  {
+   "name": "Tần số quét",
+   "type": 1,
+   "attr": "scanning_frequency_filter_master",
+   "opts": [
+    "60 Hz",
+    "90 Hz",
+    "120 Hz",
+    "144 Hz",
+    "165 Hz",
+    "185 Hz"
+   ]
+  },
+  {
+   "name": "Dung lượng lưu trữ",
+   "type": 1,
+   "attr": "storage_capacity_filter_master",
+   "opts": [
+    "64 GB",
+    "128 GB",
+    "256 GB",
+    "512 GB",
+    "1 TB"
+   ]
+  },
+  {
+   "name": "Pin & sạc",
+   "type": 1,
+   "attr": "batteries_chargers_filter_master",
+   "opts": [
+    "Sạc nhanh (từ 20W)",
+    "Sạc siêu nhanh (từ 60W)",
+    "Sạc không dây"
+   ]
+  },
+  {
+   "name": "Tính năng đặc biệt",
+   "type": 1,
+   "attr": "special_features_filter_master",
+   "opts": [
+    "Chỉnh ảnh AI",
+    "Hỗ trợ 5G",
+    "Kháng nước, bụi",
+    "Bảo mật khuôn mặt 3D",
+    "Công nghệ NFC"
+   ]
+  },
+  {
+   "name": "Sắp xếp theo",
+   "type": 6,
+   "attr": "",
+   "opts": [
+    "Nổi bật",
+    "Mới",
+    "Bán chạy",
+    "% giảm giá ",
+    "Giá giảm dần",
+    "Giá tăng dần"
+   ]
+  },
+  {
+   "name": "Ngành hàng",
+   "type": 7,
+   "attr": "",
+   "opts": [
+    "Điện thoại"
+   ]
+  }
+ ]
+}

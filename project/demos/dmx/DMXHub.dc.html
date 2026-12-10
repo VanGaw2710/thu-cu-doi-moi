@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+  <style>
+    body { margin:0; background:#F2F4F7; font-family:Inter, sans-serif; color:#333333; }
+    @keyframes hubspin { to { transform: rotate(360deg); } }
+    a { color:var(--zen-fg-link); text-decoration:none; } a:hover { color:var(--zen-brand-light); text-decoration:underline; }
+  </style>
+</helmet>
+<div data-id="hub-wire" data-screen-label="Hub {{ name }} · wireframe" style="max-width:1232px;margin:0 auto;padding:12px 16px 24px;display:flex;flex-direction:column;gap:12px;font-family:Inter,sans-serif;color:#333333">
+
+  <sc-if value="{{ stickyOn }}" hint-placeholder-val="{{ false }}">
+    <div data-id="hub-sticky" style="position:fixed;top:var(--dmx-hdr-h,56px);left:0;right:0;z-index:90;background:#FFFFFF;box-shadow:0 1px 0 rgba(0,0,0,.08),0 4px 12px rgba(0,0,0,.06)">
+      <div style="max-width:1232px;margin:0 auto;padding:8px 16px;display:flex;gap:8px;overflow-x:auto;align-items:center">
+        <sc-for list="{{ anchors }}" as="a" hint-placeholder-count="5">
+          <button onClick="{{ a.go }}" style="{{ a.style }}">{{ a.label }}</button>
+        </sc-for>
+        <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="margin-left:auto;flex:none;font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent)">Sticky · explore-tabbar-scroll · BR-HUB-012</span></sc-if>
+      </div>
+    </div>
+  </sc-if>
+
+  <section data-id="hub-s1" style="display:flex;flex-direction:column;gap:8px;padding:4px 0">
+    <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="align-self:flex-start;font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S1 · Breadcrumb + H1</span></sc-if>
+    <div style="display:flex;gap:6px;align-items:center;font-size:13px;line-height:20px;color:#475467"><a href="#/home">Trang chủ</a><span>›</span><span>Khám phá {{ name }}</span></div>
+    <h1 style="margin:0;font-size:28px;line-height:36px;font-weight:600;letter-spacing:-0.84px">Khám phá {{ name }}</h1>
+  </section>
+
+  <section data-id="hub-s0-search" style="display:flex;flex-direction:column;gap:6px">
+    <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="align-self:flex-start;font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S0 · SearchBar + ScopeChip (NEW) · HUB-05</span></sc-if>
+    <div style="display:flex;align-items:center;gap:8px;height:48px;padding:0 8px 0 12px;background:#FFFFFF;border-radius:1000px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);max-width:640px">
+      <span style="width:20px;height:20px;border-radius:1000px;background:#D0D5DD;flex:none"></span>
+      <sc-if value="{{ scopeOn }}" hint-placeholder-val="{{ true }}">
+        <button onClick="{{ removeScope }}" style="display:flex;align-items:center;gap:6px;height:30px;padding:0 10px;border:0;border-radius:1000px;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);font:600 13px/16px Inter,sans-serif;cursor:pointer;flex:none">{{ name }} <span aria-hidden="true">×</span></button>
+      </sc-if>
+      <span style="flex:1;min-width:0;font-size:14px;line-height:20px;color:#667085;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ placeholder }}</span>
+    </div>
+  </section>
+
+  <sc-if value="{{ showRecent }}" hint-placeholder-val="{{ false }}">
+    <section data-id="hub-s2-recent" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+      <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S2 · Đã xem gần đây · HUB-07</span></sc-if>
+      <span style="font-size:13px;line-height:20px;color:#475467">Đã xem gần đây:</span>
+      <sc-for list="{{ recent }}" as="rc" hint-placeholder-count="2">
+        <button onClick="{{ rc.go }}" style="display:flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 4px;border:0;border-radius:1000px;background:#FFFFFF;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);font:500 13px/16px Inter,sans-serif;cursor:pointer"><span style="width:24px;height:24px;border-radius:1000px;background:#EAECF0"></span>{{ rc.label }}</button>
+      </sc-for>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{ hasDevices }}" hint-placeholder-val="{{ false }}">
+    <section data-id="hub-s3a-devices" style="background:#FFFFFF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.36px">Theo thiết bị</h2>
+        <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S3a · DeviceTile ×5 (NEW) · thấy hết, không cuộn</span></sc-if>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px">
+        <sc-for list="{{ devices }}" as="d" hint-placeholder-count="5">
+          <button onClick="{{ d.go }}" style="display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px 4px;border:0;border-radius:12px;background:#F2F4F7;cursor:pointer;font:500 13px/16px Inter,sans-serif;color:#333333;text-align:center" style-hover="background:var(--zen-bg-accent-subtle)">
+            <span style="width:48px;height:48px;border-radius:12px;background:#D0D5DD"></span>
+            <span style="text-wrap:pretty">{{ d.label }}</span>
+          </button>
+        </sc-for>
+      </div>
+    </section>
+  </sc-if>
+
+  <section data-id="hub-s3-directory" ref="{{ dirRef }}" style="background:#FFFFFF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px">
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.36px">{{ dirTitle }}</h2>
+      <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">{{ dirNote }}</span></sc-if>
+    </div>
+
+    <sc-if value="{{ isDesk }}" hint-placeholder-val="{{ true }}">
+      <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px">
+        <sc-for list="{{ groups }}" as="g" hint-placeholder-count="9">
+          <div style="{{ g.cardStyle }}">
+            <div style="display:flex;align-items:center;gap:8px;min-height:32px">
+              <span style="width:32px;height:32px;border-radius:8px;background:#D0D5DD;flex:none"></span>
+              <span style="font-size:14px;line-height:18px;font-weight:600;text-wrap:pretty">{{ g.name }}</span>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:2px">
+              <sc-for list="{{ g.tiles }}" as="t" hint-placeholder-count="6">
+                <button onClick="{{ t.go }}" style="display:flex;align-items:center;gap:8px;min-height:32px;padding:4px 6px;margin:0 -6px;border:0;border-radius:8px;background:transparent;cursor:pointer;font:400 13px/16px Inter,sans-serif;color:#333333;text-align:left" style-hover="background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent)">
+                  <span style="width:24px;height:24px;border-radius:6px;background:#EAECF0;flex:none"></span>
+                  <span style="text-wrap:pretty">{{ t.label }}</span>
+                </button>
+              </sc-for>
+            </div>
+          </div>
+        </sc-for>
+        <div style="display:flex;flex-direction:column;gap:10px;padding:12px;border-radius:12px;background:#F2F4F7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);border:1px dashed #D0D5DD">
+          <div style="display:flex;align-items:center;gap:8px;min-height:32px">
+            <span style="width:32px;height:32px;border-radius:8px;background:var(--zen-bg-accent-subtle);flex:none"></span>
+            <span style="font-size:14px;line-height:18px;font-weight:600">{{ extraTitle }}</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <sc-for list="{{ extraLinks }}" as="x" hint-placeholder-count="4">
+              <button onClick="{{ x.go }}" style="display:flex;align-items:center;gap:8px;min-height:32px;padding:4px 6px;margin:0 -6px;border:0;border-radius:8px;background:transparent;cursor:pointer;font:400 13px/16px Inter,sans-serif;color:#333333;text-align:left" style-hover="background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent)">
+                <span style="width:24px;height:24px;border-radius:6px;background:#EAECF0;flex:none"></span>
+                <span style="flex:1;text-wrap:pretty">{{ x.label }}</span>
+                <span style="font-size:12px;color:#667085">{{ x.hint }}</span>
+              </button>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ isMob }}" hint-placeholder-val="{{ false }}">
+      <div style="display:flex;gap:8px;margin:0 -8px">
+        <div style="width:96px;flex:none;display:flex;flex-direction:column;background:#F2F4F7;border-radius:12px;overflow:hidden">
+          <sc-for list="{{ groups }}" as="g" hint-placeholder-count="9">
+            <button onClick="{{ g.pick }}" aria-pressed="{{ g.active }}" style="{{ g.railStyle }}">
+              <span style="width:32px;height:32px;border-radius:8px;background:#D0D5DD"></span>
+              <span style="font-size:11px;line-height:14px;text-wrap:pretty">{{ g.name }}</span>
+            </button>
+          </sc-for>
+        </div>
+        <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:10px;padding-top:4px">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+            <span style="font-size:14px;line-height:18px;font-weight:600">{{ activeName }}</span>
+            <button onClick="{{ seeGroup }}" style="border:0;background:transparent;padding:4px 0;font:500 13px/16px Inter,sans-serif;color:var(--zen-fg-accent);cursor:pointer;flex:none">Xem tất cả ›</button>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 6px">
+            <sc-for list="{{ activeTiles }}" as="t" hint-placeholder-count="6">
+              <button onClick="{{ t.go }}" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:0;border:0;background:transparent;cursor:pointer;font:400 12px/16px Inter,sans-serif;color:#333333;text-align:center">
+                <span style="width:56px;height:56px;border-radius:12px;background:#EAECF0"></span>
+                <span style="text-wrap:pretty">{{ t.label }}</span>
+              </button>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+  </section>
+
+  <section data-id="hub-s4-banner" style="display:flex;flex-direction:column;gap:6px">
+    <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="align-self:flex-start;font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S4 · Banner mùa vụ · 1 slot tĩnh · ≤240 desktop / ≤160 mobile · BR-HUB-008</span></sc-if>
+    <div style="height:{{ bannerH }};border-radius:16px;background:repeating-linear-gradient(135deg,#EAECF0 0 12px,#EDEDED 12px 24px);display:flex;align-items:center;justify-content:center;padding:16px;text-align:center;font-size:14px;line-height:20px;color:#475467">{{ bannerText }}</div>
+  </section>
+
+  <section data-id="hub-s5-deal" ref="{{ dealRef }}" style="background:#FFFFFF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px">
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+      <h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.36px">Deal {{ name }} hôm nay</h2>
+      <div style="display:flex;gap:4px;align-items:center">
+        <span style="min-width:28px;height:24px;border-radius:6px;background:#333333;color:#FFFFFF;font:600 12px/24px Inter,sans-serif;text-align:center">02</span><span>:</span>
+        <span style="min-width:28px;height:24px;border-radius:6px;background:#333333;color:#FFFFFF;font:600 12px/24px Inter,sans-serif;text-align:center">14</span><span>:</span>
+        <span style="min-width:28px;height:24px;border-radius:6px;background:#333333;color:#FFFFFF;font:600 12px/24px Inter,sans-serif;text-align:center">36</span>
+      </div>
+      <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S5 · 1 khối deal · 6 SP · countdown thật · BR-HUB-009</span></sc-if>
+    </div>
+    <div style="{{ rowStyle }}">
+      <sc-for list="{{ deal }}" as="p" hint-placeholder-count="6">
+        <div style="{{ cardStyle }}">
+          <div style="aspect-ratio:1/1;border-radius:10px;background:#EAECF0;position:relative"><span style="position:absolute;top:6px;left:6px;height:18px;padding:0 6px;border-radius:1000px;background:#FFE2D6;font:600 11px/18px Inter,sans-serif;color:#B33A1C">{{ p.off }}</span></div>
+          <span style="height:10px;border-radius:4px;background:#EAECF0;width:100%"></span>
+          <span style="height:10px;border-radius:4px;background:#EAECF0;width:70%"></span>
+          <span style="height:14px;border-radius:4px;background:#D0D5DD;width:55%"></span>
+        </div>
+      </sc-for>
+    </div>
+    <button onClick="{{ seeDeal }}" style="align-self:center;height:40px;padding:0 20px;border:0;border-radius:1000px;background:#F2F4F7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);font:600 14px/20px Inter,sans-serif;color:#333333;cursor:pointer">Xem tất cả deal {{ name }}</button>
+  </section>
+
+  <div ref="{{ railRef }}" style="display:flex;flex-direction:column;gap:12px">
+    <sc-for list="{{ rails }}" as="r" hint-placeholder-count="3">
+      <section style="background:#FFFFFF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+            <h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.36px">Bán chạy: {{ r.name }}</h2>
+            <sc-if value="{{ r.note }}" hint-placeholder-val="{{ false }}"><span style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S6 · ≤3 rail · 6 SP · ≤2 nhãn/thẻ · BR-HUB-010</span></sc-if>
+          </div>
+          <button onClick="{{ r.go }}" style="border:0;background:transparent;padding:4px 0;font:500 13px/16px Inter,sans-serif;color:var(--zen-fg-accent);cursor:pointer">Xem tất cả ›</button>
+        </div>
+        <div style="{{ rowStyle }}">
+          <sc-for list="{{ r.cards }}" as="c" hint-placeholder-count="6">
+            <div style="{{ cardStyle }}">
+              <div style="aspect-ratio:1/1;border-radius:10px;background:#EAECF0"></div>
+              <span style="height:10px;border-radius:4px;background:#EAECF0;width:100%"></span>
+              <span style="height:10px;border-radius:4px;background:#EAECF0;width:70%"></span>
+              <span style="height:14px;border-radius:4px;background:#D0D5DD;width:55%"></span>
+            </div>
+          </sc-for>
+        </div>
+      </section>
+    </sc-for>
+  </div>
+
+  <section data-id="hub-s7-brands" ref="{{ brandRef }}" style="background:#FFFFFF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px">
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.36px">Thương hiệu nổi bật</h2>
+      <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S7 · listing-brand-filter-row</span></sc-if>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px">
+      <sc-for list="{{ brands }}" as="b" hint-placeholder-count="8">
+        <div style="height:48px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1);display:flex;align-items:center;justify-content:center;font:600 13px/16px Inter,sans-serif;color:#667085">{{ b }}</div>
+      </sc-for>
+    </div>
+  </section>
+
+  <sc-if value="{{ hasCross }}" hint-placeholder-val="{{ false }}">
+    <section data-id="hub-s8b-cross" style="background:#FFFFFF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.36px">Có thể bạn tìm</h2>
+        <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S8b · link sang ngành khác · BR-HUB-017</span></sc-if>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <sc-for list="{{ cross }}" as="x" hint-placeholder-count="4">
+          <button onClick="{{ x.go }}" style="display:flex;align-items:center;gap:6px;height:36px;padding:0 14px;border:0;border-radius:1000px;background:#F2F4F7;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);font:500 13px/16px Inter,sans-serif;color:#333333;cursor:pointer">{{ x.label }} <span style="color:#667085">↗</span></button>
+        </sc-for>
+      </div>
+    </section>
+  </sc-if>
+
+  <section data-id="hub-s8-services" ref="{{ svcRef }}" style="background:#FFFFFF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px">
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.36px">Dịch vụ &amp; cam kết</h2>
+      <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S8 · TrustBadge ×4 · nội dung minh hoạ</span></sc-if>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px">
+      <sc-for list="{{ services }}" as="v" hint-placeholder-count="4">
+        <div style="display:flex;align-items:center;gap:10px;padding:12px;border-radius:12px;background:#F2F4F7">
+          <span style="width:36px;height:36px;border-radius:1000px;background:#D0D5DD;flex:none"></span>
+          <div style="flex:1;display:flex;flex-direction:column;gap:6px"><span style="font-size:14px;line-height:18px;font-weight:600">{{ v }}</span><span style="height:8px;border-radius:4px;background:#EAECF0;width:80%"></span></div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section data-id="hub-s9-faq" style="background:#FFFFFF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px">
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.36px">Giới thiệu &amp; câu hỏi thường gặp</h2>
+      <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">S9 · accordion chỉ dùng cho FAQ</span></sc-if>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <span style="height:10px;border-radius:4px;background:#EAECF0;width:100%"></span>
+      <span style="height:10px;border-radius:4px;background:#EAECF0;width:92%"></span>
+      <span style="height:10px;border-radius:4px;background:#EAECF0;width:60%"></span>
+    </div>
+    <div style="display:flex;flex-direction:column">
+      <sc-for list="{{ faq }}" as="f" hint-placeholder-count="4">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;box-shadow:inset 0 -1px 0 rgba(0,0,0,.08)">
+          <span style="height:12px;border-radius:4px;background:#D0D5DD;width:{{ f }}"></span>
+          <span style="font-size:16px;color:#667085">+</span>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section data-id="hub-s11-grid" ref="{{ gridRef }}" style="position:relative;display:flex;gap:12px">
+    <aside data-id="hub-s11-cats" style="{{ asideStyle }}">
+      <nav aria-label="Danh mục {{ name }}" style="position:sticky;top:calc(var(--dmx-hdr-h,56px) + 60px);max-height:calc(100vh - 132px);overflow-y:auto;background:#FFFFFF;border-radius:16px;padding:8px;display:flex;flex-direction:column;gap:2px;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 4px 12px rgba(0,0,0,.06)">
+        <span style="padding:6px 8px 8px;font-size:13px;line-height:18px;font-weight:600;color:#475467">Danh mục</span>
+        <sc-for list="{{ gCats }}" as="c" hint-placeholder-count="8">
+          <button onClick="{{ c.go }}" aria-pressed="{{ c.on }}" style="{{ c.style }}" style-hover="background:var(--zen-bg-accent-subtle)">
+            <span style="width:28px;height:28px;border-radius:8px;background:#D0D5DD;flex:none"></span>
+            <span style="text-wrap:pretty">{{ c.name }}</span>
+          </button>
+        </sc-for>
+      </nav>
+    </aside>
+    <div style="flex:1;min-width:0;background:#FFFFFF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.36px">{{ gTitle }}</h2>
+        <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><span style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);background:var(--zen-bg-accent-subtle);border-radius:6px;padding:2px 6px">{{ gNote }}</span></sc-if>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat({{ gCols }},minmax(0,1fr));gap:8px">
+        <sc-for list="{{ gItems }}" as="p" hint-placeholder-count="20">
+          <div style="display:flex;flex-direction:column;gap:8px;padding:8px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)">
+            <div style="aspect-ratio:1/1;border-radius:10px;background:#EAECF0"></div>
+            <span style="height:10px;border-radius:4px;background:#EAECF0;width:100%"></span>
+            <span style="height:10px;border-radius:4px;background:#EAECF0;width:70%"></span>
+            <span style="height:14px;border-radius:4px;background:#D0D5DD;width:55%"></span>
+          </div>
+        </sc-for>
+      </div>
+      <sc-if value="{{ gLoading }}" hint-placeholder-val="{{ false }}">
+        <div role="status" style="display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;font-size:13px;line-height:18px;color:#475467"><span style="width:16px;height:16px;border-radius:1000px;border:2px solid #D0D5DD;border-top-color:var(--zen-brand);animation:hubspin .8s linear infinite"></span>Đang tải thêm 4 hàng…</div>
+      </sc-if>
+      <sc-if value="{{ gDone }}" hint-placeholder-val="{{ false }}">
+        <div style="text-align:center;min-height:40px;display:flex;align-items:center;justify-content:center;font-size:13px;line-height:18px;color:#667085">Đã hiển thị tất cả sản phẩm</div>
+      </sc-if>
+      <div ref="{{ sentRef }}" style="height:1px"></div>
+    </div>
+  </section>
+
+  <sc-if value="{{ notes }}" hint-placeholder-val="{{ true }}"><div style="font:500 11px/16px 'JetBrains Mono',monospace;color:var(--zen-fg-accent);padding:0 4px">S10 · home-footer (dùng chung bên dưới)</div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;nganh&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;gia-dung&quot;,&quot;phu-kien&quot;],&quot;default&quot;:&quot;gia-dung&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;guest&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Khách mới&quot;,&quot;Khách quay lại&quot;],&quot;default&quot;:&quot;Khách mới&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;showNotes&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;app&quot;:{&quot;editor&quot;:null,&quot;tsType&quot;:&quot;object&quot;}}">
+const GD = {
+  name: 'Gia dụng', placeholder: 'Tìm trong Gia dụng: nồi chiên, quạt…',
+  banner: 'Banner mùa vụ · ảnh tĩnh · “Mùa mưa: hút ẩm, sấy đồ, lau dọn” [Mock]',
+  groups: [
+    ['Quạt, không khí, sưởi', ['Quạt', 'Quạt điều hòa', 'Quạt trần', 'Máy lọc không khí', 'Máy hút ẩm', 'Sưởi ấm']],
+    ['Nồi, bếp, lò', ['Nồi cơm điện', 'Nồi chiên không dầu', 'Nồi áp suất', 'Bếp từ', 'Bếp hồng ngoại', 'Bếp ga', 'Lò vi sóng', 'Lò nướng', 'Lẩu điện', 'Máy hút mùi']],
+    ['Nước uống, lọc nước', ['Máy lọc nước', 'Cây nước nóng lạnh', 'Lõi lọc, lọc đầu nguồn', 'Bình đun siêu tốc', 'Bình thủy điện', 'Bình đựng nước']],
+    ['Hút bụi, lau dọn', ['Robot hút bụi', 'Máy hút bụi', 'Máy rửa chén', 'Dụng cụ lau dọn']],
+    ['Xay ép, pha chế', ['Máy xay sinh tố', 'Máy ép trái cây', 'Máy vắt cam', 'Máy làm sữa hạt', 'Máy xay thịt', 'Máy đánh trứng, nhồi bột', 'Máy pha cà phê']],
+    ['Dụng cụ bếp, bàn ăn', ['Nồi, bộ nồi', 'Chảo', 'Dao', 'Kéo', 'Thớt', 'Chén bát, muỗng đũa', 'Hộp đựng thực phẩm', 'Bình, ly giữ nhiệt', 'Máy rửa chén']],
+    ['Chăm sóc cá nhân', ['Máy sấy tóc', 'Máy tạo kiểu tóc', 'Máy cạo râu, tông đơ', 'Chăm sóc da, triệt lông', 'Bàn chải điện', 'Máy tăm nước', 'Máy massage', 'Ghế massage', 'Cân sức khỏe', 'Xông tinh dầu, sắc thuốc']],
+    ['Giặt ủi, phơi đồ', ['Bàn ủi', 'Tủ sấy, máy sấy giày', 'Móc kẹp, thau rổ']],
+    ['Điện, đèn, sửa chữa', ['Ổ cắm, phích cắm', 'Bóng đèn, đèn sạc', 'Ổn áp, bộ lưu điện', 'Vợt muỗi', 'Khay, kệ, hộp đựng đồ', 'Ổ khóa', 'Dụng cụ sửa chữa']],
+  ],
+  rails: ['Quạt, không khí, sưởi', 'Nồi, bếp, lò', 'Nước uống, lọc nước'],
+  deal: ['-62%', '-45%', '-43%', '-75%', '-60%', '-36%'],
+  brands: ['Sunhouse', 'Kangaroo', 'Philips', 'Tefal', 'Sharp', 'Karofi', 'Midea', 'Asia'],
+  recent: ['Máy hút ẩm', 'Nồi chiên không dầu'], recentGroup: 0,
+  extra: [['Mũ bảo hiểm', '→ Phụ kiện'], ['Phụ kiện Tivi', '→ Phụ kiện'], ['Camera giám sát', '↗']],
+};
+const PK = {
+  name: 'Phụ kiện', placeholder: 'Tìm phụ kiện: sạc iPhone, ốp lưng…',
+  banner: 'Banner mùa vụ · ảnh tĩnh · “Sạc nhanh cho iPhone mới” [Mock]',
+  devices: ['iPhone, iPad', 'Điện thoại, tablet Android', 'Laptop, PC', 'Tivi & điện máy', 'Ô tô, xe máy'],
+  groups: [
+    ['Bảo vệ máy', ['Ốp lưng điện thoại', 'Miếng dán màn hình', 'Balo, túi chống sốc', 'Ốp lưng máy tính bảng', 'Túi đựng phụ kiện', 'Miếng dán camera', 'Dây đeo điện thoại', 'Túi AirPods, AirTag']],
+    ['Sạc, pin', ['Sạc, cáp', 'Sạc dự phòng', 'Pin tiểu']],
+    ['Âm thanh', ['Tai nghe', 'Loa', 'Micro']],
+    ['Làm việc, học tập', ['Chuột', 'Bàn phím', 'Phần mềm', 'Máy in', 'Lót chuột, phủ phím', 'Giá đỡ điện thoại, laptop', 'Giá treo màn hình', 'Máy chiếu', 'Bảng vẽ, bút tablet', 'Ổn áp, bộ lưu điện']],
+    ['Lưu trữ', ['USB', 'Ổ cứng di động', 'Thẻ nhớ']],
+    ['Kết nối, mạng', ['Thiết bị mạng', 'Hub, cáp chuyển đổi', 'Cáp HDMI, cáp tivi']],
+    ['Gaming', ['Chuột gaming ↪', 'Bàn phím gaming ↪', 'Tai nghe gaming ↪', 'Tay cầm chơi game', 'Ghế gaming, công thái học', 'Quạt tản nhiệt']],
+    ['Quay chụp, livestream', ['Camera hành trình, flycam', 'Gimbal, gậy, ống kính', 'Đèn livestream', 'Micro']],
+  ],
+  rails: ['Bảo vệ máy', 'Sạc, pin', 'Âm thanh'],
+  deal: ['-42%', '-28%', '-56%', '-67%', '-20%', '-40%'],
+  brands: ['Ugreen', 'TORRAS', 'Aukey', 'Xiaomi', 'Innostyle', 'Sandisk', 'EDRA', 'Golf'],
+  recent: ['Sạc, cáp', 'Ốp lưng điện thoại'], recentGroup: 1,
+  cross: ['Đồng hồ', 'Camera giám sát', 'Quạt mini', 'Đèn năng lượng mặt trời'],
+};
+
+class Component extends DCLogic {
+  state = { w: typeof window !== 'undefined' ? window.innerWidth : 1280, pick: null, scopeOn: true, sticky: false, slug: null, gRows: 4, gLoading: false, gCat: -1 };
+  dirRef = React.createRef(); dealRef = React.createRef(); railRef = React.createRef(); brandRef = React.createRef(); svcRef = React.createRef(); gridRef = React.createRef();
+  sentRef = React.createRef();
+  componentDidUpdate() { const el = this.sentRef.current; if (el && this.io && this._obs !== el) { this.io.observe(el); this._obs = el; } }
+  checkSent() { const el = this.sentRef.current; if (el && el.getBoundingClientRect().top < window.innerHeight + 200) this.loadMore(); }
+  loadMore() {
+    const s = this.state; if (s.gLoading || s.gRows >= 20) return;
+    this.setState({ gLoading: true });
+    clearTimeout(this._gT);
+    this._gT = setTimeout(() => this.setState((p) => ({ gRows: p.gRows + 4, gLoading: false }), () => this.checkSent()), 700);
+  }
+  componentDidMount() {
+    if (typeof IntersectionObserver !== 'undefined') {
+      this.io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) this.loadMore(); }, { rootMargin: '200px 0px' });
+    }
+    this.onGS = () => this.checkSent(); window.addEventListener('scroll', this.onGS, { passive: true });
+    this._gInit = setInterval(() => { if (this.sentRef.current) { clearInterval(this._gInit); this.componentDidUpdate(); this.checkSent(); } }, 300);
+    this.onR = () => this.setState({ w: window.innerWidth });
+    this.onS = () => { const el = this.dirRef.current; if (!el) return; const on = el.getBoundingClientRect().bottom < (parseFloat(getComputedStyle(el).getPropertyValue('--dmx-hdr-h')) || 56); /* 2026-10-22: header v2 cao 100 */ if (on !== this.state.sticky) this.setState({ sticky: on }); };
+    window.addEventListener('resize', this.onR); window.addEventListener('scroll', this.onS, { passive: true });
+  }
+  componentWillUnmount() { if (this.io) this.io.disconnect(); clearTimeout(this._gT); clearInterval(this._gInit); window.removeEventListener('scroll', this.onGS); window.removeEventListener('resize', this.onR); window.removeEventListener('scroll', this.onS); }
+  slug() { const p = this.props.nganh; if (p) return p; const h = (typeof location !== 'undefined' && location.hash) || ''; return /phu-kien/.test(h) ? 'phu-kien' : 'gia-dung'; }
+  go(h) { const a = this.props.app; if (a && a.go) a.go(h); else location.hash = h; }
+  toSearch(q) { this.go('#/search?q=' + encodeURIComponent(q)); }
+  scrollTo(ref) { const el = ref.current; if (!el) return; window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(el).getPropertyValue('--dmx-hdr-h')) || 56) - 64 /* 2026-10-22: theo cao header (v2 = 100) */, behavior: 'smooth' }); }
+  renderVals() {
+    const s = this.state, slug = this.slug(), N = slug === 'phu-kien' ? PK : GD;
+    if (s.slug !== slug) setTimeout(() => this.setState({ slug, pick: null, scopeOn: true, gCat: -1, gRows: 4 }), 0);
+    const returning = (this.props.guest || 'Khách mới') === 'Khách quay lại';
+    const notes = this.props.showNotes ?? true;
+    const isDesk = s.w >= 1024;
+    const active = s.pick ?? (returning ? N.recentGroup : 0);
+    const groups = N.groups.map(([name, tiles], i) => {
+      const on = i === active;
+      return {
+        name, active: on,
+        tiles: tiles.map((t) => ({ label: t, go: () => this.toSearch(t.replace(' ↪', '')) })),
+        pick: () => this.setState({ pick: i }),
+        cardStyle: 'display:flex;flex-direction:column;gap:10px;padding:12px;border-radius:12px;background:#FFFFFF;box-shadow:inset 0 0 0 1px ' + (returning && on ? 'var(--zen-brand)' : 'rgba(0,0,0,.1)'),
+        railStyle: 'display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:64px;padding:8px 4px;border:0;cursor:pointer;text-align:center;font-family:Inter,sans-serif;font-weight:' + (on ? '600' : '400') + ';color:' + (on ? 'var(--zen-fg-accent)' : '#333333') + ';background:' + (on ? '#FFFFFF' : 'transparent') + ';box-shadow:' + (on ? 'inset 3px 0 0 var(--zen-brand)' : 'none'),
+      };
+    });
+    const extra = returning
+      ? { title: 'Đã xem gần đây', links: N.recent.map((r) => ({ label: r, hint: '', go: () => this.toSearch(r) })) }
+      : { title: 'Có thể bạn tìm', links: (N.extra || N.cross.map((c) => [c, '↗'])).map(([l, h]) => ({ label: l, hint: h, go: () => this.toSearch(l) })) };
+    const chip = (label, first) => 'flex:none;height:32px;padding:0 14px;border:0;border-radius:1000px;cursor:pointer;font:' + (first ? '600' : '500') + ' 13px/16px Inter,sans-serif;background:' + (first ? 'var(--zen-brand)' : '#F2F4F7') + ';color:' + (first ? '#FFFFFF' : '#333333');
+    const anchors = [
+      ['☰ Danh mục', this.dirRef], ['Deal', this.dealRef], ['Bán chạy', this.railRef], ['Thương hiệu', this.brandRef], ['Dịch vụ', this.svcRef],
+    ].map(([label, ref], i) => ({ label, style: chip(label, i === 0), go: () => this.scrollTo(ref) }));
+    const cardW = isDesk ? '' : 'flex:none;width:148px;';
+    const gWide = s.w >= 1440, gCols = gWide ? 5 : isDesk ? 4 : 2;
+    const catW = Math.max(120, Math.min(220, Math.floor((s.w - 1200) / 2) - 28));
+    const narrowCat = gWide && catW < 150;
+    const asideStyle = gWide
+      ? 'position:absolute;top:0;bottom:0;right:100%;margin-right:12px;width:' + catW + 'px'
+      : isDesk ? 'flex:0 0 calc((100% - 48px) / 5 - 4px);min-width:0' : 'display:none';
+    const gCats = [{ name: 'Tất cả' }].concat(N.groups.map(([name]) => ({ name }))).map((c, j) => {
+      const i = j - 1, on = i === s.gCat;
+      return { name: c.name, on, go: () => { this.setState({ gCat: i, gRows: 4 }); const el = this.gridRef.current; if (el && el.getBoundingClientRect().top < 0) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(el).getPropertyValue('--dmx-hdr-h')) || 56) - 64 /* 2026-10-22: theo cao header (v2 = 100) */ }); },
+        style: 'display:flex;flex-direction:' + (narrowCat ? 'column' : 'row') + ';align-items:center;gap:' + (narrowCat ? '4px' : '8px') + ';min-height:44px;padding:6px 8px;border:0;border-radius:10px;cursor:pointer;text-align:' + (narrowCat ? 'center' : 'left') + ';font-family:Inter,sans-serif;font-size:' + (narrowCat ? '12px' : '13px') + ';line-height:16px;font-weight:' + (on ? '600' : '400') + ';color:' + (on ? 'var(--zen-fg-accent)' : '#333333') + ';background:' + (on ? 'var(--zen-bg-accent-subtle)' : 'transparent') };
+    });
+    const gName = s.gCat < 0 ? N.name : N.groups[s.gCat][0];
+    const gCount = s.gRows * gCols;
+    return {
+      name: N.name, placeholder: N.placeholder, notes, isDesk, isMob: !isDesk,
+      scopeOn: s.scopeOn, removeScope: () => { this.setState({ scopeOn: false }); },
+      showRecent: returning, recent: N.recent.map((r) => ({ label: r, go: () => this.toSearch(r) })),
+      hasDevices: !!N.devices, devices: (N.devices || []).map((d) => ({ label: d, go: () => this.toSearch('Phụ kiện cho ' + d) })),
+      dirTitle: N.devices ? 'Theo nhu cầu' : 'Danh mục ' + N.name,
+      dirNote: isDesk ? 'S3 · CategoryDirectory lưới 5 cột · đủ ô mọi nhóm · BR-HUB-007' : 'S3 · CategoryDirectory 2 cột · chạm nhóm đổi cột phải',
+      groups, activeName: N.groups[active][0], activeTiles: groups[active].tiles,
+      seeGroup: () => this.toSearch(N.groups[active][0]),
+      extraTitle: extra.title, extraLinks: extra.links,
+      bannerH: isDesk ? '200px' : '140px', bannerText: N.banner,
+      rowStyle: isDesk ? 'display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px' : 'display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:0 16px',
+      cardStyle: cardW + 'display:flex;flex-direction:column;gap:8px;padding:8px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)',
+      deal: N.deal.map((off) => ({ off })), seeDeal: () => this.toSearch('Deal ' + N.name),
+      rails: N.rails.map((r, i) => ({ name: r, note: notes && i === 0, cards: [1, 2, 3, 4, 5, 6], go: () => this.toSearch(r) })),
+      brands: N.brands, hasCross: !!N.cross, cross: (N.cross || []).map((c) => ({ label: c, go: () => this.toSearch(c) })),
+      services: ['Giao hàng', 'Lắp đặt', 'Đổi trả', 'Bảo hành'], faq: ['62%', '48%', '70%', '55%'],
+      stickyOn: s.sticky, anchors,
+      asideStyle, gCats, gCols, gTitle: 'Tất cả sản phẩm ' + gName,
+      gItems: Array.from({ length: gCount }, (_, i) => i),
+      gLoading: s.gLoading, gDone: s.gRows >= 20 && !s.gLoading,
+      gNote: 'S11 · ProductGrid ' + gCols + ' cột · 4 hàng/lần · cuộn vô hạn · ' + (gWide ? 'Danh mục sticky ngoài khung 1280' : isDesk ? 'Danh mục chiếm 1 cột, sticky' : 'mobile 2 cột'),
+      gridRef: this.gridRef, sentRef: this.sentRef,
+      dirRef: this.dirRef, dealRef: this.dealRef, railRef: this.railRef, brandRef: this.brandRef, svcRef: this.svcRef,
+    };
+  }
+}
+</script>
+</body>
+</html>

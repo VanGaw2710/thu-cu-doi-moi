@@ -1,0 +1,1079 @@
+{
+ "slug": "may-doc-sach",
+ "name": "Máy đọc sách",
+ "cate_id": "19",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/may-doc-sach",
+ "total_on_site": 19,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "2447419000004",
+   "model_id": "208898",
+   "cms_id": "367982",
+   "name": "Máy đọc sách Boox Go 10.3 (Gen II) Lumi",
+   "model_name": "Máy đọc sách Boox Go 10.3 (Gen II) Lumi 10.3inch 64GB",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-go-10-3-gen-ii-lumi",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000004-thumb530-20261116-bbb9bca7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13390000,
+   "original": 14390000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.000.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13390000,
+     "original": 14390000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 27,
+   "sold": "Đã bán 27",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "2447419000001",
+   "model_id": "209293",
+   "cms_id": "367979",
+   "name": "Máy đọc sách Boox Go 7",
+   "model_name": "Máy đọc sách Boox Go 7 7inch 64GB",
+   "variant": "Đen",
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-go-7",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000001-thumb530-20261116-1714dfa8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7590000,
+   "original": 7990000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7590000,
+     "original": 7990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 29,
+   "sold": "Đã bán 29",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "may-doc-sach/may-doc-sach-boox-go-7",
+       "color": "#000000",
+       "codes": [
+        "2447419000001"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "may-doc-sach/may-doc-sach-boox-go-7",
+       "color": "#FBF7F4",
+       "codes": [
+        "2447419000002"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "code": "0162111000133",
+   "model_id": "194518",
+   "cms_id": "363821",
+   "name": "Máy đọc sách Boox Savi 6S",
+   "model_name": "Máy đọc sách Boox Savi 6S 6 inch 32GB",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-savi-6s-6-inch-32gb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000133-thumb530-20261116-b49e7450.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3390000,
+   "original": 3990000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [
+    "6 inch",
+    "32 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3390000,
+     "original": 3990000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 115,
+   "sold": "Đã bán 112",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "2447419000017",
+   "model_id": "232558",
+   "cms_id": "369909",
+   "name": "Máy đọc sách Boox Savi 7 7 inch 64GB",
+   "model_name": "Máy đọc sách Savi 7 - Trắng",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-savi-7",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000017-thumb530-20261116-739d0f6f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6790000,
+   "original": 8250000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6790000,
+     "original": 8250000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-10T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "2447419000016",
+   "model_id": "232557",
+   "cms_id": "369908",
+   "name": "Máy đọc sách Boox Savi 6 6 inch 32GB",
+   "model_name": "Máy đọc sách Savi 6 - Trắng",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-savi-6",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000016-thumb530-20261116-8e6c356b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4590000,
+   "original": 5590000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [
+    "6 inch",
+    "32 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4590000,
+     "original": 5590000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "2447419000014",
+   "model_id": "208905",
+   "cms_id": "367990",
+   "name": "Máy đọc sách Kindle Colorsoft (Bản không quảng cáo)",
+   "model_name": "Máy đọc sách Kindle Colorsoft 7inch 16GB (Bản không quảng cáo)",
+   "variant": null,
+   "brand": "Kindle",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-kindle-colorsoft-7inch-16gb-ban-khong-quang-cao",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000014-thumb530-20261116-a223f60e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8790000,
+   "original": 9190000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [
+    "16 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8790000,
+     "original": 9190000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-10T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 16,
+   "sold": "Đã bán 16",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "2447419000009",
+   "model_id": "208903",
+   "cms_id": "367987",
+   "name": "Máy đọc sách Kindle Paperwhite 6 (Bản không quảng cáo)",
+   "model_name": "Máy đọc sách Kindle Paperwhite 6 7inch 16GB (Bản không quảng cáo)",
+   "variant": null,
+   "brand": "Kindle",
+   "url": "https://www.thegioididong.com/may-doc-sach/amazon-kindle-paperwhite-6-12th-16gb-7-inch-khong-quang-cao",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000009-thumb530-20261116-788b7975.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6390000,
+   "original": 7390000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [
+    "16 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6390000,
+     "original": 7390000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 76,
+   "sold": "Đã bán 76",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "2447419000003",
+   "model_id": "208896",
+   "cms_id": "367980",
+   "name": "Máy đọc sách Boox Go 7 Color (Gen II)",
+   "model_name": "Máy đọc sách Boox Go 7 Color (Gen II) 7inch 64GB",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-go-7-color-gen-ii",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000003-thumb530-20261116-b47302ef.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8390000,
+   "original": 8990000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8390000,
+     "original": 8990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 34,
+   "sold": "Đã bán 34",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0162111000139",
+   "model_id": "200603",
+   "cms_id": "363825",
+   "name": "Máy đọc sách New Kindle 2024",
+   "model_name": "Máy đọc sách New Kindle 2024 6 inch 16 GB",
+   "variant": "Đen",
+   "brand": "Kindle",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-new-kindle-2024-6-inch-16gb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000139-thumb530-20261116-f1b5dff4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4890000,
+   "original": 5790000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [
+    "6 inch",
+    "16 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4890000,
+     "original": 5790000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 154,
+   "sold": "Đã bán 154",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "may-doc-sach/may-doc-sach-new-kindle-2024-6-inch-16gb",
+       "color": "#000000",
+       "codes": [
+        "0162111000139"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "may-doc-sach/may-doc-sach-new-kindle-2024-6-inch-16gb",
+       "color": "#A7CC8E",
+       "codes": [
+        "0162111000138"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "code": "0162111000134",
+   "model_id": "194519",
+   "cms_id": "363822",
+   "name": "Combo máy đọc sách Boox Savi 6",
+   "model_name": "Combo máy đọc sách Boox Savi 6 6 inch 32 GB",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/combo-may-doc-sach-boox-savi-6-6-inch-32gb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000134-thumb530-20261116-8e6c356b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4490000,
+   "original": 5990000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [
+    "6 inch",
+    "32 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4490000,
+     "original": 5990000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-10T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 33,
+   "sold": "Đã bán 33",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "2447419100020",
+   "model_id": "234561",
+   "cms_id": "99999",
+   "name": "Máy đọc sách Boox Picco",
+   "model_name": "Máy đọc sách Boox Picco",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-picco",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/may-doc-sach-boox-picco-thumb233203.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2790000,
+   "original": 3290000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2790000,
+     "original": 3290000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "2447419000012",
+   "model_id": "209294",
+   "cms_id": "367988",
+   "name": "Máy đọc sách Kindle (2024) (Bản có quảng cáo)",
+   "model_name": "Máy đọc sách Kindle (2024) 6inch 16GB (Bản có quảng cáo)",
+   "variant": "Đen",
+   "brand": "Kindle",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-kindle-2024-6inch-16gb-ban-co-quang-cao",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000012-thumb530-20261116-1a89ef9d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4490000,
+   "original": 5290000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [
+    "6 inch",
+    "16 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4490000,
+     "original": 5290000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 22,
+   "sold": "Đã bán 21",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "may-doc-sach/may-doc-sach-kindle-2024-6inch-16gb-ban-co-quang-cao",
+       "color": "#000000",
+       "codes": [
+        "2447419000012"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "may-doc-sach/may-doc-sach-kindle-2024-6inch-16gb-ban-co-quang-cao",
+       "color": "#A7CC8E",
+       "codes": [
+        "2447419000013"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "code": "2447419000010",
+   "model_id": "208902",
+   "cms_id": "367986",
+   "name": "Máy đọc sách Kindle Paperwhite 6 (Bản có quảng cáo)",
+   "model_name": "Máy đọc sách Kindle Paperwhite 6 7inch 16GB (Bản có quảng cáo)",
+   "variant": null,
+   "brand": "Kindle",
+   "url": "https://www.thegioididong.com/may-doc-sach/amazon-kindle-paperwhite-6-12th-16gb-7-inch-co-quang-cao",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000010-thumb530-20261116-788b7975.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5990000,
+   "original": 6690000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [
+    "16 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5990000,
+     "original": 6690000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9,
+   "sold": "Đã bán 9",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "2447419000005",
+   "model_id": "208901",
+   "cms_id": "367985",
+   "name": "Máy đọc sách Boox Go 10.3 (Gen II)",
+   "model_name": "Máy đọc sách Boox Go 10.3 (Gen II) 10.3inch 64GB",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-go-10-3-gen-ii",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000005-thumb530-20261116-3adb995b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12390000,
+   "original": 14390000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.000.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12390000,
+     "original": 14390000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9,
+   "sold": "Đã bán 9",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "2447419000008",
+   "model_id": "208899",
+   "cms_id": "367983",
+   "name": "Máy đọc sách Boox Tab X C",
+   "model_name": "Máy đọc sách Boox Tab X C 13.3inch 128GB",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-tab-x-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2447419000008-thumb530-20261116-02b8d157.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 21890000,
+   "original": 23990000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.000.000₫"
+   ],
+   "chips": [
+    "128 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 21890000,
+     "original": 23990000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-10T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "2447419000006",
+   "model_id": "208897",
+   "cms_id": "367981",
+   "name": "Máy đọc sách Boox Note Air 5 C",
+   "model_name": "Máy đọc sách Boox Note Air 5 C 10.3inch 64GB",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-note-air-5-c",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14139/367981/may-doc-sach-boox-note-air-5-c-thumb-639173814537232777-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14590000,
+   "original": 16590000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.000.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14590000,
+     "original": 16590000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0162111000136",
+   "model_id": "200602",
+   "cms_id": "363824",
+   "name": "Máy đọc sách Boox Palma2",
+   "model_name": "Máy đọc sách Boox Palma2 6.13 inch 128 GB",
+   "variant": "Đen",
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-palma2-6-inch-128gb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162111000136-thumb530-20261116-367bbe9a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7290000,
+   "original": 8590000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 300.000₫"
+   ],
+   "chips": [
+    "6.13 inch",
+    "128 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7290000,
+     "original": 8590000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 300.000₫"
+     ],
+     "start": "2026-11-10T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "may-doc-sach/may-doc-sach-boox-palma2-6-inch-128gb",
+       "color": "#000000",
+       "codes": [
+        "0162111000136"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "may-doc-sach/may-doc-sach-boox-palma2-6-inch-128gb",
+       "color": "#FBF7F4",
+       "codes": [
+        "0162111000137"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "code": "2447419100019",
+   "model_id": "234560",
+   "cms_id": "99999",
+   "name": "Máy đọc sách Boox Palma3",
+   "model_name": "Máy đọc sách Boox Palma3",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-palma3",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/may-doc-sach-boox-palma3-thumb232829.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8590000,
+   "original": 10590000,
+   "discount_pct": 18,
+   "labels": [
+    "Quà 1.000.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8590000,
+     "original": 10590000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "2447419100018",
+   "model_id": "234559",
+   "cms_id": "99999",
+   "name": "Máy đọc sách Boox Note Air6 C",
+   "model_name": "Máy đọc sách Boox Note Air6 C",
+   "variant": null,
+   "brand": "Boox",
+   "url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-note-air6-c",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/may-doc-sach-boox-note-air6-c-thumb232247.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14990000,
+   "original": 17000000,
+   "discount_pct": 11,
+   "labels": [
+    "Quà 1.000.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14990000,
+     "original": 17000000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

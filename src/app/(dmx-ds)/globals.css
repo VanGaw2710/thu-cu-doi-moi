@@ -1,0 +1,776 @@
+@import 'tailwindcss';
+/* _ds/ (bundle Design System cho prototype) đưa vào git 2026-10-16 để Vercel tự deploy — không cho Tailwind quét như khi còn gitignore */
+@source not "../../_ds";
+/* Engine UI Annotate (vanilla JS, chép từ ZEN-KAIZ-DS 2026-11-01) — chuỗi trong JS không phải class Tailwind */
+@source not "../../public/ui-annotate";
+
+/* Wireframe tokens — thang xám + 3 màu nhấn (giá, CTA, xếp hạng). KHÔNG hardcode màu trong component. */
+@theme {
+  /* Design System ĐMX (2026-10-07) — reset palette/shadow mặc định: src chỉ dùng token riêng (grep = 0 class mặc định).
+     Giá trị DS ghi LITERAL kèm nguồn; KHÔNG import CSS của DS. Kế hoạch: knowledge/PLAN-adapt-design-system.md */
+  --color-*: initial;
+  --shadow-*: initial;
+
+  --color-bg-page: #f2f4f7; /* staging dienmayxanh.com body (clone 100%, QC 2026-10-07) — trước: DS #f7f7f7 */
+  --color-bg-surface: #ffffff;
+  --color-wire-fill: #e5e7eb;
+  --color-wire-fill-strong: #d1d5db;
+  --color-wire-stroke: #cbd5e1;
+  --color-text-primary: #333333; /* live DMX: text-1 / black-5 — chữ chính (bảng màu live 2026-10-07) · 12,6:1 trên trắng (trước: DS #0d0d0d) */
+  --color-text-secondary: #667085; /* live DMX: gray-7 — chữ phụ (bảng màu live 2026-10-07) · 4,97:1 trên trắng · 4,51:1 trên bg-subtle (trước: DS #5c5c5c) */
+  --color-text-muted: #98a2b3; /* live DMX: gray-5 — chữ mờ, placeholder, icon (bảng màu live, PO chốt 2026-10-07) · 2,58:1 — dưới AA, KHÔNG dùng cho chữ cần đọc (trước: DS #7e7e7e) */
+  --color-border-light: #eaecf0; /* live DMX: grey-200 / gray-1 — viền, đường kẻ (bảng màu live 2026-10-07, trước: DS #e2e2e2) */
+  --color-price: #d92d20; /* live DMX: red-5 — giá KM (bảng màu live, PO chốt 2026-10-07) · 4,83:1 trên trắng (trước: #d0021b) */
+  --color-rank: #e8a317; /* cúp nhãn "Top N bán chạy" (QC 2026-09-29) */
+  --color-brand: #2f80ed; /* xanh DMX — icon nhãn "Sản phẩm vừa ra mắt" (QC 2026-09-29) */
+  --color-promo: #f97316; /* cam — icon nhãn "Top 5 khuyến mãi HOT" (QC 2026-09-29) */
+  /* Gradient icon giao hàng trên card (SVG QC gửi 2026-10-01) */
+  --color-delivery-from: #e71818;
+  --color-delivery-mid: #ff5d02;
+  --color-delivery-to: #df0000;
+  /* Khối giá Flash Sale PDP — lấy đúng màu TGDĐ (QC 2026-10-07): nền đỏ nhạt · dải gradient · ô số · pill suất */
+  /* Báo lỗi / hết hàng — Figma MWG UI kit (Foundations/Functional/Error, QC 2026-10-08): chữ Base · nền Bg. ~4,47:1 (sát dưới AA 4,5 — màu Figma, báo PO) */
+  --color-error: #d92d20;
+  --color-error-bg: #fef3f2;
+  --color-error-border: #fda29b; /* live DMX: red-3 — viền chip "Giảm …" dòng phiếu buybox PDP (prototype pdp-voucher-row, QC 2026-11-05) */
+  /* Tab "Giá xả kho" PDP — gradient Figma New Core 2026 node 1337:139290 (QC 2026-10-09). Chữ trắng: 4,73:1 trên via · 3,68:1 trên to (dưới AA, màu Figma — báo PO) */
+  --color-clearance-from: #1100de;
+  --color-clearance-via: #2563eb;
+  --color-clearance-to: #3b82f6;
+  --color-fs-bg: #fef3f2;
+  --color-fs-from: #e70127;
+  --color-fs-mid: #ff437b;
+  --color-fs-to: #ff9900;
+  --color-fs-digit: #fff9e8;
+  --color-fs-stock-from: #fffbcd;
+  --color-fs-stock-to: #feb916;
+  --color-fs-stock-track: #fffbe6; /* nền thẻ suất Flash Sale card — clone TGDĐ bg-[#FFFBE6] (QC 2026-10-07) */
+  --color-fs-stock-text: #252a31; /* chữ thẻ suất — TGDĐ text-black-100 (QC 2026-10-07) · 13,9:1 trên fs-stock-track */
+  /* Dải "Đang chọn KM" dưới khối khuyến mãi PDP (QC 2026-10-07) */
+  --color-promo-pick-bg: #fffaeb;
+  --color-promo-pick-text: #dc6803;
+  /* Chữ trạng thái bán dưới giá buybox ("CHỈ BÁN ONLINE", "TẠM HẾT HÀNG") — Figma New Core 2026 Price Group, Warning/Base (QC 2026-10-08)
+     · 3,49:1 trên trắng: 18px đậm chưa tới ngưỡng chữ lớn (18,67px) nên dưới AA — theo Figma, KHÔNG dùng cho chữ thường */
+  --color-sale-status: #dc6803;
+  /* 2 nút trên banner ưu đãi PDP — màu TGDĐ (QC 2026-10-07) */
+  --color-cta-buy: #ff6b00;
+  --color-cta-installment: #288ad6;
+  /* Nút "Mua ngay" sticky bar mobile PDP — clone staging (QC 2026-10-07): live brand-900 #fc7600 · chữ trắng 2,72:1 DƯỚI AA, theo staging */
+  --color-cta-orange: #fc7600;
+  /* Màu nền đặc ảnh khối "Khuyến mãi online" (lấy mẫu ảnh PO gửi) — tab Flash Sale đang chọn liền nền khối, chữ trắng 3,93:1 (dưới AA) (QC 2026-10-07) */
+  --color-promo-blue: #0086e5;
+  /* Card gói dịch vụ PDP — clone TGĐĐ /dtdd (QC 2026-10-07). Gói có nhãn "Khuyên dùng" = kiểu "an tâm" nâu vàng */
+  --color-premium: #b97d29; /* viền card an tâm đang chọn */
+  --color-premium-bg: #fffaed; /* nền phần quyền lợi mở ra khi chọn */
+  --color-premium-check: #ecd9bc; /* nền tick tròn quyền lợi */
+  --color-premium-cta: #fef0c7; /* nền nút "Xem quyền lợi và tuỳ chỉnh gói" (live yellow-10) */
+  --color-premium-badge: #fff3df; /* chữ nhãn "KHUYÊN DÙNG" · 15,5:1 trên đen */
+  --color-suggest-from: #666666; /* đầu gradient nhãn "KHUYÊN DÙNG" (TGĐĐ bg-suggest 666 → 000) */
+  /* Gói dịch vụ radio — Figma New Core 2026 node 1962:157322 (QC 2026-10-08). Gradient trái → phải của "Gói lắp đặt trọn bộ" */
+  --color-pkg-install-from: #3b82f6; /* đang chọn · nhãn "PHỔ BIẾN" · chip "Gói lắp đặt trọn bộ" — chữ trắng 3,68:1 (dưới AA, theo Figma) */
+  --color-pkg-install-via: #2563eb;
+  --color-pkg-install-to: #1100de;
+  --color-pkg-install-idle-from: #cadeff; /* header chưa chọn */
+  --color-pkg-install-idle-via: #e5edff;
+  --color-pkg-install-idle-to: #eff4ff;
+  --color-pkg-install-ink: #002982; /* chữ header chưa chọn · 11,9:1 trên #cadeff */
+  --color-pkg-install-border: #2560c3; /* viền thẻ đang chọn (DS ĐMX/800) */
+  --color-text-secondary-strong: #344054; /* live gray-9 / grey-700 — chữ phụ đậm (mô tả gói) · 10,4:1 trên trắng */
+  /* Chữ "Miễn phí" trong popup vận chuyển PDP (QC 2026-10-07) · 5,40:1 trên trắng (đạt AA) */
+  --color-free: #027a48;
+  /* Chữ cam nhắc chọn địa chỉ ở buybox PDP (QC 2026-10-07) · 5,42:1 trên trắng — cam promo/#dc6803 không đạt AA */
+  --color-warning-text: #b54708;
+  /* Nền khối lưu ý buybox PDP — Figma New Core 2026 node 5367:173709 Warning/Bg (QC 2026-10-13). Chữ dùng warning-text 5,20:1 trên nền này
+     — Figma Warning/Base #dc6803 chỉ 3,34:1, dưới AA cho chữ 12px */
+  --color-warning-bg: #fffaeb;
+
+  /* DS — brand theo VAI TRÒ (không dùng chung 1 tên "brand" cho mọi sắc xanh) */
+  --color-brand-subtle: #e3f1fe; /* live DMX: primary-50 / blue-17 — nền badge / đang chọn (bảng màu live 2026-10-07, trước: DS #e9f3fc) */
+  --color-variant-border: #e5e7eb; /* viền chip biến thể PDP — clone TGĐĐ border-light (QC 2026-10-09) */
+  --color-brand-tint: #f1f8fe; /* live DMX: primary-25 / blue-1 — nền nhấn nhẹ (khối cam kết PDP, QC 2026-10-07) */
+  --color-action: #2a83e9; /* live DMX: primary-600 — nền CTA (bảng màu live, PO chốt 2026-10-07) · chữ trắng 3,80:1 DƯỚI AA, PO chấp nhận (trước: DS #1775da 4,57:1) */
+  --color-action-hover: #2a91f8; /* live DMX: primary-500 — hover (bảng màu live, PO chốt 2026-10-07) · chữ trắng 3,23:1 (trước: DS #004c97) */
+  --color-link: #2a83e9; /* live DMX: primary-600 — link / active (bảng màu live, PO chốt 2026-10-07) · 3,80:1 trên trắng, DƯỚI AA, PO chấp nhận (trước: #3377e0 → DS #004c97) */
+  --color-selected: #2a83e9; /* DS: --light-brand-9 · viền/gạch chân đang chọn (≥3:1 non-text) */
+  --color-control-border: #98a2b3; /* live DMX: gray-5 (bảng màu live, PO chốt 2026-10-07) · viền checkbox/radio chưa chọn 2,58:1 — dưới 3:1 WCAG 1.4.11, PO chấp nhận (trước: DS #7e7e7e) */
+  /* DS — thay các chỗ đang dùng token ngược nghĩa (text-bg-surface, bg-text-primary, bg-bg-page trong card) */
+  --color-text-inverse: #ffffff; /* DS: --color-content-on-accent-default */
+  --color-bg-inverse: #000000; /* live DMX: black-8 — nền tối / overlay (bảng màu live 2026-10-07, trước: DS #0d0d0d) */
+  --color-bg-subtle: #f2f4f7; /* live DMX: gray-0 / grey-100 — nền khối, nền input (bảng màu live 2026-10-07, trước: DS #efefef) */
+  --color-rating-empty: #d0d5dd; /* live DMX: gray-3 / grey-300 — sao rỗng (bảng màu live 2026-10-07, trước: DS #d0d0d0) */
+
+  /* BRD KHOÁ — PO chốt giữ nguyên (2026-10-07), nguồn knowledge/BRD-badge-top-ban-chay.md. --color-brand giữ #2f80ed */
+  --color-edge-label: #111827; /* chữ nhãn cúp card + badge PDP (BRD: chữ nhãn #111827) */
+  --color-hook-border: #9ca3af; /* viền 2px card dẫn kênh (QC 2026-09-30) */
+
+  /* Clone 100% staging.dienmayxanh.com/?webview=2 (QC 2026-10-07, PO chọn màu staging + giữ Inter) — giá trị đo bằng computed style */
+  --color-header: #2a83e9; /* nền header · chữ trắng 14px chỉ 3,80:1 (dưới AA) — PO chấp nhận để clone đúng staging */
+  --color-header-pill: #5194e8; /* pill vị trí trên header */
+  --color-header-core: #2a83e9; /* header Core Flow = xanh header ĐMX live (QC 2026-10-14: bỏ #1775da bước ramp ZEN) · chữ trắng 3,80:1 — PO chấp nhận như --color-header */
+  --color-header-sub: #eaecf0; /* nền dải từ khoá dưới header */
+  --color-keyword: #0567da; /* chữ dải từ khoá · 4,48:1 trên #eaecf0 (sát AA, theo staging) */
+  --color-heading: #1d2939; /* tiêu đề khối 24px + tên danh mục */
+  --color-heading-strong: #101828; /* live black-6 / grey-900 — chữ tab chưa chọn dải tab PDP staging · 17,8:1 trên trắng */
+  --color-ink: #333333; /* chữ thường staging (tiêu đề Mua Online, ô KM, tab chưa chọn) · 12,6:1 trên trắng */
+  --color-border-soft: #eaecf0; /* viền card / tab chưa chọn của staging */
+  --color-cate-badge: #dd2f2c; /* chữ badge giá danh mục */
+  --color-cate-badge-bg: #ffced2; /* nền badge giá danh mục */
+  --color-banner-close: #98a2b3; /* nút × tròn 18px góc banner */
+  --color-more: #288ad6; /* "Xem thêm" khối #CHỦ ĐỀ · chữ gợi ý ô tìm kiếm header mobile */
+  --color-card-tag: #667085; /* chữ tag trả chậm / quà card lưới staging /tivi?webnew=2 (gray-7) · 4,51:1 trên card-tag-bg (theo staging) */
+  --color-card-tag-bg: #f2f4f7; /* nền tag card lưới staging (gray-0) */
+  --color-article-ink: #101010; /* chữ bài viết tab "Thông tin sản phẩm" PDP staging (QC 2026-10-08) · 19,0:1 trên trắng */
+  --color-article-link: #2997ff; /* link trong bài viết staging · 3,0:1 trên trắng (dưới AA) — clone đúng staging, KHÔNG dùng cho chữ mới */
+  --container-page: 1232px; /* khung trang: nội dung 1200 (staging) + lề 2 × spacing-lg */
+
+  /* Core Flow (2026-10-27) — giá trị chép từ prototype dmx/*.dc.html (DMX-AI-UI) khi viết lại thành TSX. CHỈ dùng cho component Core* / ProductCard */
+  --color-cf-ink-2: #475467; /* chữ phụ đậm Core Flow (zen-fg-base qua dmx-theme) · 7,6:1 trên trắng */
+  --color-cf-link-hover: #1775da; /* rê nút chữ "+ So sánh" cuối ô SP lưới listing (prototype product-card-compare-text, QC 2026-11-10) · 4,6:1 trên trắng */
+  --color-cf-discount: #d6011b; /* chữ nhãn "Giảm x%" góc ảnh card · 4,6:1 trên cf-discount-bg */
+  --color-cf-discount-bg: #ffd6db;
+  --color-cf-flash: #e72600; /* tag đếm ngược Flash Sale · chữ trắng 4,6:1 */
+  --color-cf-star: #f79009; /* sao đánh giá card (icon, không phải chữ) */
+  --color-cf-separator: #d0d5dd; /* chấm "·" giữa đánh giá và đã bán */
+  --color-cf-control-line: #d0d5dd; /* trang ngành: viền nút "Lọc" chưa lọc (QC 2026-10-19) · nền công tắc "Xem điểm nổi bật" khi tắt (QC 2026-11-16) — chỉ viền / nền control, không cho chữ */
+  --color-cf-hover: #f9fafb;
+  --color-cf-positive: #039855; /* viền / chấm "hợp phòng" — zen-positive qua dmx-theme */
+  --color-cf-positive-ink: #067647; /* chữ "hợp phòng" · 5,4:1 trên trắng */
+  --color-cf-positive-bg: #ecfdf3; /* nền nhãn "Hoàn thành" trang /timeline (Untitled success-50, cùng họ cf-positive) — chữ cf-positive-ink 5,1:1 */
+  --color-cf-promo-tab: #1a6dd0; /* ô số + răng cưa dải khuyến mãi buybox (Figma 11995:202055) · chữ trắng 4,9:1 */
+  --color-cf-promo-end: #5aa6f5; /* đuôi gradient thân dải KM: cf-promo-tab → action 45% → màu này (QC 2026-10-27 đợt 11) */
+  --color-cf-tradein-bg: #edf6fe; /* nền dòng Thu cũ - Đổi mới buybox (QC 2026-12-01 đợt 22, Figma ICON---Simon 9:1009) */
+  --color-cf-edu-bg: #ffe6ef; /* nền dòng ưu đãi Học sinh - Sinh viên buybox (QC 2026-12-01 đợt 22, Figma ICON---Simon 9:1601) */
+  --color-cf-promo-bg: #edf6fe; /* nền khối Khuyến mãi buybox (QC 2026-10-27 đợt 14, Figma 12002:202096) */
+  --color-cf-lucky: #7a5af8; /* icon + đếm nhóm "May rủi" popup Khuyến mãi PDP (prototype GTONE, QC 2026-11-10) — chỉ icon / chữ đậm 12 trên nền cf-lucky-bg 4,1:1 */
+  --color-cf-lucky-bg: #f4f3ff; /* nền ô icon + chip đếm nhóm "May rủi" */
+  /* Trang chủ Core Flow (DMXHome.dc.html, port 2026-10-28) */
+  --color-cf-folder-tab: #f4f5f7; /* tab folder CHƯA chọn — màu đặc, không opacity (QC 2026-10-22) */
+  --color-cf-flash-deep: #006dbd; /* chân tab / nền khối Flash Sale: gradient deep → flash */
+  --color-cf-flash-panel: #0086e5; /* nền khối Flash Sale trang chủ — tách khỏi cf-flash cam (trùng tên, QC 2026-10-29) */
+  --color-cf-flash-ink: #175cd3; /* số đồng hồ Flash Sale trên ô trắng · 5,2:1 */
+  --color-cf-slot-track: #ffecb3; /* thanh suất Flash Sale (Figma "Flashsale") */
+  --color-cf-slot-fill: #ffb200;
+  --color-cf-live-bg: #101828; /* nền ô livestream khi video chưa tải */
+  --color-cf-brand-thumb: #f2f6fa; /* nền ảnh cụm SP gian hàng hãng */
+  --color-cf-banner-deep: #1f6fe0; /* đuôi gradient banner khối Gia dụng v2 trang chủ: action → màu này 160° (DMXHome hhSections, QC 2026-11-02) */
+  --color-cf-banner-cta: #ffd400; /* tiêu đề lớn + nút "Khám phá ngay" banner Gia dụng v2 — chữ heading trên nền này 13:1; chữ vàng trên nền action chỉ trang trí cỡ 26 đậm (2,1:1, như prototype) */
+  --color-cf-frost: rgb(255 255 255 / 0.72); /* nền chevron trắng mờ dải "Gia dụng giá rẻ dưới 1 triệu" (QC 2026-11-11) — kèm backdrop-blur */
+  --color-cf-tooltip: #1d2939; /* nền tooltip giải thích dòng phí buybox (zen-bg-solid) · chữ trắng 15,4:1 */
+  --color-cf-ai-badge-ink: #175cd3; /* chữ nhãn "Nội dung được tóm tắt bởi AI" (dmx-ai-badge) · 5,2:1 trên brand-subtle */
+  --color-cf-tts-reading: #1570ef; /* câu đang đọc to trong tóm tắt AI (dmx-ai-s.reading) · 4,6:1 trên brand-subtle */
+  --color-cf-ai-pink: #ec4899; /* đuôi gradient khung AI tóm tắt đánh giá PDP (dùng /10, QC 2026-10-21) */
+  /* Dải kịch bản Flash sale / Ưu đãi online PDP — Figma New Core 2026 node 2902:141944 (lấy mẫu ảnh, QC 2026-11-03: "tạo token mới theo màu Figma cho flash sale")
+     · chữ trắng 4,8:1 trên đầu đỏ, đuôi cam chỉ 2,1:1 → chữ đặt bên trái, pill / ô số bên phải có nền riêng */
+  --color-cf-flash-sale-from: #e70127; /* QC 2026-11-03 lần 2: lấy đúng gradient Figma "Flash sale / Product detail" (node 4975:240899) — 108,75° · 23% / 79% / 98% */
+  --color-cf-flash-sale-via: #ff437b;
+  --color-cf-flash-sale-to: #ff9900;
+  --color-cf-flash-sale-ink: #fff9e8; /* chữ "Flash sale" + nền ô số đồng hồ (số màu cf-flash-sale-from · 5,1:1) */
+  /* Giỏ hàng · Thanh toán · Thankyou (2026-11-04, DMXCart / DMXCheckout / DMXOrderResult.dc.html) */
+  --color-cf-ticket-bg: #e7f8ef; /* nền vé "Mã giảm" (viền + chữ cf-positive) · nền nhãn "Trong 4h" · ghi chú "Từ lần trước bạn ghé" */
+  --color-cf-sub-head: #f2f7fe; /* zen-light-zen-2 — nền tiêu đề khối con dòng giỏ (Dịch vụ đi kèm, Chọn 1 trong N…) + nhãn "Quà tặng cùng sản phẩm" + thẻ gói giao đang chọn */
+  --color-cf-ship-nv: #00aeef; /* logo "NV ĐMX" dòng "Giao bởi" Thankyou (Figma DeliveryMethod) */
+  --color-cf-ship-tho: #082680; /* logo "Thợ ĐMX" dòng "Giao bởi" Thankyou */
+  --color-cf-chip-border: #d0d5dd; /* viền ô phiên bản / chip màu / chip thời hạn gói chưa chọn buybox PDP (zen-border qua dmx-theme, QC 2026-11-12 / 11-16) */
+  /* Cụm "Dịch vụ vượt trội" buybox PDP theo Figma MWG UI kit (QC 2026-11-24, PO): ServiceType · ServiceCard · ServiceBadge — BuyboxServicePackages */
+  --color-cf-svc-title: #101828; /* Foundations/Text/Title — tên gói + tên dịch vụ con */
+  --color-cf-svc-desc: #7c7e82; /* Foundations/Text/Description — mô tả dịch vụ con 10/16 */
+  --color-cf-svc-install-ink: #002982; /* tên + giá gói Lắp đặt trọn bộ chưa chọn */
+  --color-cf-svc-install-line: #2560c3; /* Brand ĐMX/800 — viền gói Lắp đặt đang chọn */
+  --color-cf-svc-install-bg: #e3f1fe; /* Brand ĐMX/50 — nền gói Lắp đặt đang chọn */
+  --color-cf-svc-install-1: #3b82f6; /* gradient đầu gói Lắp đặt đang chọn + nhãn PHỔ BIẾN (trái → phải: 1 → 3) */
+  --color-cf-svc-install-2: #2563eb;
+  --color-cf-svc-install-3: #1100de;
+  --color-cf-svc-install-soft-1: #cadeff; /* gradient đầu gói Lắp đặt chưa chọn */
+  --color-cf-svc-install-soft-2: #e5edff;
+  --color-cf-svc-install-soft-3: #eff4ff;
+  --color-cf-svc-care-bg: #fffaed; /* nền gói An tâm đang chọn */
+  --color-cf-svc-care-line: #b97d29; /* viền gói An tâm đang chọn */
+  --color-cf-svc-care-btn: #fef0c7; /* Warning/100 — nút "Xem quyền lợi và tùy chỉnh gói" */
+  --color-cf-svc-gold-1: #e7d5bd; /* dải vàng đầu gói An tâm chưa chọn (opacity 50%) */
+  --color-cf-svc-gold-2: #f1e8d7;
+  --color-cf-svc-gold-3: #fcf8ef;
+  --color-cf-svc-gold-4: #c7af86;
+  --color-cf-svc-gold-on-1: #cbb590; /* dải vàng đầu gói An tâm đang chọn */
+  --color-cf-svc-gold-on-2: #ebe5d8;
+  --color-cf-svc-gold-on-3: #f5f1e8;
+  --color-cf-svc-badge-dark-1: #666666; /* nhãn KHUYÊN DÙNG: nền xám → đen, chữ gradient vàng nhạt */
+  --color-cf-svc-badge-dark-2: #000000;
+  --color-cf-svc-badge-gold-1: #fff3df;
+  --color-cf-svc-badge-gold-2: #fce3c0;
+  --color-cf-svc-check-off: #d0d5dd; /* Neutral/300 — viền radio / ô chọn chưa chọn */
+  --inset-shadow-cf-header: inset 0 -1px 0 rgb(0 0 0 / 0.12); /* vạch đáy header xanh */
+  --text-cf-price-hot: 26px; /* giá buybox khi giảm > 20% (DMXPDPBuybox priceHot 26/32, tracking -0,9) */
+  --text-cf-price-hot--line-height: 32px;
+  --text-cf-price-hot--letter-spacing: -0.9px;
+  --text-cf-article: 15px; /* bài viết / mục lục / câu hỏi khối "Thông tin sản phẩm" PDP (dmx-art 15/24) */
+  --text-cf-article--line-height: 24px;
+  --text-cf-promo: 13px; /* chữ khối Khuyến mãi buybox — tiêu đề, dải, mục chọn (DMXPDPBuybox 13/18) */
+  --text-cf-promo--line-height: 18px;
+  --text-cf-promo-group: 15px; /* tiêu đề nhóm popup Khuyến mãi PDP (prototype pdp-promo-sheet titleStyle 15/20, QC 2026-11-04) */
+  --text-cf-promo-group--line-height: 20px;
+  --text-cf-banner: 26px; /* tiêu đề lớn banner Gia dụng v2 trang chủ (DMXHome 26/28 · 800 · -0,6) */
+  --text-cf-banner--line-height: 28px;
+  --text-cf-banner--letter-spacing: -0.6px;
+  --shadow-cf-chevron: inset 0 0 0 1px #d0d5dd, 0 2px 6px rgb(16 24 40 / 0.12); /* nút chevron tròn trên dải SP trang chủ */
+  --shadow-cf-chevron-frost: 0 2px 6px rgb(16 24 40 / 0.12); /* chevron trắng mờ — bỏ viền 1px (QC 2026-11-11, dải Gia dụng giá rẻ) */
+  --shadow-cf-swatch: inset 0 0 0 1px rgb(16 24 40 / 0.18); /* viền trong chấm màu chip "Màu sắc" buybox PDP (prototype pdp-color-option dot) */
+  /* QC 2026-11-29 — soát listing 2 site (ĐMX · TGDĐ): đặt tên các giá trị prototype đang viết tay */
+  --shadow-cf-color-dot: inset 0 0 0 1px rgb(0 0 0 / 0.12); /* viền trong chấm màu hàng biến thể ô SP điện thoại TGDĐ (DMXProductCard product-card-variants-color) */
+  --shadow-cf-color-dot-on: inset 0 0 0 1px rgb(0 0 0 / 0.12), 0 0 0 1px #ffffff, 0 0 0 2px #333333; /* chấm màu đang xem — vòng trắng 1px + vòng đen 1px */
+  --shadow-cf-dialog: 0 24px 64px rgb(0 0 0 / 0.28); /* popup giữa màn desktop — "Chính sách khi mua" listing (listing-policy-pop) */
+  --shadow-cf-knob: 0 1px 2px rgb(16 24 40 / 0.2); /* núm trắng công tắc "Tính năng nổi bật" thanh sắp xếp (listing-feat-toggle-switch) */
+  --color-cf-scrim: rgb(0 0 0 / 0.45); /* nền mờ dưới popup / bottom sheet chính sách listing (listing-policy-backdrop) */
+  --color-cf-scroll-thumb: rgb(16 24 40 / 0.35); /* thanh cuộn nổi cột lọc desktop (listing-filter-sidebar-thumb) */
+  --color-cf-hero-dot: rgb(255 255 255 / 0.6); /* chấm chỉ vị trí banner đầu trang ngành mobile (listing-hero-dots) */
+  --text-cf-chip-xs: 11px; /* chip dung lượng + "+n" màu ô SP điện thoại TGDĐ (11/14 · 500) */
+  --text-cf-chip-xs--line-height: 14px;
+  --shadow-cf-price-below: 0 -4px 16px -4px rgb(16 24 40 / 0.12); /* frame trắng phần dưới khối giá nền đỏ / cam (PDPScenario tone hot · saving — prototype pdp-price-below, QC 2026-11-11 #4) */
+  --shadow-cf-live: 0 8px 24px -6px rgb(16 24 40 / 0.35); /* thẻ Livestream nổi góc dưới trái */
+  --shadow-cf-tile-hover: 0 8px 20px -10px rgb(16 24 40 / 0.35); /* rê ô banner Mùa đông / chuyên trang */
+  --drop-shadow-cf-folder: 0 -1px 4px rgb(16 24 40 / 0.12); /* hình tab folder (thân + 2 cạnh cong chữ S) */
+  --shadow-cf-price-detail: 0 16px 40px -12px rgb(16 24 40 / 0.28); /* bảng chi tiết giá nổi dưới hàng giá buybox */
+  --shadow-cf-promo-list: 0 0 0 1px #eaecf0, 0 12px 24px -6px rgb(16 24 40 / 0.18); /* danh sách "Chọn 1 trong 3" nổi dưới dải 1 */
+  --radius-cf-bubble: 18px; /* bong bóng chat Trợ lý (góc dưới phải 4px) */
+  --radius-cf-composer: 26px; /* ô nhập chat cao 52 → bo nửa chiều cao */
+  --radius-cf-btn-40: 10px; /* nút có chữ cao 40 — Core Flow không còn nút pill: cao ≤36 → 8 · 40 → 10 · 44/48 → 12 · 56 → 16 (dmx-theme.css, QC 2026-10-14 → 10-19) */
+  --radius-cf-promo: 6px; /* dải phiếu khuyến mãi buybox (QC 2026-10-27 đợt 15) */
+  --radius-cf-promo-pick: 10px; /* mục radio trong danh sách "Chọn 1 trong 3" */
+  --radius-cf-section: 20px; /* khối nội dung PDP (Khớp phòng, buybox) */
+  --shadow-cf-menu: 0 8px 24px rgb(0 0 0 / 0.14), 0 0 0 1px rgb(0 0 0 / 0.06); /* menu tài khoản */
+  --shadow-cf-mega: 0 12px 24px rgb(0 0 0 / 0.08); /* mega menu header */
+  --shadow-cf-navbar: 0 0 0 1px rgb(16 24 40 / 0.08); /* viền thanh điều hướng mobile (QC 2026-10-21: không đổ bóng) */
+  --container-cf-six: 168px; /* hàng giao 6h card hẹp hơn → bỏ chữ "đã bán" (@max-cf-six), đo listing tivi QC 2026-10-22 */
+  --ease-cf-spring: cubic-bezier(0.3, 1.25, 0.5, 1); /* nền xanh mục đang chọn trượt giữa các mục navbar (QC 2026-10-21 đợt 8) */
+  --animate-cf-shine: cf-shine 2.4s ease-in-out infinite; /* vệt sáng nghiêng nút "Đăng nhập nhận phiếu" (QC 2026-10-27) */
+  @keyframes cf-shine {
+    0% { left: -33%; }
+    60%, 100% { left: 110%; }
+  }
+  --animate-cf-ticker: cf-ticker 18s linear infinite; /* bình luận chạy lên trên ảnh gallery PDP (QC 2026-10-18) — danh sách nhân đôi, trượt nửa */
+  @keyframes cf-ticker {
+    from { transform: translateY(0); }
+    to { transform: translateY(-50%); }
+  }
+  /* Khối "Tính năng nổi bật" ô SP trượt ra dưới mép card (prototype dmx-feat-slide + dmx-feat-expand, QC 2026-11-04 / 11-10: cùng nhịp 300ms) */
+  --animate-cf-feat-slide: cf-feat-down 300ms cubic-bezier(0, 0, 0.2, 1) both;
+  @keyframes cf-feat-down {
+    from { transform: translateY(-100%); }
+    to { transform: none; }
+  }
+  --animate-cf-feat-expand: cf-feat-expand 300ms cubic-bezier(0.4, 0, 0.2, 1) both; /* khung chứa giãn 0fr → 1fr cùng lúc, lưới không nhảy */
+  @keyframes cf-feat-expand {
+    from { grid-template-rows: 0fr; margin-top: 0; }
+    to { grid-template-rows: 1fr; margin-top: -16px; }
+  }
+  --animate-cf-marquee: cf-marquee 40s linear infinite; /* dải chính sách listing (dmx-marquee) — danh sách nhân đôi, trượt nửa; rê / focus thì dừng */
+  @keyframes cf-marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  --animate-cf-promo-run: cf-promo-run 6s ease-in-out infinite alternate; /* chữ dải KM dài hơn khung → trượt qua lại (dmx-promo-run, cần cha @container) */
+  @keyframes cf-promo-run {
+    0%, 20% { transform: translateX(0); }
+    80%, 100% { transform: translateX(min(0px, calc(100cqw - 100%))); }
+  }
+  --animate-cf-promo-hint: cf-promo-hint 360ms cubic-bezier(0.2, 0.8, 0.2, 1) 400ms both; /* dòng "Chọn quà khác" trượt xuống lần đầu vào PDP (QC 2026-10-27 đợt 14) */
+  @keyframes cf-promo-hint {
+    from { max-height: 0; padding-top: 0; padding-bottom: 0; opacity: 0; }
+    to { max-height: 20px; opacity: 1; }
+  }
+  /* Thẻ "Giao siêu nhanh" đang chọn (ScenarioDeliveryInfo variant="cards", QC 2026-11-04): viền gradient đỏ cam chạy vòng + quầng sáng phập phồng · lửa liếm từ đáy thẻ */
+  --animate-cf-fire-border: cf-fire-border 1.6s linear infinite;
+  @keyframes cf-fire-border {
+    0%, 100% { background-position: 0% 0; box-shadow: 0 0 0 0 rgb(255 93 2 / 0.2), 0 2px 8px rgb(231 24 24 / 0.12); }
+    50% { background-position: 100% 0; box-shadow: 0 0 10px 1px rgb(255 93 2 / 0.4), 0 4px 16px rgb(231 24 24 / 0.22); }
+  }
+  --animate-cf-fire-flicker: cf-fire-flicker 0.9s ease-in-out infinite alternate;
+  @keyframes cf-fire-flicker {
+    0% { opacity: 0.7; transform: scaleY(0.85); }
+    40% { opacity: 1; transform: scaleY(1.05); }
+    70% { opacity: 0.8; transform: scaleY(0.95); }
+    100% { opacity: 1; transform: scaleY(1.1); }
+  }
+  --animate-cf-pp: cf-pp 7s ease-in-out infinite alternate; /* dải 3 cam kết Fan club hãng / Chuyên trang: cuộn qua lại khi dài hơn khung, vừa khung đứng yên (prototype dmx-pp, QC 2026-11-10 — thay cf-trust) — cha cần @container */
+  @keyframes cf-pp {
+    0%, 15% { transform: translateX(0); }
+    85%, 100% { transform: translateX(min(0px, calc(100cqw - 100%))); }
+  }
+  --animate-cf-caret: cf-caret 1s steps(1) infinite; /* con trỏ chữ gợi ý ô tìm kiếm */
+  @keyframes cf-caret {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+  }
+  /* Trục mốc trang /timeline (QC 2026-10-30): đường trục vẽ từ trái sang · chấm mốc bật lên lần lượt · vòng loang ở mốc kế tiếp */
+  --animate-tl-draw: tl-draw 1.2s var(--ease-zen) both;
+  @keyframes tl-draw {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+  --animate-tl-pop: tl-pop 0.45s cubic-bezier(0.3, 1.6, 0.6, 1) both; /* dùng `scale` riêng — không đè translate canh giữa chấm */
+  @keyframes tl-pop {
+    from { scale: 0; opacity: 0; }
+    to { scale: 1; opacity: 1; }
+  }
+  --animate-tl-ping: tl-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+  @keyframes tl-ping {
+    0% { scale: 1; opacity: 0.5; }
+    80%, 100% { scale: 2.2; opacity: 0; }
+  }
+
+  /* Docs site (DMX-DS-new, 2026-10-27) — CHỈ cho khung trang tài liệu DS (Docs*), KHÔNG dùng trong component sản phẩm */
+  --container-docs-content: 880px; /* cột nội dung giữa — bố cục 3 cột kiểu MUI docs */
+  --color-docs-code-bg: #101828; /* nền khối code (= heading-strong) */
+  --color-docs-code-ink: #eaecf0; /* chữ khối code · 15,4:1 trên docs-code-bg */
+  --color-docs-nav-active: #175cd3; /* chữ mục menu / TOC đang chọn · 5,2:1 trên brand-subtle · 5,8:1 trên trắng */
+  /* Khung docs theo ZEN Kaiz DS (zen-kaiz-ds.vercel.app, user 2026-11-03 — "dùng UI component của link này"). Giá trị lấy từ ZEN-KAIZ-DS/src/styles/tokens.css,
+     neutral alpha quy về hex đặc trên nền trắng (repo không dùng alpha cho neutral). CHỈ khung docs — vùng [data-light-scope] trả về màu ĐMX */
+  --color-docs-canvas: #f7f7f7; /* ZEN bg-canvas · nền ngoài sidebar nổi */
+  --color-docs-pale: #f8f8f8; /* ZEN bg-neutral-pale (#05050508) · hover mục menu */
+  --color-docs-subtle: #efefef; /* ZEN bg-neutral-subtle (#01010110) · mục đang chọn · nền Segmented */
+  --color-docs-line: #efefef; /* ZEN border-container-subtle — viền sidebar / khung xem thử */
+  --color-docs-ink: #0d0d0d; /* ZEN content-neutral-strongest · 19,4:1 */
+  --color-docs-ink-2: #5c5c5c; /* ZEN content-neutral-base (#000000a3) · 6,7:1 */
+  --color-docs-ink-3: #737373; /* ZEN content-neutral-light (#00000081 = 3,9:1) — tối lại cho đạt AA 4,7:1 */
+  --color-docs-code: #0d0d0d; /* ZEN bg-black-solid · nền khối code */
+  --color-docs-code-btn: #2b2b2b; /* ZEN bg-white-overlay trên nền code · nút Copy */
+  --radius-docs-panel: 28px; /* ZEN radius-3xl — sidebar nổi */
+  --ease-docs-spring: linear(0, 0.069, 0.237, 0.449, 0.662, 0.849, 0.994, 1.092, 1.146, 1.163, 1.153, 1.127, 1.092, 1.057, 1.026, 1.002, 0.986, 0.977, 0.973, 0.975, 0.979, 0.985, 0.99, 0.995, 1); /* ZEN ease-spring (rút gọn) — hover nâng, nhả nút */
+  --animate-docs-drawer: docs-drawer 0.3s var(--ease-zen) both; /* drawer menu docs mobile trượt từ trái */
+  @keyframes docs-drawer {
+    from { transform: translateX(-24px); opacity: 0; }
+  }
+  /* BottomSheet · Popup dùng chung (QC 2026-11-05 — prototype dmx-sheet.js, theo rule sheet Khuyến mãi PDP QC 2026-10-21 đợt 6):
+     sheet trượt lên 200ms · popup giữa màn hình hiện dần. Đóng (trượt xuống / mờ dần 220ms) chạy bằng JS trong component */
+  --animate-sheet-up: sheet-up 200ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  @keyframes sheet-up {
+    from { transform: translateY(100%); }
+  }
+  --animate-popup-in: popup-in 180ms ease both;
+  @keyframes popup-in {
+    from { opacity: 0; transform: translateY(8px); }
+  }
+  --ease-docs-emphasized: linear(0, 0.034, 0.117, 0.229, 0.353, 0.477, 0.593, 0.696, 0.785, 0.858, 0.916, 0.96, 0.992, 1.014, 1.028, 1.035, 1.038, 1.037, 1.033, 1.029, 1.024, 1.019, 1.015, 1.011, 1); /* ZEN ease-emphasized — thumb Segmented, vạch TOC */
+
+  /* Trang chủ v2 — Figma New Core 2026 › Inspiration › Homepage (node 11628:474906, 1920×3239), dựng 2026-10-13.
+     Biến Figma: Brand/600 #2A83E9 (= action) · Design/Periwinkle/50 #EEF4FF · Brand ĐMX/50 #E3F1FE (= brand-subtle); còn lại đo ảnh chụp node.
+     Bản thử nghiệm sáng tạo, CHƯA qua PO — CHỈ dùng trong khối home-v2-*, KHÔNG dùng cho 3 trang clone staging */
+  --container-wide: 1920px; /* khung Figma: nội dung 1872 + lề 2 × 24 */
+  --color-v2-peach: #ffe4d6; /* PO yêu cầu trẻ trung 2026-10-14: điểm nhấn ngành hàng; chữ night > 12:1 */
+  --color-v2-electric: #d1eaff; /* nền tab/khối ngành sáng; chữ night > 12:1 */
+  --color-v2-periwinkle: #eef4ff; /* Figma Design/Periwinkle/50 — nền pill "Trả góp 0%" · quà tặng */
+  --color-v2-flash-fold: #1366c4; /* DỰNG QC 2026-10-14: chân tab Flash sale đậm hơn action — gradient đáy → action tạo cảm giác tấm uốn cong */
+  --color-v2-ink-blue: #175cd3; /* chữ trên periwinkle 5,6:1 — Figma tô #2A83E9 chỉ 3,4:1, tối lại cho đạt AA */
+  --color-v2-sky-top: #3d8fe8; /* scene "bầu trời" thay ảnh lifestyle Figma (chưa xuất được asset) */
+  --color-v2-sky-mid: #9fd0ff;
+  --color-v2-sky-low: #e8f5ff;
+  --color-v2-mint-top: #34b89c; /* scene "tươi mát" — tủ lạnh, lọc không khí */
+  --color-v2-mint-low: #e7fbf4;
+  --color-v2-dawn-top: #f39a68; /* scene "bình minh" — gia dụng nhà bếp */
+  --color-v2-dawn-low: #fff4e8;
+  --color-v2-sun: #fffbe6; /* quầng nắng góc scene */
+  --color-v2-leaf: #8bcf63; /* đồi cỏ đáy scene */
+  --color-v2-leaf-deep: #3f9a43;
+  --color-v2-night: #0b1f3a; /* lớp phủ đáy scene (dùng kèm /opacity) — chữ trắng 16,4:1 trên màu đặc */
+  /* Gia dụng S08 — thử nghiệm thiết kế 2026-10-14, chỉ dùng trong HomeV2Deals. */
+  --color-v2-household-ink: #173e37; /* chữ trắng 11,79:1 */
+  --color-v2-household-paper: #f6f5ee;
+  --color-v2-household-accent: #dcf0bb; /* chữ trên household-ink 9,67:1 */
+  --color-v2-household-muted: #d2dfd9; /* chữ trên household-ink 8,59:1 */
+  --color-v2-household-line: #dedfd4;
+  /* Product Card Figma node 11641:490141 (state Overlay), đo bằng plugin API 2026-10-14 — CHỈ cho SceneProductCard (+ ô promo cùng lưới) */
+  --color-v2-sale: #d80019; /* nhãn "Giảm" (Figma tô bằng ảnh, đo pixel) · chữ trắng 5,3:1 */
+  --color-v2-sale-fold: #a30010; /* nếp gấp góc trái nhãn "Giảm" */
+  --color-v2-installment: #dbe8ff; /* nền nhãn "Trả góp" (ảnh Figma, đo pixel). Chữ dùng v2-ink-blue 5,0:1 — Figma #3B82F6 chỉ 3,0:1 */
+  --color-v2-installment-fold: #1d66d6; /* nếp gấp ruy băng "Trả góp" (Figma 11702:25036, đo pixel) */
+  --color-v2-gift-solid: #2f80ed; /* badge quà tặng xanh đặc (QC 2026-10-14, SVG PO gửi Logo-DS/Frame 47) · chữ trắng 3,9:1 — dưới AA */
+  --color-v2-countdown: #e72600; /* badge đếm ngược (QC 2026-10-14, SVG PO gửi Logo-DS/Frame 33) · chữ trắng 4,6:1 */
+  --color-v2-old-price: #d1d5dc; /* giá gạch trên lớp phủ tối */
+  /* Lớp dưới card trong rail (QC 2026-10-14): nền FAFAFA chứa hàng badge Countdown / Top 5 / Sản phẩm mới (HomeV2CardBadges) */
+  --color-v2-promo-layer: #fafafa;
+  --color-v2-product-ink: #18181b; /* tên SP khi hover (State Default) · 17,7:1 trên trắng */
+  --color-v2-product-price: #c40016; /* giá khi hover (State Default) · 6,4:1 trên trắng */
+  /* Thanh suất card Flash sale — Figma 11702:25002 */
+  --color-v2-stock: #ffecb3; /* nền thanh */
+  --color-v2-stock-fill: #ffb200; /* đầu gradient phần đã bán */
+  --color-v2-stock-ink: #1b1b1c; /* chữ "Còn x/y suất" · 15,6:1 trên nền thanh */
+  --text-v2-meter: 13px; /* chữ thanh suất (Figma 13,09/19,6) */
+  --text-v2-meter--line-height: 1.5;
+  --color-v2-folder-2: #c9d3e0; /* 3 tab folder chưa chọn khối Flash sale — Figma để xám wireframe, lùi sáng dần */
+  --color-v2-folder-3: #dbe2ec;
+  --color-v2-folder-4: #e9eef4;
+  --radius-v2-card: 20px; /* Product Card Figma 292×402 */
+  --radius-v2-product: 24px; /* Product Card Figma 11641:490141 — 292×402, ảnh trong bo 16 (rounded-2xl) */
+  --radius-v2-panel: 28px; /* thẻ hero · vé ưu đãi · khối Flash sale */
+  --shadow-v2-card: 0 8px 24px -12px rgb(11 31 58 / 0.28);
+  --shadow-v2-product: 0 0 10px rgb(0 0 0 / 0.06), 0 4px 20px -8px rgb(0 0 0 / 0.11); /* Product Card Figma 11641:490141 */
+  --shadow-v2-float: 0 24px 48px -20px rgb(11 31 58 / 0.45);
+  --drop-shadow-v2-tab: 0 6px 8px rgb(16 24 40 / 0.14); /* tab chọn "bay" trên dải Gợi ý — theo cả 2 cạnh cong (QC 2026-10-14) */
+  --inset-shadow-v2-sunken: inset 0 2px 6px rgb(16 24 40 / 0.12); /* dải tab Gợi ý lọt thỏm nhẹ (QC 2026-10-14) */
+  --radius-v2-hero: 40px; /* Hero v3 Figma 11742:66421 — banner "Subtract" 1872×1032 bo 40 (2 góc dưới; góc trên do mask v2-hero-notch) */
+  --shadow-v2-hero-inset: inset 8px 6px 8px rgb(0 0 0 / 0.16); /* Hero v3 Figma SVG: feOffset dx8 dy6 · blur std 4 · #000 16% */
+  --animate-v2-float: v2-float 6s ease-in-out infinite;
+  @keyframes v2-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+  --animate-v2-rise: v2-rise 0.5s var(--ease-zen) both;
+  @keyframes v2-rise {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  /* AI tóm tắt khi hover card Gợi ý (QC 2026-10-14): vòng tải đúng 3s (svg pathLength=100) → khung trắng trượt ra từ mép card */
+  --animate-v2-fade: v2-fade 0.18s ease both; /* lớp phủ mega menu header (Core Flow dmx-fade) */
+  @keyframes v2-fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  --animate-v2-header-in: v2-header-in 0.25s var(--ease-zen) both; /* header v3 cuộn xuống → thanh dính trượt từ trên (QC 2026-10-14) */
+  @keyframes v2-header-in {
+    from { transform: translateY(-100%); }
+  }
+  --animate-v2-mega-in: v2-mega-in 0.18s ease both; /* mega menu header (Core Flow dmx-mega-in) */
+  @keyframes v2-mega-in {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  --animate-v2-ai-ring: v2-ai-ring 3s linear forwards;
+  @keyframes v2-ai-ring {
+    from { stroke-dashoffset: 100; }
+    to { stroke-dashoffset: 0; }
+  }
+  --animate-v2-ai-in-right: v2-ai-in-right 0.3s var(--ease-zen) both;
+  @keyframes v2-ai-in-right {
+    from { opacity: 0; transform: translateX(-16px); }
+    to { opacity: 1; transform: none; }
+  }
+  --animate-v2-ai-in-left: v2-ai-in-left 0.3s var(--ease-zen) both;
+  @keyframes v2-ai-in-left {
+    from { opacity: 0; transform: translateX(16px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  /* Chiều cao SiteHeader desktop (lg+, header sticky): promo bar 44 + thanh chính 56. Đổi header thì đo lại. */
+  --site-header-h: 100px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+
+  --shadow-card: 0 1px 1px rgb(0 0 0 / 0.04); /* DS: --zen-shadow-basic (cũ 0 1px 2px / 0.06) */
+  --shadow-header: 0 2px 4px rgb(16 24 40 / 0.12), 0 1px 2px rgb(16 24 40 / 0.06); /* staging shadow-level-2 — header mobile (QC 2026-10-07) */
+  --shadow-edge-badge: 0 1px 2px rgb(0 0 0 / 0.06); /* BRD KHOÁ: badge PDP */
+  --shadow-popover: 0 0 2px rgb(0 0 0 / 0.04), 0 1px 4px -2px rgb(0 0 0 / 0.12), 0 4px 8px -4px rgb(0 0 0 / 0.12); /* DS: --zen-shadow-secondary */
+  --shadow-overlay: 0 12px 32px -16px rgb(0 0 0 / 0.12), 0 8px 24px -16px rgb(0 0 0 / 0.04); /* DS: --zen-shadow-tertiary */
+
+  --radius-dialog: 24px; /* DS: ModalDialog */
+  --radius-sheet: 28px; /* DS: BottomSheet (bo 2 góc trên) */
+  --radius-variant: 6px; /* chip dung lượng PDP — clone TGĐĐ rounded-md 6px (QC 2026-10-09) */
+  --radius-cate-badge: 5px; /* badge giá danh mục trang chủ (clone staging 2026-10-07) */
+  --radius-search: 10px; /* ô tìm kiếm header mobile (clone staging PDP 2026-10-07) */
+
+  --height-control-sm: 40px; /* DS: --zen-control-sm */
+  --height-control-md: 48px; /* DS: --zen-control-md */
+
+  --ease-zen: cubic-bezier(0.2, 0.8, 0.2, 1); /* DS: chuyển động 140–200ms, không bounce */
+
+  /* Inter (DS) nạp ở layout.tsx qua next/font. Fallback ngay trong var(): thiếu --font-inter vẫn ra font hệ thống, không rơi về Times */
+  /* Chữ 10/15 — CHỈ header mobile clone staging (PO duyệt ngoại lệ sàn 12px, QC 2026-10-07). KHÔNG dùng cho chữ mới khác */
+  --text-2xs: 10px;
+  --text-2xs--line-height: 1.5;
+  /* Tiêu đề "Đánh giá sản phẩm này" desktop — clone TGĐĐ text-26 / 39 (QC 2026-10-08) */
+  --text-article: 13px; /* bài viết PDP staging (QC 2026-10-08) — p 13/20 */
+  --text-article--line-height: 20px;
+  --text-article-heading: 20px; /* h3 bài viết PDP staging — 20/22 */
+  --text-article-heading--line-height: 22px;
+  --text-review-title: 26px;
+  --text-review-title--line-height: 1.5;
+  --font-sans: var(--font-inter, -apple-system), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  --scrollbar-thumb: rgb(0 0 0 / 0.25);
+}
+
+@layer base {
+  /* Header v3 rê chuột ↔ thanh v2 (HeaderV2, QC 2026-10-14): nhịp chuyển cảnh View Transitions */
+  ::view-transition-group(*) { animation-duration: 0.3s; animation-timing-function: var(--ease-zen); }
+  /* Demo v2: giữ chuyển động trong phạm vi trang và tôn trọng giảm chuyển động. */
+  section[id^='home-v2-'] {
+    scroll-margin-top: calc(var(--spacing-xl) * 6);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    [data-id='timeline-milestones'] * {
+      animation: none !important;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    [data-id='home-v2-main'] *,
+    [data-id='home-v2-trust'] * {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  :root {
+    color-scheme: light; /* DS chỉ dùng light — KHÔNG làm dark mode cho sản phẩm (PO chốt 2026-10-07) */
+  }
+  /* Giao diện tối — CHỈ cho khung trang docs (DMX-DS-new 2026-10-27, user yêu cầu "để tiện theo dõi"). Sản phẩm vẫn chỉ light (PO chốt 2026-10-07).
+     Đổi biến neutral khi <html data-theme="dark">; khối [data-light-scope] (Xem thử, dải màu) và iframe /preview trả về giá trị light để thấy đúng màu DS.
+     Giá trị tối theo thang gray dark Untitled UI (cùng họ màu live DMX) — chữ chính 17,5:1 · chữ phụ 6,6:1 trên bg-surface */
+  /* Khung docs sáng theo ZEN Kaiz (user 2026-11-03): đổi neutral dùng chung trong [data-docs] → mọi molecule Docs* theo 1 bảng màu */
+  [data-docs] {
+    --color-bg-page: #f7f7f7;
+    --color-bg-subtle: #f2f2f2;
+    --color-text-primary: #0d0d0d;
+    --color-text-secondary: #5c5c5c;
+    --color-text-secondary-strong: #333333;
+    --color-text-muted: #737373;
+    --color-heading: #0d0d0d;
+    --color-border-light: #e5e5e5;
+    --color-brand-subtle: #efefef;
+    --color-docs-nav-active: #0d0d0d;
+    --color-cf-ink-2: #5c5c5c;
+  }
+  /* Giao diện tối — CHỈ khung docs. Từ 2026-11-03 theo ZEN Kaiz dark (Neutral 1/2 #111 / #191919, chữ #f5f5f5) thay thang gray Untitled */
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    --scrollbar-thumb: rgb(255 255 255 / 0.25);
+    --color-bg-page: #111111;
+    --color-bg-surface: #191919;
+    --color-bg-subtle: #222222;
+    --color-text-primary: #f5f5f5;
+    --color-text-secondary: #b0b0b0;
+    --color-text-secondary-strong: #d4d4d4;
+    --color-text-muted: #8f8f8f;
+    --color-heading: #f5f5f5;
+    --color-border-light: #2e2e2e;
+    --color-brand-subtle: #262626;
+    --color-brand-tint: #1c1c1c;
+    --color-link: #53b1fd;
+    --color-docs-nav-active: #f5f5f5;
+    --color-docs-code-bg: #0d0d0d;
+    --color-cf-ink-2: #d4d4d4;
+    --color-cf-folder-tab: #2a2a2a; /* tab folder chưa chọn (HomeFolderTabs ngoài DocsTabs) */
+    --color-warning-bg: #2a1d0a;
+    --color-warning-text: #fdb022;
+    --color-error-bg: #2b1213;
+    --color-docs-canvas: #111111;
+    --color-docs-pale: #202020;
+    --color-docs-subtle: #282828;
+    --color-docs-line: #282828;
+    --color-docs-ink: #f5f5f5;
+    --color-docs-ink-2: #cfcfcf;
+    --color-docs-ink-3: #9a9a9a;
+    --color-docs-code: #0d0d0d;
+    --color-docs-code-btn: #2b2b2b;
+  }
+  :root[data-theme='dark'] [data-docs] {
+    --color-bg-page: #111111;
+    --color-bg-subtle: #222222;
+    --color-text-primary: #f5f5f5;
+    --color-text-secondary: #b0b0b0;
+    --color-text-secondary-strong: #d4d4d4;
+    --color-text-muted: #8f8f8f;
+    --color-heading: #f5f5f5;
+    --color-border-light: #2e2e2e;
+    --color-brand-subtle: #262626;
+    --color-docs-nav-active: #f5f5f5;
+    --color-cf-ink-2: #d4d4d4;
+  }
+  :root[data-theme='dark'] [data-light-scope],
+  [data-docs] [data-light-scope] {
+    color-scheme: light;
+    color: var(--color-text-primary); /* QC 2026-11-03: chữ không class (tên ProductCard…) thừa hưởng màu khung docs tối → trắng trên trắng */
+    --color-bg-page: #f2f4f7;
+    --color-bg-surface: #ffffff;
+    --color-bg-subtle: #f2f4f7;
+    --color-text-primary: #333333;
+    --color-text-secondary: #667085;
+    --color-text-secondary-strong: #344054;
+    --color-text-muted: #98a2b3;
+    --color-heading: #1d2939;
+    --color-border-light: #eaecf0;
+    --color-brand-subtle: #e3f1fe;
+    --color-brand-tint: #f1f8fe;
+    --color-link: #2a83e9;
+    --color-docs-nav-active: #175cd3;
+    --color-docs-code-bg: #101828;
+    --color-cf-ink-2: #475467;
+    --color-cf-folder-tab: #f4f5f7;
+    --color-warning-bg: #fffaeb;
+    --color-warning-text: #b54708;
+    --color-error-bg: #fef3f2;
+  }
+
+  /* Focus bàn phím: 1 rule cho mọi control. Viền liền 2px màu action #2a83e9 (3,80:1 ≥ 3:1) — ring alpha 3px của DS chỉ 1,63:1 */
+  :focus-visible {
+    outline: 2px solid var(--color-action);
+    outline-offset: 2px;
+  }
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    background: var(--color-bg-page);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  /* Scrollbar overlay (QC 2026-10-12): khối cuộn ẩn scrollbar gốc (Chrome "thin" vẫn chiếm 11px + luôn hiện) —
+     thumb nổi, chỉ hiện khi cuộn do atoms/OverlayScrollbar vẽ. Thanh cuộn trang (<html>) giữ thumb mảnh bo tròn, track trong suốt */
+  * {
+    scrollbar-width: none;
+  }
+  :not(html)::-webkit-scrollbar {
+    display: none;
+  }
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb) transparent;
+  }
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 999px;
+  }
+}
+
+/* Khung "Xem thử" của docs render component THẲNG trong trang (bỏ iframe, QC 2026-10-28) — media query đọc bề ngang màn hình docs,
+   không phải bề ngang khung. Breakpoint vì vậy định nghĩa lại: ngoài khung chạy theo màn hình như mặc định Tailwind; trong
+   `[data-device]` bật theo thiết bị giả lập — desktop 1440 bật sm…xl (2xl = 1536 > 1440 nên tắt), mobile 375 tắt hết.
+   (Trước đây 2xl còn bật theo `[data-stage-zoom]` của trang /v2 — trang đã gỡ 2026-10-27, không ai gắn thuộc tính này nữa.) */
+@custom-variant sm {
+  @media (width >= 40rem) {
+    &:where(:not([data-device], [data-device] *)) {
+      @slot;
+    }
+  }
+  &:where([data-device='desktop'], [data-device='desktop'] *) {
+    @slot;
+  }
+}
+@custom-variant md {
+  @media (width >= 48rem) {
+    &:where(:not([data-device], [data-device] *)) {
+      @slot;
+    }
+  }
+  &:where([data-device='desktop'], [data-device='desktop'] *) {
+    @slot;
+  }
+}
+@custom-variant lg {
+  @media (width >= 64rem) {
+    &:where(:not([data-device], [data-device] *)) {
+      @slot;
+    }
+  }
+  &:where([data-device='desktop'], [data-device='desktop'] *) {
+    @slot;
+  }
+}
+@custom-variant xl {
+  @media (width >= 80rem) {
+    &:where(:not([data-device], [data-device] *)) {
+      @slot;
+    }
+  }
+  &:where([data-device='desktop'], [data-device='desktop'] *) {
+    @slot;
+  }
+}
+@custom-variant 2xl {
+  @media (width >= 96rem) {
+    &:where(:not([data-device], [data-device] *)) {
+      @slot;
+    }
+  }
+}
+
+/* Nền khối "Khuyến mãi online" trang chủ — ảnh PO gửi 2026-10-07 (1248×370), phủ kín canh giữa */
+@utility bg-promo-online {
+  background-image: url('/brands/bg-promo-online.png');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Thẻ "Điểm nổi bật" PDP (dmx-ip-peek): mờ dần 56px cuối — xem trước, bấm "Xem tất cả" đọc đủ */
+@utility cf-peek-fade {
+  mask-image: linear-gradient(#000 calc(100% - 56px), transparent);
+}
+
+/* Vé ưu đãi trang chủ v2 (Figma node 11637:452 "Ticket": 2 lỗ tròn Ø56 giữa mép trái/phải) — mask đục lỗ, nền thật vẫn là token */
+@utility ticket-cutout {
+  --cut: 28px;
+  mask:
+    radial-gradient(circle at 0 50%, transparent var(--cut), black calc(var(--cut) + 0.5px)) left / 51% 100% no-repeat,
+    radial-gradient(circle at 100% 50%, transparent var(--cut), black calc(var(--cut) + 0.5px)) right / 51% 100% no-repeat;
+}
+
+/* Hero v3 (Figma 11742:66421 "Subtract" 1872×1032): banner khoét 2 góc trên — tab giữa nhô lên, 2 cạnh xiên; góc trái (470×125)
+   và góc phải (343×125) hạ xuống y=85 chừa nền xanh cho logo / cụm icon header. Path chép NGUYÊN từ SVG Dev Mode, giữ kích thước px
+   cố định (không co giãn theo bề ngang) để góc bo + độ xiên đúng Figma ở mọi màn. Mask = nền đặc TRỪ 2 mảnh khoét.
+   QC 2026-10-14: góc PHẢI nông hơn Figma — đáy cách đáy cụm icon header (y 24 + 44) đúng 24px → sâu 68 thay 85 (rút ngắn đoạn xiên
+   17px giữ độ dốc + 2 đường cong, bo 40 thân banner dời lên theo). Góc trái giữ 85 — PO chấp nhận 2 bên lệch nhau. */
+/* QC 2026-10-14: logo header v3 thu 355 → 230 (bằng v2) → góc khoét trái thu 470 → 345 (dời đoạn dốc sang trái 125, giữ hình dạng) */
+@utility v2-hero-notch {
+  --notch-l: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 345 125'%3E%3Cpath d='M0 0H344.584C332.228 0 320.567 5.709 312.989 15.468L271.011 69.532C263.433 79.291 251.772 85 239.416 85H40C17.909 85 0 102.909 0 125Z'/%3E%3C/svg%3E");
+  --notch-r: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='1529 0 343 125'%3E%3Cpath d='M1529.42 0C1541.77 0 1553.43 5.709 1561.01 15.468L1589.79 52.532C1597.37 62.291 1609.03 68 1621.38 68H1832C1854.09 68 1872 85.909 1872 108V0Z'/%3E%3C/svg%3E");
+  -webkit-mask: var(--notch-l) left top / 345px 125px no-repeat, var(--notch-r) right top / 343px 125px no-repeat, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: var(--notch-l) left top / 345px 125px no-repeat exclude, var(--notch-r) right top / 343px 125px no-repeat exclude, linear-gradient(#000 0 0);
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ---- Thêm bởi scripts/sync-dmx-ds.mjs: chế độ nhúng trong tab Design System của workspace (?embed=1) ----
+   Khung cha đã có mục lục → ẩn sidebar nổi + header (ô tìm, đổi theme) của DocsShell, bỏ lề trái chừa cho sidebar */
+html[data-ds-embed] [data-id='docs-sidebar-desktop'],
+html[data-ds-embed] [data-id='docs-header'],
+html[data-ds-embed] [data-id='docs-drawer'] {
+  display: none;
+}
+html[data-ds-embed] [data-id='docs'] > div {
+  padding-left: 0;
+}
+/* 2026-11-24 (user — "Product card lỗi sticky bar"): header DocsShell (cao 64px) đã ẩn → thanh tên + tab Thiết kế/Phát triển của trang pattern
+   và cột "Trong trang này" vẫn chừa top 64 / 80px → hở 1 dải nội dung chạy phía trên thanh. Nhúng: dính sát mép trên */
+html[data-ds-embed] [data-id='pattern-page-bar'] {
+  top: 0;
+}
+html[data-ds-embed] [data-id='docs-toc-col'] {
+  top: 16px;
+}
+/* Khung ZEN (2026-11-22): iframe trong workspace hẹp (~850–1000px) → cột "Trong trang này" hiện từ 860px thay vì xl như trang docs ngoài
+   — khớp ZEN trong workspace (hiện khi cửa sổ ≥ 1280, vùng nội dung ~870px) */
+@media (min-width: 860px) {
+  html[data-ds-embed] [data-id='docs-toc-col'] {
+    display: block;
+  }
+}

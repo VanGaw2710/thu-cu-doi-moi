@@ -1,0 +1,56 @@
+/* ZEN Kaiz — short aliases over the semantic layer in fig-tokens.css.
+   Use these in day-to-day work; they follow light/dark automatically because
+   the tokens they point at are re-declared under [data-theme="dark"]. */
+:root {
+  /* Ink */
+  --zen-fg: var(--color-content-neutral-strongest);       /* rgb(13,13,13) */
+  --zen-fg-strong: var(--color-content-neutral-strong);   /* rgb(32,32,32) */
+  --zen-fg-base: var(--color-content-neutral-base);       /* 64% black */
+  --zen-fg-light: var(--color-content-neutral-light);     /* 51% black */
+  --zen-fg-disabled: var(--color-content-disabled);
+  --zen-fg-placeholder: var(--color-content-placeholder);
+  --zen-fg-inverse: var(--color-content-inverse-strongest);
+  --zen-fg-accent: var(--color-content-accent-base);      /* rgb(144,29,119) */
+  --zen-fg-on-accent: var(--color-content-on-accent-default);
+  --zen-fg-link: var(--color-content-hyperlink-default);
+
+  /* Ground */
+  --zen-bg: var(--color-background-surface-default);
+  --zen-bg-alt: var(--color-background-surface-alt);
+  --zen-bg-pale: var(--color-background-neutral-pale-default);
+  --zen-bg-subtle: var(--color-background-neutral-subtle-default);
+  --zen-bg-solid: var(--color-background-neutral-solid-default);
+  --zen-bg-accent: var(--color-background-accent-solid-default);
+  --zen-bg-accent-subtle: var(--color-background-accent-subtle-default);
+  --zen-bg-glass: var(--color-background-surface-glass);
+  --zen-bg-popover: var(--color-background-popover-default);
+  --zen-bg-scrim: var(--color-background-overlay);
+
+  /* Line */
+  --zen-border: var(--color-border-neutral-subtle-default);
+  --zen-border-pale: var(--color-border-neutral-pale-default);
+  --zen-border-strong: var(--color-border-neutral-solid-default);
+  --zen-border-accent: var(--color-border-accent-solid-default);
+
+  /* Brand + semantics, solid step (9) */
+  --zen-brand: rgb(242,99,202);
+  --zen-brand-hover: rgb(220,79,184);
+  --zen-brand-pressed: rgb(144,29,119);
+  --zen-brand-ink: rgb(90,0,76);
+  --zen-positive: rgb(63,171,83);
+  --zen-negative: rgb(229,83,46);
+  --zen-warning: rgb(255,186,26);
+  --zen-info: rgb(10,133,255);
+}
+
+/* Gap fills. The kit's "Mode Colors (Semantic)" collection declares a
+   --color-content-support-<hue>-base for all 17 support hues EXCEPT neutral,
+   and no --color-background-page-default at all. Components must not emit an
+   unresolved var() (it silently drops the property), so the two obvious names
+   are declared here, pointed at the ramp the kit uses in their place. */
+:root {
+  --color-content-support-neutral-base: var(--color-content-neutral-base);
+  --color-content-support-neutral-light: var(--color-content-neutral-light);
+  --color-content-support-neutral-strongest: var(--color-content-neutral-strongest);
+  --color-background-page-default: var(--color-background-surface-alt);
+}

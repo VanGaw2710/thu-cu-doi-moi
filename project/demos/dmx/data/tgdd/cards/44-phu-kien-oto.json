@@ -1,0 +1,1749 @@
+{
+ "slug": "phu-kien-oto",
+ "name": "Phụ kiện ô tô",
+ "cate_id": "41",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/phu-kien-oto",
+ "total_on_site": 32,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0160014000876",
+   "model_id": "209064",
+   "cms_id": "368662",
+   "name": "Sạc xe hơi 3 cổng Xmobile SN-C03",
+   "model_name": "Sạc xe hơi 3 cổng USB Type C PD 30W kèm Cáp dây rút Type C 70cm Xmobile SN-C03",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-3-cong-usb-type-c-pd-30w-kem-cap-day-rut-type-c-70cm-xmobile-sn-c03",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000876-thumb530-20261116-1307eb99.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 350000,
+   "original": 390000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "3 cổng",
+    "Type-C",
+    "PD",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 350000,
+     "original": 390000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 963,
+   "sold": "Đã bán 963",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0160014000551",
+   "model_id": "192414",
+   "cms_id": "330049",
+   "name": "Sạc nhanh xe hơi 2 cổng USB Type-C QC3.0 PD 30W Xmobile SN-571",
+   "model_name": "Sạc nhanh xe hơi 2 cổng USB Type-C QC3.0 PD 30W Xmobile SN-571",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-2-cong-usb-type-c-pd-qc-3-0-30w-xmobile-sn-571",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000551-thumb530-20261116-5227d373.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": 290000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 30W",
+    "2 cổng",
+    "Type-C/USB",
+    "PD/QC 3.0",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": 290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 39720,
+   "sold": "Đã bán 39,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0160014000676",
+   "model_id": "192468",
+   "cms_id": "359215",
+   "name": "Sạc xe hơi 3 cổng Type C PD QC 3.0 65W Xmobile SN-612",
+   "model_name": "Sạc xe hơi 3 cổng Type C PD QC 3.0 65W Xmobile SN-612",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-3-cong-type-c-pd-qc-3-0-65w-xmobile-sn-612",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000676-thumb530-20261116-63d82973.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 450000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 65W",
+    "3 cổng",
+    "Type-C/USB",
+    "PD",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 450000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4190,
+   "sold": "Đã bán 4,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0160014000675",
+   "model_id": "192467",
+   "cms_id": "359214",
+   "name": "Sạc xe hơi 3 cổng Type C PD QC 3.0 100W Xmobile SN-610",
+   "model_name": "Sạc xe hơi 3 cổng Type C PD QC 3.0 100W Xmobile SN-610",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-3-cong-type-c-pd-qc-3-0-100w-xmobile-sn-610",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000675-thumb530-20261116-41d2729b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000,
+   "original": 550000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 100W",
+    "3 cổng",
+    "Type-C/USB",
+    "PD",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 490000,
+     "original": 550000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4113,
+   "sold": "Đã bán 4,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0160014000674",
+   "model_id": "192466",
+   "cms_id": "359213",
+   "name": "Sạc xe hơi 2 cổng Type C PD 35W Xmobile SN-561",
+   "model_name": "Sạc xe hơi 2 cổng Type C PD 35W Xmobile SN-561",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-2-cong-type-c-pd-35w-xmobile-sn-561",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000674-thumb530-20261116-884ac13e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": 320000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 35W",
+    "2 cổng",
+    "Type-C",
+    "PD",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": 320000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5086,
+   "sold": "Đã bán 5,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0160014000666",
+   "model_id": "192458",
+   "cms_id": "341862",
+   "name": "Sạc nhanh xe hơi 2 cổng USB Type-C 52.5W Anker A2735",
+   "model_name": "Sạc nhanh xe hơi 2 cổng USB Type-C 52.5W Anker A2735",
+   "variant": null,
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-2-cong-usb-type-c-iq3-52-5w-anker-a2735",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000666-thumb530-20261116-c50a8743.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 370000,
+   "original": 450000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 52.5W",
+    "2 cổng",
+    "Type-C/USB",
+    "PowerIQ 3.0",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 370000,
+     "original": 450000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 471,
+     "scenario": 4,
+     "price": 285000,
+     "original": 450000,
+     "discount_pct": 36,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2025,
+   "sold": "Đã bán 2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0160014000550",
+   "model_id": "192413",
+   "cms_id": "329152",
+   "name": "Sạc xe hơi 2 cổng USB 12W AVA+ SN-613",
+   "model_name": "Sạc xe hơi 2 cổng USB 12W AVA+ SN-613",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-2-cong-12w-ava-sn-613",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000550-thumb530-20261116-d15dcdf7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 90000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 12W",
+    "2 cổng",
+    "USB",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 90000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 17960,
+   "sold": "Đã bán 18k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0160014000648",
+   "model_id": "192450",
+   "cms_id": "339117",
+   "name": "Sạc nhanh xe hơi Type-C 75W Anker Nano A2738 kèm Cáp Dây rút Type C",
+   "model_name": "Sạc nhanh xe hơi Type-C 75W Anker Nano A2738 kèm Cáp Dây rút Type C",
+   "variant": null,
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-type-c-iq3-75w-anker-nano-a2738-kem-cap-day-rut-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000648-thumb530-20261116-964a3098.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 750000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 45W",
+    "1 cổng",
+    "Type-C",
+    "PowerIQ 3.0",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 750000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 463,
+   "sold": "Đã bán 463",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0160011000032",
+   "model_id": "221895",
+   "cms_id": "369900",
+   "name": "Máy Bơm Lốp Kích Bình Xe Hơi 8000 mAh Vietmap DK-MF139 8K",
+   "model_name": "Máy Bơm Lốp Kích Bình Xe Hơi 8000 mAh Vietmap DK-MF139 8K",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/phu-kien-oto/may-bom-lop-kich-binh-xe-hoi-8000-mah-vietmap-dk-mf139-8k",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000032-thumb530-20261116-1c3b7770.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1690000,
+   "original": 1990000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1690000,
+     "original": 1990000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 30,
+   "sold": "Đã bán 30",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0160011000029",
+   "model_id": "223008",
+   "cms_id": "369901",
+   "name": "Android Box 4GB/64GB Vietmap BS10 Lite 4-64",
+   "model_name": "Android Box 4GB/64GB Vietmap BS10 Lite 4-64",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/phu-kien-oto/android-box-4gb-64gb-vietmap-bs10-lite-4-64",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000029-thumb530-20261116-d0deccce.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4290000,
+   "original": 4990000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4290000,
+     "original": 4990000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 16,
+   "sold": "Đã bán 16",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0160011000036",
+   "model_id": "223013",
+   "cms_id": "369906",
+   "name": "Thiết Bị Chuyển Đổi Apple CarPlay - Android Auto Không Dây Vietmap USB W20",
+   "model_name": "Thiết Bị Chuyển Đổi Apple CarPlay - Android Auto Không Dây Vietmap USB W20",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/phu-kien-oto/thiet-bi-chuyen-doi-apple-carplay-android-auto-khong-day-vietmap-usb-w20",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000036-thumb530-20261116-85ca295c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 890000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 890000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 87,
+   "sold": "Đã bán 87",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0160014000408",
+   "model_id": "192392",
+   "cms_id": "274201",
+   "name": "Sạc xe hơi 2 cổng USB 12W Xmobile SN-177",
+   "model_name": "Sạc xe hơi 2 cổng USB 12W Xmobile SN-177",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-2-cong-24a-xmobile-sn-177-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000408-thumb530-20261116-e667185c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 90000,
+   "original": 150000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 12W",
+    "2 cổng",
+    "USB",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 90000,
+     "original": 150000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 17380,
+   "sold": "Đã bán 17,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0160011000033",
+   "model_id": "223011",
+   "cms_id": "369904",
+   "name": "Máy Bơm Lốp Kích Bình Xe Hơi 13000 mAh Vietmap DK-MF139 13K",
+   "model_name": "Máy Bơm Lốp Kích Bình Xe Hơi 13000 mAh Vietmap DK-MF139 13K",
+   "variant": "Xám",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/phu-kien-oto/may-bom-lop-kich-binh-xe-hoi-13000-mah-vietmap-dk-mf139-13k",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000033-thumb530-20261116-cf536a35.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2190000,
+   "original": 2590000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2190000,
+     "original": 2590000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 30,
+   "sold": "Đã bán 30",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0160011000018",
+   "model_id": "222499",
+   "cms_id": "369882",
+   "name": "Camera hành trình xe hơi Full HD Vietmap TS-C1",
+   "model_name": "Camera hành trình xe hơi Full HD Vietmap TS-C1",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-full-hd-vietmap-ts-c1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000018-thumb530-20261116-1e0997eb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1150000,
+   "original": 1890000,
+   "discount_pct": 39,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước",
+    "Full HD",
+    "Góc rộng 150°"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1150000,
+     "original": 1890000,
+     "discount_pct": 39,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 41,
+   "sold": "Đã bán 41",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0160014000196",
+   "model_id": "201947",
+   "cms_id": "135346",
+   "name": "Sạc xe hơi 2 cổng USB 10W Xmobile TS-C063S",
+   "model_name": "Sạc xe hơi 2 cổng USB 10W Xmobile TS-C063S",
+   "variant": "Xám",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-xmobile-dual-usb-ts-c063s-xam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000196-thumb530-20261116-3abb1506.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 90000,
+   "original": 100000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 10W",
+    "2 cổng",
+    "USB",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 90000,
+     "original": 100000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3088,
+   "sold": "Đã bán 3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0160011000019",
+   "model_id": "222500",
+   "cms_id": "369883",
+   "name": "Camera hành trình xe hơi 2K GPS Vietmap TS-C9P",
+   "model_name": "Camera hành trình xe hơi 2K GPS Vietmap TS-C9P",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-2k-gps-vietmap-ts-c9p",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000019-thumb530-20261116-3f68c616.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1750000,
+   "original": 1990000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước",
+    "2K",
+    "Góc rộng 150°"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1750000,
+     "original": 1990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 27,
+   "sold": "Đã bán 27",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0160011000025",
+   "model_id": "221903",
+   "cms_id": "369891",
+   "name": "Camera hành trình xe hơi ghi hình trước sau Full HD Cảnh Báo Giọng Nói ADAS 4G GPS Vietmap V740",
+   "model_name": "Camera hành trình xe hơi ghi hình trước sau Full HD  Cảnh Báo Giọng Nói ADAS 4G GPS Vietmap V740",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-ghi-hinh-truoc-sau-adas-4g-gps-vietmap-v740",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000025-thumb530-20261116-0588d065.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7490000,
+   "original": 8990000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "Full HD",
+    "Góc rộng 150°",
+    "Màn hình cảm ứng",
+    "Giám sát 4G"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7490000,
+     "original": 8990000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0160011000021",
+   "model_id": "221902",
+   "cms_id": "369892",
+   "name": "Camera hành trình xe hơi ghi hình trước sau 4K Cảnh Báo Giọng Nói GPS Vietmap R440",
+   "model_name": "Camera hành trình xe hơi ghi hình trước sau 4K Cảnh Báo Giọng Nói GPS Vietmap R440",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-ghi-hinh-truoc-sau-4k-vietmap-r440",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000021-thumb530-20261116-2a694a79.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3490000,
+   "original": 4290000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "4K",
+    "Góc rộng 150°",
+    "Cảnh báo giọng nói",
+    "Màn hình cảm ứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3490000,
+     "original": 4290000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0160011000034",
+   "model_id": "221897",
+   "cms_id": "369899",
+   "name": "Màn Hình HUD Xe Hơi LCD TFT 4.58 inch Hiển Thị Tốc Độ GPS Vietmap H50",
+   "model_name": "Màn Hình HUD Xe Hơi LCD TFT 4.58 inch Hiển Thị Tốc Độ GPS Vietmap H50",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/phu-kien-oto/man-hinh-hud-xe-hoi-lcd-tft-4-58-inch-hien-thi-toc-do-gps-vietmap-h50",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000034-thumb530-20261116-d3d0d23b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 3290000,
+   "discount_pct": 24,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 3290000,
+     "discount_pct": 24,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 20,
+   "sold": "Đã bán 20",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0160011100040",
+   "model_id": "293537",
+   "cms_id": "372273",
+   "name": "Bộ Nguồn Sạc Trực Tiếp Dùng Cho Camera Hành Trình Vietmap ACC-Type C Đen",
+   "model_name": "Bộ Nguồn Sạc Trực Tiếp Dùng Cho Camera Hành Trình Vietmap ACC-Type C Đen",
+   "variant": null,
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/phu-kien-oto/bo-nguon-sac-truc-tiep-dung-cho-camera-hanh-trinh-vietmap-acc-type-c-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011100040-thumb530-20261116-04e5935c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 350000,
+   "original": 490000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 350000,
+     "original": 490000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0160011000035",
+   "model_id": "223012",
+   "cms_id": "369905",
+   "name": "Cảm Biến Áp Suất Lốp Xe Hơi Cảnh Báo Giọng Nói Vietmap TW50",
+   "model_name": "Cảm Biến Áp Suất Lốp Xe Hơi Cảnh Báo Giọng Nói Vietmap TW50",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/phu-kien-oto/cam-bien-ap-suat-lop-xe-hoi-canh-bao-giong-noi-vietmap-tw50",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000035-thumb530-20261116-028e36e6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2190000,
+   "original": 2990000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2190000,
+     "original": 2990000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0160011000031",
+   "model_id": "223010",
+   "cms_id": "369903",
+   "name": "Android Box 8GB/128GB Vietmap BS10 8-128",
+   "model_name": "Android Box 8GB/128GB Vietmap BS10 8-128",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/phu-kien-oto/android-box-8gb-128gb-vietmap-bs10-8-128",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000031-thumb530-20261116-e13a718e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8390000,
+   "original": 9490000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8390000,
+     "original": 9490000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0160011000030",
+   "model_id": "223009",
+   "cms_id": "369902",
+   "name": "Android Box 6GB/128GB Vietmap BS10 6-128",
+   "model_name": "Android Box 6GB/128GB Vietmap BS10 6-128",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/phu-kien-oto/android-box-6gb-128gb-vietmap-bs10-6-128",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000030-thumb530-20261116-e13a718e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7190000,
+   "original": 8390000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7190000,
+     "original": 8390000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0160011000037",
+   "model_id": "222852",
+   "cms_id": "369888",
+   "name": "Bộ Camera Hành Trình Xe Hơi Ghi Hình Trước Sau 2K Cảnh Báo Giọng Nói GPS Vietmap SpeedMap M1",
+   "model_name": "Camera hành trình xe hơi ghi hình trước sau 2K Cảnh Báo Giọng Nói GPS Vietmap SpeedMap M1",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-ghi-hinh-truoc-sau-2k-canh-bao-giong-noi-gps-vietmap-speedmap-m1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000037-thumb530-20261116-e68e4c23.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "2K",
+    "Góc rộng 170°",
+    "Cảnh báo giọng nói"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 6190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 5100000,
+     "original": 6190000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0160011000028",
+   "model_id": "222504",
+   "cms_id": "99999",
+   "name": "Bộ Camera Hành Trình Xe Hơi Ghi Hình Trước Sau 4K Cảnh Báo Giọng Nói GPS Vietmap S720",
+   "model_name": "Camera hành trình xe hơi ghi hình trước sau 4K Cảnh Báo Giọng Nói GPS Vietmap S720",
+   "variant": null,
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-ghi-hinh-truoc-sau-4k-canh-bao-giong-noi-gps-vietmap-s720",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000028-thumb530-20261116-cfbbeeed.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3890000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "4K",
+    "Góc rộng 150°"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3890000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0160011000022",
+   "model_id": "222503",
+   "cms_id": "369886",
+   "name": "Camera hành trình xe hơi ghi hình trước sau Cảnh Báo Giọng Nói GPS Vietmap S860",
+   "model_name": "Camera hành trình xe hơi ghi hình trước sau Cảnh Báo Giọng Nói GPS Vietmap S860",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-ghi-hinh-truoc-sau-gps-vietmap-s860",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000022-thumb530-20261116-e719a828.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3990000,
+   "original": 4890000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "3K",
+    "Góc rộng 150°"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3990000,
+     "original": 4890000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0160011000023",
+   "model_id": "222502",
+   "cms_id": "369885",
+   "name": "Camera hành trình xe hơi ghi hình trước sau ADAS Cảnh Báo Giọng Nói GPS Vietmap TS-5K",
+   "model_name": "Camera hành trình xe hơi ghi hình trước sau ADAS Cảnh Báo Giọng Nói GPS Vietmap TS-5K",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-ghi-hinh-truoc-sau-adas-canh-gps-vietmap-ts-5k",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000023-thumb530-20261116-71cad20a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4890000,
+   "original": 5590000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "5K",
+    "Góc rộng 150°",
+    "Cảnh báo giọng nói"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4890000,
+     "original": 5590000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0160011000020",
+   "model_id": "222501",
+   "cms_id": "369884",
+   "name": "Camera hành trình xe hơi ghi hình trước sau 2K GPS Vietmap TS-2K Lite",
+   "model_name": "Camera hành trình xe hơi ghi hình trước sau 2K GPS Vietmap TS-2K Lite",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-ghi-hinh-truoc-sau-2k-gps-vietmap-ts-2k-lite",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000020-thumb530-20261116-28aee8f0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2890000,
+   "original": 3290000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "2K",
+    "Góc rộng 150°"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2890000,
+     "original": 3290000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 14,
+   "sold": "Đã bán 14",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0160011000038",
+   "model_id": "221905",
+   "cms_id": "369889",
+   "name": "Bộ Camera Hành Trình Xe Hơi Ghi Hình Trước Sau 2K Màn Hình Cảm Ứng 4 inch Cảnh Báo Giọng Nói 4G GPS Vietmap SpeedMap M2",
+   "model_name": "Camera hành trình xe hơi ghi hình trước sau 2K Cảnh Báo Giọng Nói 4G GPS Vietmap SpeedMap M2",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-ghi-hinh-truoc-sau-2k-man-hinh-cam-ung-4-inch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000038-thumb530-20261116-dcb0927b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8980000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "2K",
+    "Góc rộng 150°"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 8980000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 7390000,
+     "original": 8980000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0160011000024",
+   "model_id": "221904",
+   "cms_id": "369890",
+   "name": "Camera hành trình xe hơi 2K Cảnh Báo Giọng Nói 4G GPS Vietmap L110",
+   "model_name": "Camera hành trình xe hơi 2K Cảnh Báo Giọng Nói 4G GPS Vietmap L110",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-2k-canh-bao-giong-noi-4g-gps-vietmap-l110",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000024-thumb530-20261116-861ffe0c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": 3790000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "2K",
+    "Góc rộng 140°",
+    "Cảnh báo giọng nói"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": 3790000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0160014000727",
+   "model_id": "192502",
+   "cms_id": "362461",
+   "name": "Sạc xe hơi 2 cổng USB QC 36W MicroPack Power Lite 2 MCC 236QC",
+   "model_name": "Sạc xe hơi 2 cổng USB QC 36W MicroPack Power Lite 2 MCC 236QC",
+   "variant": null,
+   "brand": "MICROPACK",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-2-cong-usb-qc-36w-micropack-power-lite-2-mcc-236qc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000727-thumb530-20261116-11bd96de.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 290000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 36W",
+    "2 cổng",
+    "USB",
+    "QC",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 290000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 170000.0,
+     "original": 290000.0,
+     "discount_pct": 41,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11,
+   "sold": "Đã bán 11",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0160014000709",
+   "model_id": "192489",
+   "cms_id": "360714",
+   "name": "Sạc xe hơi nhanh 3 cổng USB Type-C 75W Aukey CC-P2 1A2C",
+   "model_name": "Sạc xe hơi nhanh 3 cổng USB Type-C 75W Aukey CC-P2 1A2C",
+   "variant": null,
+   "brand": "Aukey",
+   "url": "https://www.thegioididong.com/adapter-sac/sac-xe-hoi-nhanh-3-cong-usb-type-c-75w-aukey-cc-p2-1a2c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000709-thumb530-20261116-182f484d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 75W",
+    "3 cổng",
+    "Type-C/USB",
+    "Sạc xe hơi"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 990000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 640000.0,
+     "original": 990000.0,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

@@ -21,6 +21,7 @@ Rail trái 4 tab: Tổng quan dự án · Flow viewer · Design System · Resear
 - `npm run dev` (Turbopack) · `npx tsc --noEmit` · `npx next build` (dừng dev trước — dùng chung `.next/`)
 - `node scripts/ws.ts` — thao tác `project/` (timeline, library, flow, soát token, kiểm lỗi) · MCP `workspace` qua `.mcp.json` — cùng bộ tool. Skill: `.claude/skills/workspace`
 - `node scripts/sync-zen.mjs` — kéo token + component + docs ZEN từ `~/ZEN-KAIZ-DS` (1 chiều) · `node scripts/build-annotate.mjs --check` — bản nhúng Annotate khớp engine
+- `node scripts/sync-dmx-ds.mjs` — kéo DS ĐMX từ `~/DMX-DS-new` (1 chiều) → tab Design System › DMX-Global. Docs DS chạy ở root layout riêng `src/app/(dmx-ds)` (token ĐMX trùng tên ZEN) — KHÔNG gộp lại 1 root layout (2026-12-10)
 - `node scripts/flow-shots.ts [flow]` — chụp ảnh Tổng quan Flow viewer (cần dev + Chrome; chỉ chụp cặp đổi, data đổi thì `--force`) — ảnh commit vào git
 - `/qc` (skill `qc`): hộp thư `node scripts/qc.ts` · verify `node scripts/qc-verify.ts <url> --id …` · `/ship-main` = `bash scripts/ship-main.sh` (lên main + push)
 - Ảnh AI cho prototype: skill `image-gen` (Codex → `node scripts/assets-add.mjs` → link kho `/assets/…`)

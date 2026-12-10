@@ -1,0 +1,3306 @@
+{
+ "slug": "sac-dtdd",
+ "name": "Sạc dự phòng",
+ "cate_id": "24",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/sac-dtdd",
+ "total_on_site": 162,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0160012000813",
+   "model_id": "223684",
+   "cms_id": "369945",
+   "name": "Ugreen 45W PB610 kèm Cáp Type C",
+   "model_name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 45W Ugreen PB610 kèm Cáp Type C",
+   "variant": "Bạc",
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-10000mah-type-c-pd-qc-3-0-45w-ugreen-pb610-kem-cap-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000813-thumb530-20261116-06cb9a06.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1290000,
+   "original": 1590000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 45W",
+    "Type-C",
+    "Màn hình TFT"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1290000,
+     "original": 1590000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11,
+   "sold": "Đã bán 11",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0160012000853",
+   "model_id": "293728",
+   "cms_id": "99999",
+   "name": "Xmobile 45W K34 kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 45W Xmobile K34 kèm Cáp Lightning và Type C",
+   "variant": "Đỏ đô",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/xmobile-45w-k34-kem-cap-lightning-va-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000853-thumb530-20261116-a928c24c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 850000,
+   "original": 900000,
+   "discount_pct": 5,
+   "labels": [],
+   "chips": [
+    "20000 mAh",
+    "Công suất 45W",
+    "Type-C"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 850000,
+     "original": 900000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đỏ đô",
+       "url": "sac-dtdd/xmobile-45w-k34-kem-cap-lightning-va-type-c",
+       "color": "#6B1E1E",
+       "codes": [
+        "0160012000853"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "url": "sac-dtdd/xmobile-45w-k34-kem-cap-lightning-va-type-c",
+       "color": "#F0F0F0",
+       "codes": [
+        "0160012000852"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/xmobile-45w-k34-kem-cap-lightning-va-type-c",
+       "color": "#000000",
+       "codes": [
+        "0160012000854"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "code": "0160012000865",
+   "model_id": "293938",
+   "cms_id": "99999",
+   "name": "Xmobile TFT 20W PY015",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Magnetic Type C PD 20W Xmobile TFT PY015",
+   "variant": "Đỏ đô",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/sac-du-phong-polymer-10000mah-magnetic-type-c-pd-20w-xmobile-tft-py015",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000865-thumb530-20261116-36ecab53.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 890000,
+   "discount_pct": 11,
+   "labels": [],
+   "chips": [
+    "10000 mAh",
+    "Type-C/Không dây"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 890000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đỏ đô",
+       "url": "sac-dtdd/sac-du-phong-polymer-10000mah-magnetic-type-c-pd-20w-xmobile-tft-py015",
+       "color": "#6B1E1E",
+       "codes": [
+        "0160012000865"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "sac-dtdd/sac-du-phong-polymer-10000mah-magnetic-type-c-pd-20w-xmobile-tft-py015",
+       "color": "#7B7B7B",
+       "codes": [
+        "0160012000858"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "code": "0160012000807",
+   "model_id": "209296",
+   "cms_id": "368093",
+   "name": "Anker Zolo 45W A110M kèm 2 Cáp Type C",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 45W Anker Zolo A110M kèm 2 Cáp Type C",
+   "variant": "Hồng",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-anker-zolo-a110m-kem-2-cap-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000807-thumb530-20261116-412691e2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1650000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 45W",
+    "Type-C/USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1650000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5758,
+   "sold": "Đã bán 5,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-anker-zolo-a110m-kem-2-cap-type-c",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160012000807"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-anker-zolo-a110m-kem-2-cap-type-c",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000808"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-anker-zolo-a110m-kem-2-cap-type-c",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000806"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-anker-zolo-a110m-kem-2-cap-type-c",
+       "color": "#000000",
+       "codes": [
+        "0160012000805"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "code": "0160012000640",
+   "model_id": "200903",
+   "cms_id": "354320",
+   "name": "Pin sạc dự phòng 20000mAh Type C PD QC 3.0 45W Baseus Qpow 3 Ultra PPFLS-2045 kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng 20000mAh Type C PD QC 3.0 45W Baseus Qpow 3 Ultra PPFLS-2045 kèm Cáp Lightning và Type C",
+   "variant": "Xanh Dương",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/sac-dtdd/baseus-qpow-3-ultra-45w-ppfls-2045-kem-cap-lightning-va-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000640-thumb530-20261116-df95277f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000,
+   "original": 1190000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 45W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 890000,
+     "original": 1190000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 7485,
+   "sold": "Đã bán 7,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-45w-ppfls-2045-kem-cap-lightning-va-type-c",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000640"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-45w-ppfls-2045-kem-cap-lightning-va-type-c",
+       "color": "#000000",
+       "codes": [
+        "0160012000622"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-45w-ppfls-2045-kem-cap-lightning-va-type-c",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000623"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-45w-ppfls-2045-kem-cap-lightning-va-type-c",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160012000639"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "code": "0160012100866",
+   "model_id": "293291",
+   "cms_id": "372222",
+   "name": "Ugreen 45W PB793 kèm Cáp Type C",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Không dây Magnetic Qi2.2 Type C PD 45W Ugreen PB793 kèm Cáp Type C",
+   "variant": "Xám",
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-khong-day-magnetic-qi2-2-type-c-pd-45w-ugreen-pb793-kem-cap-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012100866-thumb530-20261116-a447adaa.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2890000,
+   "original": 3090000,
+   "discount_pct": 6,
+   "labels": [],
+   "chips": [
+    "10000 mAh",
+    "Công suất 45W",
+    "Type-C/Không dây",
+    "Màn hình TFT"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2890000,
+     "original": 3090000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0160012000740",
+   "model_id": "196079",
+   "cms_id": "365424",
+   "name": "Ugreen 55W PB727",
+   "model_name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 55W Ugreen PB727 kèm Cáp Type C",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-10000mah-type-c-pd-qc-3-0-55w-ugreen-pb727-kem-cap-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000740-thumb530-20261116-7da45f1e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 990000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 55W",
+    "Type-C/USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 990000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 937,
+   "sold": "Đã bán 936",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0160012000786",
+   "model_id": "200928",
+   "cms_id": "366170",
+   "name": "Xiaomi Ultrathin 22.5W MDY-20-EB",
+   "model_name": "Pin sạc dự phòng 5000mAh Không dây Magnetic Type C PD 22.5W Xiaomi Ultrathin MDY-20-EB",
+   "variant": "Đen",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/sac-dtdd/sac-du-phong-5000mah-magnetic-type-c-pd-22-5w-xiaomi-ultrathin-mdy-20-eb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000786-thumb530-20261116-368c8e0f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1490000,
+   "original": 1590000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "5000 mAh",
+    "Công suất 22.5W",
+    "Type-C/Không dây",
+    "Chứng nhận CCC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1490000,
+     "original": 1590000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 187,
+   "sold": "Đã bán 187",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0160012000653",
+   "model_id": "200882",
+   "cms_id": "336355",
+   "name": "Pin sạc dự phòng 25000mAh Type C PD QC 3.0 165W Anker Zolo A1695 kèm cáp dây rút Type C",
+   "model_name": "Pin sạc dự phòng 25000mAh Type C PD QC 3.0 165W Anker Zolo A1695 kèm cáp dây rút Type C",
+   "variant": "Bạc",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-25000mah-type-c-pd-qc-3-0-165w-anker-zolo-a1695-kem-cap",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000653-thumb530-20261116-dd4afad3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1850000,
+   "original": 2850000,
+   "discount_pct": 35,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "25000 mAh",
+    "Công suất 100W",
+    "Type-C/USB",
+    "Cáp dây rút"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1850000,
+     "original": 2850000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 18642,
+   "sold": "Đã bán 18,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "url": "sac-dtdd/pin-sac-du-phong-25000mah-type-c-pd-qc-3-0-165w-anker-zolo-a1695-kem-cap",
+       "color": "#F0F0F0",
+       "codes": [
+        "0160012000653"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-25000mah-type-c-pd-qc-3-0-165w-anker-zolo-a1695-kem-cap",
+       "color": "#000000",
+       "codes": [
+        "0160012000582"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "code": "0160012000642",
+   "model_id": "200904",
+   "cms_id": "354321",
+   "name": "Pin sạc dự phòng 20000mAh Type C PD QC 3.0 30W Baseus Comet Pro E0027Y kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng 20000mAh Type C PD QC 3.0 30W Baseus Comet Pro E0027Y kèm Cáp Lightning và Type C",
+   "variant": "Hồng",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/sac-dtdd/baseus-comet-pro-30w-comet-pro-e0027y-kem-cap-lightning-va-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000642-thumb530-20261116-ada03053.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000,
+   "original": 1090000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 30W",
+    "Type-C/USB/Lightning",
+    "Chứng nhận CCC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 890000,
+     "original": 1090000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 43804,
+   "sold": "Đã bán 43,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/baseus-comet-pro-30w-comet-pro-e0027y-kem-cap-lightning-va-type-c",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160012000642"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/baseus-comet-pro-30w-comet-pro-e0027y-kem-cap-lightning-va-type-c",
+       "color": "#000000",
+       "codes": [
+        "0160012000641"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/baseus-comet-pro-30w-comet-pro-e0027y-kem-cap-lightning-va-type-c",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000644"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/baseus-comet-pro-30w-comet-pro-e0027y-kem-cap-lightning-va-type-c",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000643"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "code": "0160012000674",
+   "model_id": "196044",
+   "cms_id": "364794",
+   "name": "Xmobile 45W JP387 Pro",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Không dây Magnetic Qi2.2 Type C PD 45W Xmobile JP387 Pro",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/sac-du-phong-polymer-10000mah-khong-day-type-c-45w-xmobile-jp387-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000674-thumb530-20261116-201c2ee1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1190000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 25W",
+    "Type-C/Không dây"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1190000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 11089,
+   "sold": "Đã bán 11,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0160012000849",
+   "model_id": "293515",
+   "cms_id": "99999",
+   "name": "Xmobile 45W K33 kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Type C PD QC 3.0 45W Xmobile K33 kèm Cáp Lightning và Type C",
+   "variant": "Bạc",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-45w-xmobile-k33-kem-cap-lightning-va-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000849-thumb530-20261116-2e58e14c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 620000,
+   "original": 690000,
+   "discount_pct": 10,
+   "labels": [],
+   "chips": [
+    "10000 mAh",
+    "Công suất 45W",
+    "Type-C/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 620000,
+     "original": 690000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-45w-xmobile-k33-kem-cap-lightning-va-type-c",
+       "color": "#F0F0F0",
+       "codes": [
+        "0160012000849"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-45w-xmobile-k33-kem-cap-lightning-va-type-c",
+       "color": "#000000",
+       "codes": [
+        "0160012000851"
+       ]
+      },
+      {
+       "name": "Đỏ đô",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-45w-xmobile-k33-kem-cap-lightning-va-type-c",
+       "color": "#6B1E1E",
+       "codes": [
+        "0160012000850"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "code": "0160012000766",
+   "model_id": "223786",
+   "cms_id": "370652",
+   "name": "Xmobile 45W DS85C10 - Đen",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 45W Xmobile DS85C10 kèm Cáp Type C",
+   "variant": "Đen",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/xmobile-45w-ds85c10-kem-cap-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000766-thumb530-20261116-cb8f25f4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 850000,
+   "original": 900000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 45W",
+    "Type-C",
+    "Chứng nhận CCC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 850000,
+     "original": 900000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3703,
+   "sold": "Đã bán 3,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/xmobile-45w-ds85c10-kem-cap-type-c",
+       "color": "#000000",
+       "codes": [
+        "0160012000766"
+       ]
+      },
+      {
+       "name": "Xanh",
+       "url": "sac-dtdd/xmobile-45w-ds85c10-kem-cap-type-c",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000768"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/xmobile-45w-ds85c10-kem-cap-type-c",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160012000767"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "code": "0160012000524",
+   "model_id": "200873",
+   "cms_id": "331290",
+   "name": "Pin sạc dự phòng Polymer 10000mAh Không dây Magnetic Qi2 Type C PD 30W Anker MagGo A1664",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Không dây Magnetic Qi2 Type C PD 30W Anker MagGo A1664",
+   "variant": "Đen",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/sac-dtdd/sac-du-phong-polymer-10000mah-khong-day-magnetic-qi2-30w-anker-maggo-a1664",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000524-thumb530-20261116-aea83e9c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1550000,
+   "original": 2350000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 30W",
+    "Type-C/Không dây"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1550000,
+     "original": 2350000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 471,
+     "scenario": 4,
+     "price": 1290000,
+     "original": 2350000,
+     "discount_pct": 45,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9129,
+   "sold": "Đã bán 9,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/sac-du-phong-polymer-10000mah-khong-day-magnetic-qi2-30w-anker-maggo-a1664",
+       "color": "#000000",
+       "codes": [
+        "0160012000524"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/sac-du-phong-polymer-10000mah-khong-day-magnetic-qi2-30w-anker-maggo-a1664",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000525"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "code": "0160012000731",
+   "model_id": "196078",
+   "cms_id": "363251",
+   "name": "Samsung 25W EB-U2500X kèm Cáp Type C",
+   "model_name": "Pin sạc dự phòng 5000mAh Không dây Magnetic Qi2.2 Type C PD 25W Samsung EB-U2500X kèm Cáp Type C",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-5000mah-khong-day-magnetic-qi2-2-type-c-pd-25w-samsung",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000731-thumb530-20261116-4ca24324.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 1190000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "5000 mAh",
+    "Công suất 25W",
+    "Type-C"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 1190000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1297,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0160012000708",
+   "model_id": "196066",
+   "cms_id": "362186",
+   "name": "Pin sạc dự phòng 20000mAh PD QC 3.0 220W Anker Prime A110B",
+   "model_name": "Pin sạc dự phòng 20000mAh PD QC 3.0 220W Anker Prime A110B",
+   "variant": null,
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-20000mah-pd-qc-3-0-220w-anker-prime-a110b",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000708-thumb530-20261116-7bfe0593.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000,
+   "original": 3790000,
+   "discount_pct": 39,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 140W",
+    "Type-C/USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2290000,
+     "original": 3790000,
+     "discount_pct": 39,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 302,
+   "sold": "Đã bán 302",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0160012000637",
+   "model_id": "200897",
+   "cms_id": "343008",
+   "name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 45W Anker A1638 kèm cáp dây rút Type C",
+   "model_name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 45W Anker A1638 kèm cáp dây rút Type C",
+   "variant": "Trắng",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-10000mah-type-c-pd-qc-3-0-45w-anker-a1638",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000637-thumb530-20261116-8ee636a5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1090000,
+   "original": 1650000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 45W",
+    "Type-C/USB",
+    "Cáp dây rút"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1090000,
+     "original": 1650000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3834,
+   "sold": "Đã bán 3,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/pin-sac-du-phong-10000mah-type-c-pd-qc-3-0-45w-anker-a1638",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000637"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-10000mah-type-c-pd-qc-3-0-45w-anker-a1638",
+       "color": "#000000",
+       "codes": [
+        "0160012000649"
+       ]
+      },
+      {
+       "name": "Xanh mint",
+       "url": "sac-dtdd/pin-sac-du-phong-10000mah-type-c-pd-qc-3-0-45w-anker-a1638",
+       "color": "#D9FFEE",
+       "codes": [
+        "0160012000650"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "code": "0160012000741",
+   "model_id": "196080",
+   "cms_id": "365425",
+   "name": "Ugreen 200W PB728",
+   "model_name": "Pin sạc dự phòng 25000mAh Type C PD QC 3.0 200W Ugreen PB728 kèm Cáp Dây Rút Type C",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-25000mah-type-c-pd-qc-3-0-200w-ugreen-pb728-kem-cap-day-rut-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000741-thumb530-20261116-4b068f9a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1950000,
+   "original": 2650000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "25000 mAh",
+    "Công suất 100W",
+    "Type-C/USB",
+    "Cáp dây rút"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1950000,
+     "original": 2650000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 281,
+   "sold": "Đã bán 281",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0160012000466",
+   "model_id": "200860",
+   "cms_id": "325769",
+   "name": "Pin sạc dự phòng Polymer 20000mAh 10.5W AVA+ Q7",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh 10.5W AVA+ Q7",
+   "variant": "Đen",
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-20000mah-10-5w-ava-plus-q7",
+   "img": "https://cdn.tgdd.vn/2026/08/timerseo/0160012000466.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 350000,
+   "original": 590000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 10W",
+    "USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 350000,
+     "original": 590000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 601646,
+   "sold": "Đã bán 601,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-10-5w-ava-plus-q7",
+       "color": "#000000",
+       "codes": [
+        "0160012000466"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-10-5w-ava-plus-q7",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000465"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "code": "0160012000506",
+   "model_id": "200867",
+   "cms_id": "329399",
+   "name": "Pin sạc dự phòng Polymer 10000mAh 12W AVA+ DS808A",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh 12W AVA+ DS808A",
+   "variant": "Đen",
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-ava-ds808a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000506-thumb530-20261116-bc9113b1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": 380000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 12W",
+    "USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": 380000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 327677,
+   "sold": "Đã bán 327,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-ava-ds808a",
+       "color": "#000000",
+       "codes": [
+        "0160012000506"
+       ]
+      },
+      {
+       "name": "Xanh mint",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-ava-ds808a",
+       "color": "#D9FFEE",
+       "codes": [
+        "0160012000507"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "code": "0160012000588",
+   "model_id": "196023",
+   "cms_id": "341108",
+   "name": "Pin sạc dự phòng Polymer 20000mAh Type C 10.5W AVA+ JP311 kèm cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C 10.5W AVA+ JP311 kèm cáp Lightning và Type C",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-ava-plus-jp311",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000588-thumb530-20261116-2af40bc9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 10.5W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 115596,
+   "sold": "Đã bán 115,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0160012000434",
+   "model_id": "200855",
+   "cms_id": "312792",
+   "name": "Pin sạc dự phòng Polymer 10000mAh Type C 15W AVA+ JP399",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Type C 15W AVA+ JP399",
+   "variant": "Xanh Dương",
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-15w-ava-jp399",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000434-thumb530-20261116-3f7ec0f4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 300000,
+   "original": 500000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 12W",
+    "Type-C/USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 300000,
+     "original": 500000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 436588,
+   "sold": "Đã bán 436,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-15w-ava-jp399",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000434"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-15w-ava-jp399",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160012000433"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "code": "0160012000586",
+   "model_id": "200894",
+   "cms_id": "341107",
+   "name": "Pin sạc dự phòng Polymer 20000mAh Type C PD 22.5W Xmobile JP312 kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD 22.5W Xmobile JP312 kèm Cáp Lightning và Type C",
+   "variant": "Đen",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-22-5w-xmobile-jp312",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000586-thumb530-20261116-2f5cbfb3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 650000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 22.5W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 650000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 60543,
+   "sold": "Đã bán 60,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-22-5w-xmobile-jp312",
+       "color": "#000000",
+       "codes": [
+        "0160012000586"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-22-5w-xmobile-jp312",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000587"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "code": "0160012000456",
+   "model_id": "200859",
+   "cms_id": "319653",
+   "name": "Pin sạc dự phòng Polymer 10000mAh 10.5W AVA+ GN-05",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh 10.5W AVA+ GN-05",
+   "variant": "Đen",
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-10-5w-ava-plus-gn-05",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000456-thumb530-20261116-945b6243.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": 380000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 10W",
+    "USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": 380000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 463794,
+   "sold": "Đã bán 463,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-10-5w-ava-plus-gn-05",
+       "color": "#000000",
+       "codes": [
+        "0160012000456"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-10-5w-ava-plus-gn-05",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000455"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "code": "0160012000458",
+   "model_id": "196004",
+   "cms_id": "320307",
+   "name": "Pin sạc dự phòng 10000mAh Type C 15W AVA+ DS608A",
+   "model_name": "Pin sạc dự phòng 10000mAh Type C 15W AVA+ DS608A",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-10000mah-type-c-15w-ava-ds608a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000458-thumb530-20261116-817c4866.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 300000,
+   "original": 500000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 15W",
+    "Type-C/USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 300000,
+     "original": 500000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 213191,
+   "sold": "Đã bán 213,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0160012000552",
+   "model_id": "196016",
+   "cms_id": "334152",
+   "name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 22.5W Xiaomi Lite P16ZM",
+   "model_name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 22.5W Xiaomi Lite P16ZM",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-10000mah-type-c-pd-qc-3-0-22-5w-xiaomi-lite-p16zm",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000552-thumb530-20261116-97e356a3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000,
+   "original": 590000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 22.5W",
+    "Type-C/USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 490000,
+     "original": 590000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-09T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 74419,
+   "sold": "Đã bán 74,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0160012000612",
+   "model_id": "196032",
+   "cms_id": "344639",
+   "name": "Pin sạc dự phòng Polymer 10000mAh Type C PD 20W Xmobile DS2054B kèm Cáp Type C",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Type C PD 20W Xmobile DS2054B kèm Cáp Type C",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-20w-xmobile-ds2054b-kem-cap-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000612-thumb530-20261116-38a163cf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 500000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 20W",
+    "Type-C"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 500000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9845,
+   "sold": "Đã bán 9,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0160012000791",
+   "model_id": "209818",
+   "cms_id": "369305",
+   "name": "Xmobile PocketGo 22.5W DX592",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Type C PD QC 3.0 22.5W Xmobile PocketGo DX592 Gold kèm Cáp Lightning và Type C",
+   "variant": "Xám",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-pocketgo-dx592",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000791-thumb530-20261116-b3703861.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": 550000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 22W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": 550000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 13543,
+   "sold": "Đã bán 13,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-pocketgo-dx592",
+       "color": "#7B7B7B",
+       "codes": [
+        "0160012000791"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-pocketgo-dx592",
+       "color": "#F4E8CF",
+       "codes": [
+        "0160012000792"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "code": "0160012000795",
+   "model_id": "209817",
+   "cms_id": "369303",
+   "name": "Xmobile CarryOn 22.5W Y111",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Type C PD QC 3.0 22.5W Xmobile CarryOn Y111 Bạc kèm Cáp Lightning và Type C",
+   "variant": "Bạc",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-carryon-y111",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000795-thumb530-20261116-27e11d50.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": 550000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 22W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": 550000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9525,
+   "sold": "Đã bán 9,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-carryon-y111",
+       "color": "#F0F0F0",
+       "codes": [
+        "0160012000795"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-carryon-y111",
+       "color": "#7B7B7B",
+       "codes": [
+        "0160012000796"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "code": "0160012000628",
+   "model_id": "200901",
+   "cms_id": "354318",
+   "name": "Pin sạc dự phòng 20000mAh Type C PD QC 3.0 22.5W Baseus Qpow 3 Ultra PPFLS-2022 kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng 20000mAh Type C PD QC 3.0 22.5W Baseus Qpow 3 Ultra PPFLS-2022 kèm Cáp Lightning và Type C",
+   "variant": "Đen",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/sac-dtdd/baseus-qpow-3-ultra-22-5w-ppfls-2022-kem-cap-lightning-va-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000628-thumb530-20261116-c9c37ce8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 1090000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 22.5W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 1090000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 26264,
+   "sold": "Đã bán 26,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-22-5w-ppfls-2022-kem-cap-lightning-va-type-c",
+       "color": "#000000",
+       "codes": [
+        "0160012000628"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-22-5w-ppfls-2022-kem-cap-lightning-va-type-c",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000629"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-22-5w-ppfls-2022-kem-cap-lightning-va-type-c",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160012000630"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-22-5w-ppfls-2022-kem-cap-lightning-va-type-c",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000631"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "code": "0160012000618",
+   "model_id": "200899",
+   "cms_id": "344492",
+   "name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 22.5W Xmobile H32 kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 22.5W Xmobile H32 kèm Cáp Lightning và Type C",
+   "variant": "Đen",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-22-5w-xmobile-h32",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000618-thumb530-20261116-7d99ff6b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 650000,
+   "original": 790000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 22.5W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 650000,
+     "original": 790000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 34184,
+   "sold": "Đã bán 34,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-22-5w-xmobile-h32",
+       "color": "#000000",
+       "codes": [
+        "0160012000618"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "sac-dtdd/sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-22-5w-xmobile-h32",
+       "color": "#F4E8CF",
+       "codes": [
+        "0160012000617"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "code": "0160012000562",
+   "model_id": "200887",
+   "cms_id": "337132",
+   "name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 45W Xmobile MH803 kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 45W Xmobile MH803 kèm Cáp Lightning và Type C",
+   "variant": "Đen",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-xmobile-mh803",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000562-thumb530-20261116-391b0dca.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 850000,
+   "original": 950000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 45W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 850000,
+     "original": 950000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 45966,
+   "sold": "Đã bán 46k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-xmobile-mh803",
+       "color": "#000000",
+       "codes": [
+        "0160012000562"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-xmobile-mh803",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160012000563"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-45w-xmobile-mh803",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000564"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "code": "0160012000645",
+   "model_id": "200905",
+   "cms_id": "354322",
+   "name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 30W Baseus Comet Pro E0027X kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 30W Baseus Comet Pro E0027X kèm Cáp Lightning và Type C",
+   "variant": "Đen",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/sac-dtdd/baseus-comet-pro-30w-e0027x-kem-cap-lightning-va-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000645-thumb530-20261116-303e4b21.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 990000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 30W",
+    "Type-C/USB/Lightning",
+    "Chứng nhận CCC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 990000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 26483,
+   "sold": "Đã bán 26,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/baseus-comet-pro-30w-e0027x-kem-cap-lightning-va-type-c",
+       "color": "#000000",
+       "codes": [
+        "0160012000645"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/baseus-comet-pro-30w-e0027x-kem-cap-lightning-va-type-c",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000648"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/baseus-comet-pro-30w-e0027x-kem-cap-lightning-va-type-c",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160012000646"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/baseus-comet-pro-30w-e0027x-kem-cap-lightning-va-type-c",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000647"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "code": "0160012100869",
+   "model_id": "294175",
+   "cms_id": "99999",
+   "name": "Pin sạc dự phòng 20000mAh Type C PD QC 3.0 22.5W Xiaomi PB2022ZM",
+   "model_name": "Pin sạc dự phòng 20000mAh Type C PD QC 3.0 22.5W Xiaomi PB2022ZM",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-20000mah-type-c-pd-qc-3-0-22-5w-xiaomi-pb2022zm",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012100869-thumb530-20261116-85be10fc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 740000,
+   "original": 840000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 22W",
+    "Type-C/USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 740000,
+     "original": 840000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 613,
+   "sold": "Đã bán 613",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0160012000482",
+   "model_id": "200865",
+   "cms_id": "329397",
+   "name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 22.5W Xmobile JP325 kèm Cáp Lightning và Cáp Type C",
+   "model_name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 22.5W Xmobile JP325 kèm Cáp Lightning và Cáp Type C",
+   "variant": "Đen",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/sac-du-phong-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-jp325",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000482-thumb530-20261116-0ddac230.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": 650000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 22W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": 650000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 129917,
+   "sold": "Đã bán 129,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/sac-du-phong-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-jp325",
+       "color": "#000000",
+       "codes": [
+        "0160012000482"
+       ]
+      },
+      {
+       "name": "Xanh",
+       "url": "sac-dtdd/sac-du-phong-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-jp325",
+       "color": "#DDF0FC",
+       "codes": [
+        "0160012000483"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "code": "0162651000295",
+   "model_id": "200872",
+   "cms_id": "331195",
+   "name": "Pin sạc dự phòng Polymer 10000mAh Type C 10.5W Hydrus K108 kèm Cáp Lightning - Type C - Micro",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Type C 10.5W Hydrus K108 kèm Cáp Lightning - Type C - Micro",
+   "variant": "Đen",
+   "brand": "Hydrus",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-10-5w-hydrus-k108",
+   "img": "https://cdn.tgdd.vn/2026/08/timerseo/0162651000295.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 290000,
+   "original": 350000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 10.5W",
+    "Type-C/USB/Lightning/Micro USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 290000,
+     "original": 350000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 32687,
+   "sold": "Đã bán 32,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-10-5w-hydrus-k108",
+       "color": "#000000",
+       "codes": [
+        "0162651000295"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-10-5w-hydrus-k108",
+       "color": "#FFE3E3",
+       "codes": [
+        "0162651000296"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "code": "0160012000762",
+   "model_id": "221891",
+   "cms_id": "369929",
+   "name": "Hydrus 12W JP388",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh 12W Hydrus JP388",
+   "variant": "Xanh",
+   "brand": "Hydrus",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-hydrus-jp388",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000762-thumb530-20261116-61a86c8d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 170000,
+   "original": 250000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 12W",
+    "Micro USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 170000,
+     "original": 250000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 13800,
+   "sold": "Đã bán 13,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0160012000654",
+   "model_id": "200907",
+   "cms_id": "357830",
+   "name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 22.5W Anker A110E kèm Cáp Type C",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 22.5W Anker A110E kèm Cáp Type C",
+   "variant": "Đen",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/sac-dtdd/sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-22-5w-anker-a110e",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000654-thumb530-20261116-11af175a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 750000,
+   "original": 1150000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 22.5W",
+    "Type-C"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 750000,
+     "original": 1150000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9199,
+   "sold": "Đã bán 9,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-22-5w-anker-a110e",
+       "color": "#000000",
+       "codes": [
+        "0160012000654"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-22-5w-anker-a110e",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000664"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "code": "0160012000798",
+   "model_id": "223006",
+   "cms_id": "369312",
+   "name": "Xmobile CarryOn 22.5W Y112",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 22.5W Xmobile CarryOn Y112 kèm Cáp Lightning và Type C",
+   "variant": "Xám",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-22-5w-xmobile-carryon-y112",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000798-thumb530-20261116-d91972ca.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 650000,
+   "original": 790000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 22W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 650000,
+     "original": 790000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9170,
+   "sold": "Đã bán 9,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-22-5w-xmobile-carryon-y112",
+       "color": "#7B7B7B",
+       "codes": [
+        "0160012000798"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-22-5w-xmobile-carryon-y112",
+       "color": "#F0F0F0",
+       "codes": [
+        "0160012000797"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "code": "0160012000726",
+   "model_id": "196075",
+   "cms_id": "366575",
+   "name": "Xmobile TFT 45W JP381",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Type C PD QC 3.0 45W Xmobile TFT JP381 kèm Cáp Type C",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/sac-du-phong-polymer-10000mah-type-c-45w-xmobile-tft-jp381-kem-cap-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000726-thumb530-20261116-d2bcf8f9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 750000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 45W",
+    "Type-C/USB",
+    "Màn hình TFT"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 750000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3630,
+   "sold": "Đã bán 3,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "0160012000611",
+   "model_id": "196031",
+   "cms_id": "344638",
+   "name": "Pin sạc dự phòng Polymer 10000mAh Type C PD 20W Xmobile DS2254A kèm Cáp Type C",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Type C PD 20W Xmobile DS2254A kèm Cáp Type C",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-20w-xmobile-ds2254a-kem-cap-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000611-thumb530-20261116-b2abbc6c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 500000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 20W",
+    "Type-C"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 500000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10835,
+   "sold": "Đã bán 10,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "0160012000800",
+   "model_id": "209816",
+   "cms_id": "369302",
+   "name": "Xmobile MiniGo 22.5W G653",
+   "model_name": "Pin sạc dự phòng Polymer 10000mAh Type C PD QC 3.0 22.5W Xmobile MiniGo G653 Trắng kèm Cáp Lightning và Type C",
+   "variant": "Trắng",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-minigo-g653",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000800-thumb530-20261116-51b72a66.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": 550000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 22.5W",
+    "Type-C/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": 550000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10054,
+   "sold": "Đã bán 10,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-minigo-g653",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000800"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/pin-sac-du-phong-polymer-10000mah-type-c-pd-qc-3-0-22-5w-xmobile-minigo-g653",
+       "color": "#000000",
+       "codes": [
+        "0160012000799"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "code": "0160012000658",
+   "model_id": "200929",
+   "cms_id": "366573",
+   "name": "Xmobile 55W JP367",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 55W Xmobile JP367 kèm Cáp dây rút Type C",
+   "variant": "Xanh Dương",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/sac-du-phong-20000mah-type-c-pd-qc-3-0-55w-xmobile-jp367-kem-cap-day-rut",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000658-thumb530-20261116-54d2f6b4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 900000,
+   "original": 990000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 55W",
+    "Type-C/USB",
+    "Chứng nhận CCC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 900000,
+     "original": 990000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3427,
+   "sold": "Đã bán 3,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/sac-du-phong-20000mah-type-c-pd-qc-3-0-55w-xmobile-jp367-kem-cap-day-rut",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000658"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/sac-du-phong-20000mah-type-c-pd-qc-3-0-55w-xmobile-jp367-kem-cap-day-rut",
+       "color": "#000000",
+       "codes": [
+        "0160012000657"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "code": "0160012000613",
+   "model_id": "196033",
+   "cms_id": "344640",
+   "name": "Pin sạc dự phòng Polymer 20000mAh Type C PD 65W Xmobile DS2294B kèm Cáp Type C",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD 65W Xmobile DS2294B kèm Cáp Type C",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-65w-xmobile-ds2294b-kem-cap-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000613-thumb530-20261116-66afc700.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 850000,
+   "original": 1050000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 65W",
+    "Type-C"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 850000,
+     "original": 1050000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5499,
+   "sold": "Đã bán 5,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "0160012000665",
+   "model_id": "200915",
+   "cms_id": "361919",
+   "name": "Pin sạc dự phòng 20000mAh Type C PD QC 3.0 22.5W Baseus EnerFill FC11 E0027S kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng 20000mAh Type C PD QC 3.0 22.5W Baseus EnerFill FC11 E0027S kèm Cáp Lightning và Type C",
+   "variant": "Đen",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/sac-dtdd/baseus-enerfill-fc11-22-5w-e0027s-kem-cap-lightning-va-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000665-thumb530-20261116-413bc29a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 690000,
+   "original": 990000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 22W",
+    "Type-C/USB/Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 690000,
+     "original": 990000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2270,
+   "sold": "Đã bán 2,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/baseus-enerfill-fc11-22-5w-e0027s-kem-cap-lightning-va-type-c",
+       "color": "#000000",
+       "codes": [
+        "0160012000665"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/baseus-enerfill-fc11-22-5w-e0027s-kem-cap-lightning-va-type-c",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000667"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/baseus-enerfill-fc11-22-5w-e0027s-kem-cap-lightning-va-type-c",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160012000668"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "code": "0160012000627",
+   "model_id": "200900",
+   "cms_id": "354317",
+   "name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 22.5W Baseus Qpow 3 Ultra PPFLS-1022 kèm Cáp Lightning và Type C",
+   "model_name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 22.5W Baseus Qpow 3 Ultra PPFLS-1022 kèm Cáp Lightning và Type C",
+   "variant": "Xanh Dương",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/sac-dtdd/baseus-qpow-3-ultra-22-5w-ppfls-1022-kem-cap-lightning-va-type-c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000627-thumb530-20261116-199ba1d3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 650000,
+   "original": 990000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 22.5W",
+    "Lightning"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 650000,
+     "original": 990000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10098,
+   "sold": "Đã bán 10,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-22-5w-ppfls-1022-kem-cap-lightning-va-type-c",
+       "color": "#A3C3FF",
+       "codes": [
+        "0160012000627"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-22-5w-ppfls-1022-kem-cap-lightning-va-type-c",
+       "color": "#000000",
+       "codes": [
+        "0160012000624"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-22-5w-ppfls-1022-kem-cap-lightning-va-type-c",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160012000625"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "sac-dtdd/baseus-qpow-3-ultra-22-5w-ppfls-1022-kem-cap-lightning-va-type-c",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160012000626"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "code": "0160012000634",
+   "model_id": "196036",
+   "cms_id": "344489",
+   "name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 30W Ugreen PB532",
+   "model_name": "Pin sạc dự phòng Polymer 20000mAh Type C PD QC 3.0 30W Ugreen PB532",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-polymer-20000mah-type-c-pd-qc-3-0-30w-ugreen-pb532",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000634-thumb530-20261116-71a2bb05.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 650000,
+   "original": 890000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "20000 mAh",
+    "Công suất 30W",
+    "Type-C/USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 650000,
+     "original": 890000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9169,
+   "sold": "Đã bán 9,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0160012000594",
+   "model_id": "196025",
+   "cms_id": "341412",
+   "name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 30W Ugreen PB502",
+   "model_name": "Pin sạc dự phòng 10000mAh Type C PD QC 3.0 30W Ugreen PB502",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/sac-dtdd/pin-sac-du-phong-10000mah-type-c-pd-qc-3-0-30w-ugreen-pb502",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000594-thumb530-20261116-7ca9fdd2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 750000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "10000 mAh",
+    "Công suất 33W",
+    "Type-C/USB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 750000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7984,
+   "sold": "Đã bán 8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

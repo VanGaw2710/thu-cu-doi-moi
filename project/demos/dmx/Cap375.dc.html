@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <script>(function(){var ov={'dmx-cart-v1':null,'dmx-cart-scn-v1':'{}','dmx-order-v1':null,'dmx-compare-v2':'{"ids":[],"pinned":null}','dmx-viewed-v1':'[]','dmx-auth-v1':'false','dmx-cko-draft-v1':null,'dmx-ai-mode-v1':null,'dmx-wishlist-v1':'[]','dmx-flow-v1':JSON.stringify({id:'core',known:{},prop:'Core · Mặc định (hiện đủ)'})};try{var x=JSON.parse(decodeURIComponent((location.search.match(/ov=([^&]*)/)||[])[1]||'%7B%7D'));for(var k in x)ov[k]=x[k];}catch(e){}try{var rr=sessionStorage.getItem('cap-route');if(rr)history.replaceState(null,'',location.pathname+location.search+rr);var xo=sessionStorage.getItem('cap-ov');if(xo){xo=JSON.parse(xo);for(var k2 in xo)ov[k2]=xo[k2];}}catch(e){}var P=Storage.prototype,g=P.getItem,mem=ov;P.getItem=function(k){return Object.prototype.hasOwnProperty.call(mem,k)?mem[k]:g.call(this,k)};P.setItem=function(k,v){mem[k]=String(v)};P.removeItem=function(k){mem[k]=null};})();</script>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <style>html,body{margin:0;background:#FFFFFF;font-family:Inter,system-ui,sans-serif;color:#333333}*{box-sizing:border-box}*{scrollbar-width:none !important}*::-webkit-scrollbar{display:none !important;width:0 !important;height:0 !important}[data-cap-hide]{display:none !important}</style>
+<link rel="stylesheet" href="./dmx-theme.css">
+</helmet>
+<div data-cap="1" style="--dmx-vh:8.12px;--dmx-vw:3.75px;position:relative;width:375px;min-height:812px;overflow:hidden;background:#F2F4F7;transform:translateZ(0);contain:layout paint">
+  <dc-import name="DMX Core Flow v-pre-AI" force-width="{{ w }}" start-route="{{ startRoute }}" scenario="Core · Mặc định (hiện đủ)" hint-size="375px,812px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    const hide = () => document.querySelectorAll('button').forEach((b) => { if (!b.hasAttribute('data-cap-hide') && /^Kịch bản/.test((b.textContent || '').trim())) b.setAttribute('data-cap-hide', '1'); });
+    this._mo = new MutationObserver(hide); this._mo.observe(document.body, { childList: true, subtree: true }); hide();
+  }
+  componentWillUnmount() { if (this._mo) this._mo.disconnect(); }
+  renderVals() { let r = '#/home'; try { r = sessionStorage.getItem('cap-route') || r; } catch (e) {} return { w: 375, startRoute: r }; }
+}
+</script>
+</body>
+</html>

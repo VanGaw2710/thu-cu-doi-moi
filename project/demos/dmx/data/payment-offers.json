@@ -1,0 +1,184 @@
+{
+ "schema_version": "1.0",
+ "note": "Từ điển ưu đãi thanh toán. payment_offers[].id trong products/*.json trỏ về đây; terms = điều kiện chi tiết (đã bỏ HTML).",
+ "offers": [
+  {
+   "id": "133",
+   "method": "Trả thẳng",
+   "headline": "Giảm 600K",
+   "title": "LPB - GIẢM 600.000Đ KHI THANH TOÁN TRẢ THẲNG TỪ 8.000.000Đ",
+   "condition": "Áp dụng thanh toán trả thẳng từ 8.000.000đ",
+   "discount": 600000,
+   "bank": {
+    "code": "LVB",
+    "name": "Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam",
+    "logo": "https://cdn.tgdd.vn//promotion/paymentgateway/lvb-1192x459-1.png"
+   },
+   "cards": [
+    {
+     "name": "JCB",
+     "logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202502/jcb095057.png"
+    }
+   ],
+   "gateway": "Onepay",
+   "valid_from": "2026-07-15T00:00:00",
+   "valid_to": "2026-10-31T23:59:59",
+   "terms": "$12",
+   "product_count": 637,
+   "categories": [
+    "bep-tu",
+    "lo-nuong",
+    "lo-vi-song",
+    "may-giat",
+    "may-hut-bui",
+    "may-hut-mui",
+    "may-lanh",
+    "may-loc-khong-khi",
+    "may-loc-nuoc",
+    "may-nuoc-nong",
+    "may-rua-chen",
+    "may-say-quan-ao",
+    "noi-chien-khong-dau",
+    "noi-com-dien",
+    "robot-hut-bui",
+    "tivi",
+    "tu-lanh"
+   ]
+  },
+  {
+   "id": "131",
+   "method": "Trả chậm (góp)",
+   "headline": "Giảm 600K",
+   "title": "LPB - GIẢM 600.000Đ KHI THANH TOÁN TRẢ CHẬM TỪ 8.000.000Đ",
+   "condition": "Áp dụng thanh toán trả chậm (góp) từ 8.000.000đ",
+   "discount": 600000,
+   "bank": {
+    "code": "LVB",
+    "name": "Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam",
+    "logo": "https://cdn.tgdd.vn//promotion/paymentgateway/lvb-1192x459-1.png"
+   },
+   "cards": [
+    {
+     "name": "JCB",
+     "logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202502/jcb095057.png"
+    },
+    {
+     "name": "MASTERCARD",
+     "logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202502/mastercard095045.png"
+    },
+    {
+     "name": "VISA",
+     "logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202502/visa095029.png"
+    }
+   ],
+   "gateway": "PAYOO",
+   "valid_from": "2026-07-15T00:00:03",
+   "valid_to": "2026-10-31T23:59:23",
+   "terms": "$13",
+   "product_count": 637,
+   "categories": [
+    "bep-tu",
+    "lo-nuong",
+    "lo-vi-song",
+    "may-giat",
+    "may-hut-bui",
+    "may-hut-mui",
+    "may-lanh",
+    "may-loc-khong-khi",
+    "may-loc-nuoc",
+    "may-nuoc-nong",
+    "may-rua-chen",
+    "may-say-quan-ao",
+    "noi-chien-khong-dau",
+    "noi-com-dien",
+    "robot-hut-bui",
+    "tivi",
+    "tu-lanh"
+   ]
+  },
+  {
+   "id": "121",
+   "method": "Trả chậm (góp)",
+   "headline": "Giảm 1 Triệu",
+   "title": "NAMABANK - GIẢM 1.000.000Đ KHI THANH TOÁN TRẢ CHẬM TỪ 10.000.000 VNĐ",
+   "condition": "Áp dụng thanh toán trả chậm (góp) sản phẩm giá từ 10.000.000đ",
+   "discount": 1000000,
+   "bank": {
+    "code": "NAB",
+    "name": "Ngân hàng thương mại cổ phần Nam Á",
+    "logo": "https://cdn.tgdd.vn//promotion/paymentgateway/nab-256x144-1.png"
+   },
+   "cards": [
+    {
+     "name": "JCB",
+     "logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202502/jcb095057.png"
+    }
+   ],
+   "gateway": "PAYOO",
+   "valid_from": "2026-06-02T00:00:00",
+   "valid_to": "2026-10-31T23:29:50",
+   "terms": "$10",
+   "product_count": 545,
+   "categories": [
+    "bep-tu",
+    "lo-nuong",
+    "lo-vi-song",
+    "may-giat",
+    "may-hut-bui",
+    "may-hut-mui",
+    "may-lanh",
+    "may-loc-khong-khi",
+    "may-loc-nuoc",
+    "may-nuoc-nong",
+    "may-rua-chen",
+    "may-say-quan-ao",
+    "noi-com-dien",
+    "robot-hut-bui",
+    "tivi",
+    "tu-lanh"
+   ]
+  },
+  {
+   "id": "129",
+   "method": "Trả thẳng",
+   "headline": "Giảm 1 triệu",
+   "title": "NAM Á BANK - GIẢM 1.000.000Đ KHI THANH TOÁN TỪ 10.000.000Đ",
+   "condition": "Áp dụng thanh toán trả thẳng cho sản phẩm giá từ 10.000.000đ",
+   "discount": 1000000,
+   "bank": {
+    "code": "NAB",
+    "name": "Ngân hàng thương mại cổ phần Nam Á",
+    "logo": "https://cdn.tgdd.vn//promotion/paymentgateway/nab-256x144-1.png"
+   },
+   "cards": [
+    {
+     "name": "JCB",
+     "logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202502/jcb095057.png"
+    }
+   ],
+   "gateway": "Onepay",
+   "valid_from": "2026-06-19T15:30:56",
+   "valid_to": "2026-10-31T23:31:12",
+   "terms": "$11",
+   "product_count": 545,
+   "categories": [
+    "bep-tu",
+    "lo-nuong",
+    "lo-vi-song",
+    "may-giat",
+    "may-hut-bui",
+    "may-hut-mui",
+    "may-lanh",
+    "may-loc-khong-khi",
+    "may-loc-nuoc",
+    "may-nuoc-nong",
+    "may-rua-chen",
+    "may-say-quan-ao",
+    "noi-com-dien",
+    "robot-hut-bui",
+    "tivi",
+    "tu-lanh"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "345": {
+  "id": 345,
+  "title": "Trả thẳng\nGiảm 1 triệu",
+  "name": "IP18 - TCB(V) - GIẢM 1 TRIỆU KHI THANH TOÁN TRẢ THẲNG TỪ 40 TRIỆU",
+  "desc": "Áp dụng thanh toán trả thẳng cho sản phẩm giá từ 40.000.000đ",
+  "method": "Onepay",
+  "bank": "Ngân hàng Thương mại cổ phần Kỹ Thương Việt Nam",
+  "bank_code": "TECHCOMBANK",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/tcb-256x144.png",
+  "value": 1000000,
+  "from": "2026-09-18T08:00:00+07:00",
+  "to": "2026-11-30T23:00:00+07:00",
+  "cards": [
+   "VISA-VISA"
+  ],
+  "detail": "1/ Chi tiết ưu đãi: \n- Áp dụng cho sản phẩm thanh toán cuối cùng từ 40 triệu đồng trở lên (sau khi áp dụng các khuyến mãi khác) \n- Chỉ áp dụng CHO CHỦ THẺ có đầu BIN: 422075, 422076, 403280, 483931, 457353. \n- Ưu đãi giảm 1 triệu \n- Thời gian: 18/09/2026 đến 30/11/2026 hoặc cho đến khi hết suất \n2/ Điều kiện tham gia chương trình: \n- Mỗi thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chạy chương trình \n- Giao dịch thực hiện không bị hủy/ hoàn lại trong thời gian diễn ra chương trình. \n- Ưu đãi không được phép chuyển đổi thành tiền mặt/ hàng hóa/ dịch vụ cũng như không được chuyển nhượng cho người khác. \n* Lưu ý: Ưu đãi có thể kết thúc trước hạn nếu hết suất"
+ },
+ "347": {
+  "id": 347,
+  "title": "Trả thẳng\nGiảm 1 triệu",
+  "name": "IP18 - TCB(D) - GIẢM 1 TRIỆU KHI THANH TOÁN TRẢ THẲNG TỪ 40 TRIỆU",
+  "desc": "Áp dụng thanh toán trả thẳng cho sản phẩm giá từ 40.000.000đ",
+  "method": "Onepay",
+  "bank": "Ngân hàng Thương mại cổ phần Kỹ Thương Việt Nam",
+  "bank_code": "TECHCOMBANK",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/tcb-256x144.png",
+  "value": 1000000,
+  "from": "2026-09-18T08:00:00+07:00",
+  "to": "2026-11-30T23:00:00+07:00",
+  "cards": [
+   "MASTERCARD-MASTER CARD",
+   "VISA-VISA"
+  ],
+  "detail": "1/ Chi tiết ưu đãi: \n- Áp dụng cho sản phẩm thanh toán cuối cùng từ 40 triệu đồng trở lên (sau khi áp dụng các khuyến mãi khác) \n- Chỉ áp dụng CHO CHỦ THẺ DEBIT có đầu BIN: 422149, 422150, 478097, 489044, 401148, 457451, 970407. \n- Ưu đãi giảm 1 triệu \n- Thời gian: 18/09/2026 đến 30/11/2026 hoặc cho đến khi hết suất \n2/ Điều kiện tham gia chương trình: \n- Mỗi thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chạy chương trình \n- Giao dịch thực hiện không bị hủy/ hoàn lại trong thời gian diễn ra chương trình. \n- Ưu đãi không được phép chuyển đổi thành tiền mặt/ hàng hóa/ dịch vụ cũng như không được chuyển nhượng cho người khác. \n* Lưu ý: Ưu đãi có thể kết thúc trước hạn nếu hết suất"
+ },
+ "344": {
+  "id": 344,
+  "title": "Giảm ngay 1 triệu",
+  "name": "IP18 - TCB(M) - GIẢM 1 TRIỆU KHI THANH TOÁN TRẢ THẲNG TỪ 40 TRIỆU",
+  "desc": "Trả thẳng từ 40 triệu",
+  "method": "Onepay",
+  "bank": "Ngân hàng Thương mại cổ phần Kỹ Thương Việt Nam",
+  "bank_code": "TECHCOMBANK",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/tcb-256x144.png",
+  "value": 1000000,
+  "from": "2026-09-18T08:00:00+07:00",
+  "to": "2026-11-30T23:00:00+07:00",
+  "cards": [
+   "MASTERCARD-MASTER CARD"
+  ],
+  "detail": "1/ Chi tiết ưu đãi: \n- Áp dụng cho sản phẩm thanh toán cuối cùng từ 40 triệu đồng trở lên (sau khi áp dụng các khuyến mãi khác) \n- Chỉ áp dụng CHO CHỦ THẺ có đầu BIN: 510164. \n- Ưu đãi giảm 1 triệu \n- Thời gian: 18/09/2026 đến 30/11/2026 hoặc cho đến khi hết suất \n2/ Điều kiện tham gia chương trình: \n- Mỗi thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chạy chương trình \n- Giao dịch thực hiện không bị hủy/ hoàn lại trong thời gian diễn ra chương trình. \n- Ưu đãi không được phép chuyển đổi thành tiền mặt/ hàng hóa/ dịch vụ cũng như không được chuyển nhượng cho người khác. \n* Lưu ý: Ưu đãi có thể kết thúc trước hạn nếu hết suất"
+ },
+ "341": {
+  "id": 341,
+  "title": "Giảm ngay 2 triệu",
+  "name": "IP18 - HSBC - GIẢM 2 TRIỆU KHI THANH TOÁN TRẢ THẲNG TỪ 30 TRIỆU",
+  "desc": "Trả thẳng từ 30 triệu",
+  "method": "Onepay",
+  "bank": "Ngân Hàng HSBC Việt Nam",
+  "bank_code": "HSBC",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/hsbc-256x144-1.png",
+  "value": 2000000,
+  "from": "2026-09-18T08:00:00+07:00",
+  "to": "2026-12-31T23:00:00+07:00",
+  "cards": [
+   "MASTERCARD-MASTER CARD"
+  ],
+  "detail": "1/ Chi tiết ưu đãi: \n- Áp dụng cho sản phẩm thanh toán cuối cùng từ 30 triệu đồng trở lên (sau khi áp dụng các khuyến mãi khác) \n- Chỉ áp dụng CHO CHỦ THẺ có đầu BIN: 546022. \n- Ưu đãi giảm 2 triệu \n- Thời gian: 18/09/2026 đến 31/12/2026 hoặc cho đến khi hết suất \n2/ Điều kiện tham gia chương trình: \n- Mỗi thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chạy chương trình \n- Giao dịch thực hiện không bị hủy/ hoàn lại trong thời gian diễn ra chương trình. \n- Ưu đãi không được phép chuyển đổi thành tiền mặt/ hàng hóa/ dịch vụ cũng như không được chuyển nhượng cho người khác. \n* Lưu ý: Ưu đãi có thể kết thúc trước hạn nếu hết suất"
+ },
+ "396": {
+  "id": 396,
+  "title": "GIẢM 10% TỐI ĐA 1 TRIỆU",
+  "name": "GIẢM ĐẾN 10% TỐI ĐA 1 TRIỆU KHI THANH TOÁN BẰNG VÍ KREDIVO",
+  "desc": "THANH TOÁN BẰNG VÍ KREDIVO",
+  "method": "Onepay",
+  "bank": "VÍ KREDIVO",
+  "bank_code": "VÍ KREDIVO",
+  "bank_logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202611/KV143021.png",
+  "value": 100000,
+  "from": "2026-11-13T14:37:45",
+  "to": "2026-12-31T23:59:59",
+  "cards": [
+   "VISA-VISA"
+  ],
+  "detail": null
+ },
+ "129": {
+  "id": 129,
+  "title": "Trả thẳng\nGiảm 1 triệu",
+  "name": "NAM Á BANK - GIẢM 1.000.000Đ KHI THANH TOÁN TỪ 10.000.000Đ",
+  "desc": "Áp dụng thanh toán trả thẳng cho sản phẩm giá từ 10.000.000đ",
+  "method": "Onepay",
+  "bank": "Ngân hàng thương mại cổ phần Nam Á",
+  "bank_code": "NAB",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/nab-256x144-1.png",
+  "value": 1000000,
+  "from": "2026-06-19T15:30:56",
+  "to": "2026-12-31T05:36:39",
+  "cards": [
+   "JCB-JCB"
+  ],
+  "detail": null
+ },
+ "402": {
+  "id": 402,
+  "title": "Trả thẳng giảm ngay 700k",
+  "name": "ACB - GIẢM 700K KHI THANH TOÁN TRẢ THẲNG TỪ 15 TRIỆU",
+  "desc": "Đơn hàng từ 15 triệu",
+  "method": "Onepay",
+  "bank": "Ngân hàng Thương Mại Cổ Phần Á Châu",
+  "bank_code": "ACB",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/acb-256x144-1.png",
+  "value": 700000,
+  "from": "2026-11-16T07:00:00",
+  "to": "2027-02-05T23:00:00",
+  "cards": [
+   "VISA-VISA"
+  ],
+  "detail": "GIẢM 700k KHI THANH TOÁN TRẢ THẲNG TỪ 15 TRIỆU \n1/ Chi tiết ưu đãi: \n- Áp dụng cho sản phẩm thanh toán cuối cùng từ 15 triệu đồng trở lên (sau khi áp dụng các khuyến mãi khác) \n- Chỉ áp dụng CHO CHỦ THẺ có đầu BIN: 436599. \n- Ưu đãi giảm 700k \n- Thời gian: 16/11/2026 đến 05/02/2027 hoặc cho đến khi hết suất. \n2/ Điều kiện tham gia chương trình: \n- Mỗi thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chạy chương trình \n- Giao dịch thực hiện không bị hủy/ hoàn lại trong thời gian diễn ra chương trình. \n- Ưu đãi không được phép chuyển đổi thành tiền mặt/ hàng hóa/ dịch vụ cũng như không được chuyển nhượng cho người khác. \n* Lưu ý: Ưu đãi có thể kết thúc trước hạn nếu hết suất"
+ },
+ "401": {
+  "id": 401,
+  "title": "Trả thẳng giảm ngay 300k",
+  "name": "ACB - GIẢM 300K KHI THANH TOÁN TRẢ THẲNG TỪ 10 TRIỆU",
+  "desc": "Đơn hàng từ 10 triệu",
+  "method": "Onepay",
+  "bank": "Ngân hàng Thương Mại Cổ Phần Á Châu",
+  "bank_code": "ACB",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/acb-256x144-1.png",
+  "value": 300000,
+  "from": "2026-11-16T07:00:00",
+  "to": "2027-02-05T23:00:00",
+  "cards": [
+   "VISA-VISA"
+  ],
+  "detail": "GIẢM 300k KHI THANH TOÁN TRẢ THẲNG TỪ 10 TRIỆU \n1/ Chi tiết ưu đãi: \n- Áp dụng cho sản phẩm thanh toán cuối cùng từ 10 triệu đồng trở lên (sau khi áp dụng các khuyến mãi khác) \n- Chỉ áp dụng CHO CHỦ THẺ có đầu BIN: 436599. \n- Ưu đãi giảm 300k \n- Thời gian: 16/11/2026 đến 05/02/2027 hoặc cho đến khi hết suất. \n2/ Điều kiện tham gia chương trình: \n- Mỗi thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chạy chương trình \n- Giao dịch thực hiện không bị hủy/ hoàn lại trong thời gian diễn ra chương trình. \n- Ưu đãi không được phép chuyển đổi thành tiền mặt/ hàng hóa/ dịch vụ cũng như không được chuyển nhượng cho người khác. \n* Lưu ý: Ưu đãi có thể kết thúc trước hạn nếu hết suất"
+ },
+ "399": {
+  "id": 399,
+  "title": "Trả chậm (góp) giảm ngay 700k",
+  "name": "ONL - ACB - GIẢM 700K KHI THANH TOÁN TRẢ CHẬM (GÓP) TỪ 15 TRIỆU",
+  "desc": "Đơn hàng từ 15 triệu",
+  "method": "PAYOO",
+  "bank": "Ngân hàng Thương Mại Cổ Phần Á Châu",
+  "bank_code": "ACB",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/acb-256x144-1.png",
+  "value": 700000,
+  "from": "2026-11-16T07:00:00",
+  "to": "2027-02-05T23:00:00",
+  "cards": [
+   "VISA-VISA"
+  ],
+  "detail": "GIẢM 700k KHI THANH TOÁN TRẢ CHẬM (GÓP) TỪ 15 TRIỆU \n1/ Chi tiết ưu đãi: \n- Áp dụng cho sản phẩm thanh toán cuối cùng từ 15 triệu đồng trở lên (sau khi áp dụng các khuyến mãi khác) \n- Chỉ áp dụng CHO CHỦ THẺ có đầu BIN: 436599. \n- Ưu đãi giảm 700k \n- Thời gian: 16/11/2026 đến 05/02/2027 hoặc cho đến khi hết suất.\n2/ Điều kiện tham gia chương trình: \n- Mỗi thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chạy chương trình \n- Giao dịch thực hiện không bị hủy/ hoàn lại trong thời gian diễn ra chương trình. \n- Ưu đãi không được phép chuyển đổi thành tiền mặt/ hàng hóa/ dịch vụ cũng như không được chuyển nhượng cho người khác. \n* Lưu ý: Ưu đãi có thể kết thúc trước hạn nếu hết suất"
+ },
+ "403": {
+  "id": 403,
+  "title": "Trả chậm (góp) giảm ngay 400k",
+  "name": "ONL - HC - GIẢM 400K KHI THANH TOÁN TRẢ CHẬM (GÓP) TỪ 8 TRIỆU",
+  "desc": "Đơn hàng từ 8 triệu",
+  "method": "PAYOO",
+  "bank": "Home Credit - Tài chính số toàn diện",
+  "bank_code": "HOMECREDIT",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/homecredit-256x144-1.png",
+  "value": 400000,
+  "from": "2026-11-16T07:00:00",
+  "to": "2027-02-05T23:00:00",
+  "cards": [
+   "VISA-VISA"
+  ],
+  "detail": "GIẢM 400k KHI THANH TOÁN TRẢ CHẬM (GÓP) TỪ 8 TRIỆU \n1/ Chi tiết ưu đãi: \n- Áp dụng cho sản phẩm thanh toán cuối cùng từ 10 triệu đồng trở lên (sau khi áp dụng các khuyến mãi khác) \n- Chỉ áp dụng CHO CHỦ THẺ có đầu BIN: 436599. \n- Ưu đãi giảm 400k \n- Thời gian: 16/11/2026 đến 05/02/2027 hoặc cho đến khi hết suất \n2/ Điều kiện tham gia chương trình: \n- Mỗi thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chạy chương trình \n- Giao dịch thực hiện không bị hủy/ hoàn lại trong thời gian diễn ra chương trình. \n- Ưu đãi không được phép chuyển đổi thành tiền mặt/ hàng hóa/ dịch vụ cũng như không được chuyển nhượng cho người khác. \n* Lưu ý: Ưu đãi có thể kết thúc trước hạn nếu hết suất"
+ },
+ "397": {
+  "id": 397,
+  "title": "Trả chậm (góp) giảm ngay 300k",
+  "name": "ONL - ACB - GIẢM 300K KHI THANH TOÁN TRẢ CHẬM (GÓP) TỪ 10 TRIỆU",
+  "desc": "Đơn hàng từ 10 triệu",
+  "method": "PAYOO",
+  "bank": "Ngân hàng Thương Mại Cổ Phần Á Châu",
+  "bank_code": "ACB",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/acb-256x144-1.png",
+  "value": 300000,
+  "from": "2026-11-16T07:00:00",
+  "to": "2027-02-05T23:00:00",
+  "cards": [
+   "VISA-VISA"
+  ],
+  "detail": "GIẢM 300k KHI THANH TOÁN TRẢ CHẬM (GÓP) TỪ 10 TRIỆU \n1/ Chi tiết ưu đãi: \n- Áp dụng cho sản phẩm thanh toán cuối cùng từ 10 triệu đồng trở lên (sau khi áp dụng các khuyến mãi khác) \n- Chỉ áp dụng CHO CHỦ THẺ có đầu BIN: 436599. \n- Ưu đãi giảm 300k \n- Thời gian: 16/11/2026 đến 05/02/2027 hoặc cho đến khi hết suất.\n2/ Điều kiện tham gia chương trình: \n- Mỗi thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chạy chương trình \n- Giao dịch thực hiện không bị hủy/ hoàn lại trong thời gian diễn ra chương trình. \n- Ưu đãi không được phép chuyển đổi thành tiền mặt/ hàng hóa/ dịch vụ cũng như không được chuyển nhượng cho người khác. \n* Lưu ý: Ưu đãi có thể kết thúc trước hạn nếu hết suất"
+ },
+ "368": {
+  "id": 368,
+  "title": "MỞ THẺ NGAY NHẬN 1,3 TRIỆU",
+  "name": "MỞ THẺ VPBANK MWG - ƯU ĐÃI ĐẾN 800.000Đ",
+  "desc": "Áp dụng mở mới và chi tiêu theo điều kiện",
+  "method": "Onepay",
+  "bank": "Ngân hàng Thương mại cổ phần Việt Nam Thịnh Vượng",
+  "bank_code": "VPBANK MWG MASTERCARD",
+  "bank_logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/256x144 vpb mwg135449.jpg",
+  "value": 1300000,
+  "from": "2026-10-09T14:00:00",
+  "to": "2026-12-31T23:59:00",
+  "cards": [
+   "MASTERCARD-MASTER CARD"
+  ],
+  "detail": "ƯU ĐÃI 1,3 TRIỆU CHO KHÁCH HÀNG MỞ MỚI THẺ VPBANK MWG VÀ THANH TOÁN THEO ĐIỀU KIỆN\nÁp dụng cho khách mở mới và mua sắm tại Thế Giới Di Động; Điện Máy Xanh; Topzone Chi tiết ưu đãi:\n*GIẢM TRỰC TIẾP 500.000Đ CHO ĐƠN HÀNG TRẢ CHẬM TỪ 3,5 TRIỆU\n- Thời gian: 23/10 /2026 đến 31/12/2026; Số lượng: 1200 suất\n- Mỗi chủ thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chương trình.\n*ƯU ĐÃI DÀNH CHO KHÁCH HÀNG MỞ MỚI\n1/ Miễn phí thường niên năm đầu tiên khi phát sinh chi tiêu bằng thẻ cứng tối thiểu 500.000 đồng trong vòng 30 ngày kể từ ngày phát hành thẻ.\n2/ Hoàn tiền 400.000 đồng khi tổng chi tiêu đạt từ 2.000.000 đồng trong 30 ngày đầu.\n3/ Tặng 100.000 điểm QTV trên ứng dụng di động Quà Tặng VIP sau khi kích hoạt thẻ (thời gian nhận trong 30 ngày với thẻ còn hoạt động).\n*CHÍNH SÁCH HOÀN TIỀN MỖI THÁNG HẤP DẪN\nÁp dụng khi tổng chi tiêu đạt từ 5.000.000 đồng/kỳ sao kê\n1/ Hoàn tiền 10% khi chi tiêu tại hệ sinh thái MWG (Điện máy XANH, Thế Giới Di Động, TopZONE, AVAKids, Nhà thuốc An Khang, Bách Hóa XANH…): Tối đa 300.000 đồng/kỳ sao kê.\n2/ Hoàn tiền 4% cho các giao dịch thuộc nhóm Thời trang và Ẩm thực: Tối đa 300.000 đồng/kỳ sao kê.\n3/ Hoàn tiền 0,1% cho các chi tiêu hợp lệ khác.\n** KHÁCH HÀNG MỞ THẺ  TẠI ĐÂY\n** KHÁCH HÀNG XEM ƯU ĐÃI VÀ HƯỚNG DẪN MỞ THẺ TẠI ĐÂY"
+ },
+ "376": {
+  "id": 376,
+  "title": "Trả chậm (góp)\nGIẢM 1 TRIỆU",
+  "name": "ONL - TCB- GIẢM 1 TRIỆU KHI THANH TOÁN TRẢ CHẬM (GÓP) TỪ 30 TRIỆU",
+  "desc": "Áp dụng thanh toán trả chậm (góp)",
+  "method": "PAYOO",
+  "bank": "Ngân hàng Thương mại cổ phần Kỹ Thương Việt Nam",
+  "bank_code": "TECHCOMBANK",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/tcb-256x144.png",
+  "value": 1000000,
+  "from": "2026-10-22T09:28:10",
+  "to": "2026-12-31T23:28:28",
+  "cards": [
+   "MASTERCARD-MASTER CARD",
+   "VISA-VISA"
+  ],
+  "detail": "1/ Chi tiết ưu đãi: \n- Áp dụng cho sản phẩm thanh toán cuối cùng từ 30 triệu đồng trở lên (sau khi áp dụng các khuyến mãi khác) \n- Chỉ áp dụng CHO CHỦ THẺ có đầu BIN: 403280, 422075, 422076, 457353, 483931, 510164. \n- Ưu đãi giảm 1 triệu \n- Thời gian: 22/10/2026 đến 31/12/2026 hoặc cho đến khi hết suất \n2/ Điều kiện tham gia chương trình: \n- Mỗi thẻ được hưởng ưu đãi 1 lần trong suốt thời gian chạy chương trình \n- Giao dịch thực hiện không bị hủy/ hoàn lại trong thời gian diễn ra chương trình. \n- Ưu đãi không được phép chuyển đổi thành tiền mặt/ hàng hóa/ dịch vụ cũng như không được chuyển nhượng cho người khác. \n* Lưu ý: Ưu đãi có thể kết thúc trước hạn nếu hết suất"
+ },
+ "379": {
+  "id": 379,
+  "title": "GIẢM 500K ĐƠN 3,5 TRIỆU",
+  "name": "ONLINE VPBANK MWG - GIẢM 500K CHO KHÁCH HÀNG MỞ MỚI VÀ THANH TOÁN TỪ 3,5 TRIỆUTỪ",
+  "desc": "Áp dụng Khách hàng mở mới thẻ VPBANK MWG và thanh toán trả chậm (góp) từ 3,5 triệu",
+  "method": "PAYOO",
+  "bank": "Ngân hàng Thương mại cổ phần Việt Nam Thịnh Vượng",
+  "bank_code": "VPBANK",
+  "bank_logo": "https://cdn.tgdd.vn//promotion/paymentgateway/vpb-256x144.png",
+  "value": 500000,
+  "from": "2026-10-23T09:19:37",
+  "to": "2026-12-31T23:59:59",
+  "cards": [
+   "MASTERCARD-MASTER CARD"
+  ],
+  "detail": null
+ },
+ "369": {
+  "id": 369,
+  "title": "GIẢM 300K THANH TOÁN 8 TRIỆU",
+  "name": "GIẢM 3000K THANH TOÁN TỪ 8 TRIỆU",
+  "desc": "Áp dụng khi thanh toán Ví Home Paylater",
+  "method": "Onepay",
+  "bank": "HOME PAYLATER",
+  "bank_code": "HOME PAYLATER",
+  "bank_logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/HPL 256x144093159.jpg",
+  "value": 300000,
+  "from": "2026-10-12T09:43:30",
+  "to": "2026-11-30T23:59:59",
+  "cards": [
+   "JCB-JCB",
+   "MASTERCARD-MASTER CARD",
+   "VISA-VISA"
+  ],
+  "detail": null
+ },
+ "374": {
+  "id": 374,
+  "title": "HOÀN 5% TỐI ĐA 200K",
+  "name": "HOÀN 5% TỐI ĐA 300K",
+  "desc": "Áp dụng khi thanh toán Ví MWG PAYLATER",
+  "method": "Onepay",
+  "bank": "VÍ MWG PAYLATER",
+  "bank_code": "VÍ MWG PAYLATER",
+  "bank_logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/10152542.png",
+  "value": 200000,
+  "from": "2026-11-01T15:42:13",
+  "to": "2026-11-30T23:59:47",
+  "cards": [
+   "VISA-VISA"
+  ],
+  "detail": null
+ },
+ "375": {
+  "id": 375,
+  "title": "TRẢ THẲNG GIẢM 500K",
+  "name": "VIKKI BANK - GIẢM 500K KHI THANH TOÁN TRẢ THẲNG TỪ 3 TRIỆU",
+  "desc": "Áp dụng thanh toán trả thẳng cho sản phẩm giá từ 3.000.000đ",
+  "method": "Onepay",
+  "bank": "Ngân hàng Trách nhiệm Hữu hạn Một thành viên Số Vikki",
+  "bank_code": "VIKKI",
+  "bank_logo": "https://cdnv2.tgdd.vn/pim/cdn/images/202608/LOGO CMYK223536.png",
+  "value": 500000,
+  "from": "2026-10-20T14:09:35",
+  "to": "2027-01-31T23:59:59",
+  "cards": [
+   "MASTERCARD-MASTER CARD"
+  ],
+  "detail": null
+ }
+}

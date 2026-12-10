@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/typography.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/base.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+  <style>
+    @keyframes dmx-spin { to { transform: rotate(360deg) } }
+  </style>
+</helmet>
+
+<!-- QC 2026-10-29: layout Thankyou theo Figma "New core - Giỏ hàng 2026" › Thankyou › Thanh toán toàn bộ (node 2932:106275).
+     Thứ tự: hero mascot + trạng thái → khối thanh toán (QR / HTTT khác / Thanh toán lại) → thông tin đơn → Chi tiết giao hàng
+     → chính sách hoàn tiền → khảo sát hài lòng + Về trang chủ (dính đáy ở mobile). Token: alias --zen-* (semantic.css + dmx-theme.css) -->
+<div data-screen-label="Kết quả đơn" data-id="order-page" style="{{ pageStyle }}">
+
+  <div style="display:flex;justify-content:flex-end">
+    <button data-id="order-scenario-trigger" onClick="{{ toggleScenario }}" aria-expanded="{{ scenarioOpen }}" style="{{ scenarioStyle }}">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconMagicWand01Line" size="16" hint-size="16px,16px"></x-import>{{ scenarioLabel }}
+    </button>
+  </div>
+
+  <sc-if value="{{ noOrder }}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;flex-direction:column;align-items:center;gap:16px;padding:32px 0">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.EmptyState" icon="{{ icons.receipt }}" title="Chưa có kết quả đơn hàng" description="Trang này hiển thị trạng thái sau khi bạn bấm Thanh toán ở bước 2." size="medium" hint-size="100%,200px"></x-import>
+      <div style="width:100%;max-width:300px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ goCart }}" hint-size="100%,52px">Về giỏ hàng</x-import></div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ hasOrder }}" hint-placeholder-val="{{ true }}">
+    <!-- 1. Hero: mascot + tiêu đề trạng thái (cam chờ · xanh thành công · đỏ thất bại) -->
+    <div data-id="order-hero" style="display:flex;flex-direction:column;align-items:center;gap:4px;padding:0 8px 4px;text-align:center">
+      <img loading="lazy" data-id="order-result-hero-mascot" src="{{ B.mascot }}" alt="" width="88" height="88" style="width:88px;height:88px;display:block;{{ heroSpin }}">
+      <h1 data-id="order-result-hero-title" style="margin:4px 0 0;font-size:22px;line-height:28px;font-weight:700;color:{{ heroColor }}">{{ heroTitle }}</h1>
+      <p data-id="order-result-hero-desc" style="margin:0;font-size:14px;line-height:20px;color:var(--zen-fg-base);max-width:420px">{{ heroText }}</p>
+    </div>
+
+    <!-- Thanh toán 1 phần (QC Figma "Thanh toán chưa đủ"): note vàng -->
+    <sc-if value="{{ isPartial }}" hint-placeholder-val="{{ false }}">
+      <div data-id="order-result-partial-note" style="display:flex;align-items:flex-start;gap:8px;padding:8px 12px;border-radius:8px;background:var(--color-background-warning-subtle-default);font-size:13px;line-height:18px;color:var(--zen-fg)">
+        <span style="display:inline-flex;flex:none;margin-top:1px;color:var(--zen-warning)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconInfoCircleLine" size="16" hint-size="16px,16px"></x-import></span><span>{{ partialText }}</span>
+      </div>
+    </sc-if>
+
+    <!-- 2a. Thất bại: CTA Thanh toán lại -->
+    <sc-if value="{{ showRetryCta }}" hint-placeholder-val="{{ false }}">
+      <div data-id="order-failure" style="display:flex;flex-direction:column;gap:8px">
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ retry }}" hint-size="100%,48px">Thanh toán lại</x-import>
+      </div>
+    </sc-if>
+
+    <!-- 2b. Khối thanh toán: QR chuyển khoản + hết hạn + số tiền; Hoặc chọn hình thức thanh toán khác -->
+    <sc-if value="{{ showPay }}" hint-placeholder-val="{{ false }}">
+      <div data-id="order-transfer" style="display:flex;flex-direction:column;gap:8px">
+        <div data-id="order-result-qr" style="background:var(--zen-bg);border-radius:12px;padding:16px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+          <div style="font-size:14px;line-height:20px;color:var(--zen-fg)"><b style="font-weight:600">Quét mã QR</b> để chuyển khoản</div>
+          <div style="font-size:13px;line-height:18px;color:var(--zen-fg-light)">Nhấn giữ mã QR để lưu vào thư viện ảnh</div>
+          <!-- DỰNG: chưa có ảnh QR thật (VNPAY trả về lúc tạo giao dịch) → khung chờ, KHÔNG bịa asset -->
+          <div data-id="order-result-qr-code" role="img" aria-label="{{ qrAria }}" style="width:200px;height:200px;border-radius:12px;background:var(--zen-bg-pale);box-shadow:inset 0 0 0 1px var(--zen-border);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--zen-fg-light)">
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconBankLine" size="32" hint-size="32px,32px"></x-import>
+            <span style="font-size:12px;line-height:16px">Mã QR {{ bankName }}</span>
+          </div>
+          <div data-id="order-result-qr-expire" style="display:flex;align-items:center;gap:6px;font-size:13px;line-height:18px;color:var(--zen-fg-base)">
+            Hết hạn sau:
+            <span style="min-width:24px;height:24px;padding:0 4px;box-sizing:border-box;border-radius:6px;background:var(--zen-bg-solid);color:var(--zen-fg-inverse);font-size:13px;font-weight:600;display:inline-flex;align-items:center;justify-content:center">{{ expMin }}</span>:<span style="min-width:24px;height:24px;padding:0 4px;box-sizing:border-box;border-radius:6px;background:var(--zen-bg-solid);color:var(--zen-fg-inverse);font-size:13px;font-weight:600;display:inline-flex;align-items:center;justify-content:center">{{ expSec }}</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:4px;font-size:12px;line-height:16px;color:var(--zen-warning)">
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconInfoCircleLine" size="14" hint-size="14px,14px"></x-import>chỉ có giá trị thanh toán 1 lần
+          </div>
+          <div data-id="order-result-qr-amount" style="font-size:20px;line-height:28px;font-weight:700;color:var(--zen-fg)">{{ payAmount }}</div>
+          <sc-if value="{{ isPending }}" hint-placeholder-val="{{ false }}">
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="flat" size="small" on-click="{{ recheck }}" disabled="{{ checking }}" hint-size="auto,32px">{{ recheckLabel }}</x-import>
+          </sc-if>
+        </div>
+
+        <div data-id="order-result-other-methods" style="display:flex;flex-direction:column;gap:8px">
+          <div style="font-size:14px;line-height:20px;color:var(--zen-fg);text-align:center">Hoặc chọn hình thức thanh toán khác</div>
+          <div style="background:var(--zen-bg);border-radius:12px;padding:4px 12px">
+            <button data-id="order-result-other-methods-toggle" onClick="{{ toggleMethods }}" aria-expanded="{{ methodsOpen }}" style="width:100%;min-height:44px;border:0;background:transparent;padding:0;display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--zen-fg);font-family:inherit">
+              <sc-if value="{{ methodsClosed }}" hint-placeholder-val="{{ true }}">
+                <span style="flex:1;min-width:0;display:flex;align-items:center;gap:6px;overflow:hidden">
+                  <sc-for list="{{ methodIcons }}" as="mi" hint-placeholder-count="6">
+                    <span style="width:28px;height:28px;border-radius:6px;background:var(--zen-bg-pale);color:var(--zen-fg-accent);display:inline-flex;align-items:center;justify-content:center;flex:none"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ mi.icon }}" size="16" hint-size="16px,16px"></x-import></span>
+                  </sc-for>
+                  <span style="min-width:28px;height:20px;padding:0 6px;box-sizing:border-box;border-radius:1000px;background:var(--zen-bg-subtle);font-size:12px;line-height:20px;color:var(--zen-fg-base);flex:none">+{{ methodMore }}</span>
+                </span>
+              </sc-if>
+              <sc-if value="{{ methodsOpen }}" hint-placeholder-val="{{ false }}">
+                <span style="flex:1;min-width:0;text-align:left;font-size:13px;line-height:18px;color:var(--zen-fg-link)">Thu gọn hình thức thanh toán khác</span>
+              </sc-if>
+              <span style="display:inline-flex;flex:none;color:var(--zen-fg-link);{{ methodsChevron }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronDownLine" size="18" hint-size="18px,18px"></x-import></span>
+            </button>
+            <sc-if value="{{ methodsOpen }}" hint-placeholder-val="{{ false }}">
+              <div role="radiogroup" aria-label="Hình thức thanh toán khác" style="display:flex;flex-direction:column;padding-bottom:8px">
+                <sc-for list="{{ methodRows }}" as="mr" hint-placeholder-count="5">
+                  <button role="radio" aria-checked="{{ mr.active }}" onClick="{{ mr.pick }}" style="display:flex;align-items:center;gap:10px;min-height:44px;width:100%;border:0;background:transparent;padding:0;cursor:pointer;text-align:left;color:var(--zen-fg);font-family:inherit">
+                    <span style="{{ mr.dot }}"></span>
+                    <span style="display:inline-flex;flex:none;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ mr.icon }}" size="18" hint-size="18px,18px"></x-import></span>
+                    <span style="flex:1;min-width:0;font-size:14px;line-height:20px">{{ mr.name }}</span>
+                  </button>
+                </sc-for>
+                <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" full-width="{{ true }}" disabled="{{ noMethodPick }}" on-click="{{ confirmMethod }}" hint-size="100%,44px">Xác nhận</x-import>
+              </div>
+            </sc-if>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- 3. Thông tin đơn -->
+    <div data-id="order-summary" style="background:var(--zen-bg);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px">
+      <div data-id="order-result-summary-code" style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px">
+        <div style="display:flex;flex-direction:column;gap:2px;min-width:0">
+          <span style="font-size:14px;line-height:20px;color:var(--zen-fg)">Mã đơn hàng:</span>
+          <button data-id="order-result-summary-copy" onClick="{{ copyCode }}" aria-label="{{ copyAria }}" style="display:inline-flex;align-items:center;gap:6px;min-height:28px;border:0;background:transparent;padding:0;cursor:pointer;font-family:inherit;font-size:15px;line-height:20px;font-weight:700;color:var(--zen-fg-link)">{{ codeText }}<x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconCopyLine" size="16" hint-size="16px,16px"></x-import></button>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex:none">
+          <button data-id="order-result-summary-manage" onClick="{{ goManage }}" style="min-height:24px;border:0;background:transparent;padding:0;cursor:pointer;font-family:inherit;font-size:14px;line-height:20px;color:var(--zen-fg-link)">Quản lý đơn hàng</button>
+          <button data-id="order-result-summary-cancel" onClick="{{ goCancel }}" style="min-height:24px;border:0;background:transparent;padding:0;cursor:pointer;font-family:inherit;font-size:14px;line-height:20px;color:var(--zen-fg)">Hủy đơn</button>
+        </div>
+      </div>
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Divider" theme="pale" hint-size="100%,1px"></x-import>
+      <sc-for list="{{ rows }}" as="r" hint-placeholder-count="5">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:14px;line-height:20px">
+          <span style="flex:none;color:var(--zen-fg-light)">{{ r.label }}</span><span style="text-align:right;color:var(--zen-fg)">{{ r.value }}</span>
+        </div>
+      </sc-for>
+      <div data-id="order-result-summary-invoice">
+        <button onClick="{{ toggleInvoice }}" aria-expanded="{{ invoiceOpen }}" style="min-height:28px;border:0;background:transparent;padding:0;display:inline-flex;align-items:center;gap:4px;cursor:pointer;font-family:inherit;font-size:14px;line-height:20px;color:var(--zen-fg-light)">Thông tin xuất hoá đơn<span style="display:inline-flex;{{ invoiceChevron }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronDownLine" size="16" hint-size="16px,16px"></x-import></span></button>
+        <sc-if value="{{ invoiceOpen }}" hint-placeholder-val="{{ false }}">
+          <div style="font-size:13px;line-height:18px;color:var(--zen-fg-base);padding-top:2px">{{ invoiceText }}</div>
+        </sc-if>
+      </div>
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Divider" theme="pale" hint-size="100%,1px"></x-import>
+      <div data-id="order-result-summary-total" style="display:flex;align-items:baseline;justify-content:space-between;gap:12px">
+        <span style="font-size:14px;line-height:20px;color:var(--zen-fg-light)">{{ totalLabel }}</span>
+        <span style="font-size:16px;line-height:24px;font-weight:700;color:var(--zen-negative)">{{ totalValue }}</span>
+      </div>
+    </div>
+
+    <!-- 4. Chi tiết giao hàng — QC 2026-10-29 (đợt 3 #22, Figma Thankyou › Product list 2932:106563 "Tải giao trang thank you"):
+         card bo 16 · tiêu đề đậm · nhãn pill "Lần giao N" (icon 20px/Delivery) nằm trên vạch ngăn — CHỈ khi tách đơn ·
+         ô SP: ảnh 68 bo 12 · tên 1 dòng · "Màu … / SL" chữ phụ 12 · KHÔNG giá → vạch → "Giao vào <b>giờ, ngày</b> (dd/mm)" → vạch →
+         "Giao bởi [logo NV ĐMX | Thợ ĐMX], được đồng kiểm (?)" -->
+    <sc-if value="{{ hasShipments }}" hint-placeholder-val="{{ true }}">
+      <div data-id="order-shipments" style="background:var(--zen-bg);border-radius:16px;overflow:hidden;display:flex;flex-direction:column">
+        <div data-id="order-shipments-title" style="padding:12px 8px;font-size:14px;line-height:20px;font-weight:700;color:var(--zen-fg)">{{ shipTitle }}</div>
+        <sc-for list="{{ shipments }}" as="sh" hint-placeholder-count="2">
+          <div data-id="{{ sh.domId }}" style="display:flex;flex-direction:column">
+            <sc-if value="{{ sh.showHead }}" hint-placeholder-val="{{ true }}">
+              <div data-id="{{ sh.headDomId }}" style="position:relative;display:flex;padding:0 8px 8px">
+                <span aria-hidden="true" style="position:absolute;left:0;right:0;top:12px;height:1px;background:#EAECF0"></span>
+                <span style="position:relative;display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 12px;border-radius:20px;background:var(--zen-bg);border:1px solid #EAECF0;box-sizing:border-box;font-size:14px;line-height:20px;font-weight:700;color:var(--zen-fg)">
+                  <img src="/assets/41f1cbad12966595.svg" alt="" width="20" height="20" style="width:20px;height:20px;flex:none">{{ sh.title }}
+                </span>
+              </div>
+            </sc-if>
+            <sc-for list="{{ sh.items }}" as="it" hint-placeholder-count="1">
+              <div data-id="{{ it.domId }}" style="display:flex;align-items:flex-start;gap:8px;padding:8px">
+                <div ref="{{ it.imgRef }}" role="img" aria-label="{{ it.name }}" style="width:68px;height:68px;border-radius:12px;background:var(--zen-bg) center/contain no-repeat;flex:none"></div>
+                <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px">
+                  <div style="font-size:14px;line-height:20px;color:var(--zen-fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ it.name }}</div>
+                  <div style="display:flex;justify-content:space-between;gap:8px;font-size:12px;line-height:18px;color:var(--zen-fg-light)"><span style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ it.variant }}</span><span style="flex:none">SL: {{ it.qty }}</span></div>
+                </div>
+              </div>
+            </sc-for>
+            <div style="display:flex;flex-direction:column;padding-bottom:12px">
+              <div style="margin:0 16px;height:1px;background:#EAECF0"></div>
+              <div data-id="{{ sh.whenDomId }}" style="padding:8px 12px;font-size:14px;line-height:20px;color:#101828">{{ sh.whenPrefix }} <b style="font-weight:700">{{ sh.when }}</b>{{ sh.whenSuffix }}</div>
+              <div style="margin:0 16px;height:1px;background:#EAECF0"></div>
+              <div data-id="{{ sh.byDomId }}" style="display:flex;align-items:center;gap:4px;padding:8px 12px;font-size:14px;line-height:20px;color:#344054">
+                <span>{{ sh.byPrefix }}</span>
+                <sc-if value="{{ sh.byNv }}" hint-placeholder-val="{{ true }}"><span role="img" aria-label="{{ B.nameAlt }}" style="display:inline-flex;align-items:center;gap:1px;height:14px;padding:0 2px;border-radius:2px;background:#00AEEF"><img src="/assets/38b462285396fe40.svg" alt="" width="12" height="12"><img src="/assets/2f315c8924eb5fa6.svg" alt="" width="55" height="7" style="width:55px;height:7px"></span></sc-if>
+                <sc-if value="{{ sh.byTho }}" hint-placeholder-val="{{ false }}"><span role="img" aria-label="Thợ Điện máy XANH" style="display:inline-flex;align-items:center;height:14px;padding:0 2px;border-radius:2px;background:#082680"><img src="/assets/2aaca8b38f532ad1.svg" alt="" width="51" height="12" style="width:51px;height:12px"></span></sc-if>
+                <sc-if value="{{ sh.byStore }}" hint-placeholder-val="{{ false }}"><b style="font-weight:700">{{ sh.by }}</b></sc-if>
+                <span>{{ sh.bySuffix }}</span>
+                <sc-if value="{{ sh.hasCheck }}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{ sh.checkInfo }}" aria-label="Đồng kiểm là gì?" style="width:24px;height:24px;margin:-2px 0;border:0;background:transparent;padding:0;display:flex;align-items:center;justify-content:center;cursor:pointer;flex:none"><img src="/assets/1384d5b0a129e26b.svg" alt="" width="20" height="20"></button></sc-if>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </sc-if>
+
+    <!-- 5. Chính sách hoàn tiền -->
+    <div style="text-align:center">
+      <button data-id="order-result-refund-link" onClick="{{ openRefund }}" style="min-height:32px;border:0;background:transparent;padding:0 4px;cursor:pointer;font-family:inherit;font-size:13px;line-height:18px;color:var(--zen-fg-link)">Xem chính sách hoàn tiền online</button>
+    </div>
+
+    <!-- 6. Khảo sát hài lòng + Về trang chủ — mobile dính đáy (Figma), desktop nằm cuối khung -->
+    <div data-id="order-actions" style="{{ bottomStyle }}">
+      <div style="max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:12px">
+        <sc-if value="{{ showSurvey }}" hint-placeholder-val="{{ true }}">
+          <div data-id="order-result-survey" style="position:relative;display:flex;align-items:center;gap:12px;padding-right:28px">
+            <div style="flex:1;min-width:0;font-size:14px;line-height:20px;color:var(--zen-fg)">{{ surveyQ }}</div>
+            <sc-for list="{{ surveyOpts }}" as="so" hint-placeholder-count="2">
+              <button data-id="{{ so.domId }}" onClick="{{ so.pick }}" aria-pressed="{{ so.on }}" style="{{ so.style }}">
+                <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ so.icon }}" size="22" hint-size="22px,22px"></x-import>
+                <span style="font-size:12px;line-height:16px">{{ so.label }}</span>
+              </button>
+            </sc-for>
+            <button data-id="order-result-survey-close" onClick="{{ closeSurvey }}" aria-label="Đóng khảo sát" style="position:absolute;top:-8px;right:-8px;width:36px;height:36px;border:0;background:transparent;border-radius:1000px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg-light)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none;display:block"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></button>
+          </div>
+        </sc-if>
+        <sc-if value="{{ surveyDone }}" hint-placeholder-val="{{ false }}">
+          <div data-id="order-result-survey-thanks" style="font-size:13px;line-height:18px;color:var(--zen-positive);text-align:center">Cảm ơn bạn đã đánh giá trải nghiệm mua hàng.</div>
+        </sc-if>
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="large" full-width="{{ true }}" on-click="{{ goHome }}" hint-size="100%,48px">Về trang chủ</x-import>
+      </div>
+    </div>
+  </sc-if>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  // QC 2026-10-29: thêm state UI thuần trình bày (HTTT khác, xuất hoá đơn, khảo sát, đếm ngược QR, Thanh toán lại) — không đổi logic đơn
+  state = { checking: false, methodsOpen: false, pickMethod: null, invoiceOpen: false, survey: null, surveyClosed: false, retryOpen: false, left: 15 * 60 };
+
+  componentDidMount() { this.tick = setInterval(() => this.setState((s) => ({ left: Math.max(0, s.left - 1) })), 1000); }
+  componentWillUnmount() { clearTimeout(this.t); clearInterval(this.tick); }
+
+  recheck = () => {
+    const c = this.props.app.cart;
+    this.setState({ checking: true });
+    clearTimeout(this.t);
+    this.t = setTimeout(() => {
+      this.setState({ checking: false });
+      c.setOrderStatus('success');
+      this.props.app.toast('Đã nhận được chuyển khoản — đơn hàng được xác nhận', 'positive');
+    }, 1600);
+  };
+
+  renderVals() {
+    const app = this.props.app, c = app.cart, C = c.C, D = app.D, o = c.order, s = this.state;
+    const fmt = (n) => D.fmt(n);
+    const scenario = {
+      toggleScenario: app.scenario.toggle, scenarioOpen: app.scenario.open,
+      scenarioLabel: 'Kịch bản' + (app.scenario.count ? ' · ' + app.scenario.count : ''),
+      scenarioStyle: 'display:flex;align-items:center;gap:6px;height:36px;padding:0 12px;border:0;border-radius:1000px;cursor:pointer;font-size:13px;font-weight:600;flex:none;'
+        + (app.scenario.open || app.scenario.count ? 'background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent)' : 'background:var(--zen-bg-pale);color:var(--zen-fg-base)'),
+    };
+    const pageBase = 'max-width:640px;margin:0 auto;font-family:Inter,sans-serif;color:var(--zen-fg);display:flex;flex-direction:column;gap:8px;';
+    if (!o) {
+      return {
+        pageStyle: pageBase + 'padding:16px 16px 40px',
+        noOrder: true, hasOrder: false, goCart: () => app.go('#/cart'),
+        icons: { receipt: React.createElement(ZENKaizDesignSystem_fbdf93.Icon, { name: 'IconReceiptLine', size: 28 }) },
+        rows: [], shipments: [], methodIcons: [], methodRows: [], surveyOpts: [], ...scenario,
+      };
+    }
+    const m = C.PAYMENT_METHODS.find((x) => x.id === o.methodId) || C.PAYMENT_METHODS[0];
+    const success = o.status === 'success', pending = o.status === 'pending', failed = o.status === 'failed';
+    const partial = success && o.remaining > 0;
+    const draft = c.draft || {}, pickup = c.snap.mode === 'pickup';
+    const first = (C.CUSTOMER.name || '').split(' ').pop();
+    const who = 'Anh ' + first; // DỰNG: danh xưng theo Figma ("Anh Nguyên"), chưa có trường giới tính
+    const hero = {
+      success: { title: 'Thanh toán thành công', text: 'Cảm ơn ' + who + ' đã cho ' + window.dmxBrand.nameAlt + ' cơ hội được phục vụ.' },
+      pending: { title: 'Đơn hàng chờ thanh toán', text: who + ' có thể thanh toán ngay hoặc thanh toán khi nhận hàng!' },
+      failed: { title: 'Thanh toán qua ' + m.name + ' không thành công', text: 'Đơn hàng của ' + who + ' đang được chuẩn bị để giao đúng hẹn. ' + who + ' có thể thanh toán lại hoặc thanh toán khi nhận hàng.' },
+    }[o.status] || {};
+
+    // Lần giao: ưu tiên ảnh chụp dòng hàng lúc đặt (o.lines, nếu Core Flow lưu); giỏ đã xoá sau khi đặt thành công/chờ → rơi về giỏ hiện tại
+    const srcLines = o.lines || c.snap.lines;
+    const shipList = C.buildShipments({ ...c.snap, lines: srcLines }, { noFast: !!(this.props.app || {}).golive });
+    const slots = pickup ? C.PICKUP_SLOTS : C.DELIVERY_SLOTS;
+    const addr = (C.ADDRESSES.find((a) => a.id === draft.addressId) || C.ADDRESSES[0]).text;
+    const reqOpts = ((draft.requests && draft.requests.opts) || []).map((id) => (C.REQUEST_OPTIONS.find((q) => q.id === id) || {}).label).filter(Boolean);
+    const reqText = (draft.requests && draft.requests.text) || '';
+    const requests = reqOpts.concat(reqText ? [reqText] : []).join(' · ');
+    const points = Math.floor(o.payable / 1000); // DỰNG: 1 điểm / 1.000đ — chờ rule tích điểm Quà Tặng VIP
+
+    const rows = [
+      { label: 'Khách hàng:', value: C.CUSTOMER.name + ', ' + C.CUSTOMER.phone },
+      { label: pickup ? 'Nhận tại:' : 'Giao đến:', value: pickup ? ((shipList[0] && shipList[0].store) ? shipList[0].store.name + ', ' + shipList[0].store.addr : '') : addr + ' (nhân viên sẽ gọi xác nhận trước khi giao)' },
+      { label: 'Hình thức thanh toán:', value: m.name, hide: pending },
+      { label: 'Điểm tích Quà tặng VIP:', value: '+' + points.toLocaleString('vi-VN') + ' điểm' },
+      { label: 'Yêu cầu khác:', value: requests, hide: !requests },
+    ].filter((r) => !r.hide && r.value);
+
+    const payMethods = C.PAYMENT_METHODS.filter((x) => x.eligible !== false && x.id !== o.methodId);
+    const showPay = pending || (failed && s.retryOpen);
+    const mm = String(Math.floor(s.left / 60)).padStart(2, '0'), ss = String(s.left % 60).padStart(2, '0');
+    const isDesktop = !!app.isDesktop;
+    const surveyChoice = s.survey;
+
+    return { B: window.dmxBrand, /* 2026-11-25: lớp thương hiệu (brand.js) — template đọc {{ B.name }}… */
+      ...scenario,
+      pageStyle: pageBase + 'padding:16px 16px ' + (isDesktop ? '40px' : '200px'),
+      noOrder: false, hasOrder: true, goCart: () => app.go('#/cart'),
+      icons: { receipt: React.createElement(ZENKaizDesignSystem_fbdf93.Icon, { name: 'IconReceiptLine', size: 28 }) },
+      heroTitle: hero.title, heroText: hero.text,
+      heroColor: success ? 'var(--zen-positive)' : pending ? 'var(--zen-warning)' : 'var(--zen-negative)',
+      heroSpin: pending && s.checking ? 'animation:dmx-spin 900ms linear infinite' : '',
+      isPartial: partial, partialText: 'Đơn hàng đã thanh toán ' + fmt(o.payable) + ', còn ' + fmt(o.remaining) + ' cần thanh toán tại siêu thị khi nhận hàng',
+      isPending: pending, showRetryCta: failed && !s.retryOpen, retry: () => this.setState({ retryOpen: true }),
+      showPay, bankName: 'VNPAY', qrAria: 'Mã QR chuyển khoản ' + fmt(o.payable), expMin: mm, expSec: ss, payAmount: fmt(o.payable),
+      recheck: this.recheck, checking: s.checking, recheckLabel: s.checking ? 'Đang đối soát…' : 'Tôi đã chuyển khoản — kiểm tra lại',
+      methodsOpen: s.methodsOpen, methodsClosed: !s.methodsOpen, methodsChevron: s.methodsOpen ? 'transform:rotate(180deg)' : '',
+      toggleMethods: () => this.setState({ methodsOpen: !s.methodsOpen }),
+      methodIcons: payMethods.slice(0, 6).map((x) => ({ icon: x.icon })), methodMore: Math.max(0, payMethods.length - 6),
+      methodRows: payMethods.map((x) => { const active = s.pickMethod === x.id;
+        return { name: x.name, icon: x.icon, active,
+          dot: 'width:20px;height:20px;border-radius:50%;flex:none;box-sizing:border-box;box-shadow:inset 0 0 0 ' + (active ? '6px var(--zen-brand)' : '2px var(--zen-border-strong)'),
+          pick: () => this.setState({ pickMethod: x.id }) }; }),
+      noMethodPick: !s.pickMethod,
+      confirmMethod: () => { const pm = C.PAYMENT_METHODS.find((x) => x.id === s.pickMethod); this.setState({ methodsOpen: false, pickMethod: null });
+        app.toast(pm ? 'Đã chọn ' + pm.name + ' — thay đổi hình thức thanh toán thành công' : 'Thay đổi hình thức thanh toán thành công', 'positive'); },
+      code: o.code, codeText: '#' + o.code, copyAria: 'Sao chép mã đơn ' + o.code,
+      copyCode: () => { try { navigator.clipboard && navigator.clipboard.writeText(o.code); } catch (e) {} app.toast('Đã sao chép mã đơn ' + o.code, 'positive'); },
+      goManage: () => app.go('#/don-hang/' + o.code + '?src=result'), goCancel: () => app.go('#/don-hang/' + o.code + '?src=result'),
+      rows,
+      invoiceOpen: s.invoiceOpen, invoiceChevron: s.invoiceOpen ? 'transform:rotate(180deg)' : '', toggleInvoice: () => this.setState({ invoiceOpen: !s.invoiceOpen }),
+      invoiceText: reqOpts.indexOf('Xuất hoá đơn công ty') >= 0 ? 'Có yêu cầu xuất hoá đơn công ty — hoá đơn điện tử gửi qua email sau khi giao.' : 'Không yêu cầu xuất hoá đơn công ty.',
+      totalLabel: success ? 'Đã thanh toán:' : 'Cần thanh toán:', totalValue: fmt(o.payable),
+      shipTitle: 'Chi tiết giao hàng', hasShipments: shipList.length > 0,
+      shipments: shipList.map((sh, i) => {
+        const slotId = (draft.slots || {})[sh.id];
+        const slot = slots.find((x) => x.id === slotId) || slots[0];
+        // Khung giờ data "Thứ 5, 18/09 · 08:00 - 12:00" → Figma "Giao vào <b>08:00 - 12:00, Thứ 5</b> (18/09)"
+        const sm = slot ? /^(.*?),\s*(\d{1,2}\/\d{1,2})\s*·\s*(.*)$/.exec(slot.label) : null;
+        const install = !pickup && sh.lines.some((l) => !!C.serviceOf(l)), dom = 'order-result-shipment-' + sh.no;
+        return { domId: dom, headDomId: dom + '-head', whenDomId: dom + '-when', byDomId: dom + '-by',
+          title: (pickup ? 'Lần nhận ' : 'Lần giao ') + sh.no, showHead: shipList.length > 1,
+          items: sh.lines.map((l) => { const u = C.unit(l);
+            return { domId: dom + '-item-' + l.id, name: u.p.name, variant: u.v.label, qty: l.qty, imgRef: (el) => { if (el) el.style.backgroundImage = u.p.image ? 'url("' + u.p.image + '")' : 'none'; } }; }),
+          whenPrefix: pickup ? 'Nhận vào' : 'Giao vào', when: sm ? sm[3] + ', ' + sm[1] : (slot ? slot.label : ''), whenSuffix: sm ? ' (' + sm[2] + ')' : '',
+          // Figma DeliveryMethod: "NV ĐMX" (giao thường) · "Thợ ĐMX" (đơn có lắp đặt) — DỰNG theo dịch vụ đi kèm của dòng SP
+          byPrefix: pickup ? 'Nhận tại' : 'Giao bởi', byNv: !pickup && !install, byTho: install, byStore: pickup,
+          by: pickup ? (sh.store ? sh.store.name : '') : '', bySuffix: pickup ? '' : ', được đồng kiểm', hasCheck: !pickup,
+          checkInfo: () => app.toast('Được mở hộp, kiểm tra hàng cùng nhân viên trước khi nhận') };
+      }),
+      openRefund: () => app.toast('Chính sách hoàn tiền online: hoàn trong 7 - 10 ngày làm việc về đúng tài khoản đã thanh toán'),
+      bottomStyle: isDesktop ? 'background:var(--zen-bg);border-radius:12px;padding:12px'
+        : 'position:fixed;left:0;right:0;bottom:0;z-index:115;background:var(--zen-bg);border-radius:16px 16px 0 0;box-shadow:0 -1px 0 var(--zen-border-pale),var(--zen-shadow-tertiary);padding:16px 16px 12px',
+      showSurvey: !s.surveyClosed && !surveyChoice, surveyDone: !!surveyChoice,
+      surveyQ: who + ' có hài lòng khi mua hàng tại ' + window.dmxBrand.nameAlt + ' không?', closeSurvey: () => this.setState({ surveyClosed: true }),
+      surveyOpts: [{ id: 'yes', label: 'Hài lòng', icon: 'IconThumbsUpLine' }, { id: 'no', label: 'Không hài lòng', icon: 'IconThumbsDownLine' }].map((x) => ({
+        domId: 'order-result-survey-' + x.id, label: x.label, icon: x.icon, on: surveyChoice === x.id, pick: () => this.setState({ survey: x.id }),
+        style: 'width:72px;min-height:64px;flex:none;border:0;border-radius:12px;background:var(--zen-bg-pale);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px 4px;cursor:pointer;font-family:inherit;color:var(--zen-fg)' })),
+      goHome: () => app.go('#/home'),
+    };
+  }
+}
+
+</script>
+</body>
+</html>

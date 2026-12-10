@@ -1,0 +1,23 @@
+/* ZEN Kaiz — webfonts.
+   The .fig references 13 faces. Five are served from Google Fonts below.
+   Two display faces (TASA Explorer, BT Solisiert) are commercial and ship no
+   binaries with the file — they are SUBSTITUTED. See readme.md › Typography. */
+/* DMX-AI-UI 2026-11-24 (tăng tốc): prototype ĐMX chỉ dùng Inter → chỉ nạp Inter (bỏ IBM Plex Mono · JetBrains Mono · Geist Mono · Tektur — chữ ghi chú dev rơi về monospace hệ thống).
+   Bản gốc: family=Inter…&family=IBM+Plex+Mono…&family=JetBrains+Mono…&family=Geist+Mono…&family=Tektur… */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+:root {
+  /* Resolved family stacks — what components should reference. */
+  --zen-font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --zen-font-display: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --zen-font-heading: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --zen-font-button: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Dev / spec annotation face — used for token names on every spec sheet in the file. */
+  --zen-font-dev: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --zen-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* The "Mono" theme mode swaps the whole system onto these. */
+  --zen-font-mono-theme-sans: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --zen-font-mono-theme-display: "Tektur", "Geist Mono", ui-monospace, monospace;
+  /* SUBSTITUTED — marketing/cover display only. Original: TASA Explorer Bold, BT Solisiert ExtraBold. */
+  --zen-font-cover: "Tektur", "Inter", sans-serif;
+}

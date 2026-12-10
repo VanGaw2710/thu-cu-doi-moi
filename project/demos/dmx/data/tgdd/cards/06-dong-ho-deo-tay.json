@@ -1,0 +1,2782 @@
+{
+ "slug": "dong-ho-deo-tay",
+ "name": "Đồng hồ thời trang",
+ "cate_id": "56",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/dong-ho-deo-tay",
+ "total_on_site": 3282,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "1274064000637",
+   "model_id": "199228",
+   "cms_id": "326940",
+   "name": "BABY-G 37.9 mm Nữ BGD-565SJ-9DR",
+   "model_name": "Đồng hồ Baby-G 37.9 mm Nữ BGD-565SJ-9DR",
+   "variant": null,
+   "brand": "Baby-G",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/baby-g-bgd-565sj-9dr-nu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274064000637-thumb530-20261116-ab5c0a74.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2520000,
+   "original": 2970000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây nhựa",
+    "10 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2520000,
+     "original": 2970000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 31,
+   "sold": "Đã bán 31",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "1274059005683",
+   "model_id": "197490",
+   "cms_id": "364641",
+   "name": "ORIENT Contemporary 41.5 mm Nam RA-AK0316L30B",
+   "model_name": "Đồng hồ Orient 41.5 mm Nam RA-AK0316L30B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-ra-ak0316l30b-nam",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/364641/orient-ra-ak0316l30b-nam-thumb-639099718185649895-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14030000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính Sapphire",
+    "Dây thép không gỉ",
+    "5 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 14030000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 487,
+     "scenario": 4,
+     "price": 11925000,
+     "original": 14030000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "1274059005682",
+   "model_id": "197489",
+   "cms_id": "364640",
+   "name": "ORIENT Contemporary 41.5 mm Nam RA-AK0315L30B",
+   "model_name": "Đồng hồ Orient 41.5 mm Nam RA-AK0315L30B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-ra-ak0315l30b-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005682-thumb530-20261116-17872f96.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12625000,
+   "original": 14030000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính Sapphire",
+    "Dây thép không gỉ",
+    "5 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12625000,
+     "original": 14030000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 23,
+   "sold": "Đã bán 23",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "1274059005678",
+   "model_id": "197485",
+   "cms_id": "364643",
+   "name": "ORIENT Contemporary 38.5 mm Nam RE-AU0114E00B",
+   "model_name": "Đồng hồ Orient 38.5 mm Nam RE-AU0114E00B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-re-au0114e00b-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005678-thumb530-20261116-49d05d7a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22020000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính Sapphire",
+    "Dây thép không gỉ",
+    "10 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 22020000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 485,
+     "scenario": 4,
+     "price": 18715000,
+     "original": 22020000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "1274059005677",
+   "model_id": "197484",
+   "cms_id": "364642",
+   "name": "ORIENT Contemporary 38.5 mm Nam RE-AU0112V00B",
+   "model_name": "Đồng hồ Orient 38.5 mm Nam RE-AU0112V00B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-re-au0112v00b-nam",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/364642/orient-re-au0112v00b-nam-thumb-639099730417630213-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 20960000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính Sapphire",
+    "Dây thép không gỉ",
+    "10 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 20960000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 485,
+     "scenario": 4,
+     "price": 17815000,
+     "original": 20960000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "1274059005676",
+   "model_id": "197483",
+   "cms_id": "364646",
+   "name": "ORIENT Contemporary 41 mm Nam RE-AV0138V00B",
+   "model_name": "Đồng hồ Orient 41 mm Nam RE-AV0138V00B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-re-av0138v00b-nam",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/364646/orient-re-av0138v00b-nam-thumb-639099754090826637-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 29010000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính Sapphire",
+    "Dây thép không gỉ",
+    "10 ATM"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 29010000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 485,
+     "scenario": 4,
+     "price": 24655000,
+     "original": 29010000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "1274060004131",
+   "model_id": "197844",
+   "cms_id": "330392",
+   "name": "ORIENT Sun & Moon 42 mm Nam RA-AS0010S30B",
+   "model_name": "Đồng hồ Orient Sun & Moon 42 mm Nam RA-AS0010S30B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-ra-as0010s30b-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274060004131-thumb530-20261116-d9db1946.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13725000,
+   "original": 18300000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính Sapphire",
+    "Dây da tổng hợp",
+    "5 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13725000,
+     "original": 18300000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 12720000,
+     "original": 18300000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 12720000,
+     "original": 18300000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 147,
+   "sold": "Đã bán 147",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "1274059005681",
+   "model_id": "197488",
+   "cms_id": "364639",
+   "name": "ORIENT Contemporary 41.5 mm Nam RA-AK0314E30B",
+   "model_name": "Đồng hồ Orient 41.5 mm Nam RA-AK0314E30B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-ra-ak0314e30b-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005681-thumb530-20261116-3a672eac.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11925000,
+   "original": 14030000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính Sapphire",
+    "Dây thép không gỉ",
+    "5 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11925000,
+     "original": 14030000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 22,
+   "sold": "Đã bán 22",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "1274060004137",
+   "model_id": "197847",
+   "cms_id": "331125",
+   "name": "ORIENT Contemporary 40 mm Nam RA-TX0306S10B",
+   "model_name": "Đồng hồ Orient Contemporary 40 mm Nam RA-TX0306S10B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-ra-tx0306s10b-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274060004137-thumb530-20261116-b74bbd3b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6780000,
+   "original": 9040000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Năng lượng ánh sáng",
+    "Mặt kính Sapphire",
+    "Dây da tổng hợp",
+    "5 ATM",
+    "Dạ quang"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6780000,
+     "original": 9040000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 50,
+   "sold": "Đã bán 50",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "1274059005680",
+   "model_id": "197487",
+   "cms_id": "364638",
+   "name": "ORIENT Contemporary 41.5 mm Nam RA-AK0313Y30B",
+   "model_name": "Đồng hồ Orient 41.5 mm Nam RA-AK0313Y30B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-ra-ak0313y30b-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005680-thumb530-20261116-9b4d7452.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13190000,
+   "original": 14660000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính Sapphire",
+    "Dây thép không gỉ",
+    "5 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13190000,
+     "original": 14660000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 18,
+   "sold": "Đã bán 18",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "1274071000007",
+   "model_id": "199844",
+   "cms_id": "283074",
+   "name": "EDIFICE CASIO 47 mm Nam EQB-1200HG-1ADR",
+   "model_name": "Đồng hồ EDIFICE 47 mm Nam EQB-1200HG-1ADR",
+   "variant": null,
+   "brand": "Edifice Casio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/edifice-eqb-1200hg-1adr-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274071000007-thumb530-20261116-c70079ac.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11320000,
+   "original": 16175000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%",
+    "Cao cấp"
+   ],
+   "chips": [
+    "Năng lượng ánh sáng",
+    "Mặt kính Sapphire",
+    "Dây thép không gỉ",
+    "10 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11320000,
+     "original": 16175000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Cao cấp"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 20,
+   "sold": "Đã bán 20",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "1274059005684",
+   "model_id": "202949",
+   "cms_id": "367830",
+   "name": "MVW Urban 41 mm Nam SS050326-01",
+   "model_name": "Đồng Hồ Kim Nam Dây Kim Loại MVW Urban SS050326-01 Demi",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-ss050326-01-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005684-thumb530-20261116-ed45bc3c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 940000,
+   "original": 990000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 940000,
+     "original": 990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 469,
+   "sold": "Đã bán 469",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "1274059005687",
+   "model_id": "202946",
+   "cms_id": "367833",
+   "name": "MVW Urban 32.5 mm Nam SS050326-04",
+   "model_name": "Đồng Hồ Kim Nam Dây Kim Loại MVW Urban SS050326-04 Bạc",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-ss050326-04-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005687-thumb530-20261116-6298bd32.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 940000,
+   "original": 990000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 940000,
+     "original": 990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 321,
+   "sold": "Đã bán 321",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "1274059005685",
+   "model_id": "202947",
+   "cms_id": "367831",
+   "name": "MVW Urban 39 mm Nam SS050326-02",
+   "model_name": "Đồng Hồ Kim Nam Dây Kim Loại MVW Urban SS050326-02 Bạc",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-ss050326-02-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005685-thumb530-20261116-3ae1d7e7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 940000,
+   "original": 990000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 940000,
+     "original": 990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 449,
+   "sold": "Đã bán 449",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "1274059005686",
+   "model_id": "202948",
+   "cms_id": "367832",
+   "name": "MVW Urban 39 mm Nam SS050326-03",
+   "model_name": "Đồng Hồ Kim Nam Dây Kim Loại MVW Urban SS050326-03 Demi",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-ss050326-03-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005686-thumb530-20261116-c8b7b8fd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 940000,
+   "original": 990000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 940000,
+     "original": 990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 451,
+   "sold": "Đã bán 450",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0232391000823",
+   "model_id": "196496",
+   "cms_id": "199205",
+   "name": "BABY-G 38.8 mm Nữ BGA-250-7A2DR",
+   "model_name": "Đồng hồ BABY-G 38.8 mm Nữ BGA-250-7A2DR",
+   "variant": null,
+   "brand": "Baby-G",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/baby-g-bga-250-7a2dr-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391000823-thumb530-20261116-77b35780.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2655000,
+   "original": 3320000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây nhựa",
+    "10 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2655000,
+     "original": 3320000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 219,
+   "sold": "Đã bán 210",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "1274059005557",
+   "model_id": "197374",
+   "cms_id": "360581",
+   "name": "MVW Lucky Gold 40.2 mm Nam SS30725-16",
+   "model_name": "Đồng hồ MVW Lucky Gold 40.2 mm Nam SS30725-16",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-ss30725-16-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005557-thumb530-20261116-f8ca5593.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2240000,
+   "original": 2490000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2240000,
+     "original": 2490000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 368,
+   "sold": "Đã bán 368",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "1274059005549",
+   "model_id": "197366",
+   "cms_id": "360575",
+   "name": "MVW Lucky Gold 40 mm Nam SS30725-08",
+   "model_name": "Đồng hồ MVW Lucky Gold 40 mm Nam SS30725-08",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-ss30725-08-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005549-thumb530-20261116-84cab3ac.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2240000,
+   "original": 2490000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2240000,
+     "original": 2490000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 413,
+   "sold": "Đã bán 413",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "1274059005556",
+   "model_id": "197373",
+   "cms_id": "360580",
+   "name": "MVW Lucky Gold 40.2 mm Nam SS30725-15",
+   "model_name": "Đồng hồ MVW Lucky Gold 40.2 mm Nam SS30725-15",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-ss30725-15-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005556-thumb530-20261116-baf52c1e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2115000,
+   "original": 2490000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2115000,
+     "original": 2490000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 278,
+   "sold": "Đã bán 278",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "1274060004226",
+   "model_id": "197902",
+   "cms_id": "360571",
+   "name": "MVW Lucky Gold 40 mm Nam LT30725-07",
+   "model_name": "Đồng hồ MVW Lucky Gold 40 mm Nam LT30725-07",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-lt30725-07-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274060004226-thumb530-20261116-cf6bd367.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây da tổng hợp",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 438,
+   "sold": "Đã bán 438",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "1274059005550",
+   "model_id": "197367",
+   "cms_id": "360576",
+   "name": "MVW Lucky Gold 43 mm Nam SS30725-09",
+   "model_name": "Đồng hồ MVW Lucky Gold 43 mm Nam SS30725-09",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-ss30725-09-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005550-thumb530-20261116-1e3a63c5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2240000,
+   "original": 2490000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2240000,
+     "original": 2490000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 350,
+   "sold": "Đã bán 350",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "1274062005783",
+   "model_id": "198625",
+   "cms_id": "341293",
+   "name": "ELIO 25 mm Nữ ES227-01",
+   "model_name": "Đồng hồ Elio 25 mm Nữ ES227-01",
+   "variant": null,
+   "brand": "Elio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/elio-es227-01-nu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274062005783-thumb530-20261116-5330764e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1160000,
+   "original": 1290000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1160000,
+     "original": 1290000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1388,
+   "sold": "Đã bán 1,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "1274062005785",
+   "model_id": "198626",
+   "cms_id": "341294",
+   "name": "ELIO 25 mm Nữ ES227-03",
+   "model_name": "Đồng hồ Elio 25 mm Nữ ES227-03",
+   "variant": null,
+   "brand": "Elio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/elio-es227-03-nu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274062005785-thumb530-20261116-21bee161.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1160000,
+   "original": 1290000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1160000,
+     "original": 1290000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1221,
+   "sold": "Đã bán 1,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "1274062005160",
+   "model_id": "198313",
+   "cms_id": "332303",
+   "name": "ELIO 24.5 mm Nữ ES189-01",
+   "model_name": "Đồng hồ Elio 24.5 mm Nữ ES189-01",
+   "variant": null,
+   "brand": "Elio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/elio-es189-01-nu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274062005160-thumb530-20261116-5cf23af4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1590000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây hợp kim",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1590000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1440,
+   "sold": "Đã bán 1,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "1274062005153",
+   "model_id": "198306",
+   "cms_id": "332297",
+   "name": "ELIO Elegant Lady 25.5 mm Nữ ES182-01",
+   "model_name": "Đồng hồ Elio Elegant Lady 25.5 mm Nữ ES182-01",
+   "variant": null,
+   "brand": "Elio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/elio-es182-01-nu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274062005153-thumb530-20261116-e08fdbe5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1700000,
+   "original": 1890000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1700000,
+     "original": 1890000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1500,
+   "sold": "Đã bán 1,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "1274062005680",
+   "model_id": "198549",
+   "cms_id": "334035",
+   "name": "ELIO 28 mm Nữ ES196-02",
+   "model_name": "Đồng hồ Elio 28 mm Nữ ES196-02",
+   "variant": null,
+   "brand": "Elio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/elio-es196-02-nu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274062005680-thumb530-20261116-b2011288.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1160000,
+   "original": 1290000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây kim loại",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1160000,
+     "original": 1290000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1676,
+   "sold": "Đã bán 1,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "1274062005755",
+   "model_id": "198603",
+   "cms_id": "338848",
+   "name": "ELIO Elegant Lady 24.5 mm Nữ ES218-02",
+   "model_name": "Đồng hồ Elio Elegant Lady 24.5 mm Nữ ES218-02",
+   "variant": null,
+   "brand": "Elio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/elio-es218-02-nu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274062005755-thumb530-20261116-867c9ca1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1160000,
+   "original": 1290000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây hợp kim",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1160000,
+     "original": 1290000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1385,
+   "sold": "Đã bán 1,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "1274060004225",
+   "model_id": "197901",
+   "cms_id": "359050",
+   "name": "MVW 40 mm Nam LT30725-06",
+   "model_name": "Đồng hồ MVW 40 mm Nam LT30725-06",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-lt30725-06-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274060004225-thumb530-20261116-7b0786c0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1690000,
+   "original": 1990000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây da tổng hợp",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1690000,
+     "original": 1990000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 745,
+   "sold": "Đã bán 745",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "1274060004220",
+   "model_id": "197896",
+   "cms_id": "359045",
+   "name": "MVW 40.5 mm Nam LT30725-01",
+   "model_name": "Đồng hồ MVW 40.5 mm Nam LT30725-01",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-lt30725-01-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274060004220-thumb530-20261116-fa8618a7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000,
+   "original": 990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây da tổng hợp",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 890000,
+     "original": 990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 714,
+   "sold": "Đã bán 714",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "1274060004172",
+   "model_id": "197854",
+   "cms_id": "360569",
+   "name": "ORIENT Bambino 40 mm Nam RA-AG0003S30B",
+   "model_name": "Đồng hồ Orient Bambino 40 mm Nam RA-AG0003S30B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-ra-ag0003s30b-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274060004172-thumb530-20261116-b575045a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8030000,
+   "original": 10710000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính cường lực",
+    "Dây da tổng hợp",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8030000,
+     "original": 10710000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 7030000,
+     "original": 10710000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 7030000,
+     "original": 10710000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 130,
+   "sold": "Đã bán 129",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "1274062005686",
+   "model_id": "198555",
+   "cms_id": "334034",
+   "name": "ELIO 28 mm Nữ ES196-01",
+   "model_name": "Đồng hồ Elio 28 mm Nữ ES196-01",
+   "variant": null,
+   "brand": "Elio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/elio-es196-01-nu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274062005686-thumb530-20261116-3bb81cab.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1160000,
+   "original": 1290000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây kim loại",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1160000,
+     "original": 1290000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1615,
+   "sold": "Đã bán 1,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "1274062005733",
+   "model_id": "198588",
+   "cms_id": "338218",
+   "name": "ELIO 23 mm Nữ ES208-02",
+   "model_name": "Đồng hồ Elio 23 mm Nữ ES208-02",
+   "variant": null,
+   "brand": "Elio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/elio-es208-02-nu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274062005733-thumb530-20261116-87458d7e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1160000,
+   "original": 1290000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây hợp kim",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1160000,
+     "original": 1290000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1140,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "1274059005554",
+   "model_id": "197371",
+   "cms_id": "359053",
+   "name": "MVW 41.5 mm Nam SS30725-13",
+   "model_name": "Đồng hồ MVW 41.5 mm Nam SS30725-13",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/mvw-ss30725-13-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005554-thumb530-20261116-4e1acc94.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2690000,
+   "original": 2990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2690000,
+     "original": 2990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 409,
+   "sold": "Đã bán 409",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "1274059005198",
+   "model_id": "197063",
+   "cms_id": "360568",
+   "name": "ORIENT Contemporary 42 mm Nam RA-AR0003L30B",
+   "model_name": "Đồng hồ Orient Contemporary 42 mm Nam RA-AR0003L30B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-ra-ar0003l30b-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005198-thumb530-20261116-984aa183.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10690000,
+   "original": 12580000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính Sapphire",
+    "Dây thép không gỉ 316L",
+    "5 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10690000,
+     "original": 12580000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 212,
+   "sold": "Đã bán 211",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "1274059005263",
+   "model_id": "197089",
+   "cms_id": "360570",
+   "name": "ORIENT Contemporary 40.8 mm Nam RA-AR0007S30B",
+   "model_name": "Đồng hồ Orient Contemporary 40.8 mm Nam RA-AR0007S30B",
+   "variant": null,
+   "brand": "Orient",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/orient-ra-ar0007s30b-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005263-thumb530-20261116-7429e5c5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12195000,
+   "original": 14350000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cơ tự động",
+    "Mặt kính Sapphire",
+    "Dây thép không gỉ 316L",
+    "5 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12195000,
+     "original": 14350000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 97,
+   "sold": "Đã bán 97",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "1274062006105",
+   "model_id": "198860",
+   "cms_id": "365726",
+   "name": "LACOSTE 34 mm Nữ 2001400",
+   "model_name": "Đồng hồ Lacoste 34 mm Nữ 2001400",
+   "variant": null,
+   "brand": "Lacoste",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/lacoste-2001400-nu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274062006105-thumb530-20261116-834dfa85.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6485000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây thép không gỉ",
+    "5 ATM"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 6485000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 5510000,
+     "original": 6485000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "1274061001315",
+   "model_id": "198140",
+   "cms_id": "363364",
+   "name": "G-SHOCK 49.7 mm Nam GM-6900YRA-8DR",
+   "model_name": "Đồng hồ G-Shock 49.7 mm Nam GM-6900YRA-8DR",
+   "variant": null,
+   "brand": "G-Shock",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/g-shock-gm-6900yra-8dr-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274061001315-thumb530-20261116-d25f8dce.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6280000,
+   "original": 8375000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây silicone",
+    "20 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6280000,
+     "original": 8375000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "1274059005705",
+   "model_id": "197508",
+   "cms_id": "365718",
+   "name": "TOMMY HILFIGER 43 mm Nam 1791840",
+   "model_name": "Đồng hồ Tommy Hilfiger 43 mm Nam 1791840",
+   "variant": null,
+   "brand": "Tommy Hilfiger",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/tommy-hilfiger-1791840-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059005705-thumb530-20261116-96ebbeea.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3885000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây da tổng hợp",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3885000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 487,
+     "scenario": 4,
+     "price": 3300000,
+     "original": 3885000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "1274070000985",
+   "model_id": "199417",
+   "cms_id": "327016",
+   "name": "SMILE KID 35 mm Trẻ em SL151-02",
+   "model_name": "Đồng hồ Smile Kid 35 mm Trẻ em SL151-02",
+   "variant": null,
+   "brand": "Smile Kid",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/smile-kid-sl151-02-tre-em",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274070000985-thumb530-20261116-1f0df6bb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": 290000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt nhựa",
+    "Dây nhựa",
+    "5 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": 290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7693,
+   "sold": "Đã bán 7,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "1274059001044",
+   "model_id": "201200",
+   "cms_id": "208687",
+   "name": "CASIO Timeless 38 mm Nam MTP-V001D-7BUDF",
+   "model_name": "Đồng hồ CASIO 25.2 mm Nữ LTP-V001D-7BUDF",
+   "variant": "Nam",
+   "brand": "Casio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/casio-mtp-v001d-7budf-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274059001044-thumb530-20261116-78d1fc73.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 785000,
+   "original": 925000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây kim loại",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 785000,
+     "original": 925000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5446,
+   "sold": "Đã bán 5,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Nam",
+       "url": "dong-ho-deo-tay/casio-mtp-v001d-7budf-nam",
+       "codes": [
+        "1274059001044"
+       ]
+      },
+      {
+       "name": "Nữ",
+       "url": "dong-ho-deo-tay/casio-ltp-v001d-7budf-bac",
+       "codes": [
+        "0232391001260"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "code": "1274070001574",
+   "model_id": "199770",
+   "cms_id": "363131",
+   "name": "SMILE KID 38.8 mm Trẻ em SL281-03",
+   "model_name": "Đồng hồ Smile Kid 38.8 mm Trẻ em SL281-03",
+   "variant": null,
+   "brand": "Smile Kid",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/smile-kid-sl281-03-tre-em",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274070001574-thumb530-20261116-8d34e32d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": 290000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt nhựa",
+    "Dây nhựa PU",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": 290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3519,
+   "sold": "Đã bán 3,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "1274063003085",
+   "model_id": "233823",
+   "cms_id": "371690",
+   "name": "Elio Elegant 32 mm Nữ EL250626-02",
+   "model_name": "Đồng Hồ Elio Elegant 32 mm Nữ EL250626-02",
+   "variant": null,
+   "brand": "Elio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/dong-ho-nu-day-da-elio-elegant-el250626-02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274063003085-thumb530-20261116-940a2c20.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1095000,
+   "original": 1290000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây da thật",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1095000,
+     "original": 1290000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 354,
+   "sold": "Đã bán 354",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0232391001279",
+   "model_id": "201205",
+   "cms_id": "199310",
+   "name": "CASIO Timeless 29.6 mm Nữ LTP-V004GL-7AUDF",
+   "model_name": "Đồng hồ CASIO 29.6 mm Nữ LTP-V004GL-7AUDF",
+   "variant": "Nữ",
+   "brand": "Casio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/casio-ltp-v004gl-7audf-nau",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0232391001279-thumb530-20261116-efe2771c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 945000,
+   "original": 1055000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây da tổng hợp",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 945000,
+     "original": 1055000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5926,
+   "sold": "Đã bán 5,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "Nữ",
+       "url": "dong-ho-deo-tay/casio-ltp-v004gl-7audf-nau",
+       "codes": [
+        "0232391001279"
+       ]
+      },
+      {
+       "name": "Nam",
+       "url": "dong-ho-deo-tay/casio-mtp-v004gl-7audf-nam",
+       "codes": [
+        "1274060000411"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "code": "1274063003087",
+   "model_id": "233825",
+   "cms_id": "371692",
+   "name": "Elio Elegant 32 mm Nữ EL250626-04",
+   "model_name": "Đồng Hồ Elio Elegant 32 mm Nữ EL250626-04",
+   "variant": null,
+   "brand": "Elio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/dong-ho-elio-elegant-32-mm-nu-el250626-04",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274063003087-thumb530-20261116-f12503e1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1095000,
+   "original": 1290000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây da thật",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1095000,
+     "original": 1290000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 339,
+   "sold": "Đã bán 339",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "1274070001151",
+   "model_id": "199526",
+   "cms_id": "328700",
+   "name": "SMILE KID 36 mm Trẻ em SL400-01SG",
+   "model_name": "Đồng hồ Smile Kid 36 mm Trẻ em SL400-01SG",
+   "variant": null,
+   "brand": "Smile Kid",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/smile-kid-sl400-01sg-tre-em",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274070001151-thumb530-20261116-d915da0f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 120000,
+   "original": 180000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt nhựa",
+    "Dây nhựa PU",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 120000,
+     "original": 180000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10483,
+   "sold": "Đã bán 10,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "1274070001639",
+   "model_id": "199799",
+   "cms_id": "363139",
+   "name": "SMILE KID 27 mm Trẻ em SL261-05",
+   "model_name": "Đồng hồ Smile Kid 27 mm Trẻ em SL261-05",
+   "variant": null,
+   "brand": "Smile Kid",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/smile-kid-sl261-05-tre-em",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274070001639-thumb530-20261116-0eefa9fe.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": 290000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt nhựa",
+    "Dây nhựa PU",
+    "3 ATM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": 290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1878,
+   "sold": "Đã bán 1,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "1274060000471",
+   "model_id": "197574",
+   "cms_id": "209170",
+   "name": "CASIO Timeless 42 mm Nam MTP-1375L-1AVDF",
+   "model_name": "Đồng hồ CASIO 42 mm Nam MTP-1375L-1AVDF",
+   "variant": null,
+   "brand": "Casio",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/casio-mtp-1375l-1avdf-nam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274060000471-thumb530-20261116-a65d70ed.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2185000,
+   "original": 2575000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt kính khoáng",
+    "Dây da tổng hợp",
+    "5 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2185000,
+     "original": 2575000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4505,
+   "sold": "Đã bán 4,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "1274070001743",
+   "model_id": "223662",
+   "cms_id": "370536",
+   "name": "Smile Kid SL316-02 - Trẻ Em",
+   "model_name": "Đồng hồ Smile Kid 36.4 mm Trẻ Em SL316-02",
+   "variant": null,
+   "brand": "Smile Kid",
+   "url": "https://www.thegioididong.com/dong-ho-deo-tay/dong-ho-smile-kid-36-4-mm-tre-em-sl316-02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1274070001743-thumb530-20261116-3cbfb933.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 120000,
+   "original": 180000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Pin",
+    "Mặt nhựa",
+    "Dây nhựa PU",
+    "3 ATM",
+    "Lịch ngày"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 120000,
+     "original": 180000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2543,
+   "sold": "Đã bán 2,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

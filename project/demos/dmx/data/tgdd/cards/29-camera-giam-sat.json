@@ -1,0 +1,3037 @@
+{
+ "slug": "camera-giam-sat",
+ "name": "Camera giám sát",
+ "cate_id": "61",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/camera-giam-sat",
+ "total_on_site": 107,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0166479000005",
+   "model_id": "192921",
+   "cms_id": "329241",
+   "name": "Camera IP 360 Độ 3MP EZVIZ TY1",
+   "model_name": "Camera IP 360 Độ EZVIZ TY1",
+   "variant": "3 MP",
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-3mp-ezviz-ty1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000005-thumb530-20261116-473faaac.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000,
+   "original": 750000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 490000,
+     "original": 750000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 450000,
+     "original": 750000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 490487,
+   "sold": "Đã bán 490,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-3mp-ezviz-ty1",
+       "codes": [
+        "0166479000005"
+       ]
+      },
+      {
+       "name": "5 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-5mp-ezviz-ty1",
+       "codes": [
+        "0166479000012"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "code": "0164219000082",
+   "model_id": "192864",
+   "cms_id": "325086",
+   "name": "Camera IP 360 Độ 3MP IMOU TA32CP-L",
+   "model_name": "Camera IP 360 Độ 3MP IMOU TA32CP-L",
+   "variant": null,
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-3mp-imou-ta32cp-l-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000082-thumb530-20261116-c176268d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 420000,
+   "original": 750000,
+   "discount_pct": 44,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Cảnh báo qua điện thoại"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 420000,
+     "original": 750000,
+     "discount_pct": 44,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 985516,
+   "sold": "Đã bán 985,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0166479000003",
+   "model_id": "233439",
+   "cms_id": "327948",
+   "name": "Camera IP 360 Độ 2MP TP-Link Tapo C200C",
+   "model_name": "Camera IP 360 Độ TP-Link Tapo",
+   "variant": "2 MP",
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-2mp-tp-link-tapo-c200c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000003-thumb530-20261116-eb56064c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 370000,
+   "original": 590000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 2MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Phát hiện tiếng khóc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 370000,
+     "original": 590000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 454935,
+   "sold": "Đã bán 454,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "2 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-2mp-tp-link-tapo-c200c",
+       "codes": [
+        "0166479000003"
+       ]
+      },
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-3mp-tp-link-tapo-c210",
+       "codes": [
+        "0164219000017"
+       ]
+      },
+      {
+       "name": "4 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-4mp-tp-link-tapo-c220-trang",
+       "codes": [
+        "0166479000011"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "code": "0166479000021",
+   "model_id": "233408",
+   "cms_id": "341093",
+   "name": "Camera IP 360 Độ 3MP Dahua DH-H3AE",
+   "model_name": "Camera IP 360 Độ Dahua",
+   "variant": "3 MP",
+   "brand": "Dahua",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-3mp-dahua-dh-h3ae",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000021-thumb530-20261116-c22de661.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 750000,
+   "discount_pct": 48,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "2.4 GHz"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 750000,
+     "discount_pct": 48,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 60437,
+   "sold": "Đã bán 60,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-3mp-dahua-dh-h3ae",
+       "codes": [
+        "0166479000021"
+       ]
+      },
+      {
+       "name": "5 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-5mp-dahua-dh-h5ae",
+       "codes": [
+        "0166479000022"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "code": "0166479000031",
+   "model_id": "192940",
+   "cms_id": "361711",
+   "name": "Camera IP 360 Độ 3MP IMOU TA32P Pro",
+   "model_name": "Camera IP 360 Độ 3MP IMOU TA32P Pro",
+   "variant": null,
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-3mp-imou-ta32p-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000031-thumb530-20261116-20828cc5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 520000,
+   "original": 850000,
+   "discount_pct": 38,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz và 5 GHz",
+    "SD ≤512GB",
+    "Phát hiện thú cưng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 520000,
+     "original": 850000,
+     "discount_pct": 38,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 34778,
+   "sold": "Đã bán 34,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0164219000091",
+   "model_id": "192871",
+   "cms_id": "332411",
+   "name": "Camera IP Ngoài Trời 360 Độ 3MP Ezviz H8C Pro",
+   "model_name": "Camera IP Ngoài Trời 360 Độ 3MP Ezviz H8C Pro",
+   "variant": null,
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-ezviz-h8c-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000091-thumb530-20261116-c5cba640.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 950000,
+   "original": 1500000,
+   "discount_pct": 36,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Báo động đèn và còi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 950000,
+     "original": 1500000,
+     "discount_pct": 36,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 28719,
+   "sold": "Đã bán 28,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0166479000028",
+   "model_id": "192937",
+   "cms_id": "359061",
+   "name": "Camera IP 360 Độ 3MP Dahua DH-H3I",
+   "model_name": "Camera IP 360 Độ 3MP Dahua DH-H3I",
+   "variant": null,
+   "brand": "Dahua",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-3mp-dahua-dh-h3i",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000028-thumb530-20261116-083a7705.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 690000,
+   "discount_pct": 43,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Phát hiện thú cưng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 690000,
+     "discount_pct": 43,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 36734,
+   "sold": "Đã bán 36,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0164219000086",
+   "model_id": "192867",
+   "cms_id": "328117",
+   "name": "Camera IP Ngoài trời 360 Độ 3MP IMOU Cruiser 2C S7CP-3M0WE",
+   "model_name": "Camera IP Ngoài trời 360 Độ IMOU Cruiser 2C S7CP-3M0WE",
+   "variant": "3 MP",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-imou-cruiser-2c-s7cp-3m0we",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000086-thumb530-20261116-e801600c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 950000,
+   "original": 1690000,
+   "discount_pct": 43,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Cảnh báo qua điện thoại"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 950000,
+     "original": 1690000,
+     "discount_pct": 43,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 79138,
+   "sold": "Đã bán 79,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-imou-cruiser-2c-s7cp-3m0we",
+       "codes": [
+        "0164219000086"
+       ]
+      },
+      {
+       "name": "5 MP",
+       "url": "camera-giam-sat/camera-ip-ngoai-troi-360-do-5mp-imou-cruiser-2c-s7cp-5m0we",
+       "codes": [
+        "0164219000087"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "code": "0166479000019",
+   "model_id": "192930",
+   "cms_id": "340975",
+   "name": "Camera IP 360 Độ 4MP EZVIZ S10",
+   "model_name": "Camera IP 360 Độ 4MP EZVIZ S10",
+   "variant": null,
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-4mp-ezviz-s10",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000019-thumb530-20261116-fcd38a06.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 3290000,
+   "discount_pct": 24,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 4MP",
+    "Wi-Fi",
+    "2.4 GHz và 5 GHz",
+    "SD ≤512GB",
+    "Màn hình cảm ứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 3290000,
+     "discount_pct": 24,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 69,
+   "sold": "Đã bán 69",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0164219000110",
+   "model_id": "192888",
+   "cms_id": "339678",
+   "name": "Camera IP Ngoài trời 360 Độ 5MP IMOU AOV PT Wifi 4G Năng Lượng Mặt Trời B7ED-5M0TEA",
+   "model_name": "Camera IP Ngoài trời 360 Độ 5MP IMOU AOV PT Wifi 4G Năng Lượng Mặt Trời B7ED-5M0TEA",
+   "variant": null,
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-5mp-imou-4g-nlmt-b7ed-5m0tea-eufsp14",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000110-thumb530-20261116-b00eae62.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2350000,
+   "original": 3490000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 5MP",
+    "Wi-Fi/4G",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2350000,
+     "original": 3490000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1880,
+   "sold": "Đã bán 1,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0166479000047",
+   "model_id": "192874",
+   "cms_id": "368317",
+   "name": "Camera IP Ngoài trời 360 Độ 5MP Ezviz H8C Pro 4G",
+   "model_name": "Camera IP Ngoài Trời 360 Độ EZVIZ H8C 4G",
+   "variant": "5 MP",
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-5mp-ezviz-h8c-pro-4g",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000047-thumb530-20261116-64193fbf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1500000,
+   "original": 2050000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "4G",
+    "SD ≤512GB",
+    "Theo dõi chuyển động"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1500000,
+     "original": 2050000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 463,
+   "sold": "Đã bán 463",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "5 MP",
+       "url": "camera-giam-sat/camera-ip-ngoai-troi-360-do-5mp-ezviz-h8c-pro-4g",
+       "codes": [
+        "0166479000047"
+       ]
+      },
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-ezviz-h8c-4g",
+       "codes": [
+        "0164219000096"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "code": "0164219000125",
+   "model_id": "192899",
+   "cms_id": "360528",
+   "name": "Camera IP Ngoài trời 360 Độ 3MP Dahua DH-P3I-PV",
+   "model_name": "Camera IP Ngoài trời 360 Độ 3MP Dahua DH-P3I-PV",
+   "variant": null,
+   "brand": "Dahua",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-dahua-dh-p3i-pv",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000125-thumb530-20261116-4c7d0687.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 680000,
+   "original": 950000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Cảnh báo qua điện thoại"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 680000,
+     "original": 950000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 609,
+   "sold": "Đã bán 606",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0164219000069",
+   "model_id": "233407",
+   "cms_id": "319642",
+   "name": "Camera IP 360 Độ 2MP TIANDY TC-H322N",
+   "model_name": "Camera IP 360 Độ TIANDY",
+   "variant": "2 MP",
+   "brand": "Tiandy",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-2mp-tiandy-tc-h322n",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000069-thumb530-20261116-e464fc08.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 550000,
+   "discount_pct": 29,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "2.4 GHz"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 550000,
+     "discount_pct": 29,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 150854,
+   "sold": "Đã bán 150,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "2 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-2mp-tiandy-tc-h322n",
+       "codes": [
+        "0164219000069"
+       ]
+      },
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-3mp-tiandy-tc-h332n",
+       "codes": [
+        "0164219000070"
+       ]
+      },
+      {
+       "name": "4 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-4mp-tiandy-tc-h342n",
+       "codes": [
+        "0164219000075"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "code": "0164219000055",
+   "model_id": "192854",
+   "cms_id": "309381",
+   "name": "Camera IP Ngoài Trời 360 Độ 2MP TP-Link Tapo C500",
+   "model_name": "Camera IP Ngoài Trời 360 Độ TP-Link Tapo C500",
+   "variant": "2 MP",
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-2mp-tp-link-tapo-c500",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/4728/309381/camera-ip-ngoai-troi-360-do-2mp-tp-link-tapo-c500-thumb-1-638665770814829157-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 700000,
+   "original": 1000000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 2MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Khu vực riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 700000,
+     "original": 1000000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 660000,
+     "original": 1000000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 34951,
+   "sold": "Đã bán 34,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "2 MP",
+       "url": "camera-giam-sat/camera-ip-ngoai-troi-360-do-2mp-tp-link-tapo-c500",
+       "codes": [
+        "0164219000055"
+       ]
+      },
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-tp-link-tapo-c510w",
+       "codes": [
+        "0164219000098"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "code": "0164219000076",
+   "model_id": "192860",
+   "cms_id": "321919",
+   "name": "Camera IP 360 Độ 3MP IMOU RANGER RC GK2CP-3C0WR",
+   "model_name": "Camera IP 360 Độ IMOU RANGER RC GK2CP-3C0WR",
+   "variant": "3 MP",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-3mp-imou-ranger-rc-gk2cp-3c0wr",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000076-thumb530-20261116-c85039dd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 480000,
+   "original": 750000,
+   "discount_pct": 36,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 480000,
+     "original": 750000,
+     "discount_pct": 36,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 91057,
+   "sold": "Đã bán 91k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-3mp-imou-ranger-rc-gk2cp-3c0wr",
+       "codes": [
+        "0164219000076"
+       ]
+      },
+      {
+       "name": "4 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-4mp-imou-ranger-rc-gk2cp-4c0wr",
+       "codes": [
+        "0164219000077"
+       ]
+      },
+      {
+       "name": "5 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-5mp-imou-ranger-rc-gk2cp-5c0wr",
+       "codes": [
+        "0164219000078"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "code": "0166479000018",
+   "model_id": "192936",
+   "cms_id": "339750",
+   "name": "Camera IP 360 Độ 8MP EZVIZ H6C G1",
+   "model_name": "Camera IP 360 Độ 5MP EZVIZ H6C G1",
+   "variant": "8 MP",
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-8mp-ezviz-h6c-g1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000018-thumb530-20261116-8c578b75.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 800000,
+   "original": 1200000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 5MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 800000,
+     "original": 1200000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 10344,
+   "sold": "Đã bán 10,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-8mp-ezviz-h6c-g1",
+       "codes": [
+        "0166479000018"
+       ]
+      },
+      {
+       "name": "5 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-5mp-ezviz-h6c-g1",
+       "codes": [
+        "0166479000027"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "code": "0164219000071",
+   "model_id": "192858",
+   "cms_id": "319644",
+   "name": "Camera IP Ngoài Trời 360 Độ 3MP TIANDY TC-H333N",
+   "model_name": "Camera IP Ngoài Trời 360 Độ 3MP TIANDY TC-H333N",
+   "variant": null,
+   "brand": "Tiandy",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-tiandy-tc-h333n",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000071-thumb530-20261116-3cea6644.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 680000,
+   "original": 950000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 680000,
+     "original": 950000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 15466,
+   "sold": "Đã bán 15,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0166479000032",
+   "model_id": "209245",
+   "cms_id": "362977",
+   "name": "Camera IP 360 Độ 5MP EZVIZ C6N G1",
+   "model_name": "Camera IP 360 Độ 3MP EZVIZ C6N G1",
+   "variant": "5 MP",
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-5mp-ezviz-c6n-g1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000032-thumb530-20261116-347d2b49.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 680000,
+   "original": 1100000,
+   "discount_pct": 38,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "AI phát hiện chuyển động"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 680000,
+     "original": 1100000,
+     "discount_pct": 38,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3567,
+   "sold": "Đã bán 3,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "5 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-5mp-ezviz-c6n-g1",
+       "codes": [
+        "0166479000032"
+       ]
+      },
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-3mp-ezviz-c6n-g1",
+       "codes": [
+        "0166479000044"
+       ]
+      },
+      {
+       "name": "8 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-8mp-ezviz-c6n-g1",
+       "codes": [
+        "0166479000033"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "code": "0166479000001",
+   "model_id": "192918",
+   "cms_id": "326419",
+   "name": "Camera IP 360 Độ 5MP IMOU Rex VT Pro S2VBP-5M0WR",
+   "model_name": "Camera IP 360 Độ 5MP IMOU Rex VT Pro S2VBP-5M0WR",
+   "variant": null,
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-5mp-imou-rex-vt-pro-s2vbp-5m0wr",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000001-thumb530-20261116-0bc6f588.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1150000,
+   "original": 1990000,
+   "discount_pct": 42,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 5MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Màn hình cảm ứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1150000,
+     "original": 1990000,
+     "discount_pct": 42,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 561,
+   "sold": "Đã bán 559",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0164219000105",
+   "model_id": "192883",
+   "cms_id": "338150",
+   "name": "Camera IP Ngoài trời 360 Độ 5MP Ezviz H8C Pro",
+   "model_name": "Camera IP Ngoài trời 360 Độ 5MP Ezviz H8C Pro",
+   "variant": null,
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-5mp-ezviz-h8c-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000105-thumb530-20261116-e4dbfb0c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1120000,
+   "original": 1700000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 5MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Báo động đèn và còi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1120000,
+     "original": 1700000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4968,
+   "sold": "Đã bán 5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0166479000006",
+   "model_id": "192922",
+   "cms_id": "329242",
+   "name": "Camera IP 360 Độ 4MP EZVIZ TY7 Dual",
+   "model_name": "Camera IP 360 Độ 4MP EZVIZ TY7 Dual",
+   "variant": null,
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-4mp-ezviz-ty7-dual",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000006-thumb530-20261116-d0a30af3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1150000,
+   "original": 1590000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 4MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz và 5 GHz",
+    "SD ≤512GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1150000,
+     "original": 1590000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2235,
+   "sold": "Đã bán 2,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0166479000029",
+   "model_id": "192938",
+   "cms_id": "359303",
+   "name": "Camera IP 360 Độ 3MP IMOU Ranger Dual Pro S2XEP-6M0S",
+   "model_name": "Camera IP 360 Độ IMOU Ranger Dual Pro S2XEP-6M0S",
+   "variant": "3 MP",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-3mp-imou-ranger-dual-pro-s2xep-6m0s",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000029-thumb530-20261116-802568a2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1590000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "2 mắt 3MP+3MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz và 5 GHz",
+    "SD ≤512GB",
+    "Phát hiện thú cưng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1590000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5284,
+   "sold": "Đã bán 5,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-3mp-imou-ranger-dual-pro-s2xep-6m0s",
+       "codes": [
+        "0166479000029"
+       ]
+      },
+      {
+       "name": "5 MP",
+       "url": "camera-giam-sat/camera-ip-360-do-5mp-imou-ranger-dual-pro-ipc-s2xep-10m0s",
+       "codes": [
+        "0166479000030"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "code": "0164219000099",
+   "model_id": "192920",
+   "cms_id": "335126",
+   "name": "Camera IP Ngoài trời 360 Độ 5MP TP-Link Tapo C530WS",
+   "model_name": "Camera IP Ngoài trời 360 Độ TP-Link Tapo C520WS",
+   "variant": "5 MP",
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-5mp-tp-link-tapo-c530ws",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000099-thumb530-20261116-016bd0a8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1120000,
+   "original": 1700000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 4MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Phát hiện thú cưng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1120000,
+     "original": 1700000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9412,
+   "sold": "Đã bán 9,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "5 MP",
+       "url": "camera-giam-sat/camera-ip-ngoai-troi-360-do-5mp-tp-link-tapo-c530ws",
+       "codes": [
+        "0164219000099"
+       ]
+      },
+      {
+       "name": "4 MP",
+       "url": "camera-giam-sat/camera-ip-ngoai-troi-360-do-4mp-tp-link-tapo-c520ws",
+       "codes": [
+        "0166479000004"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "code": "0164219000085",
+   "model_id": "192866",
+   "cms_id": "327555",
+   "name": "Camera IP Ngoài Trời 360 độ 3MP EZVIZ H9C Dual",
+   "model_name": "Camera IP Ngoài Trời 360 độ EZVIZ H9C Dual",
+   "variant": "3 MP",
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-ezviz-h9c-dual",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000085-thumb530-20261116-3eba4122.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1440000,
+   "original": 2200000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Báo động đèn và còi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1440000,
+     "original": 2200000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4175,
+   "sold": "Đã bán 4,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "3 MP",
+       "url": "camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-ezviz-h9c-dual",
+       "codes": [
+        "0164219000085"
+       ]
+      },
+      {
+       "name": "5 MP",
+       "url": "camera-giam-sat/camera-ip-ngoai-troi-360-do-5mp-ezviz-h9c-dual",
+       "codes": [
+        "0166479000045"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "code": "0164219000112",
+   "model_id": "192890",
+   "cms_id": "340656",
+   "name": "Camera IP Ngoài Trời 360 độ 3MP TIANDY TC-H363N Dual",
+   "model_name": "Camera IP Ngoài Trời 360 độ 3MP TIANDY TC-H363N Dual",
+   "variant": null,
+   "brand": "Tiandy",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-tiandy-tc-h363n-dual",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000112-thumb530-20261116-6184bee1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1300000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1300000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 307,
+   "sold": "Đã bán 307",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0164219000106",
+   "model_id": "192884",
+   "cms_id": "339118",
+   "name": "Camera IP Ngoài Trời 360 Độ 4MP IMOU Cruiser Dual 2 Pro IPC-S7XFP-8U0WED",
+   "model_name": "Camera IP Ngoài Trời 360 Độ 4MP IMOU Cruiser Dual 2 Pro IPC-S7XFP-8U0WED",
+   "variant": null,
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-4mp-imou-cruiser-dual-2-pro-ipc-s7xfp-8u0wed",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000106-thumb530-20261116-b3aeb51c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1850000,
+   "original": 2490000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 4MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Phát hiện rào cản"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1850000,
+     "original": 2490000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1061,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0166479000059",
+   "model_id": "221892",
+   "cms_id": "369928",
+   "name": "Chân đế camera chữ L gắn tường",
+   "model_name": "Chân đế camera chữ L gắn tường",
+   "variant": "Trắng",
+   "brand": "Hãng Khác",
+   "url": "https://www.thegioididong.com/camera-giam-sat/chan-de-camera-chu-l-gan-tuong",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000059-thumb530-20261116-ff1d1107.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 40000,
+   "original": 50000,
+   "discount_pct": 20,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 40000,
+     "original": 50000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8525,
+   "sold": "Đã bán 8,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0166479000050",
+   "model_id": "210098",
+   "cms_id": "369598",
+   "name": "Camera IP 360 Độ 3MP IMOU Ranger 2 A32EP-L",
+   "model_name": "Camera IP 360 Độ IMOU Ranger 2 A32EP-L",
+   "variant": "Trắng",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-imou-ranger-2-a32ep-l",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000050-thumb530-20261116-63ffa0ee.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 500000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Phát hiện thú cưng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 500000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 375000,
+     "original": 500000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2074,
+   "sold": "Đã bán 2,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0164219000111",
+   "model_id": "192889",
+   "cms_id": "339751",
+   "name": "Camera IP 360 Độ 5MP IMOU Ranger 2C TA52P",
+   "model_name": "Camera IP 360 Độ 5MP IMOU Ranger 2C TA52P",
+   "variant": null,
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-5mp-imou-ranger-2c-ta52p",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000111-thumb530-20261116-3e47aa73.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 670000,
+   "original": 1100000,
+   "discount_pct": 39,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 5MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Phát hiện con người"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 670000,
+     "original": 1100000,
+     "discount_pct": 39,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9500,
+   "sold": "Đã bán 9,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0166479000054",
+   "model_id": "215989",
+   "cms_id": "369653",
+   "name": "Camera IP 3MP IMOU Cue 2E C32SP",
+   "model_name": "Camera IP IMOU Cue 2E C32SP",
+   "variant": "Trắng",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-imou-cue-2e-c32sp",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000054-thumb530-20261116-133f6bd8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz và 5 GHz",
+    "Phát hiện thú cưng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 450000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 350000,
+     "original": 450000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 542,
+   "sold": "Đã bán 541",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0164219000153",
+   "model_id": "216012",
+   "cms_id": "369659",
+   "name": "Camera IP Ngoài trời 360 Độ 3MP IMOU Cruiser SC IPC-K7FP-3H0WE",
+   "model_name": "Camera IP Ngoài trời 360 Độ IMOU Cruiser SC IPC-K7FP-3H0WE",
+   "variant": "Trắng",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-imou-cruiser-sc-ipc-k7fp-3h0we",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000153-thumb530-20261116-dde3d0e1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 950000,
+   "original": 1690000,
+   "discount_pct": 43,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 950000,
+     "original": 1690000,
+     "discount_pct": 43,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1099,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0166479000049",
+   "model_id": "210069",
+   "cms_id": "369294",
+   "name": "Camera IP 360 Độ 5MP IMOU Ranger 2C TA52P Pro",
+   "model_name": "Camera IP 360 Độ IMOU Ranger 2C TA52P Pro",
+   "variant": "Trắng",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-imou-ranger-2c-ta52p-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000049-thumb530-20261116-9bc8384e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 690000,
+   "original": 1100000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 5MP",
+    "Wi-Fi",
+    "2.4 GHz và 5 GHz",
+    "SD ≤512GB",
+    "Phát hiện thú cưng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 690000,
+     "original": 1100000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 809,
+   "sold": "Đã bán 809",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "0164219000128",
+   "model_id": "192902",
+   "cms_id": "362636",
+   "name": "Camera IP Ngoài trời 360 Độ 5MP IMOU Cruiser Dual 2 S7XEP-10M0WED",
+   "model_name": "Camera IP Ngoài trời 360 Độ 5MP IMOU Cruiser Dual 2 S7XEP-10M0WED",
+   "variant": null,
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-imou-cruiser-dual-2-s7xep-10m0wed",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000128-thumb530-20261116-54b7c700.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1800000,
+   "original": 2490000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 5MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Phát hiện rào cản"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1800000,
+     "original": 2490000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1342,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0164219000088",
+   "model_id": "192869",
+   "cms_id": "329520",
+   "name": "Camera IP Ngoài Trời 360 Độ 3MP 365 Selection OC1",
+   "model_name": "Camera IP Ngoài Trời 360 Độ 3MP 365 Selection OC1",
+   "variant": null,
+   "brand": "365 Selection",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-365-selection-oc1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000088-thumb530-20261116-c819f00a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 950000,
+   "discount_pct": 57,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Chống nước, bụi IP65"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 950000,
+     "discount_pct": 57,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 16902,
+   "sold": "Đã bán 16,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0166479000060",
+   "model_id": "224801",
+   "cms_id": "370808",
+   "name": "Camera IP 2MP Ezviz H1c",
+   "model_name": "Camera IP 2MP Ezviz H1c",
+   "variant": null,
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ezviz-h1c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000060-thumb530-20261116-d08231ce.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 430000,
+   "original": 650000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 2MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Phát hiện chuyển động"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 430000,
+     "original": 650000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 542,
+   "sold": "Đã bán 542",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0164219000124",
+   "model_id": "192898",
+   "cms_id": "357570",
+   "name": "Camera IP Ngoài trời 360 Độ 6MP IMOU Titan Pro IPC-U7LP-6V0NE",
+   "model_name": "Camera IP Ngoài trời 360 Độ 6MP IMOU Titan Pro IPC-U7LP-6V0NE",
+   "variant": null,
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-6mp-imou-titan-pro-ipc-u7lp-6v0ne",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000124-thumb530-20261116-8fec4ade.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1750000,
+   "original": 2590000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 6MP",
+    "Wi-Fi",
+    "2.4 GHz và 5 GHz",
+    "SD ≤512GB",
+    "Phát hiện rào cản"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1750000,
+     "original": 2590000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1396,
+   "sold": "Đã bán 1,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0166479100117",
+   "model_id": "294106",
+   "cms_id": "372468",
+   "name": "Camera IP 360 Độ 3MP Dahua DH-H3AE-L",
+   "model_name": "Camera IP 360 Độ 3MP Dahua DH-H3AE-L",
+   "variant": null,
+   "brand": "Dahua",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-3mp-dahua-dh-h3ae-l",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479100117-thumb530-20261116-6288a83f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 470000,
+   "original": 750000,
+   "discount_pct": 37,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Phát hiện thú cưng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 470000,
+     "original": 750000,
+     "discount_pct": 37,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-16T10:50:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 58,
+   "sold": "Đã bán 58",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0164219000151",
+   "model_id": "216005",
+   "cms_id": "369657",
+   "name": "Camera IP Ngoài trời 360 Độ 3MP IMOU Cruiser SE+ IPC-S31FEP",
+   "model_name": "Camera IP Ngoài trời 360 Độ IMOU Cruiser SE+ IPC-S31FEP",
+   "variant": "Trắng",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-imou-cruiser-se-ipc-s31fep",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000151-thumb530-20261116-c3a0e1d7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 950000,
+   "original": 1690000,
+   "discount_pct": 43,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "AI phát hiện chuyển động"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 950000,
+     "original": 1690000,
+     "discount_pct": 43,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 572,
+   "sold": "Đã bán 572",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0166479000043",
+   "model_id": "209248",
+   "cms_id": "368112",
+   "name": "Camera IP 360 Độ 4MP TIANDY TC-H620",
+   "model_name": "Camera IP 360 Độ 4MP TIANDY TC-H620",
+   "variant": null,
+   "brand": "Tiandy",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-tiandy-tc-h620",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000043-thumb530-20261116-7cdc2474.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": 690000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 100.000₫"
+   ],
+   "chips": [
+    "1 mắt 4MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": 690000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 100.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2271,
+   "sold": "Đã bán 2,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "0166479000008",
+   "model_id": "192923",
+   "cms_id": "329519",
+   "name": "Camera IP 360 Độ 5MP 365 Selection C2",
+   "model_name": "Camera IP 360 Độ 5MP 365 Selection C2",
+   "variant": null,
+   "brand": "365 Selection",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-5mp-365-selection-c2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000008-thumb530-20261116-fba21fad.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 900000,
+   "discount_pct": 55,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 5MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 900000,
+     "discount_pct": 55,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3311,
+   "sold": "Đã bán 3,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "0166479000048",
+   "model_id": "210058",
+   "cms_id": "369290",
+   "name": "Camera IP 360 Độ 8MP IMOU Ranger 2C TA82P Pro",
+   "model_name": "Camera IP 360 Độ IMOU Ranger 2C TA82P Pro",
+   "variant": "Trắng",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-imou-ranger-2c-ta82p-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0166479000048-thumb530-20261116-60a5449a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 820000,
+   "original": 1200000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 8MP",
+    "Wi-Fi",
+    "2.4 GHz và 5 GHz",
+    "SD ≤512GB",
+    "Phát hiện thú cưng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 820000,
+     "original": 1200000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 688,
+   "sold": "Đã bán 687",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "0164219000101",
+   "model_id": "192879",
+   "cms_id": "336250",
+   "name": "Camera IP Ngoài Trời 360 Độ 4MP Ezviz H90 Dual",
+   "model_name": "Camera IP Ngoài Trời 360 Độ 4MP Ezviz H90 Dual",
+   "variant": null,
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-4mp-ezviz-h90-dual",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000101-thumb530-20261116-40b419e6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1740000,
+   "original": 2250000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "2 mắt 4MP+4MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Chống nước, bụi IP65"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1740000,
+     "original": 2250000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1363,
+   "sold": "Đã bán 1,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0164219000154",
+   "model_id": "216011",
+   "cms_id": "369658",
+   "name": "Camera IP Ngoài trời 360 Độ 5MP IMOU Cruiser SC IPC-K7FP-5H0WE",
+   "model_name": "Camera IP Ngoài trời 360 Độ IMOU Cruiser SC IPC-K7FP-5H0WE",
+   "variant": "Trắng",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-imou-cruiser-sc-ipc-k7fp-5h0we",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000154-thumb530-20261116-dde3d0e1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1160000,
+   "original": 1790000,
+   "discount_pct": 35,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 5MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Chế độ riêng tư"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1160000,
+     "original": 1790000,
+     "discount_pct": 35,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 410,
+   "sold": "Đã bán 410",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "0166479000051",
+   "model_id": "215210",
+   "cms_id": "369599",
+   "name": "Camera IP 360 Độ 3MP IMOU Ranger 2 A32P Pro",
+   "model_name": "Camera IP 360 Độ IMOU Ranger 2 A32P Pro",
+   "variant": "Trắng",
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-360-do-imou-ranger-2-a32p-pro",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202607/camera-ip-360-do-imou-ranger-2-a32p-pro-thumb223829.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 550000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz và 5 GHz",
+    "SD ≤512GB",
+    "Phát hiện thú cưng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 550000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 430000,
+     "original": 550000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 310,
+   "sold": "Đã bán 310",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "0164219000104",
+   "model_id": "192882",
+   "cms_id": "336942",
+   "name": "Camera IP Ngoài Trời 360 Độ 3MP IMOU Cruiser 4G IPC-K7FP-3H0TE",
+   "model_name": "Camera IP Ngoài Trời 360 Độ 3MP IMOU Cruiser 4G IPC-K7FP-3H0TE",
+   "variant": null,
+   "brand": "Imou",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-3mp-imou-cruiser-4g-ipc-k7fp-3h0te",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000104-thumb530-20261116-2cc6a760.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": 1950000,
+   "discount_pct": 38,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "4G",
+    "SD ≤512GB",
+    "Báo động đèn và còi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": 1950000,
+     "discount_pct": 38,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1082,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "0164219000161",
+   "model_id": "224803",
+   "cms_id": "370809",
+   "name": "Camera IP Ngoài Trời 3MP Ezviz H3C 2K",
+   "model_name": "Camera IP Ngoài Trời 3MP Ezviz H3C 2K",
+   "variant": null,
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-ezviz-h3c-2k",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000161-thumb530-20261116-c9daf2a1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 850000,
+   "original": 1390000,
+   "discount_pct": 38,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 3MP",
+    "Wi-Fi",
+    "2.4 GHz",
+    "SD ≤512GB",
+    "Báo động đèn và còi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 850000,
+     "original": 1390000,
+     "discount_pct": 38,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 252,
+   "sold": "Đã bán 252",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "0164219000089",
+   "model_id": "203990",
+   "cms_id": "329528",
+   "name": "Camera IP Ngoài Trời 360 Độ 5MP 365 Selection OC2",
+   "model_name": "Camera IP Ngoài Trời 360 Độ 5MP 365 Selection OC2",
+   "variant": null,
+   "brand": "365 Selection",
+   "url": "https://www.thegioididong.com/camera-giam-sat/camera-ip-ngoai-troi-360-do-5mp-365-selection-oc2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164219000089-thumb530-20261116-b88e9c8c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": 950000,
+   "discount_pct": 52,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "1 mắt 5MP",
+    "LAN/Wi-Fi",
+    "2.4 GHz",
+    "SD ≤256GB",
+    "Chống nước, bụi IP65"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": 950000,
+     "discount_pct": 52,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2472,
+   "sold": "Đã bán 2,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0162899000152",
+   "model_id": "202070",
+   "cms_id": "367870",
+   "name": "Webcam 1MP Logitech HD C270",
+   "model_name": "Webcam 1MP Logitech HD C270",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/camera-giam-sat/webcam-logitech-hd-c270",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162899000152-thumb530-20261116-5bbffea8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 420000,
+   "original": 750000,
+   "discount_pct": 44,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "1 mắt 1MP"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 420000,
+     "original": 750000,
+     "discount_pct": 44,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 414,
+   "sold": "Đã bán 414",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

@@ -1,0 +1,2696 @@
+{
+ "slug": "den-nang-luong-mat-troi",
+ "name": "Đèn năng lượng mặt trời",
+ "cate_id": "58",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/den-nang-luong-mat-troi",
+ "total_on_site": 98,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0167060000050",
+   "model_id": "202011",
+   "cms_id": "367809",
+   "name": "Đèn kẹp năng lượng mặt trời cảm ứng Modi MD-SC-01",
+   "model_name": "Đèn kẹp năng lượng mặt trời cảm ứng Modi MD-SC-01",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-kep-nang-luong-mat-troi-cam-ung-modi-md-sc-01-18w",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14098/367809/den-kep-nang-luong-mat-troi-cam-ung-modi-md-sc-01-18w-thumb-639161653354540512-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 380000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chiếu sáng 2-4 giờ",
+    "Cảm biến chuyển động",
+    "Chống nước IP54",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 380000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 190000,
+     "original": 380000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 157,
+   "sold": "Đã bán 156",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0167060000047",
+   "model_id": "193344",
+   "cms_id": "366971",
+   "name": "Đèn pha năng lượng mặt trời Goneo GN-C300B-AJ",
+   "model_name": "Đèn pha năng lượng mặt trời Goneo GN-C300B-AJ 12W",
+   "variant": null,
+   "brand": "Goneo",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-goneo-gn-c300b-aj-12w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000047-thumb530-20261116-0bf0fd3d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1490000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1490000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1871,
+   "sold": "Đã bán 1,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0167060000019",
+   "model_id": "193318",
+   "cms_id": "363203",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT27-30-WH",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT27-30-WH",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt27-30-wh",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000019-thumb530-20261116-160ba150.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 350000,
+   "original": 500000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 350000,
+     "original": 500000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 75455,
+   "sold": "Đã bán 75,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0167060000113",
+   "model_id": "215208",
+   "cms_id": "369540",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT27-50-PRO",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT27-50-PRO",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt27-50-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000113-thumb530-20261116-6bbd2561.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": 790000,
+   "discount_pct": 43,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chống nước IP65"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": 790000,
+     "discount_pct": 43,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 19573,
+   "sold": "Đã bán 19,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0167060000007",
+   "model_id": "193307",
+   "cms_id": "361937",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT55-300-W",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT55-300-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt55-300-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000007-thumb530-20261116-1300b808.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1290000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP67",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1290000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 16708,
+   "sold": "Đã bán 16,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0167060000016",
+   "model_id": "193316",
+   "cms_id": "362364",
+   "name": "Đèn pha năng lượng mặt trời MODI MD-PT55-400-W",
+   "model_name": "Đèn pha năng lượng mặt trời MODI MD-PT55-400-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt55-400-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000016-thumb530-20261116-209ee36c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1390000,
+   "original": 1690000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP67",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1390000,
+     "original": 1690000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 7954,
+   "sold": "Đã bán 8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0167060000008",
+   "model_id": "193308",
+   "cms_id": "361938",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT55-600-W",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT55-600-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt55-600-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000008-thumb530-20261116-d03f68a3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP67",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6406,
+   "sold": "Đã bán 6,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0167060000028",
+   "model_id": "193325",
+   "cms_id": "365810",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT27-360-PRO",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT27-360-PRO",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt27-360-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000028-thumb530-20261116-998abac0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1390000,
+   "original": 1990000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1390000,
+     "original": 1990000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2837,
+   "sold": "Đã bán 2,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0167060000023",
+   "model_id": "193320",
+   "cms_id": "365799",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT58-360-PLUS",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT58-360-PLUS",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt58-360-plus",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000023-thumb530-20261116-27a1e217.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1490000,
+   "original": 1690000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1490000,
+     "original": 1690000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1265,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0167060000012",
+   "model_id": "193312",
+   "cms_id": "361975",
+   "name": "Đèn treo UFO năng lượng mặt trời Modi MD-UFO-88-400-D",
+   "model_name": "Đèn treo UFO năng lượng mặt trời Modi MD-UFO-88-400-D",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-treo-ufo-nang-luong-mat-troi-modi-md-ufo-88-400-d",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000012-thumb530-20261116-521e309e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": 1490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chế độ bật ban ngày",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": 1490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2256,
+   "sold": "Đã bán 2,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0167060000011",
+   "model_id": "193311",
+   "cms_id": "361974",
+   "name": "Đèn treo UFO năng lượng mặt trời Modi MD-UFO-88-300-D",
+   "model_name": "Đèn treo UFO năng lượng mặt trời Modi MD-UFO-88-300-D",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-treo-ufo-nang-luong-mat-troi-modi-md-ufo-88-300-d",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000011-thumb530-20261116-91a9f542.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1290000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chế độ bật ban ngày",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1290000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3141,
+   "sold": "Đã bán 3,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0167060000022",
+   "model_id": "193319",
+   "cms_id": "365798",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT58-240-PLUS",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT58-240-PLUS",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt58-240-plus",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000022-thumb530-20261116-d5ae14e6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1190000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1190000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2650,
+   "sold": "Đã bán 2,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0167060000104",
+   "model_id": "209107",
+   "cms_id": "368717",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT28-50-W WH",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT28-50-W WH",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt28-50-w-wh",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000104-thumb530-20261116-90106de2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 335000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 335000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 240000,
+     "original": 335000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 298,
+   "sold": "Đã bán 298",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0167060000046",
+   "model_id": "193343",
+   "cms_id": "366969",
+   "name": "Đèn pha năng lượng mặt trời Goneo GN-C350B-AS",
+   "model_name": "Đèn pha năng lượng mặt trời Goneo GN-C350B-AS 15W",
+   "variant": null,
+   "brand": "Goneo",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-goneo-gn-c350b-as-15w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000046-thumb530-20261116-f43b83fc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1290000,
+   "original": 1690000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1290000,
+     "original": 1690000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 634,
+   "sold": "Đã bán 634",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0167060000070",
+   "model_id": "209073",
+   "cms_id": "368683",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT27-80-W WH",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT27-80-W WH",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt27-80-w-wh",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000070-thumb530-20261116-d9c3d928.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 425000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 425000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 300000,
+     "original": 425000,
+     "discount_pct": 29,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 204,
+   "sold": "Đã bán 204",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0167060000006",
+   "model_id": "193306",
+   "cms_id": "361936",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT08-300-W",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT08-300-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt08-300-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000006-thumb530-20261116-04257250.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": 1490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": 1490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 568,
+   "sold": "Đã bán 567",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0167060000015",
+   "model_id": "193315",
+   "cms_id": "361935",
+   "name": "Đèn pha năng lượng mặt trời nhôm Modi MD-PT58-360-W",
+   "model_name": "Đèn pha năng lượng mặt trời nhôm Modi MD-PT58-360-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt58-360-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000015-thumb530-20261116-8c7fc22c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": 1490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP66",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": 1490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 665,
+   "sold": "Đã bán 664",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0167060000029",
+   "model_id": "193326",
+   "cms_id": "365804",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT27-240-PRO",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT27-240-PRO",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt27-240-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000029-thumb530-20261116-8c41848b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": 1490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": 1490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2843,
+   "sold": "Đã bán 2,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0167060000032",
+   "model_id": "193329",
+   "cms_id": "365813",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT59-500-W",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT59-500-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt59-500-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000032-thumb530-20261116-fec149de.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000,
+   "original": 2590000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2290000,
+     "original": 2590000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 500,
+   "sold": "Đã bán 500",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0167060000030",
+   "model_id": "193327",
+   "cms_id": "365811",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT59-300-W",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT59-300-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt59-300-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000030-thumb530-20261116-5be335b1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1490000,
+   "original": 1690000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1490000,
+     "original": 1690000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 666,
+   "sold": "Đã bán 666",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0167060000055",
+   "model_id": "208935",
+   "cms_id": "368136",
+   "name": "Đèn pha năng lượng mặt trời nhôm Hotwell HW-FL-05-200W",
+   "model_name": "Đèn pha năng lượng mặt trời nhôm Hotwell HW-FL-05-200W",
+   "variant": null,
+   "brand": "Hotwell",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-nhom-hotwell-hw-fl-05-200w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000055-thumb530-20261116-61cc344a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1290000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chống nước IP66",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1290000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 147,
+   "sold": "Đã bán 147",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0167060000048",
+   "model_id": "193345",
+   "cms_id": "366972",
+   "name": "Đèn pha năng lượng mặt trời Goneo GN-C400B-AJ",
+   "model_name": "Đèn pha năng lượng mặt trời Goneo GN-C400B-AJ 18W",
+   "variant": null,
+   "brand": "Goneo",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-goneo-gn-c400b-aj-18w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000048-thumb530-20261116-0b9d9bfc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1490000,
+   "original": 1990000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1490000,
+     "original": 1990000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 398,
+   "sold": "Đã bán 398",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0167060000004",
+   "model_id": "193304",
+   "cms_id": "361933",
+   "name": "Đèn đường năng lượng mặt trời nhôm Modi MD-SLT30-600-W",
+   "model_name": "Đèn đường năng lượng mặt trời nhôm Modi MD-SLT30-600-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-nang-luong-mat-troi-modi-md-slt30-600-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000004-thumb530-20261116-13d93543.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000,
+   "original": 2590000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Cảm biến chuyển động",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2290000,
+     "original": 2590000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 451,
+   "sold": "Đã bán 451",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0167060000003",
+   "model_id": "193303",
+   "cms_id": "361931",
+   "name": "Đèn đường năng lượng mặt trời Modi nhôm MD-SLT31-600-W",
+   "model_name": "Đèn đường năng lượng mặt trời Modi nhôm MD-SLT31-600-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-nang-luong-mat-troi-modi-md-slt31-600-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000003-thumb530-20261116-74a2b195.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000,
+   "original": 2590000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2290000,
+     "original": 2590000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 647,
+   "sold": "Đã bán 647",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0167060000026",
+   "model_id": "193323",
+   "cms_id": "365803",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT97-500-W",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT97-500-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt97-500-w",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14098/365803/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt97-500-w-thumb-639123028434984555-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 349,
+   "sold": "Đã bán 349",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0167060000099",
+   "model_id": "209102",
+   "cms_id": "368712",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT27-30-W WH",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT27-30-W WH",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt27-30-w-wh",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000099-thumb530-20261116-8ae97ad7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 400000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 62,
+   "sold": "Đã bán 62",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0167060000057",
+   "model_id": "208939",
+   "cms_id": "368144",
+   "name": "Đèn pha năng lượng mặt trời nhôm Hotwell HW-FL-05-400W",
+   "model_name": "Đèn pha năng lượng mặt trời nhôm Hotwell HW-FL-05-400W",
+   "variant": null,
+   "brand": "Hotwell",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-nhom-hotwell-hw-fl-05-400w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000057-thumb530-20261116-bac7f87e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1690000,
+   "original": 1990000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chống nước IP66",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1690000,
+     "original": 1990000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 115,
+   "sold": "Đã bán 115",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0167060000049",
+   "model_id": "193346",
+   "cms_id": "366968",
+   "name": "Đèn pha năng lượng mặt trời Goneo GN-C600B-AS",
+   "model_name": "Đèn pha năng lượng mặt trời Goneo GN-C600B-AS 21W",
+   "variant": null,
+   "brand": "Goneo",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-goneo-gn-c600b-as-21w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000049-thumb530-20261116-7edfc4e2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000,
+   "original": 2590000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1990000,
+     "original": 2590000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 212,
+   "sold": "Đã bán 212",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0167060000031",
+   "model_id": "193328",
+   "cms_id": "365812",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT59-400-W",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT59-400-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt59-400-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000031-thumb530-20261116-a11c59fe.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 428,
+   "sold": "Đã bán 428",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0167060000027",
+   "model_id": "193324",
+   "cms_id": "365802",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT97-360-W",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT97-360-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt97-360-w",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14098/365802/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt97-360-w-thumb-639123020803837345-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1490000,
+   "original": 1790000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1490000,
+     "original": 1790000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 502,
+   "sold": "Đã bán 502",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0167060000025",
+   "model_id": "193322",
+   "cms_id": "365801",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT52-400-W",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT52-400-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt52-400-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000025-thumb530-20261116-95745d00.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1490000,
+   "original": 1690000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1490000,
+     "original": 1690000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 256,
+   "sold": "Đã bán 256",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0167060000034",
+   "model_id": "193331",
+   "cms_id": "365815",
+   "name": "Đèn ốp trần năng lượng mặt trời Modi MD-SCL88-200-W 10M",
+   "model_name": "Đèn ốp trần năng lượng mặt trời Modi MD-SCL88-200-W 10M",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-op-tran-nang-luong-mat-troi-modi-md-scl88-200-w-10m",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000034-thumb530-20261116-398f89d6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1290000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP64",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1290000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 190,
+   "sold": "Đã bán 190",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "0167060000005",
+   "model_id": "193305",
+   "cms_id": "361934",
+   "name": "Đèn pha năng lượng mặt trời nhôm Modi MD-PT58-240-W",
+   "model_name": "Đèn pha năng lượng mặt trời nhôm Modi MD-PT58-240-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt58-240-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000005-thumb530-20261116-87eca0a1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": 1490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP66",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": 1490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 393,
+   "sold": "Đã bán 393",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0167060000001",
+   "model_id": "193301",
+   "cms_id": "361927",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT27-400-W",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT27-400-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt27-400-w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000001-thumb530-20261116-97794831.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 375,
+   "sold": "Đã bán 375",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0167060000101",
+   "model_id": "209104",
+   "cms_id": "368714",
+   "name": "Đèn trụ cổng năng lượng mặt trời Modi MD-GFB-B WW",
+   "model_name": "Đèn trụ cổng năng lượng mặt trời Modi MD-GFB-B WW",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-tru-cong-nang-luong-mat-troi-modi-md-gfb-b-ww",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000101-thumb530-20261116-7c5a6998.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 495000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 495000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 325000,
+     "original": 495000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 31,
+   "sold": "Đã bán 31",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0167060000024",
+   "model_id": "193321",
+   "cms_id": "365800",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT52-300-W",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT52-300-W",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt52-300-w",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14098/365800/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt52-300-w-thumb-639123002405409041-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1250000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1250000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 362,
+   "sold": "Đã bán 362",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0167060000077",
+   "model_id": "209080",
+   "cms_id": "368690",
+   "name": "Đèn cắm cỏ năng lượng mặt trời Modi MD-SOLAR-H1032-2P WW",
+   "model_name": "Đèn cắm cỏ năng lượng mặt trời Modi MD-SOLAR-H1032-2P WW",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-cam-co-nang-luong-mat-troi-modi-md-solar-h1032-2p-ww",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/14098/368690/den-cam-co-nang-luong-mat-troi-modi-md-solar-h1032-2p-ww-thumb-639182255990757131-300x300.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 225000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 225000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 469,
+     "scenario": 4,
+     "price": 155000,
+     "original": 225000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9,
+   "sold": "Đã bán 9",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0167060000067",
+   "model_id": "209070",
+   "cms_id": "368680",
+   "name": "Đèn Tích Điện Mini Đa Năng MODI MD-SEL-D12 3C",
+   "model_name": "Đèn Tích Điện Mini Đa Năng MODI MD-SEL-D12 3C",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-tich-dien-nang-luong-mat-troi-modi-md-sel-d12-3c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000067-thumb530-20261116-9c07ceb2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 260000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nước IP54",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 260000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 95000,
+     "original": 260000,
+     "discount_pct": 63,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 171,
+   "sold": "Đã bán 170",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0167060000045",
+   "model_id": "193342",
+   "cms_id": "366970",
+   "name": "Đèn đường năng lượng mặt trời nhôm Goneo GN-A600C-AS",
+   "model_name": "Đèn đường năng lượng mặt trời nhôm Goneo GN-A600C-AS 21W",
+   "variant": null,
+   "brand": "Goneo",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-nang-luong-mat-troi-nhom-goneo-gn-a600c-as-21w",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14098/366970/den-duong-nang-luong-mat-troi-nhom-goneo-gn-a600c-as-21w-thumb-639144517410068776-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000,
+   "original": 2590000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1990000,
+     "original": 2590000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 126,
+   "sold": "Đã bán 126",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "0167060000033",
+   "model_id": "193330",
+   "cms_id": "365816",
+   "name": "Đèn ốp trần năng lượng mặt trời Modi MD-SCL88-300-W 10M",
+   "model_name": "Đèn ốp trần năng lượng mặt trời Modi MD-SCL88-300-W 10M",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-op-tran-nang-luong-mat-troi-modi-md-scl88-300-w-10m",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000033-thumb530-20261116-d05dc143.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1390000,
+   "original": 1690000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Chống nước IP64",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1390000,
+     "original": 1690000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 292,
+   "sold": "Đã bán 292",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "0167060000013",
+   "model_id": "193313",
+   "cms_id": "361941",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-STL28-300-W 3C",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-STL28-300-W 3C",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-stl28-300-w-3c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000013-thumb530-20261116-f9e2d782.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1760000,
+   "discount_pct": 43,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 8-12 giờ",
+    "Chế độ ngày mưa",
+    "Cảm biến chuyển động",
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1760000,
+     "discount_pct": 43,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 104,
+   "sold": "Đã bán 104",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "0167060000085",
+   "model_id": "209088",
+   "cms_id": "368698",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT97-30-W WH",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT97-30-W WH",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt97-30-w-wh",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000085-thumb530-20261116-014f0c5d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 405000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 405000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 469,
+     "scenario": 4,
+     "price": 280000.0,
+     "original": 405000.0,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 18,
+   "sold": "Đã bán 18",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0167060000066",
+   "model_id": "209069",
+   "cms_id": "368679",
+   "name": "Đèn hắt tường năng lượng mặt trời Modi MD-SOLAR-W7005 WW",
+   "model_name": "Đèn hắt tường năng lượng mặt trời Modi MD-SOLAR-W7005 WW",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-hat-tuong-nang-luong-mat-troi-modi-md-solar-w7005-ww",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000066-thumb530-20261116-d4c0823b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 320000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nước IP64",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 320000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 469,
+     "scenario": 4,
+     "price": 245000,
+     "original": 320000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5,
+   "sold": "Đã bán 5",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "0167060000053",
+   "model_id": "209013",
+   "cms_id": "368572",
+   "name": "Dây nối đèn năng lượng mặt trời 3M Modi 3M-2PIN",
+   "model_name": "Dây nối đèn năng lượng mặt trời 3M Modi 3M-2PIN",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/day-noi-den-nang-luong-mat-troi-3m-modi-3m-2pin",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000053-thumb530-20261116-c6f7dab1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 120000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 120000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 35,
+   "sold": "Đã bán 34",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "0167060000037",
+   "model_id": "193334",
+   "cms_id": "366544",
+   "name": "Đèn pha năng lượng mặt trời nhôm SUNTEK RP-300",
+   "model_name": "Đèn pha năng lượng mặt trời nhôm SUNTEK RP-300 19.52W",
+   "variant": null,
+   "brand": "SUNTEK",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-nhom-suntek-rp-300-19-52w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000037-thumb530-20261116-674a3660.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2590000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Chiếu sáng 10-12 giờ",
+    "Chống nước IP68",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2590000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 1490000,
+     "original": 2590000,
+     "discount_pct": 42,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 24,
+   "sold": "Đã bán 23",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "0167060000110",
+   "model_id": "209113",
+   "cms_id": "368723",
+   "name": "Đèn cắm cỏ năng lượng mặt trời Modi MD-SSL-01 WW",
+   "model_name": "Đèn cắm cỏ năng lượng mặt trời Modi MD-SSL-01 WW",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-cam-co-nang-luong-mat-troi-modi-md-ssl-01-ww",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000110-thumb530-20261116-09fe2ec8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 420000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 420000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 469,
+     "scenario": 4,
+     "price": 195000,
+     "original": 420000,
+     "discount_pct": 53,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "0167060000107",
+   "model_id": "209110",
+   "cms_id": "368720",
+   "name": "Đèn pha năng lượng mặt trời Modi MD-PT58-120-W WH",
+   "model_name": "Đèn pha năng lượng mặt trời Modi MD-PT58-120-W WH",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-pha-nang-luong-mat-troi-modi-md-pt58-120-w-wh",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000107-thumb530-20261116-cdb1a200.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 945000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 945000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 760000,
+     "original": 945000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0167060000102",
+   "model_id": "209105",
+   "cms_id": "368715",
+   "name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT27-50-T WH",
+   "model_name": "Đèn đường liền thể năng lượng mặt trời Modi MD-SLT27-50-T WH",
+   "variant": null,
+   "brand": "Modi",
+   "url": "https://www.thegioididong.com/den-nang-luong-mat-troi/den-duong-lien-the-nang-luong-mat-troi-modi-md-slt27-50-t-wh",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0167060000102-thumb530-20261116-c80669a7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 550000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nước IP65",
+    "Cảm biến ánh sáng"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 550000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 400000,
+     "original": 550000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 26,
+   "sold": "Đã bán 26",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <style>
+    html, body { margin:0; padding:0; background:#F2F4F7; font-family:Inter, sans-serif; color:#333333; -webkit-font-smoothing:antialiased; }
+    * { box-sizing:border-box; }
+    a { color:var(--zen-fg-link); text-decoration:none; } a:hover { color:var(--zen-brand-light); text-decoration:underline; }
+  </style>
+<link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/brand-override.css">
+</helmet>
+<div data-screen-label="Kịch bản mua hàng" style="max-width:1240px;margin:0 auto;padding:32px 20px 64px;display:flex;flex-direction:column;gap:32px">
+
+  <header style="display:flex;flex-direction:column;gap:12px">
+    <div style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg-accent);text-transform:uppercase">DMX Core Flow · Máy lạnh &amp; Tivi</div>
+    <h1 style="margin:0;font-size:36px;line-height:40px;font-weight:600;letter-spacing:-1.44px;text-wrap:pretty">Kịch bản mua hàng theo ngữ cảnh</h1>
+    <p style="margin:0;max-width:760px;font-size:16px;line-height:24px;color:var(--zen-fg-base);text-wrap:pretty">Core flow hiện đủ mọi tính năng. Mỗi kịch bản bắt đầu từ một điểm vào và một mức hiểu nhu cầu khác nhau, nên chỉ giữ những gì khách chưa biết.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:8px">
+      <div style="background:var(--zen-bg);border-radius:16px;padding:16px">
+        <div style="font-size:14px;line-height:20px;font-weight:600">Suy từ ngữ cảnh, không hỏi</div>
+        <div style="font-size:13px;line-height:19px;color:var(--zen-fg-base);margin-top:4px">Tín hiệu lấy từ câu tìm kiếm, bộ lọc trên URL, giỏ và lịch sử xem.</div>
+      </div>
+      <div style="background:var(--zen-bg);border-radius:16px;padding:16px">
+        <div style="font-size:14px;line-height:20px;font-weight:600">Đã biết thì ẩn hẳn</div>
+        <div style="font-size:13px;line-height:19px;color:var(--zen-fg-base);margin-top:4px">Chỉ ẩn công cụ trả lời đúng phần khách đã biết: biết HP thì ẩn chọn công suất, vẫn giữ tiền điện.</div>
+      </div>
+      <div style="background:var(--zen-bg);border-radius:16px;padding:16px">
+        <div style="font-size:14px;line-height:20px;font-weight:600">Mức rõ chỉ tăng</div>
+        <div style="font-size:13px;line-height:19px;color:var(--zen-fg-base);margin-top:4px">Chưa rõ → rõ một phần → rõ hết khi khách chọn thêm bộ lọc. Xoá lọc không hạ mức.</div>
+      </div>
+    </div>
+    <div style="font-size:13px;line-height:19px;color:var(--zen-fg-base)">Trong prototype: chọn kịch bản ở Tweaks (prop <code style="font-family:var(--zen-font-dev,monospace);font-size:12px">scenario</code>) hoặc nhấn ⌘/Ctrl + Z để mở bảng chọn ở góc dưới bên trái. Chọn kịch bản là đặt lại dữ liệu mẫu.</div>
+  </header>
+
+  <sc-for list="{{ groups }}" as="g" hint-placeholder-count="2">
+    <section style="display:flex;flex-direction:column;gap:12px">
+      <h2 style="margin:0;font-size:24px;line-height:32px;font-weight:600;letter-spacing:-0.72px">{{ g.label }}</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px">
+        <sc-for list="{{ g.items }}" as="s" hint-placeholder-count="5">
+          <article id="{{ s.id }}" style="background:var(--zen-bg);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="height:24px;padding:0 8px;border-radius:6px;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);font-size:12px;line-height:24px;font-weight:600;font-family:var(--zen-font-dev,monospace)">{{ s.code }}</span>
+              <span style="height:24px;padding:0 10px;border-radius:1000px;background:var(--zen-bg-pale);font-size:12px;line-height:24px;font-weight:500">{{ s.level }}</span>
+              <span style="height:24px;padding:0 10px;border-radius:1000px;background:var(--zen-bg-pale);font-size:12px;line-height:24px;color:var(--zen-fg-base)">Vào từ {{ s.entryLabel }}</span>
+            </div>
+            <div>
+              <h3 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px">{{ s.title }}</h3>
+              <p style="margin:4px 0 0;font-size:14px;line-height:20px;color:var(--zen-fg-base);text-wrap:pretty">{{ s.persona }}</p>
+            </div>
+            <ol style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:0">
+              <sc-for list="{{ s.steps }}" as="st" hint-placeholder-count="4">
+                <li style="display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px">
+                  <div style="display:flex;flex-direction:column;align-items:center">
+                    <span style="width:24px;height:24px;flex:none;border-radius:1000px;background:var(--zen-brand);color:#FFFFFF;font-size:12px;line-height:24px;font-weight:600;text-align:center">{{ st.n }}</span>
+                    <span style="flex:1;width:2px;min-height:8px;background:var(--zen-border-pale)"></span>
+                  </div>
+                  <div style="padding-bottom:12px">
+                    <div style="font-size:13px;line-height:24px;font-weight:600">{{ st.screen }}</div>
+                    <div style="font-size:13px;line-height:19px;color:var(--zen-fg-base);text-wrap:pretty">{{ st.text }}</div>
+                  </div>
+                </li>
+              </sc-for>
+            </ol>
+            <a href="{{ s.link }}" style="align-self:flex-start;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 16px;border-radius:1000px;background:var(--zen-bg-pale);font-size:13px;font-weight:600;color:var(--zen-fg)">Mở trong prototype →</a>
+          </article>
+        </sc-for>
+      </div>
+    </section>
+  </sc-for>
+
+  <section style="display:flex;flex-direction:column;gap:12px">
+    <div>
+      <h2 style="margin:0;font-size:24px;line-height:32px;font-weight:600;letter-spacing:-0.72px">Ma trận hiện / ẩn lúc vào luồng</h2>
+      <p style="margin:4px 0 0;font-size:14px;line-height:20px;color:var(--zen-fg-base)">Tính từ đúng luật prototype đang chạy. Khi khách chọn thêm bộ lọc, các ô "Hiện" có thể chuyển sang "Ẩn".</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <sc-for list="{{ legend }}" as="l" hint-placeholder-count="5"><span style="{{ l.style }}">{{ l.label }}</span></sc-for>
+    </div>
+    <div style="overflow-x:auto;background:var(--zen-bg);border-radius:20px;padding:8px">
+      <table style="border-collapse:separate;border-spacing:0;width:100%;min-width:980px;font-size:12px;line-height:16px">
+        <thead>
+          <tr>
+            <th style="text-align:left;padding:10px 12px;font-weight:600;position:sticky;left:0;background:var(--zen-bg);min-width:220px">Tính năng</th>
+            <sc-for list="{{ cols }}" as="c" hint-placeholder-count="10">
+              <th style="padding:10px 6px;font-weight:600;text-align:center;font-family:var(--zen-font-dev,monospace)"><a href="{{ c.href }}">{{ c.code }}</a></th>
+            </sc-for>
+          </tr>
+        </thead>
+        <tbody>
+          <sc-for list="{{ rows }}" as="r" hint-placeholder-count="16">
+            <tr>
+              <td style="padding:8px 12px;box-shadow:inset 0 1px 0 var(--zen-border-pale);position:sticky;left:0;background:var(--zen-bg)">
+                <div style="font-weight:500;color:var(--zen-fg)">{{ r.label }}</div>
+                <div style="color:var(--zen-fg-light)">{{ r.where }}</div>
+              </td>
+              <sc-for list="{{ r.cells }}" as="x" hint-placeholder-count="10">
+                <td style="padding:6px 4px;text-align:center;box-shadow:inset 0 1px 0 var(--zen-border-pale)"><span style="{{ x.style }}">{{ x.label }}</span></td>
+              </sc-for>
+            </tr>
+          </sc-for>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 2026-11-10: mục lục 32 kịch bản bán hàng PDP của DS ĐMX (dmx/scenario-data.js) — mỗi dòng mở trang PDP của SP thật đã gán, `?sc={key}` -->
+  <section data-id="scn-index" style="display:flex;flex-direction:column;gap:12px">
+    <div>
+      <h2 data-id="scn-index-title" style="margin:0;font-size:24px;line-height:32px;font-weight:600;letter-spacing:-0.72px">Kịch bản bán hàng trên trang chi tiết ({{ scnCount }})</h2>
+      <p style="margin:4px 0 0;font-size:14px;line-height:20px;color:var(--zen-fg-base);text-wrap:pretty">Theo DS ĐMX › Kịch bản PDP. Mỗi kịch bản gán vào 1 sản phẩm thật hợp ngành; giá xả kho, suất, mốc ngày, khoản giảm là số dựng.</p>
+      <a data-id="scn-index-hub-link" href="/flow/08-pdp-kich-ban-ban-hang/tong-quan" target="_top" style="display:inline-flex;align-items:center;min-height:36px;margin-top:8px;padding:0 14px;border-radius:1000px;background:var(--zen-brand);color:#FFFFFF;font-size:13px;line-height:18px;font-weight:600;text-decoration:none">Xem mọi kịch bản trên 1 canvas</a><!-- 2026-11-11 · 2026-11-22: Hub cũ đã gỡ → state Tổng quan của flow 08 -->
+    </div>
+    <sc-for list="{{ scnGroups }}" as="g" hint-placeholder-count="6">
+      <div data-id="{{ g.id }}" style="background:var(--zen-bg);border-radius:20px;padding:8px 16px 12px">
+        <h3 style="margin:8px 0 4px;font-size:16px;line-height:24px;font-weight:600">{{ g.label }} <span style="font-weight:400;color:var(--zen-fg-base)">· {{ g.n }}</span></h3>
+        <table style="width:100%;border-collapse:collapse;font-size:13px;line-height:18px">
+          <thead><tr style="text-align:left;color:var(--zen-fg-base)"><th style="padding:8px 8px 8px 0;font-weight:600">Kịch bản</th><th style="padding:8px;font-weight:600">Sản phẩm gán</th><th style="padding:8px 0;font-weight:600;text-align:right">Trang</th></tr></thead>
+          <tbody>
+            <sc-for list="{{ g.items }}" as="r" hint-placeholder-count="6">
+              <tr data-id="{{ r.id }}" style="box-shadow:inset 0 1px 0 var(--zen-border-pale)">
+                <td style="padding:8px 8px 8px 0;vertical-align:top"><div style="font-weight:500">{{ r.title }}</div><div style="font-size:12px;line-height:16px;color:var(--zen-fg-base);font-family:var(--zen-font-dev,monospace)">sc={{ r.key }}</div></td>
+                <td style="padding:8px;vertical-align:top;color:var(--zen-fg-base)">{{ r.product }}</td>
+                <td style="padding:8px 0;vertical-align:top;text-align:right"><a data-id="{{ r.linkId }}" href="{{ r.href }}" style="display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border-radius:1000px;background:var(--zen-bg-pale);font-size:12px;font-weight:600;color:var(--zen-fg-accent);white-space:nowrap;text-decoration:none">Mở PDP</a></td>
+              </tr>
+            </sc-for>
+          </tbody>
+        </table>
+      </div>
+    </sc-for>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { F: null };
+  componentDidMount() {
+    import(new URL('./flow-data.js', location.href).href).then((F) => this.setState({ F })).catch((e) => console.error('flow-data', e));
+    // 2026-11-10: mục lục kịch bản bán hàng PDP — tên SP lấy từ catalog
+    Promise.all([import(new URL('./scenario-data.js', location.href).href), import(new URL('./catalog-data.js', location.href).href)])
+      .then(([S, D]) => this.setState({ S, D })).catch((e) => console.error('scenario-data', e));
+  }
+  renderVals() {
+    const F = this.state.F;
+    const K = { show: ['Hiện', 'var(--zen-bg-pale)', 'var(--zen-fg)'], hide: ['Ẩn', 'transparent', 'var(--zen-fg-light)'],
+      part: ['Rút gọn', '#FFFAEB', '#B54708'], new: ['Thêm', 'var(--zen-bg-accent-subtle)', 'var(--zen-fg-accent)'], na: ['—', 'transparent', 'var(--zen-fg-placeholder)'] };
+    const pill = (k) => 'display:inline-block;min-width:56px;padding:3px 8px;border-radius:1000px;font-size:11px;line-height:16px;font-weight:600;background:' + K[k][1] + ';color:' + K[k][2] + (k === 'hide' ? ';box-shadow:inset 0 0 0 1px var(--zen-border)' : '');
+    const legend = Object.keys(K).filter((k) => k !== 'na').map((k) => ({ label: K[k][0], style: pill(k) }));
+    const S = this.state.S, D = this.state.D;
+    const scnGroups = !S || !D ? [] : S.SCENARIO_GROUPS.map(([gid, label]) => { const items = Object.entries(S.SCENARIOS).filter(([, d]) => d.group === gid).map(([key, d]) => {
+      const p = D.findProduct(d.pid); return { id: 'scn-index-row-' + key, linkId: 'scn-index-link-' + key, key, title: d.title, product: p ? p.name : d.pid,
+        href: '/DMX%20Core%20Flow%20v-pre-AI.dc.html#/pdp/' + d.pid + '?sc=' + key }; });
+      return { id: 'scn-index-group-' + gid, label, n: items.length, items }; });
+    const scnCount = scnGroups.reduce((a, g) => a + g.n, 0);
+    if (!F) return { groups: [], cols: [], rows: [], legend, scnGroups, scnCount };
+    const link = (id) => 'DMX Core Flow v-pre-AI.dc.html#/home?flow=' + id;
+    const item = (s) => ({ ...s, link: link(s.id), steps: s.steps.map(([screen, text], i) => ({ n: i + 1, screen, text })) });
+    const groups = [['may-lanh', 'Máy lạnh'], ['tivi', 'Tivi']].map(([c, label]) => ({ label, items: F.SCENARIOS.filter((s) => s.cate === c).map(item) }));
+    const cols = F.SCENARIOS.map((s) => ({ code: s.code, href: '#' + s.id }));
+    const rows = F.FEATURES.map((f) => ({ label: f.label, where: f.where, cells: F.SCENARIOS.map((s) => { const k = F.matrixCell(s.id, f); return { label: K[k][0], style: pill(k) }; }) }));
+    return { groups, cols, rows, legend, scnGroups, scnCount };
+  }
+}
+</script>
+</body>
+</html>

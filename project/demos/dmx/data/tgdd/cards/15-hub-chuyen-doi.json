@@ -1,0 +1,2533 @@
+{
+ "slug": "hub-chuyen-doi",
+ "name": "Hub, cáp kết nối",
+ "cate_id": "88",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/hub-chuyen-doi",
+ "total_on_site": 80,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0163345001097",
+   "model_id": "193527",
+   "cms_id": "366761",
+   "name": "Cáp HDMI 8K 2m Ugreen HD140 80403",
+   "model_name": "Cáp HDMI 8K 2m Ugreen HD140 80403",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-8k-2m-ugreen-hd140-80403",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001097-thumb530-20261116-8aba9b73.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 200000,
+   "original": 220000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 200000,
+     "original": 220000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 629,
+   "sold": "Đã bán 629",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0160014000500",
+   "model_id": "207551",
+   "cms_id": "310635",
+   "name": "Adapter chuyển đổi USB Type C 4 in 1 HyperDrive HD41",
+   "model_name": "Adapter chuyển đổi USB Type C 4 in 1 HyperDrive HD41",
+   "variant": null,
+   "brand": "Hyper",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/adapter-chuyen-doi-usb-type-c-4-in-1-hyperdrive-hd41",
+   "img": "https://cdn.tgdd.vn/Products/Images/12979/310635/adapter-chuyen-doi-usb-type-c-4-in-1-hyperdrive-hd41-thumb-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1665000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1665000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 74,
+   "sold": "Đã bán 70",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0163345001107",
+   "model_id": "193537",
+   "cms_id": "366771",
+   "name": "Cáp mạng LAN Cat 6 U/UTP 5m Ugreen NW102 20162",
+   "model_name": "Cáp mạng LAN Cat 6 U/UTP 5m Ugreen NW102 20162",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-mang-lan-cat-6-u-utp-5m-ugreen-nw102-20162",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001107-thumb530-20261116-6f584127.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 80000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 80000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 330,
+   "sold": "Đã bán 330",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0160014000536",
+   "model_id": "193477",
+   "cms_id": "326874",
+   "name": "Adapter chuyển đổi Type C 4 in 1 Xmobile DS606H",
+   "model_name": "Adapter chuyển đổi Type C 4 in 1 Xmobile DS606H",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/adapter-chuyen-doi-type-c-4-in-1-xmobile-ds606h",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000536-thumb530-20261116-3311e3fa.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 280000,
+   "original": 390000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 280000,
+     "original": 390000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 18987,
+   "sold": "Đã bán 19k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0160014000604",
+   "model_id": "193483",
+   "cms_id": "332254",
+   "name": "Adapter chuyển đổi Type C 5 in 1 Ugreen CM478 35580",
+   "model_name": "Adapter chuyển đổi Type C 5 in 1 Ugreen CM478 35580",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/adapter-chuyen-doi-type-c-5-in-1-ugreen-cm478-35580-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000604-thumb530-20261116-b2c7ba7f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 350000,
+   "original": 520000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 350000,
+     "original": 520000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 7197,
+   "sold": "Đã bán 7,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0163345000985",
+   "model_id": "193523",
+   "cms_id": "358674",
+   "name": "Cáp HDMI 4K 2m Ugreen HD104 10107",
+   "model_name": "Cáp HDMI 4K 2m Ugreen HD104 10107",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-4k-2m-ugreen-hd104-10107",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000985-thumb530-20261116-7e41561a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 100000,
+   "original": 140000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 100000,
+     "original": 140000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5297,
+   "sold": "Đã bán 5,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0160014000652",
+   "model_id": "193484",
+   "cms_id": "341471",
+   "name": "Adapter chuyển đổi Type C 5 in 1 Ugreen CM511 15596",
+   "model_name": "Adapter chuyển đổi Type C 5 in 1 Ugreen CM511 15596",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/adapter-chuyen-doi-type-c-5-in-1-ugreen-cm511-15596",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/12979/341471/adapter-chuyen-doi-type-c-5-in-1-ugreen-cm511-15596-thumb2-639117792098862195-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 350000,
+   "original": 520000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 350000,
+     "original": 520000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9070,
+   "sold": "Đã bán 9,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0160014000682",
+   "model_id": "193485",
+   "cms_id": "358692",
+   "name": "Adapter chuyển đổi Type C PD 6 in 1 Ugreen Uno CM888 35998",
+   "model_name": "Adapter chuyển đổi Type C PD 6 in 1 Ugreen Uno CM888 35998",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/adapter-chuyen-doi-type-c-pd-6-in-1-ugreen-uno-cm888-35998",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/12979/358692/adapter-chuyen-doi-type-c-pd-6-in-1-ugreen-uno-cm888-35998-thumb2-639136875481534809-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 690000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 690000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 897,
+   "sold": "Đã bán 896",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0163345000944",
+   "model_id": "193518",
+   "cms_id": "341476",
+   "name": "Cáp HDMI 4K 3m Ugreen HD104 10108",
+   "model_name": "Cáp HDMI 4K 3m Ugreen HD104 10108",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-4k-3m-ugreen-hd104-10108",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000944-thumb530-20261116-ab59dfd9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 125000,
+   "original": 160000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 125000,
+     "original": 160000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4811,
+   "sold": "Đã bán 4,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0163345000943",
+   "model_id": "193517",
+   "cms_id": "341475",
+   "name": "Cáp HDMI 4K 1.5m Ugreen HD104 60820",
+   "model_name": "Cáp HDMI 4K 1.5m Ugreen HD104 60820",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-4k-1-5m-ugreen-hd104-60820",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000943-thumb530-20261116-9e488908.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 95000,
+   "original": 120000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 95000,
+     "original": 120000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4259,
+   "sold": "Đã bán 4,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0163345000942",
+   "model_id": "193516",
+   "cms_id": "341474",
+   "name": "Cáp HDMI 4K 1.5m Ugreen HD101 10128",
+   "model_name": "Cáp HDMI 4K 1.5m Ugreen HD101 10128",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-4k-1-5m-ugreen-hd101-10128",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000942-thumb530-20261116-38bec364.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 110000,
+   "original": 120000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 110000,
+     "original": 120000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3004,
+   "sold": "Đã bán 3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0160014000683",
+   "model_id": "193486",
+   "cms_id": "358693",
+   "name": "Adapter chuyển đổi Type C PD 6 in 1 Ugreen CM512 45000",
+   "model_name": "Adapter chuyển đổi Type C PD 6 in 1 Ugreen CM512 45000",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/adapter-chuyen-doi-type-c-pd-6-in-1-ugreen-cm512-45000",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000683-thumb530-20261116-9fd6dad5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 750000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 750000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 921,
+   "sold": "Đã bán 921",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0162831000351",
+   "model_id": "200505",
+   "cms_id": "203759",
+   "name": "Cáp chuyển đổi Type C - 3.5mm Apple",
+   "model_name": "Cáp chuyển đổi Type-C sang 3.5mm Apple MU7E2 Trắng",
+   "variant": "Trắng",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-chuyen-doi-type-c-sang-35mm-apple-mu7e2-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162831000351-thumb530-20261116-ee0ef870.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 290000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 290000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4695,
+   "sold": "Đã bán 4,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0163345000948",
+   "model_id": "193522",
+   "cms_id": "341480",
+   "name": "Cáp Type C - HDMI 4K 1.5m Ugreen MM142 50570",
+   "model_name": "Cáp Type C - HDMI 4K 1.5m Ugreen MM142 50570",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-type-c-hdmi-4k-1-5m-ugreen-mm142-50570",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000948-thumb530-20261116-01e6c7d4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 998,
+   "sold": "Đã bán 998",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0163345001096",
+   "model_id": "193526",
+   "cms_id": "366760",
+   "name": "Cáp HDMI 4K 1m Ugreen HD101 10115",
+   "model_name": "Cáp HDMI 4K 1m Ugreen HD101 10115",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-4k-1m-ugreen-hd101-10115",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001096-thumb530-20261116-38bec364.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 90000,
+   "original": 100000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 90000,
+     "original": 100000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 671,
+   "sold": "Đã bán 671",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0163345001098",
+   "model_id": "193528",
+   "cms_id": "366762",
+   "name": "Cáp HDMI 8K 5m Ugreen HD140 80405",
+   "model_name": "Cáp HDMI 8K 5m Ugreen HD140 80405",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-8k-5m-ugreen-hd140-80405",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001098-thumb530-20261116-8aba9b73.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 385000,
+   "original": 450000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 385000,
+     "original": 450000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 379,
+   "sold": "Đã bán 379",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0163345000987",
+   "model_id": "193525",
+   "cms_id": "358676",
+   "name": "Cáp HDMI 8K 3m Ugreen HD140 80404",
+   "model_name": "Cáp HDMI 8K 3m Ugreen HD140 80404",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-8k-3m-ugreen-hd140-80404",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000987-thumb530-20261116-c14ae806.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 265000,
+   "original": 280000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 265000,
+     "original": 280000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 542,
+   "sold": "Đã bán 542",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0163345001149",
+   "model_id": "233900",
+   "cms_id": "371758",
+   "name": "Cáp Type C - Displayport 8K 2m Ugreen CM556 25158",
+   "model_name": "Cáp Type C - Displayport 8K 2m Ugreen CM556 25158",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-type-c-displayport-8k-2m-ugreen-cm556-25158",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202609/cap-type-c-displayport-8k-2m-ugreen-cm556-25158-thumb115913.webp",
+   "frame_img": null,
+   "video": null,
+   "price": 500000,
+   "original": 550000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 500000,
+     "original": 550000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 61,
+   "sold": "Đã bán 61",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0163345000946",
+   "model_id": "193520",
+   "cms_id": "341478",
+   "name": "Cáp HDMI 8K 1m Ugreen HD140 80401",
+   "model_name": "Cáp HDMI 8K 1m Ugreen HD140 80401",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-8k-1m-ugreen-hd140-80401",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000946-thumb530-20261116-8aba9b73.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 135000,
+   "original": 180000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 135000,
+     "original": 180000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1158,
+   "sold": "Đã bán 1,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0163345001104",
+   "model_id": "193534",
+   "cms_id": "366768",
+   "name": "Cáp mạng LAN Cat 6 U/UTP 1m Ugreen NW102 20159",
+   "model_name": "Cáp mạng LAN Cat 6 U/UTP 1m Ugreen NW102 20159",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-mang-lan-cat-6-u-utp-1m-ugreen-nw102-20159",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001104-thumb530-20261116-6f584127.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 40000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 40000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 224,
+   "sold": "Đã bán 224",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0163345001099",
+   "model_id": "193529",
+   "cms_id": "366763",
+   "name": "Cáp chuyển đổi USB Type C to HDMI 4K 10 cm Ugreen CM297 70444",
+   "model_name": "Cáp chuyển đổi USB Type C to HDMI 4K 10 cm Ugreen CM297 70444",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-chuyen-doi-usb-type-c-to-hdmi-4k-10-cm-cm297-70444",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001099-thumb530-20261116-b776506f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 290000,
+   "original": 380000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 290000,
+     "original": 380000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 204,
+   "sold": "Đã bán 204",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0163345001101",
+   "model_id": "193531",
+   "cms_id": "366765",
+   "name": "Cáp Displayport 8K 2m Ugreen DP120 25905",
+   "model_name": "Cáp Displayport 8K 2m Ugreen DP120 25905",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-displayport-8k-2m-ugreen-dp120-25905",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001101-thumb530-20261116-05ea5fdf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 220000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 220000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 207,
+   "sold": "Đã bán 207",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0163345000986",
+   "model_id": "193524",
+   "cms_id": "358675",
+   "name": "Cáp HDMI 8K 1.5m Ugreen HD140 80402",
+   "model_name": "Cáp HDMI 8K 1.5m Ugreen HD140 80402",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-8k-1-5m-ugreen-hd140-80402",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000986-thumb530-20261116-c14ae806.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 180000,
+   "original": 200000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 180000,
+     "original": 200000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 571,
+   "sold": "Đã bán 571",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0163345001105",
+   "model_id": "193535",
+   "cms_id": "366769",
+   "name": "Cáp mạng LAN Cat 6 U/UTP 2m Ugreen NW102 20160",
+   "model_name": "Cáp mạng LAN Cat 6 U/UTP 2m Ugreen NW102 20160",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-mang-lan-cat-6-u-utp-2m-ugreen-nw102-20160",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001105-thumb530-20261116-6f584127.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 50000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 50000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 308,
+   "sold": "Đã bán 308",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0163345001100",
+   "model_id": "193530",
+   "cms_id": "366764",
+   "name": "Cáp Displayport 4K 1.5m Ugreen DP102 10245",
+   "model_name": "Cáp Displayport 4K 1.5m Ugreen DP102 10245",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-displayport-4k-1-5m-ugreen-dp102-10245",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001100-thumb530-20261116-ded5f761.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 170000,
+   "original": 190000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 170000,
+     "original": 190000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 271,
+   "sold": "Đã bán 271",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0163345000945",
+   "model_id": "193519",
+   "cms_id": "341477",
+   "name": "Cáp HDMI 4K 5m Ugreen HD118 40412",
+   "model_name": "Cáp HDMI 4K 5m Ugreen HD118 40412",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-4k-5m-ugreen-hd118-40412",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000945-thumb530-20261116-ed8b0402.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 280000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 280000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1984,
+   "sold": "Đã bán 2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0160014000684",
+   "model_id": "193487",
+   "cms_id": "358695",
+   "name": "Adapter chuyển đổi Type C PD 11 in 1  Ugreen Revodok CM639 45520",
+   "model_name": "Adapter chuyển đổi Type C PD 11 in 1 Ugreen Revodok CM639 45520",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/adapter-chuyen-doi-type-c-pd-11-in-1-ugreen-revodok-cm639-45520",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000684-thumb530-20261116-48e158b2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000,
+   "original": 1100000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 890000,
+     "original": 1100000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 358,
+   "sold": "Đã bán 357",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0163345001106",
+   "model_id": "193536",
+   "cms_id": "366770",
+   "name": "Cáp mạng LAN Cat 6 U/UTP 3m Ugreen NW102 20161",
+   "model_name": "Cáp mạng LAN Cat 6 U/UTP 3m Ugreen NW102 20161",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-mang-lan-cat-6-u-utp-3m-ugreen-nw102-20161",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001106-thumb530-20261116-6f584127.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 60000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 60000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 214,
+   "sold": "Đã bán 214",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0163345001103",
+   "model_id": "193533",
+   "cms_id": "366767",
+   "name": "Cáp âm thanh quang Optical 3m Ugreen AV108 10541",
+   "model_name": "Cáp âm thanh quang Optical 3m Ugreen AV108 10541",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-am-thanh-quang-optical-3m-ugreen-av108-10541",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001103-thumb530-20261116-0a3a95c7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 200000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 200000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 80,
+   "sold": "Đã bán 80",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0160014000762",
+   "model_id": "203007",
+   "cms_id": "364457",
+   "name": "Hub chuyển đổi Type-C 13 in 1 Hyperdrive HD134",
+   "model_name": "Hub chuyển đổi Type-C 13 in 1 Hyperdrive HD134 Xám",
+   "variant": null,
+   "brand": "Hyper",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-13-in-1-hyperdrive-hd134",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000762-thumb530-20261116-7f05ab4c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4190000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 4190000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1715000.0,
+     "original": 4190000.0,
+     "discount_pct": 59,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0163345001102",
+   "model_id": "193532",
+   "cms_id": "366766",
+   "name": "Cáp âm thanh quang Optical 1.5m Ugreen AV108 10542",
+   "model_name": "Cáp âm thanh quang Optical 1.5m Ugreen AV108 10542",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-am-thanh-quang-optical-1-5m-ugreen-av108-10542",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001102-thumb530-20261116-0a3a95c7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 84,
+   "sold": "Đã bán 84",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0163345000947",
+   "model_id": "193521",
+   "cms_id": "341479",
+   "name": "Cáp HDMI 8K 1.5m Ugreen HD135 70320",
+   "model_name": "Cáp HDMI 8K 1.5m Ugreen HD135 70320",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/cap-hdmi-8k-1-5m-ugreen-hd135-70320",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000947-thumb530-20261116-04f70739.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 280000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 280000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 440,
+   "sold": "Đã bán 440",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "0160014000766",
+   "model_id": "193496",
+   "cms_id": "364461",
+   "name": "Hub chuyển đổi Type-C 3 in 1 Hyperdrive HD259A-GREY",
+   "model_name": "Hub chuyển đổi Type-C 3 in 1 Hyperdrive HD259A-GREY",
+   "variant": null,
+   "brand": "Hyper",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-3-in-1-hyperdrive-hd259a-grey",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000766-thumb530-20261116-f484059c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1390000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1390000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 555000.0,
+     "original": 1390000.0,
+     "discount_pct": 60,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0160014000562",
+   "model_id": "193481",
+   "cms_id": "327462",
+   "name": "Adapter chuyển đổi Type C 8 in 1 HyperDrive Next HD4004",
+   "model_name": "Adapter chuyển đổi Type C 8 in 1 HyperDrive Next HD4004",
+   "variant": null,
+   "brand": "Hyper",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/adapter-chuyen-doi-type-c-8-in-1-hyperdrive-next-hd4004",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000562-thumb530-20261116-481a2d4d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1890000,
+   "original": 2895000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1890000,
+     "original": 2895000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 56,
+   "sold": "Đã bán 56",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0160014000561",
+   "model_id": "193480",
+   "cms_id": "327460",
+   "name": "Adapter chuyển đổi Type C 7 in 1 HyperDrive Next HD4003",
+   "model_name": "Adapter chuyển đổi Type C 7 in 1 HyperDrive Next HD4003",
+   "variant": null,
+   "brand": "Hyper",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/adapter-chuyen-doi-type-c-7-in-1-hyperdrive-next-hd4003",
+   "img": "https://cdn.tgdd.vn/Products/Images/12979/327460/adapter-chuyen-doi-type-c-7-in-1-hyperdrive-next-hd4003-thumb-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 2355000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 2355000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 143,
+   "sold": "Đã bán 143",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0160014000559",
+   "model_id": "193478",
+   "cms_id": "327455",
+   "name": "Adapter chuyển đổi Type C 4 in 1 HyperDrive Next HD4001",
+   "model_name": "Adapter chuyển đổi Type C 4 in 1 HyperDrive Next HD4001",
+   "variant": null,
+   "brand": "Hyper",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/adapter-chuyen-doi-type-c-4-in-1-hyperdrive-next-hd4001",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000559-thumb530-20261116-a4dac1ce.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1290000,
+   "original": 1665000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1290000,
+     "original": 1665000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 109,
+   "sold": "Đã bán 109",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0160014000757",
+   "model_id": "209619",
+   "cms_id": "364470",
+   "name": "Hub chuyển đổi Type-C 10 in 1 Hyperdrive HD392-SL",
+   "model_name": "Hub chuyển đổi Type-C 10 in 1 Hyperdrive HD392-SL Bạc",
+   "variant": null,
+   "brand": "Hyper",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-10-in-1-hyperdrive-hd392-sl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000757-thumb530-20261116-8d5d84c1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3150000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3150000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1575000.0,
+     "original": 3150000.0,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0160014000756",
+   "model_id": "209618",
+   "cms_id": "364469",
+   "name": "Hub chuyển đổi Type-C 10 in 1 Hyperdrive HD392-GR",
+   "model_name": "Hub chuyển đổi Type-C 10 in 1 Hyperdrive HD392-GR Xám",
+   "variant": null,
+   "brand": "Hyper",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-10-in-1-hyperdrive-hd392-gr",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000756-thumb530-20261116-79ab297b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3150000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3150000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1575000.0,
+     "original": 3150000.0,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0160014000775",
+   "model_id": "209617",
+   "cms_id": "364468",
+   "name": "Hub chuyển đổi Type-C 6 in 1 Hyperdrive HD34A8",
+   "model_name": "Hub chuyển đổi Type-C 6 in 1 Hyperdrive HD34A8 Trắng",
+   "variant": null,
+   "brand": "Hyper",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-6-in-1-hyperdrive-hd34a8",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000775-thumb530-20261116-f79c0136.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2090000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2090000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 975000.0,
+     "original": 2090000.0,
+     "discount_pct": 53,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "0160014000832",
+   "model_id": "208729",
+   "cms_id": "366624",
+   "name": "Hub chuyển đổi Type C 7 in 1 Mazer M-Ai-Hub72-GY",
+   "model_name": "Hub chuyển đổi Type C 7 in 1 Mazer M-Ai-Hub72-GY",
+   "variant": null,
+   "brand": "Mazer",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-7-in-1-mazer-m-ai-hub72-gy",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/12979/366624/hub-chuyen-doi-type-c-7-in-1-mazer-m-ai-hub72-gy-thumb-639154950610480179-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1990000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1590000.0,
+     "original": 1990000.0,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "0160014000830",
+   "model_id": "208728",
+   "cms_id": "366623",
+   "name": "Hub chuyển đổi Type C 6 in 1 Mazer M-Ai-Hub71-GY",
+   "model_name": "Hub chuyển đổi Type C 6 in 1 Mazer M-Ai-Hub71-GY",
+   "variant": null,
+   "brand": "Mazer",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-6-in-1-mazer-m-ai-hub71-gy",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000830-thumb530-20261116-3c2d9e32.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1850000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1850000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1570000.0,
+     "original": 1850000.0,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "0160014000829",
+   "model_id": "208727",
+   "cms_id": "366622",
+   "name": "Hub chuyển đổi Type C 5 in 1 Mazer M-Ai-Hub70-GY",
+   "model_name": "Hub chuyển đổi Type C 5 in 1 Mazer M-Ai-Hub70-GY",
+   "variant": null,
+   "brand": "Mazer",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-5-in-1-mazer-m-ai-hub70-gy",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/12979/366622/hub-chuyen-doi-type-c-5-in-1-mazer-m-ai-hub70-gy-thumb-639154946689535518-300x300.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1590000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1590000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1350000.0,
+     "original": 1590000.0,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0160014000846",
+   "model_id": "208697",
+   "cms_id": "366495",
+   "name": "Hub chuyển đổi Type-C 4 in 1 Mazer M-UC2MULTI6040",
+   "model_name": "Hub chuyển đổi Type-C 4 in 1 Mazer M-UC2MULTI6040",
+   "variant": null,
+   "brand": "Mazer",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-4-in-1-mazer-m-uc2multi6040",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000846-thumb530-20261116-1f8335f0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 990000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 740000.0,
+     "original": 990000.0,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "0160014000845",
+   "model_id": "208696",
+   "cms_id": "366494",
+   "name": "Hub chuyển đổi Type-C 4 in 1 Mazer M-UC2MULTI6000",
+   "model_name": "Hub chuyển đổi Type-C 4 in 1 Mazer M-UC2MULTI6000",
+   "variant": null,
+   "brand": "Mazer",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-usb-4-in-1-mazer-m-uc2multi6000",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000845-thumb530-20261116-e74a19c7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 690000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 690000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 515000.0,
+     "original": 690000.0,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "0160014000848",
+   "model_id": "208695",
+   "cms_id": "366493",
+   "name": "Hub chuyển đổi Type-C 8 in 1 Mazer M-UC2MULTI8200-BK",
+   "model_name": "Hub chuyển đổi Type-C 8 in 1 Mazer M-UC2MULTI8200-BK",
+   "variant": null,
+   "brand": "Mazer",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-8-in-1-mazer-m-uc2multi8200-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000848-thumb530-20261116-50fb7368.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1865000,
+     "original": 2490000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "0160014000835",
+   "model_id": "208694",
+   "cms_id": "366492",
+   "name": "Hub chuyển đổi Type-C 8 in 1 Mazer M-UC2MULTI7007-BK",
+   "model_name": "Hub chuyển đổi Type-C 8 in 1 Mazer M-UC2MULTI7007-BK",
+   "variant": null,
+   "brand": "Mazer",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-8-in-1-mazer-m-uc2multi7007-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000835-thumb530-20261116-4a2bf239.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2290000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1600000.0,
+     "original": 2290000.0,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "0160014000833",
+   "model_id": "208693",
+   "cms_id": "366491",
+   "name": "Hub chuyển đổi Type-C 7 in 1 Mazer M-UC2MULTI8100-BK",
+   "model_name": "Hub chuyển đổi Type-C 7 in 1 Mazer M-UC2MULTI8100-BK",
+   "variant": null,
+   "brand": "Mazer",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-7-in-1-mazer-m-uc2multi8100-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000833-thumb530-20261116-96964ec6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1790000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1250000.0,
+     "original": 1790000.0,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0160014000831",
+   "model_id": "208692",
+   "cms_id": "366490",
+   "name": "Hub chuyển đổi Type-C 6 in 1 Mazer M-UC2MULTI8000-BK",
+   "model_name": "Hub chuyển đổi Type-C 6 in 1 Mazer M-UC2MULTI8000-BK",
+   "variant": null,
+   "brand": "Mazer",
+   "url": "https://www.thegioididong.com/hub-chuyen-doi/hub-chuyen-doi-type-c-6-in-1-mazer-m-uc2multi8000-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160014000831-thumb530-20261116-2fc905e1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1590000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1590000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1110000.0,
+     "original": 1590000.0,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

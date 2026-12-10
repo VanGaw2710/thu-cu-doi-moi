@@ -1,0 +1,99 @@
+/* Điện Máy Xanh — px-resolved scales.
+   fig-tokens.css carries the Figma Variables as UNITLESS floats (the file's own
+   format). These are the same numbers with units attached, so they can be used
+   directly in CSS without calc(). Values are verbatim from the .fig. */
+:root {
+  /* Corner radius — "Standard" mode. Action controls are fully pilled (1000). */
+  --zen-radius-2xs: 2px;
+  --zen-radius-xs: 4px;
+  --zen-radius-sm: 8px;
+  --zen-radius-base: 12px;
+  --zen-radius-lg: 16px;
+  --zen-radius-xl: 20px;
+  --zen-radius-2xl: 24px;
+  --zen-radius-3xl: 28px;
+  --zen-radius-giant: 32px;
+  --zen-radius-xgiant: 36px;
+  --zen-radius-pill: 1000px;
+  --zen-radius-input-sm: 8px;
+  --zen-radius-input-md: 12px;
+  --zen-radius-input-lg: 16px;
+
+  /* Spacing — gap ramp */
+  --zen-gap-3xs: 2px;
+  --zen-gap-2xs: 4px;
+  --zen-gap-xs: 8px;
+  --zen-gap-sm: 12px;
+  --zen-gap-md: 16px;
+  --zen-gap-lg: 24px;
+  --zen-gap-xl: 32px;
+  --zen-gap-2xl: 40px;
+  --zen-gap-3xl: 48px;
+  --zen-gap-giant: 64px;
+  --zen-gap-xgiant: 88px;
+  --zen-gap-2xgiant: 144px;
+
+  /* Spacing — padding ramp (note: 20px "large" sits between 16 and 24) */
+  --zen-pad-3xs: 2px;
+  --zen-pad-2xs: 4px;
+  --zen-pad-xs: 8px;
+  --zen-pad-sm: 12px;
+  --zen-pad-md: 16px;
+  --zen-pad-lg: 20px;
+  --zen-pad-xl: 24px;
+  --zen-pad-2xl: 32px;
+  --zen-pad-3xl: 40px;
+  --zen-pad-4xl: 48px;
+
+  /* Global dimension ramp (zen-dm-*) — control heights, avatar sizes, etc. */
+  --zen-dm-2: 2px;  --zen-dm-4: 4px;  --zen-dm-8: 8px;  --zen-dm-12: 12px;
+  --zen-dm-16: 16px; --zen-dm-20: 20px; --zen-dm-24: 24px; --zen-dm-28: 28px;
+  --zen-dm-32: 32px; --zen-dm-36: 36px; --zen-dm-40: 40px; --zen-dm-44: 44px;
+  --zen-dm-48: 48px; --zen-dm-52: 52px; --zen-dm-56: 56px; --zen-dm-60: 60px;
+  --zen-dm-64: 64px; --zen-dm-68: 68px; --zen-dm-72: 72px; --zen-dm-76: 76px;
+  --zen-dm-80: 80px; --zen-dm-84: 84px; --zen-dm-88: 88px; --zen-dm-92: 92px;
+  --zen-dm-96: 96px; --zen-dm-100: 100px; --zen-dm-112: 112px; --zen-dm-128: 128px;
+  --zen-dm-144: 144px; --zen-dm-160: 160px; --zen-dm-184: 184px; --zen-dm-200: 200px;
+  --zen-dm-240: 240px;
+
+  /* Icon sizes */
+  --zen-icon-sm: 16px;
+  --zen-icon-base: 24px;
+  --zen-icon-md: 20px;
+  --zen-icon-lg: 32px;
+  --zen-icon-nav-mobile: 28px;
+
+  /* Control heights (Button / Input / Chip / Segmented / Tag / Badge) */
+  --zen-control-2xs: 24px;
+  --zen-control-xs: 32px;
+  --zen-control-sm: 40px;
+  --zen-control-md: 48px;
+  --zen-control-lg: 56px;
+  --zen-control-xl: 64px;
+
+  /* Emphasis — the file's one "weight" axis, shared by type and borders */
+  --zen-weight-regular: 400;
+  --zen-weight-medium: 500;
+  --zen-weight-bold: 600;
+  --zen-border-active: 2px;
+  --zen-border-hairline: 1px;
+
+  /* Breakpoints & grid */
+  --zen-viewport-desktop: 1512px;
+  --zen-viewport-tablet: 744px;
+  --zen-viewport-mobile: 390px;
+  --zen-margin-comfortable: 24px;
+  --zen-margin-small: 20px;
+  --zen-gutter: 16px;
+  --zen-modal-padding: 24px;
+  --zen-sidebar-width: 280px;
+  --zen-sidebar-width-small: 240px;
+
+  /* Elevation — the three-step shadow system from the Effect / Shadow page */
+  --zen-shadow-basic: 0px 1px 1px 0px rgba(0,0,0,0.04);
+  --zen-shadow-secondary: 0px 0px 2px 0px rgba(0,0,0,0.04), 0px 1px 4px -2px rgba(0,0,0,0.12), 0px 4px 8px -4px rgba(0,0,0,0.12);
+  --zen-shadow-tertiary: 0px 12px 32px -16px rgba(0,0,0,0.12), 0px 8px 24px -16px rgba(0,0,0,0.04);
+
+  /* Focus ring — one ring for every interactive component */
+  --zen-focus-ring: 0 0 0 3px var(--color-focus-accent-subtle);
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/typography.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/base.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+</helmet>
+<div data-screen-label="Explore" data-id="catalog-explore" style="max-width:1280px;margin:0 auto;padding:8px 16px 0;display:flex;flex-direction:column;gap:16px;font-family:Inter,sans-serif;color:var(--zen-fg)">
+  <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Breadcrumbs" items="{{ crumbs }}" hint-size="100%,24px"></x-import>
+
+  <sc-if value="{{ isTivi }}" hint-placeholder-val="{{ true }}">
+  <section data-id="catalog-explore-hero" onClick="{{ goListing }}" role="link" tabindex="0" aria-label="Giảm giá đến 37% — mua Tivi to chỉ từ 4 triệu" style="cursor:pointer;display:block;aspect-ratio:3/1;width:100%;border-radius:{{ bannerR }};overflow:hidden;background:var(--zen-brand-deep)">
+    <img src="/assets/78fe5adaf3396c27-2172.webp" alt="Điện máy Xanh — Giảm giá đến 37%, mua Tivi to chỉ từ 4 triệu" style="display:block;width:100%;height:100%;object-fit:cover">
+  </section>
+  </sc-if>
+  <sc-if value="{{ notTivi }}" hint-placeholder-val="{{ false }}">
+  <section data-id="catalog-explore-hero" onClick="{{ goListing }}" role="link" tabindex="0" style="cursor:pointer;background:var(--zen-brand-ink);color:#fff;border-radius:{{ bannerR }};padding:24px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;min-height:180px;position:relative;overflow:hidden">
+    <div style="position:absolute;right:-30px;bottom:-60px;width:220px;height:220px;border-radius:50%;background:var(--zen-brand);opacity:.35"></div>
+    <div style="position:relative;max-width:62%">
+      <div style="font-size:40px;line-height:44px;font-weight:600;letter-spacing:-1.6px">{{ heroHeadline }}</div>
+      <div style="font-size:14px;line-height:20px;margin-top:8px;opacity:.9">{{ heroSub }}</div>
+    </div>
+    <span style="position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 18px;border-radius:1000px;background:#fff;color:var(--zen-brand-ink);font-size:14px;font-weight:600;flex:none">{{ heroCta }}</span>
+  </section>
+  </sc-if>
+
+  <section data-id="catalog-explore-title-section">
+    <h1 style="margin:0;font-size:24px;line-height:32px;font-weight:600;letter-spacing:-0.72px">{{ cate.heroTitle }}</h1>
+    <p style="margin:4px 0 0;font-size:14px;line-height:20px;color:var(--zen-fg-base)">{{ cate.heroSubtitle }}</p>
+  </section>
+
+  <section data-id="catalog-explore-tabbar" class="dmx-noscroll" style="display:grid;grid-auto-flow:column;grid-auto-columns:minmax(96px,calc((100% - 40px)/6));gap:8px;overflow-x:auto">
+    <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="2">
+      <button onClick="{{ t.go }}" aria-disabled="{{ t.disabled }}" aria-current="{{ t.current }}" style="{{ t.style }}" style-hover="{{ t.hover }}">
+        <div style="width:100%;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;border-radius:12px;overflow:hidden"><img src="{{ t.img }}" alt="{{ t.label }}" style="{{ t.imgStyle }}"></div>
+        <span style="{{ t.labelStyle }}">{{ t.label }}</span>
+      </button>
+    </sc-for>
+  </section>
+
+  <section data-id="catalog-explore-brands-section">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px"><h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px">Thương hiệu nổi bật</h2><a href="{{ listingHref }}" style="font-size:13px;font-weight:500;min-height:44px;display:inline-flex;align-items:center">Xem tất cả</a></div>
+    <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ false }}">
+      <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px">
+        <sc-for list="{{ brands }}" as="b" hint-placeholder-count="4">
+          <button data-id="catalog-explore-brand-card" onClick="{{ b.go }}" style="{{ b.style }}" style-hover="box-shadow:var(--zen-shadow-secondary)">
+            <div><div style="font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.5px">{{ b.brand }}</div><div style="font-size:12px;line-height:16px;color:var(--zen-fg-base);margin-top:2px">{{ b.sub }}</div></div>
+            <span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:1000px;background:var(--zen-fg);color:#fff;font-size:13px;font-weight:500;align-self:flex-start">Mua ngay</span>
+          </button>
+        </sc-for>
+      </div>
+    </sc-if>
+    <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ true }}">
+      <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:8px">
+        <sc-for list="{{ brands }}" as="b" hint-placeholder-count="4">
+          <button data-id="catalog-explore-brand-card" onClick="{{ b.go }}" style="{{ b.style }}" style-hover="box-shadow:var(--zen-shadow-secondary)">
+            <div><div style="font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.5px">{{ b.brand }}</div><div style="font-size:12px;line-height:16px;color:var(--zen-fg-base);margin-top:2px">{{ b.sub }}</div></div>
+            <span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:1000px;background:var(--zen-fg);color:#fff;font-size:13px;font-weight:500;align-self:flex-start">Mua ngay</span>
+          </button>
+        </sc-for>
+      </div>
+    </sc-if>
+  </section>
+
+  <section data-id="catalog-explore-featured-section">
+    <div style="position:sticky;top:var(--dmx-hdr-h,56px);z-index:5;background:var(--zen-bg-alt);padding:4px 0;display:flex;align-items:center;justify-content:space-between;margin-bottom:4px"><h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px">Sản phẩm nổi bật</h2><a href="{{ listingHref }}" style="font-size:13px;font-weight:500;min-height:44px;display:inline-flex;align-items:center">Xem tất cả</a></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(max(160px,calc((100% - 60px) / 6)),1fr));gap:12px">
+      <sc-for list="{{ featured }}" as="p" hint-placeholder-count="6"><dc-import name="DMXProductCard" product="{{ p }}" app="{{ app }}" show-edge="{{ true }}" section="explore-featured" hint-size="100%,360px"></dc-import></sc-for>
+    </div>
+  </section>
+
+  <section data-id="catalog-explore-services-section" style="background-color:#0086e5;background-image:url(/assets/876529da62c8a55f-1248.webp);background-repeat:no-repeat;background-position:center top;background-size:auto 100%;color:#fff;border-radius:24px;padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+    <div><h2 style="margin:0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px">Dịch vụ Thợ Điện Máy Xanh</h2><p style="margin:4px 0 0;font-size:14px;line-height:20px;color:#fff;opacity:.9">Chúng tôi mang đến giải pháp toàn diện cho ngôi nhà bạn, từ lắp đặt, bảo dưỡng đến sửa chữa thiết bị điện máy với cam kết về chất lượng và sự tận tâm.</p></div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <sc-for list="{{ servicesA }}" as="s" hint-placeholder-count="2">
+        <div style="display:flex;align-items:center;gap:10px;padding:12px;border-radius:16px;background:var(--zen-bg);color:var(--zen-fg);aspect-ratio:4/1;overflow:hidden">
+          <span style="display:inline-flex;flex:none;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ s.icon }}" size="24" hint-size="24px,24px"></x-import></span>
+          <div><div style="font-size:14px;line-height:20px;font-weight:600">{{ s.title }}</div><div style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">{{ s.desc }}</div></div>
+        </div>
+      </sc-for>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <sc-for list="{{ servicesB }}" as="s" hint-placeholder-count="2">
+        <div style="display:flex;align-items:center;gap:10px;padding:12px;border-radius:16px;background:var(--zen-bg);color:var(--zen-fg);aspect-ratio:4/1;overflow:hidden">
+          <span style="display:inline-flex;flex:none;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ s.icon }}" size="24" hint-size="24px,24px"></x-import></span>
+          <div><div style="font-size:14px;line-height:20px;font-weight:600">{{ s.title }}</div><div style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">{{ s.desc }}</div></div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section data-id="catalog-explore-needs-section">
+    <h2 style="margin:0 0 8px;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px">Nhu cầu người dùng</h2>
+    <div style="display:grid;grid-template-columns:{{ needsCols }};gap:{{ needsGap }}">
+      <sc-for list="{{ needs }}" as="n" hint-placeholder-count="4">
+        <button data-id="catalog-explore-need-card" onClick="{{ n.go }}" style="{{ n.style }}" style-hover="box-shadow:var(--zen-shadow-secondary)">
+          <div style="font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px;max-width:80%">{{ n.label }}</div>
+          <span style="display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:1000px;background:#fff;color:var(--zen-brand-ink);font-size:13px;font-weight:600;align-self:flex-start">{{ n.cta }}<x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconArrowRightLine" size="16" hint-size="16px,16px"></x-import></span>
+        </button>
+      </sc-for>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;app&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;App&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const { app } = this.props; if (!app || !app.D) return {};
+    const D = app.D, slug = app.route.params[0], cate = D.CATE_MAP[slug] || D.CATES[0], go = app.go;
+    const prods = cate.products, listingHref = '#/listing/' + cate.slug;
+    const maxDiscount = prods.length ? Math.max(...prods.map((p) => p.discount)) : 0, minPrice = prods.length ? Math.min(...prods.map((p) => p.price)) : 0;
+    const tabBase = 'display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:96px;min-height:76px;padding:10px 16px;border:0;border-radius:16px;cursor:pointer;font-size:13px;font-weight:500;white-space:nowrap;flex:none;'; const tabIcon = (s) => (s && D.CATE_MAP[s] ? D.CATE_MAP[s].icon : 'IconPackageLine');
+    // Cùng layout ô danh mục trang chủ (ảnh 4:3 + nhãn 14px). Chỉ ngành đang xem active + bấm được.
+    // Ngành chưa có ảnh (Máy chiếu, Khung treo) ẩn tới khi có ảnh (PM 25/09).
+    const TAB_IMG = { 'Tivi': 'cate-tivi', 'Máy lạnh': 'cate-may-lanh', 'Tủ lạnh': 'cate-tu-lanh', 'Máy giặt': 'cate-may-giat', 'Máy lọc nước': 'cate-may-loc-nuoc-v3', 'Loa - Âm thanh': 'cate-loa-v2' };
+    const tileBase = 'display:flex;flex-direction:column;align-items:center;gap:6px;padding:0;border:0;outline:0;border-radius:12px;color:var(--zen-fg);font-family:Inter,sans-serif;';
+    const lblBase = 'font-size:14px;line-height:18px;text-align:center;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;';
+    const imgOf = (label) => 'width:100%;height:100%;object-fit:cover;display:block' + (label === 'Tivi' ? ';transform:scale(.78);transform-origin:center bottom' : label === 'Máy lạnh' ? ';transform:scale(.8);transform-origin:center top' : '');
+    const tabs = [{ label: cate.label, current: 'page', disabled: false, img: dmxAsset((TAB_IMG[cate.label] || 'cate-tivi') + '.png', 128) /* 2026-11-24 tăng tốc */, imgStyle: imgOf(cate.label),
+        style: tileBase + 'background:transparent;cursor:pointer', hover: 'background:var(--zen-bg-subtle)', labelStyle: lblBase, go: () => go(listingHref) },
+      ...cate.relatedTabs.filter((t) => TAB_IMG[t.label]).map((t) => ({ label: t.label, current: 'false', disabled: true, img: dmxAsset(TAB_IMG[t.label] + '.png', 128), imgStyle: imgOf(t.label),
+        style: tileBase + 'background:transparent;cursor:default', hover: 'background:transparent', labelStyle: lblBase, go: () => {} }))];
+    const inCate = D.sortProducts(prods, 'bestsell');
+    const featured12 = inCate.length >= 12 ? inCate.slice(0, 12) : [...inCate, ...[...D.ALL_PRODUCTS].filter((x) => x.cate !== cate.slug).sort((a, b) => b.sold - a.sold).slice(0, 12 - inCate.length)];
+    const tints = ['rgb(236,245,255)', 'rgb(227,243,252)', 'rgb(238,250,240)', 'rgb(255,248,230)'];
+    const brandNames = [...new Set([...prods].sort((a, b) => b.sold - a.sold).map((p) => p.brand))].slice(0, 4);
+    const brands = brandNames.map((b, i) => { const n = prods.filter((p) => p.brand === b); return { brand: b, sub: n.length + ' model đang bán · từ ' + D.trieu(Math.min(...n.map((p) => p.price))), go: () => go(listingHref + '?brand=' + encodeURIComponent(b)),
+      style: 'display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-height:120px;padding:16px;border:0;border-radius:20px;text-align:left;cursor:pointer;color:var(--zen-fg);background:' + tints[i % 4] }; });
+    const needs = cate.needTabs.filter((n) => n.slug !== 'oled').map((n, i) => ({ label: n.label, cta: n.cta, go: () => go(listingHref + '?need=' + n.slug), style: 'display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:180px;padding:16px;border:0;border-radius:20px;text-align:left;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--zen-brand-ink),var(--zen-brand-pressed))' }));
+    const mob = !(this.props.app && this.props.app.isDesktop);
+    return { B: window.dmxBrand, /* 2026-11-25: lớp thương hiệu (brand.js) — template đọc {{ B.name }}… */
+      bannerR: mob ? '12px' : '24px', needsCols: mob ? 'minmax(0,1fr)' : 'repeat(2,minmax(0,1fr))', needsGap: mob ? '8px' : '12px',
+      app, isTivi: cate.slug === 'tivi', notTivi: cate.slug !== 'tivi', isDesktop: app.isDesktop, isMobile: !app.isDesktop, cate, crumbs: D.breadcrumbTrail(cate.slug, null, 'explore'), goListing: () => go(listingHref), listingHref,
+      heroHeadline: prods.length ? 'Giảm đến ' + maxDiscount + '%' : cate.label, heroSub: prods.length ? prods.length + ' model ' + cate.lower + ' đang bán · từ ' + D.trieu(minPrice) : 'Đang cập nhật sản phẩm', heroCta: 'Xem tất cả ' + cate.lower,
+      tabs, brands, featured: featured12,
+      servicesA: [{ icon: 'IconTool01Line', title: 'Thương hiệu Thợ ĐMX', desc: 'Đội ngũ chuyên nghiệp' }, { icon: 'IconRefreshCw01Line', title: 'Đổi trả 15 ngày', desc: 'Lỗi nhà sản xuất' }],
+      servicesB: [{ icon: 'IconPackageLine', title: 'Giao lắp miễn phí', desc: 'Tận nhà trong 24h' }, { icon: 'IconShieldTickLine', title: 'Bảo hành chính hãng', desc: '24 tháng, có tận nhà' }],
+      needs,
+    };
+  }
+}
+</script>
+</body>
+</html>

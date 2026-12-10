@@ -1,0 +1,747 @@
+{
+ "slug": "den-thong-minh",
+ "name": "Đèn thông minh",
+ "cate_id": "59",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/den-thong-minh",
+ "total_on_site": 14,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0160079000033",
+   "model_id": "193347",
+   "cms_id": "358467",
+   "name": "Đèn bàn Led thông minh HyperWork Luna 24W HPW-DL01-WHT",
+   "model_name": "Đèn bàn Led thông minh HyperWork Luna HPW-DL01-WHT",
+   "variant": null,
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-ban-led-thong-minh-hyperwork-luna-hpw-dl01-wht",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7075/358467/den-ban-led-thong-minh-hyperwork-luna-hpw-dl01-wht-thumb-638979380278504006-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1290000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống ánh sáng xanh",
+    "Công suất 24W",
+    "2 bóng LED",
+    "2 chế độ sáng",
+    "Điều khiển không dây"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1290000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 152,
+   "sold": "Đã bán 152",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0160079000037",
+   "model_id": "193351",
+   "cms_id": "358805",
+   "name": "Đèn đọc sách Led thông minh Xiaomi Magnetic Reading Light Bar 5W",
+   "model_name": "Đèn đọc sách Led thông minh Xiaomi Magnetic Reading Light Bar",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-doc-sach-led-thong-minh-xiaomi-magnetic-reading-light-bar",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7075/358805/den-doc-sach-led-thong-minh-xiaomi-magnetic-reading-light-bar-thumb-638985623595593743-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 320000,
+   "original": 500000,
+   "discount_pct": 36,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống ánh sáng xanh",
+    "Công suất 5W",
+    "60 bóng LED"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 320000,
+     "original": 500000,
+     "discount_pct": 36,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 261,
+   "sold": "Đã bán 261",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0160079000039",
+   "model_id": "193352",
+   "cms_id": "359807",
+   "name": "Đèn treo màn hình Led thông minh Xiaomi Mi Computer Monitor Light Bar 5W",
+   "model_name": "Đèn treo màn hình Led thông minh Xiaomi Mi Computer Monitor Light Bar",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-treo-man-hinh-led-thong-minh-xiaomi-monitor-light-bar",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7075/359807/den-treo-man-hinh-led-thong-minh-xiaomi-monitor-light-bar-thumb-639004622427194194-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1050000,
+   "original": 1590000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống ánh sáng xanh",
+    "Công suất 5W",
+    "80 bóng LED",
+    "Điều khiển không dây"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1050000,
+     "original": 1590000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 232,
+   "sold": "Đã bán 231",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0160079000036",
+   "model_id": "193350",
+   "cms_id": "358804",
+   "name": "Đèn bàn Led thông minh Xiaomi Desk Lamp 7.5W Lite",
+   "model_name": "Đèn bàn Led thông minh Xiaomi Desk Lamp Lite",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-ban-led-thong-minh-xiaomi-desk-lamp-lite",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7075/358804/den-ban-led-thong-minh-xiaomi-desk-lamp-lite-thumb-638985604706439484-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 500000,
+   "original": 690000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống ánh sáng xanh",
+    "Công suất 7.5W",
+    "74 bóng LED"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 500000,
+     "original": 690000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 247,
+   "sold": "Đã bán 247",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0160079000049",
+   "model_id": "193354",
+   "cms_id": "364610",
+   "name": "Đèn ngủ thông minh Xiaomi Mi Bedside Lamp 2",
+   "model_name": "Đèn ngủ thông minh Xiaomi Mi Bedside Lamp 2",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-ngu-thong-minh-xiaomi-mi-bedside-lamp-2",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14099/364610/den-ngu-thong-minh-xiaomi-mi-bedside-lamp-2-thumb-639102229050781072-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000,
+   "original": 1290000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Giảm nhấp nháy",
+    "Công suất 9W",
+    "18 bóng LED",
+    "16 triệu màu",
+    "Điều khiển giọng nói"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 890000,
+     "original": 1290000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 103,
+   "sold": "Đã bán 103",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0160079000035",
+   "model_id": "193349",
+   "cms_id": "358803",
+   "name": "Đèn bàn thông minh Xiaomi Mi Led Desk Lamp 9W 1S",
+   "model_name": "Đèn bàn thông minh Xiaomi Mi Led Desk Lamp 1S",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-ban-thong-minh-xiaomi-mi-led-desk-lamp-1s",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7075/358803/den-ban-thong-minh-xiaomi-mi-led-desk-lamp-1s-thumb-638985458376430674-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 850000,
+   "original": 1290000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Giảm nhấp nháy",
+    "Công suất 9W",
+    "42 bóng LED",
+    "2 chế độ sáng",
+    "Điều khiển giọng nói"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 850000,
+     "original": 1290000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 338,
+   "sold": "Đã bán 338",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0160079000066",
+   "model_id": "201969",
+   "cms_id": "368097",
+   "name": "Đèn bàn Led thông minh Xiaomi Flexible Rechargeable Lamp",
+   "model_name": "Đèn bàn Led thông minh Xiaomi Flexible Rechargeable Lamp",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-ban-led-thong-minh-xiaomi-flexible-rechargeable-lamp",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14099/368097/den-ban-led-thong-minh-xiaomi-flexible-rechargeable-lamp-thumb-639168576520533780-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 530000,
+   "original": 750000,
+   "discount_pct": 29,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống ánh sáng xanh",
+    "Công suất 3.5W",
+    "12 bóng LED",
+    "4 chế độ sáng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 530000,
+     "original": 750000,
+     "discount_pct": 29,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 63,
+   "sold": "Đã bán 63",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0160079000034",
+   "model_id": "193348",
+   "cms_id": "358469",
+   "name": "Đèn bàn Led thông minh HyperWork Nova 15W HPW-DL02-WHT",
+   "model_name": "Đèn bàn Led thông minh HyperWork Nova HPW-DL02-WHT",
+   "variant": null,
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-ban-led-thong-minh-hyperwork-nova-hpw-dl02-wht",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7075/358469/den-ban-led-thong-minh-hyperwork-nova-hpw-dl02-wht-thumb-638979407693353047-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000,
+   "original": 590000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống ánh sáng xanh",
+    "Công suất 15W",
+    "2 bóng LED"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 490000,
+     "original": 590000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 149,
+   "sold": "Đã bán 149",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0160079000112",
+   "model_id": "223787",
+   "cms_id": "370751",
+   "name": "Đèn treo màn hình Led thông minh Hyperwork HPW-LB01-BLK Light Bar",
+   "model_name": "Đèn treo màn hình Led thông minh Hyperwork HPW-LB01-BLK Light Bar",
+   "variant": null,
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-treo-man-hinh-led-thong-minh-hyperwork-hpw-lb01-blk-light-bar",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202609/den-treo-man-hinh-led-thong-minh-hyperwork-hpw-lb01-blk-light-bar-thumb-639229555667383757-600x600141914.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 850000,
+   "original": 1090000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 850000,
+     "original": 1090000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 35,
+   "sold": "Đã bán 35",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0160079000104",
+   "model_id": "209776",
+   "cms_id": "369158",
+   "name": "Đèn Livestream Magnetic Cổ Vịt Gắn Điện Thoại 2W 400mAh Ulanzi M10",
+   "model_name": "Đèn Livestream Magnetic Cổ Vịt Gắn Điện Thoại 2W 400mAh Ulanzi M10 Đen",
+   "variant": null,
+   "brand": "Ulanzi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-livestream-magnetic-co-vit-gan-dien-thoai-2w-400mah-ulanzi-m10",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14099/369158/den-livestream-magnetic-co-vit-gan-dien-thoai-2w-400mah-ulanzi-m10-thumb-639191929534030671-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 260000,
+   "original": 350000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Công suất 2W"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 260000,
+     "original": 350000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 33,
+   "sold": "Đã bán 33",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0160079000100",
+   "model_id": "210019",
+   "cms_id": "369348",
+   "name": "Đèn Livestream LED RGB Full Color 120 Bóng 5W 3100mAh Ulanzi VL120RG",
+   "model_name": "Đèn Livestream LED RGB Full Color 120 Bóng 5W 3100mAh Ulanzi VL120RG",
+   "variant": null,
+   "brand": "Ulanzi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-livestream-led-rgb-full-color-120-bong-5w-3100mah-ulanzi-vl120rg",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202607/den-livestream-led-rgb-full-color-120-bong-5w-3100mah-ulanzi-vl120rg-thumb-639196256009636588212947.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 700000,
+   "original": 850000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Công suất 5W",
+    "120 bóng LED",
+    "Đổi màu RGB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 700000,
+     "original": 850000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5,
+   "sold": "Đã bán 5",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0160079000040",
+   "model_id": "193353",
+   "cms_id": "359878",
+   "name": "Đèn bàn thông minh Xiaomi Led Desk Lamp 2 10W",
+   "model_name": "Đèn bàn thông minh Xiaomi Led Desk Lamp 2",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-ban-thong-minh-xiaomi-led-desk-lamp-2",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7075/359878/den-ban-thong-minh-xiaomi-led-desk-lamp-2-thumb-639005297781476177-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1170000,
+   "original": 1590000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống ánh sáng xanh",
+    "Công suất 10W",
+    "112 bóng LED",
+    "2 chế độ sáng",
+    "Điều khiển giọng nói"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1170000,
+     "original": 1590000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 259,
+   "sold": "Đã bán 259",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0160079000103",
+   "model_id": "209775",
+   "cms_id": "369157",
+   "name": "Đèn Livestream Magnetic Gắn Điện Thoại 2W 500mAh Ulanzi LM21",
+   "model_name": "Đèn Livestream Magnetic Gắn Điện Thoại 2W 500mAh Ulanzi LM21 Đen",
+   "variant": null,
+   "brand": "Ulanzi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-livestream-magnetic-gan-dien-thoai-2w-500mah-ulanzi-lm21",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/14099/369157/den-livestream-magnetic-gan-dien-thoai-2w-500mah-ulanzi-lm21-thumb-639191901523804759-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 420000,
+   "original": 550000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Công suất 2W"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 420000,
+     "original": 550000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 22,
+   "sold": "Đã bán 22",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0160079000111",
+   "model_id": "210033",
+   "cms_id": "369350",
+   "name": "Đèn Livestream Magnetic Gắn Điện Thoại 3W 750mAh Ulanzi GL01",
+   "model_name": "Đèn Livestream Magnetic Gắn Điện Thoại 3W 750mAh Ulanzi GL01",
+   "variant": null,
+   "brand": "Ulanzi",
+   "url": "https://www.thegioididong.com/den-thong-minh/den-livestream-magnetic-gan-dien-thoai-3w-750mah-ulanzi-gl01",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202607/den-livestream-magnetic-gan-dien-thoai-3w-750mah-ulanzi-gl01-thumb-639196319519934796205717.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 520000,
+   "original": 650000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Công suất 3W"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 520000,
+     "original": 650000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

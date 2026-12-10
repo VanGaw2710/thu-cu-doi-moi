@@ -1,0 +1,181 @@
+{
+ "slug": "chuong-cua-camera",
+ "name": "Chuông cửa camera",
+ "cate_id": "64",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/chuong-cua-camera",
+ "total_on_site": 3,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0160079000067",
+   "model_id": "209000",
+   "cms_id": "368318",
+   "name": "Chuông Cửa Camera Thông Minh 3MP Ezviz CP3",
+   "model_name": "Chuông Cửa Camera Thông Minh 3MP Ezviz CP3",
+   "variant": null,
+   "brand": "Ezviz",
+   "url": "https://www.thegioididong.com/chuong-cua-camera/chuong-cua-camera-thong-minh-3mp-ezviz-cp3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000067-thumb530-20261116-1c501b5a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1600000,
+   "original": 2500000,
+   "discount_pct": 36,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "2K 3MP",
+    "Góc nhìn 160°",
+    "5000 mAh",
+    "Phát hiện người",
+    "Đàm thoại 2 chiều"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1600000,
+     "original": 2500000,
+     "discount_pct": 36,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0160079000048",
+   "model_id": "193134",
+   "cms_id": "366050",
+   "name": "Chuông Cửa Camera Thông Minh 3MP TP-Link Tapo D205",
+   "model_name": "Chuông Cửa Camera Thông Minh 3MP TP-Link Tapo D205",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/chuong-cua-camera/chuong-cua-camera-thong-minh-3mp-tp-link-tapo-d205",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000048-thumb530-20261116-dde36bc6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 950000,
+   "original": 1200000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "2K 3MP",
+    "Góc nhìn 160°",
+    "5200 mAh - 180 ngày",
+    "Phát hiện chuyển động",
+    "Đàm thoại 2 chiều"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 950000,
+     "original": 1200000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 20,
+   "sold": "Đã bán 20",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0160079000047",
+   "model_id": "193133",
+   "cms_id": "366051",
+   "name": "Chuông Cửa Camera Thông Minh 3MP TP-Link Tapo D210",
+   "model_name": "Chuông Cửa Camera Thông Minh 3MP TP-Link Tapo D210",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/chuong-cua-camera/chuong-cua-camera-thong-minh-3mp-tp-link-tapo-d210",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000047-thumb530-20261116-73e2f27e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1600000,
+   "original": 1800000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "2K 3MP",
+    "Góc nhìn 160°",
+    "6400 mAh - 180 ngày",
+    "Phát hiện người",
+    "Đàm thoại 2 chiều"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1600000,
+     "original": 1800000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 16,
+   "sold": "Đã bán 16",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

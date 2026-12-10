@@ -1,0 +1,5999 @@
+{
+ "slug": "dtdd",
+ "name": "Điện thoại",
+ "cate_id": "13",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/dtdd",
+ "total_on_site": 170,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0131491105599",
+   "model_id": "235970",
+   "cms_id": "371550",
+   "name": "Xiaomi 18 Pro Max 5G 12GB/256GB Đỏ",
+   "model_name": "Điện thoại Xiaomi 18 Pro Max 5G",
+   "variant": "256 GB/Đỏ",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/dtdd/xiaomi-18-pro-max-12gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202611/xiaomi-18-pro-max-do-thumbn222457.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 43990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 43990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/xiaomi-18-pro-max-12gb-256gb",
+       "codes": [
+        "0131491105599",
+        "0131491105598",
+        "0131491105596",
+        "0131491105597"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/xiaomi-18-pro-max-12gb-512gb",
+       "codes": [
+        "0131491105601",
+        "0131491105602",
+        "0131491105603",
+        "0131491105600"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đỏ",
+       "color": "#F8203E",
+       "codes": [
+        "0131491105599",
+        "0131491105603"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491105598",
+        "0131491105602"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491105596",
+        "0131491105600"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "0131491105597",
+        "0131491105601"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "code": "0131491005427",
+   "model_id": "232472",
+   "cms_id": "370987",
+   "name": "iPhone Duo 256GB",
+   "model_name": "Điện thoại iPhone Duo",
+   "variant": "256 GB/Trắng Ánh Sao",
+   "brand": "iPhone (Apple)",
+   "url": "https://www.thegioididong.com/dtdd/iphone-duo",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/370987/iphone-duo-white-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 64990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Super Retina XDR",
+    "Trong 7.6\" & Ngoài 5.4\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 64990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3262,
+   "sold": "Đã bán 3,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/iphone-duo",
+       "codes": [
+        "0131491005427",
+        "0131491005428"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/iphone-duo-512gb",
+       "codes": [
+        "0131491005429",
+        "0131491005430"
+       ]
+      },
+      {
+       "name": "1 TB",
+       "url": "dtdd/iphone-duo-1tb",
+       "codes": [
+        "0131491005432",
+        "0131491005431"
+       ]
+      },
+      {
+       "name": "2 TB",
+       "url": "dtdd/iphone-duo-2tb",
+       "codes": [
+        "0131491005433",
+        "0131491005434"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng Ánh Sao",
+       "color": "#F8F9EC",
+       "codes": [
+        "0131491005427",
+        "0131491005429",
+        "0131491005431",
+        "0131491005433"
+       ]
+      },
+      {
+       "name": "Trời Đêm",
+       "color": "#06023A",
+       "codes": [
+        "0131491005428",
+        "0131491005430",
+        "0131491005432",
+        "0131491005434"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "code": "0131491005564",
+   "model_id": "234418",
+   "cms_id": "371316",
+   "name": "OPPO Find X10 5G 12GB/512GB Titan",
+   "model_name": "Điện thoại OPPO Find X10 5G",
+   "variant": "512 GB/Titan",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/dtdd/oppo-find-x10-12gb-512gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/oppo-find-x10-titan-thumbai143856.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 36990000,
+   "original": 39990000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 36990000,
+     "original": 39990000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-23T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 134,
+   "sold": "Đã bán 134",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "512 GB",
+       "url": "dtdd/oppo-find-x10-12gb-512gb",
+       "codes": [
+        "0131491005564",
+        "0131491005563",
+        "0131491105615"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "dtdd/oppo-find-x10-12gb-256gb",
+       "codes": [
+        "0131491005565",
+        "0131491005567",
+        "0131491005566"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Titan",
+       "color": "#756D6D",
+       "codes": [
+        "0131491005564",
+        "0131491005565"
+       ]
+      },
+      {
+       "name": "Xanh",
+       "color": "#DDF0FC",
+       "codes": [
+        "0131491005567",
+        "0131491005563"
+       ]
+      },
+      {
+       "name": "Cam",
+       "color": "#FFA500",
+       "codes": [
+        "0131491005566",
+        "0131491105615"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "code": "0131491105607",
+   "model_id": "234430",
+   "cms_id": "371193",
+   "name": "vivo X500 5G 12GB/256GB Đen",
+   "model_name": "Điện thoại vivo X500 5G",
+   "variant": "12GB/256GB/Đen",
+   "brand": "vivo",
+   "url": "https://www.thegioididong.com/dtdd/vivo-x500-12gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/vivo-x500-den-thumbn093815.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 32290000,
+   "original": 34990000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.59\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 32290000,
+     "original": 34990000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 18,
+   "sold": "Đã bán 18",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "12GB/256GB",
+       "url": "dtdd/vivo-x500-12gb-256gb",
+       "codes": [
+        "0131491105607",
+        "0131491005568"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491105607"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005568"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "code": "0131491005411",
+   "model_id": "232466",
+   "cms_id": "370982",
+   "name": "iPhone 18 Pro Max 256GB",
+   "model_name": "Điện thoại iPhone 18 Pro Max",
+   "variant": "256 GB/Đỏ Burgundy",
+   "brand": "iPhone (Apple)",
+   "url": "https://www.thegioididong.com/dtdd/iphone-18-pro-max",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/370982/iphone-18-pro-max-do-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 41990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Super Retina XDR",
+    "6.9\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 41990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 121035,
+   "sold": "Đã bán 121k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/iphone-18-pro-max",
+       "codes": [
+        "0131491005411",
+        "0131491005412",
+        "0131491005414",
+        "0131491005413"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/iphone-18-pro-max-512gb",
+       "codes": [
+        "0131491005415",
+        "0131491005416",
+        "0131491005417",
+        "0131491005418"
+       ]
+      },
+      {
+       "name": "1 TB",
+       "url": "dtdd/iphone-18-pro-max-1tb",
+       "codes": [
+        "0131491005420",
+        "0131491005422",
+        "0131491005421",
+        "0131491005419"
+       ]
+      },
+      {
+       "name": "2 TB",
+       "url": "dtdd/iphone-18-pro-max-2tb",
+       "codes": [
+        "0131491005424",
+        "0131491005426",
+        "0131491005423",
+        "0131491005425"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đỏ Burgundy",
+       "color": "#800020",
+       "codes": [
+        "0131491005411",
+        "0131491005415",
+        "0131491005419",
+        "0131491005423"
+       ]
+      },
+      {
+       "name": "Băng Thanh",
+       "color": "#AEB8C9",
+       "codes": [
+        "0131491005412",
+        "0131491005416",
+        "0131491005420",
+        "0131491005424"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#3C4042",
+       "codes": [
+        "0131491005414",
+        "0131491005418",
+        "0131491005422",
+        "0131491005426"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#C0C0C0",
+       "codes": [
+        "0131491005413",
+        "0131491005417",
+        "0131491005421",
+        "0131491005425"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "code": "0131491105588",
+   "model_id": "235921",
+   "cms_id": "371548",
+   "name": "Xiaomi 18 Pro 5G 12GB/256GB Trắng",
+   "model_name": "Điện thoại Xiaomi 18 Pro 5G",
+   "variant": "256 GB/Trắng",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/dtdd/xiaomi-18-pro-12gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/xiaomi-18-pro-trang-thumb175650.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 39990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 39990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/xiaomi-18-pro-12gb-256gb",
+       "codes": [
+        "0131491105588",
+        "0131491105589",
+        "0131491105590",
+        "0131491105591"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/xiaomi-18-pro-12gb-512gb",
+       "codes": [
+        "0131491105595",
+        "0131491105592",
+        "0131491105594",
+        "0131491105593"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491105588",
+        "0131491105592"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "0131491105589",
+        "0131491105593"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491105590",
+        "0131491105594"
+       ]
+      },
+      {
+       "name": "Đỏ",
+       "color": "#F8203E",
+       "codes": [
+        "0131491105591",
+        "0131491105595"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "code": "0131491005393",
+   "model_id": "232461",
+   "cms_id": "370977",
+   "name": "iPhone 18 Pro 256GB",
+   "model_name": "Điện thoại iPhone 18 Pro",
+   "variant": "256 GB/Đỏ Burgundy",
+   "brand": "iPhone (Apple)",
+   "url": "https://www.thegioididong.com/dtdd/iphone-18-pro",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/370977/iphone-18-pro-do-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 38990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Super Retina XDR",
+    "6.3\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 38990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9314,
+   "sold": "Đã bán 9,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/iphone-18-pro",
+       "codes": [
+        "0131491005393",
+        "0131491005395",
+        "0131491005394",
+        "0131491005397"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/iphone-18-pro-512gb",
+       "codes": [
+        "0131491005402",
+        "0131491005399",
+        "0131491005401",
+        "0131491005398"
+       ]
+      },
+      {
+       "name": "1 TB",
+       "url": "dtdd/iphone-18-pro-1tb",
+       "codes": [
+        "0131491005406",
+        "0131491005404",
+        "0131491005405",
+        "0131491005403"
+       ]
+      },
+      {
+       "name": "2 TB",
+       "url": "dtdd/iphone-18-pro-2tb",
+       "codes": [
+        "0131491005408",
+        "0131491005409",
+        "0131491005410",
+        "0131491005407"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đỏ Burgundy",
+       "color": "#800020",
+       "codes": [
+        "0131491005393",
+        "0131491005398",
+        "0131491005403",
+        "0131491005407"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#C0C0C0",
+       "codes": [
+        "0131491005395",
+        "0131491005401",
+        "0131491005405",
+        "0131491005409"
+       ]
+      },
+      {
+       "name": "Băng Thanh",
+       "color": "#AEB8C9",
+       "codes": [
+        "0131491005394",
+        "0131491005399",
+        "0131491005404",
+        "0131491005408"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#3C4042",
+       "codes": [
+        "0131491005397",
+        "0131491005402",
+        "0131491005406",
+        "0131491005410"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "code": "0131491005562",
+   "model_id": "234421",
+   "cms_id": "371315",
+   "name": "OPPO Find X10 Pro Max 5G 16GB/512GB Titan",
+   "model_name": "Điện thoại OPPO Find X10 Pro Max 5G",
+   "variant": "16GB/512GB/Titan",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/dtdd/oppo-find-x10-pro-max-16gb-512gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/oppo-find-x10-pro-max-titan-thumbai144725.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 46990000,
+   "original": 49990000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 40.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 46990000,
+     "original": 49990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-23T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.8,
+   "rating_count": 52,
+   "sold": "Đã bán 49",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "16GB/512GB",
+       "url": "dtdd/oppo-find-x10-pro-max-16gb-512gb",
+       "codes": [
+        "0131491005562",
+        "0131491005561"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Titan",
+       "color": "#756D6D",
+       "codes": [
+        "0131491005562"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005561"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "code": "0131491004723",
+   "model_id": "201300",
+   "cms_id": "342679",
+   "name": "iPhone 17 Pro Max 256GB",
+   "model_name": "iPhone 17 Pro Max 256GB",
+   "variant": "256 GB/Xanh Đậm",
+   "brand": "iPhone (Apple)",
+   "url": "https://www.thegioididong.com/dtdd/iphone-17-pro-max",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/342679/iphone-17-pro-max-xanh-duong-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 34990000,
+   "original": 37990000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Super Retina XDR",
+    "6.9\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 34990000,
+     "original": 37990000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 432189,
+   "sold": "Đã bán 432k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/iphone-17-pro-max",
+       "codes": [
+        "0131491004723",
+        "0131491004724"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/iphone-17-pro-max-512gb",
+       "codes": [
+        "0131491004729",
+        "0131491004728",
+        "0131491004727"
+       ]
+      },
+      {
+       "name": "1 TB",
+       "url": "dtdd/iphone-17-pro-max-1tb",
+       "codes": [
+        "0131491004731",
+        "0131491004733",
+        "0131491004732"
+       ]
+      },
+      {
+       "name": "2 TB",
+       "url": "dtdd/iphone-17-pro-max-2tb",
+       "codes": [
+        "0131491004692",
+        "0131491004694",
+        "0131491004693"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Đậm",
+       "color": "#191970",
+       "codes": [
+        "0131491004723",
+        "0131491004727",
+        "0131491004731",
+        "0131491004692"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#C0C0C0",
+       "codes": [
+        "0131491004729",
+        "0131491004733",
+        "0131491004694"
+       ]
+      },
+      {
+       "name": "Cam Vũ Trụ",
+       "color": "#fe441e",
+       "codes": [
+        "0131491004728",
+        "0131491004732",
+        "0131491004693",
+        "0131491004724"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "code": "0131491005144",
+   "model_id": "201335",
+   "cms_id": "363396",
+   "name": "Samsung Galaxy A57 5G 12GB/256GB Xám",
+   "model_name": "Điện thoại Samsung Galaxy A57 5G",
+   "variant": "12GB/256GB/Xám",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/dtdd/samsung-galaxy-a57-12gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-a57-5g-xam-thumb220657.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 15990000,
+   "original": 16490000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "Full HD+",
+    "6.7\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 15990000,
+     "original": 16490000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 15290000,
+     "original": 16490000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 95532,
+   "sold": "Đã bán 95,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "12GB/256GB",
+       "url": "dtdd/samsung-galaxy-a57-12gb-256gb",
+       "codes": [
+        "0131491005144",
+        "0131491005145",
+        "0131491005147",
+        "0131491005146"
+       ]
+      },
+      {
+       "name": "8GB/128GB",
+       "url": "dtdd/samsung-galaxy-a57-8gb-128gb",
+       "codes": [
+        "0131491005154",
+        "0131491005155",
+        "0131491005153",
+        "0131491005152"
+       ]
+      },
+      {
+       "name": "8GB/256GB",
+       "url": "dtdd/samsung-galaxy-a57-8gb-256gb",
+       "codes": [
+        "0131491005150",
+        "0131491005148",
+        "0131491005149",
+        "0131491005151"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "0131491005144",
+        "0131491005152",
+        "0131491005148"
+       ]
+      },
+      {
+       "name": "Xanh dương nhạt",
+       "color": "#D1F4FF",
+       "codes": [
+        "0131491005154",
+        "0131491005150",
+        "0131491005146"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005155",
+        "0131491005151",
+        "0131491005147"
+       ]
+      },
+      {
+       "name": "Xanh đen",
+       "color": "#17213E",
+       "codes": [
+        "0131491005153",
+        "0131491005149",
+        "0131491005145"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "code": "0131491105608",
+   "model_id": "234432",
+   "cms_id": "371194",
+   "name": "vivo X500 Pro Max 5G 12GB/512GB Cam",
+   "model_name": "Điện thoại vivo X500 Pro Max 5G",
+   "variant": "12GB/512GB/Cam",
+   "brand": "vivo",
+   "url": "https://www.thegioididong.com/dtdd/vivo-x500-pro-max-12gb-512gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/vivo-x500-pro-max-cam-thumbn093853.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 45490000,
+   "original": 49990000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "2K",
+    "6.85\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 45490000,
+     "original": 49990000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 31,
+   "sold": "Đã bán 31",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "12GB/512GB",
+       "url": "dtdd/vivo-x500-pro-max-12gb-512gb",
+       "codes": [
+        "0131491105608",
+        "0131491005569"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Cam",
+       "color": "#FFA500",
+       "codes": [
+        "0131491105608"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "0131491005569"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "code": "0131491005067",
+   "model_id": "201332",
+   "cms_id": "361951",
+   "name": "Samsung Galaxy S26 Ultra 5G 12GB/256GB",
+   "model_name": "Samsung Galaxy S26 Ultra 5G 12GB/256GB",
+   "variant": "12GB/256GB/Đen",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/dtdd/samsung-galaxy-s26-ultra-12gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/361951/samsung-galaxy-s26-ultra-12gb-256gb-den-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 38990000,
+   "original": 40990000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 90.000₫"
+   ],
+   "chips": [
+    "Quad HD+ (2K+)",
+    "6.9\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 38990000,
+     "original": 40990000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 90.000₫"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 31490000,
+     "original": 40990000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 90.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 28832,
+   "sold": "Đã bán 28,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "12GB/256GB",
+       "url": "dtdd/samsung-galaxy-s26-ultra-12gb-256gb",
+       "codes": [
+        "0131491005067",
+        "0131491005066",
+        "0131491005069",
+        "0131491005068"
+       ]
+      },
+      {
+       "name": "12GB/512GB",
+       "url": "dtdd/samsung-galaxy-s26-ultra-12gb-512gb",
+       "codes": [
+        "0131491005071",
+        "0131491005070",
+        "0131491005072",
+        "0131491005073"
+       ]
+      },
+      {
+       "name": "16GB/1TB",
+       "url": "dtdd/samsung-galaxy-s26-ultra-16gb-1tb",
+       "codes": [
+        "0131491005062",
+        "0131491005063",
+        "0131491005064",
+        "0131491005065"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491005067",
+        "0131491005071",
+        "0131491005063"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "0131491005066",
+        "0131491005070",
+        "0131491005062"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005069",
+        "0131491005073",
+        "0131491005065"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005068",
+        "0131491005072",
+        "0131491005064"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "code": "0131491005257",
+   "model_id": "202186",
+   "cms_id": "367002",
+   "name": "Xiaomi 17T 5G 12GB/256GB",
+   "model_name": "Xiaomi 17T 5G 12GB",
+   "variant": "256 GB/Tím",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/dtdd/xiaomi-17t-5g-12gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/367002/xiaomi-17t-5g-tim-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 17490000,
+   "original": 20090000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.59\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 17490000,
+     "original": 20090000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-14T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 23664,
+   "sold": "Đã bán 23,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/xiaomi-17t-5g-12gb-256gb",
+       "codes": [
+        "0131491005257",
+        "0131491005256",
+        "0131491005258"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/xiaomi-17t-5g-12gb-512gb",
+       "codes": [
+        "0131491005392",
+        "0131491005259",
+        "0131491005261",
+        "0131491005260"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005257",
+        "0131491005260"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491005256",
+        "0131491005259"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005258",
+        "0131491005261"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "0131491005392"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "code": "0131491005317",
+   "model_id": "203030",
+   "cms_id": "368101",
+   "name": "OPPO Reno16 Pro 5G 12GB/256GB",
+   "model_name": "OPPO Reno16 Pro 5G 12GB",
+   "variant": "256 GB/Đen",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/dtdd/oppo-reno16-pro",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/oppo-reno16-pro-den-thumb170257.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 23390000,
+   "original": 25990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.32\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 23390000,
+     "original": 25990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1691,
+   "sold": "Đã bán 1,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/oppo-reno16-pro",
+       "codes": [
+        "0131491005317",
+        "0131491005318"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491005317"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005318"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "code": "0131491005206",
+   "model_id": "200367",
+   "cms_id": "363408",
+   "name": "Vivo X300 Ultra 16GB/512GB",
+   "model_name": "Vivo X300 Ultra 16GB/512GB",
+   "variant": "Xanh lá",
+   "brand": "vivo",
+   "url": "https://www.thegioididong.com/dtdd/vivo-x300-ultra",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/363408/vivo-x300-ultra-xanh-thumb-1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 40990000,
+   "original": 49990000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "Quad HD (2K)",
+    "6.82\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 40990000,
+     "original": 49990000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 449,
+   "sold": "Đã bán 448",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh lá",
+       "url": "dtdd/vivo-x300-ultra",
+       "color": "#A7CC8E",
+       "codes": [
+        "0131491005206"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dtdd/vivo-x300-ultra",
+       "color": "#000000",
+       "codes": [
+        "0131491005207"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "code": "0131491005570",
+   "model_id": "233530",
+   "cms_id": "371028",
+   "name": "realme C01 4GB/64GB Đen",
+   "model_name": "Điện thoại realme C01 4GB/64GB",
+   "variant": "4GB/64GB/Đen",
+   "brand": "Realme",
+   "url": "https://www.thegioididong.com/dtdd/realme-c01-4gb-64gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/realme-c01-den-thumb174934.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5290000,
+   "original": 5990000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5290000,
+     "original": 5990000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2416,
+   "sold": "Đã bán 2,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "4GB/64GB",
+       "url": "dtdd/realme-c01-4gb-64gb",
+       "codes": [
+        "0131491005570",
+        "0131491005571",
+        "0131491005572"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491005570"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "0131491005571"
+       ]
+      },
+      {
+       "name": "Cam",
+       "color": "#FFA500",
+       "codes": [
+        "0131491005572"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "code": "0131491005295",
+   "model_id": "203058",
+   "cms_id": "367427",
+   "name": "realme C100x 4GB/128GB Xanh",
+   "model_name": "Điện thoại realme C100x",
+   "variant": "4GB/128GB/Xanh",
+   "brand": "Realme",
+   "url": "https://www.thegioididong.com/dtdd/realme-c100x-4gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/realme-c100x-xanh-thumb233727.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6540000,
+   "original": 7290000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "HD+",
+    "6.8\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6540000,
+     "original": 7290000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 30407,
+   "sold": "Đã bán 30,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "4GB/128GB",
+       "url": "dtdd/realme-c100x-4gb-128gb",
+       "codes": [
+        "0131491005295",
+        "0131491005296"
+       ]
+      },
+      {
+       "name": "6GB/128GB",
+       "url": "dtdd/realme-c100x-6gb-128gb",
+       "codes": [
+        "0131491005298",
+        "0131491005297"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh",
+       "color": "#DDF0FC",
+       "codes": [
+        "0131491005295",
+        "0131491005297"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "color": "#F4E8CF",
+       "codes": [
+        "0131491005296",
+        "0131491005298"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "code": "0131491005274",
+   "model_id": "233415",
+   "cms_id": "367499",
+   "name": "realme 16T 5G 8GB/128GB Đen",
+   "model_name": "Điện thoại realme 16T 5G 8GB",
+   "variant": "8GB/128GB/Đen",
+   "brand": "Realme",
+   "url": "https://www.thegioididong.com/dtdd/realme-16t-5g-8gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/realme-16t-xam-thumb102023.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10790000,
+   "original": 11990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "HD+",
+    "6.8\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10790000,
+     "original": 11990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 17303,
+   "sold": "Đã bán 17,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8GB/128GB",
+       "url": "dtdd/realme-16t-5g-8gb-128gb",
+       "codes": [
+        "0131491005274",
+        "0131491005273"
+       ]
+      },
+      {
+       "name": "8GB/256GB",
+       "url": "dtdd/realme-16t-5g-8gb-256gb",
+       "codes": [
+        "0131491005276",
+        "0131491005275"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491005274",
+        "0131491005276"
+       ]
+      },
+      {
+       "name": "Xanh",
+       "color": "#DDF0FC",
+       "codes": [
+        "0131491005273",
+        "0131491005275"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "code": "0131491005280",
+   "model_id": "202132",
+   "cms_id": "367011",
+   "name": "Honor 600 Lite 8GB/256GB",
+   "model_name": "Honor 600 Lite 8GB/256GB",
+   "variant": "Xanh lá",
+   "brand": "Honor",
+   "url": "https://www.thegioididong.com/dtdd/honor-600-lite-8gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/367011/honor-600-lite-xanh-la-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9490000,
+   "original": 10990000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.6\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9490000,
+     "original": 10990000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 7792,
+   "sold": "Đã bán 7,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh lá",
+       "url": "dtdd/honor-600-lite-8gb-256gb",
+       "color": "#A7CC8E",
+       "codes": [
+        "0131491005280"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dtdd/honor-600-lite-8gb-256gb",
+       "color": "#000000",
+       "codes": [
+        "0131491005282"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "dtdd/honor-600-lite-8gb-256gb",
+       "color": "#F4E8CF",
+       "codes": [
+        "0131491005281"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "code": "0131491004711",
+   "model_id": "201299",
+   "cms_id": "342676",
+   "name": "iPhone 17 Pro 256GB",
+   "model_name": "iPhone 17 Pro 256GB",
+   "variant": "256 GB/Xanh Đậm",
+   "brand": "iPhone (Apple)",
+   "url": "https://www.thegioididong.com/dtdd/iphone-17-pro",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/342676/iphone-17-pro-xanh-duong-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 31990000,
+   "original": 34990000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Super Retina XDR",
+    "6.3\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 31990000,
+     "original": 34990000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 40619,
+   "sold": "Đã bán 40,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/iphone-17-pro",
+       "codes": [
+        "0131491004711",
+        "0131491004713",
+        "0131491004714"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/iphone-17-pro-512gb",
+       "codes": [
+        "0131491004716",
+        "0131491004715",
+        "0131491004717"
+       ]
+      },
+      {
+       "name": "1 TB",
+       "url": "dtdd/iphone-17-pro-1tb",
+       "codes": [
+        "0131491004719",
+        "0131491004721",
+        "0131491004720"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Đậm",
+       "color": "#191970",
+       "codes": [
+        "0131491004711",
+        "0131491004715",
+        "0131491004719"
+       ]
+      },
+      {
+       "name": "Cam Vũ Trụ",
+       "color": "#fe441e",
+       "codes": [
+        "0131491004713",
+        "0131491004716",
+        "0131491004720"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#C0C0C0",
+       "codes": [
+        "0131491004717",
+        "0131491004721",
+        "0131491004714"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "code": "0131491004683",
+   "model_id": "201297",
+   "cms_id": "342667",
+   "name": "iPhone 17 256GB",
+   "model_name": "iPhone 17",
+   "variant": "256 GB/Trắng",
+   "brand": "iPhone (Apple)",
+   "url": "https://www.thegioididong.com/dtdd/iphone-17",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/342667/iphone-17-trang-thumb-3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 28990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Super Retina XDR",
+    "6.3\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 28990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 68991,
+   "sold": "Đã bán 68,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/iphone-17",
+       "codes": [
+        "0131491004683",
+        "0131491004684",
+        "0131491004686",
+        "0131491004685",
+        "0131491004682"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/iphone-17-512gb",
+       "codes": [
+        "0131491004689",
+        "0131491004687",
+        "0131491004688",
+        "0131491004691",
+        "0131491004690"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491004683",
+        "0131491004688"
+       ]
+      },
+      {
+       "name": "Tím Oải Hương",
+       "color": "#DFCEEA",
+       "codes": [
+        "0131491004684",
+        "0131491004689"
+       ]
+      },
+      {
+       "name": "Xanh Lá Xô Thơm",
+       "color": "#a8b688",
+       "codes": [
+        "0131491004686",
+        "0131491004691"
+       ]
+      },
+      {
+       "name": "Xanh Lam Khói",
+       "color": "#97AED1",
+       "codes": [
+        "0131491004685",
+        "0131491004690"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#363839",
+       "codes": [
+        "0131491004682",
+        "0131491004687"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "code": "0131491005165",
+   "model_id": "201336",
+   "cms_id": "363401",
+   "name": "Samsung Galaxy A37 5G 6GB/128GB Xanh lá đậm",
+   "model_name": "Điện thoại Samsung Galaxy A37 5G",
+   "variant": "6GB/128GB/Xanh lá đậm",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/dtdd/samsung-galaxy-a37-6gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/samsung-galaxy-a37-5g-xanh-la-thumb215716.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10890000,
+   "original": 11190000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "Full HD+",
+    "6.7\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10890000,
+     "original": 11190000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T15:00:00",
+     "end": "2026-11-25T18:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T18:00:00",
+     "end": "2026-11-25T19:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T19:00:00",
+     "end": "2026-11-25T21:30:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T21:30:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T05:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T05:00:00",
+     "end": "2026-11-26T06:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T06:00:00",
+     "end": "2026-11-26T09:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T09:00:00",
+     "end": "2026-11-26T12:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T12:00:00",
+     "end": "2026-11-26T15:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T15:00:00",
+     "end": "2026-11-26T18:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T18:00:00",
+     "end": "2026-11-26T19:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T19:00:00",
+     "end": "2026-11-26T21:30:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10190000,
+     "original": 11190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T21:30:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 51804,
+   "sold": "Đã bán 51,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "6GB/128GB",
+       "url": "dtdd/samsung-galaxy-a37-6gb-128gb",
+       "codes": [
+        "0131491005165",
+        "0131491005164",
+        "0131491005166",
+        "0131491005167"
+       ]
+      },
+      {
+       "name": "8GB/128GB",
+       "url": "dtdd/samsung-galaxy-a37-8gb-128gb",
+       "codes": [
+        "0131491005160",
+        "0131491005161",
+        "0131491005162",
+        "0131491005163"
+       ]
+      },
+      {
+       "name": "8GB/256GB",
+       "url": "dtdd/samsung-galaxy-a37-8gb-256gb",
+       "codes": [
+        "0131491005158",
+        "0131491005157",
+        "0131491005156",
+        "0131491005159"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh lá đậm",
+       "color": "#386B3F",
+       "codes": [
+        "0131491005165",
+        "0131491005161",
+        "0131491005157"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491005160",
+        "0131491005164",
+        "0131491005156"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005162",
+        "0131491005166",
+        "0131491005158"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005163",
+        "0131491005167",
+        "0131491005159"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "code": "0131491005319",
+   "model_id": "203029",
+   "cms_id": "368099",
+   "name": "OPPO Reno16 5G 8GB/256GB",
+   "model_name": "OPPO Reno16 5G 8GB/256GB",
+   "variant": "256 GB/Trắng",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/dtdd/oppo-reno16-5g-8gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/oppo-reno16-trang-thumb170419.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 17090000,
+   "original": 18990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.32\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 17090000,
+     "original": 18990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 11904,
+   "sold": "Đã bán 11,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/oppo-reno16-5g-8gb-256gb",
+       "codes": [
+        "0131491005319",
+        "0131491005321",
+        "0131491005320"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005319"
+       ]
+      },
+      {
+       "name": "Tím nhạt",
+       "color": "#DFC7FF",
+       "codes": [
+        "0131491005321"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005320"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "code": "0131491005225",
+   "model_id": "200371",
+   "cms_id": "364791",
+   "name": "OPPO Find X9 Ultra 12GB/512GB",
+   "model_name": "OPPO Find X9 Ultra 12GB/512GB",
+   "variant": "Cam",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/dtdd/oppo-find-x9-ultra",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/364791/oppo-find-x9-ultra-cam-thumb-1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 49990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 90.000₫"
+   ],
+   "chips": [
+    "Quad HD+ (2K+)",
+    "6.82\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 49990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 90.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 431,
+   "sold": "Đã bán 429",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Cam",
+       "url": "dtdd/oppo-find-x9-ultra",
+       "color": "#FFA500",
+       "codes": [
+        "0131491005225"
+       ]
+      },
+      {
+       "name": "Nâu nhạt",
+       "url": "dtdd/oppo-find-x9-ultra",
+       "color": "#8C8679",
+       "codes": [
+        "0131491005226"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "code": "0131491005173",
+   "model_id": "201338",
+   "cms_id": "363466",
+   "name": "Vivo V70 FE 5G 8GB/256GB",
+   "model_name": "Vivo V70 FE 5G 8GB/256GB",
+   "variant": "8 GB/Tím",
+   "brand": "vivo",
+   "url": "https://www.thegioididong.com/dtdd/vivo-v70-fe-8gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/363466/vivo-v70-fe-8gb-256gb-tim-thumb-1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13490000,
+   "original": 13990000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.83\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13490000,
+     "original": 13990000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 17204,
+   "sold": "Đã bán 17,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8 GB",
+       "url": "dtdd/vivo-v70-fe-8gb-256gb",
+       "codes": [
+        "0131491005173",
+        "0131491005175",
+        "0131491005174"
+       ]
+      },
+      {
+       "name": "12 GB",
+       "url": "dtdd/vivo-v70-fe-12gb-256gb",
+       "codes": [
+        "0131491005176",
+        "0131491005177"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005173",
+        "0131491005176"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "0131491005175",
+        "0131491005177"
+       ]
+      },
+      {
+       "name": "Xanh đen",
+       "color": "#17213E",
+       "codes": [
+        "0131491005174"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "code": "0131491005236",
+   "model_id": "201346",
+   "cms_id": "366829",
+   "name": "realme C100i 4GB/64GB Xám",
+   "model_name": "Điện thoại realme C100i",
+   "variant": "64 GB/Xám",
+   "brand": "Realme",
+   "url": "https://www.thegioididong.com/dtdd/realme-c100i-4gb-64gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/realme-c100i-xam-thumb231845.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5190000,
+   "original": 5290000,
+   "discount_pct": 1,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "HD+",
+    "6.8\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5190000,
+     "original": 5290000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T15:00:00",
+     "end": "2026-11-25T18:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T18:00:00",
+     "end": "2026-11-25T19:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T19:00:00",
+     "end": "2026-11-25T21:30:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T21:30:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T05:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T05:00:00",
+     "end": "2026-11-26T06:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T06:00:00",
+     "end": "2026-11-26T09:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T09:00:00",
+     "end": "2026-11-26T12:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T12:00:00",
+     "end": "2026-11-26T15:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T15:00:00",
+     "end": "2026-11-26T18:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T18:00:00",
+     "end": "2026-11-26T19:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T19:00:00",
+     "end": "2026-11-26T21:30:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 4920000,
+     "original": 5290000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T21:30:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 39670,
+   "sold": "Đã bán 39,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "64 GB",
+       "url": "dtdd/realme-c100i-4gb-64gb",
+       "codes": [
+        "0131491005236",
+        "0131491005237"
+       ]
+      },
+      {
+       "name": "128 GB",
+       "url": "dtdd/realme-c100i-4gb-128gb",
+       "codes": [
+        "0131491005239",
+        "0131491005238"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "0131491005236",
+        "0131491005238"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005237",
+        "0131491005239"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "code": "0131491004941",
+   "model_id": "201314",
+   "cms_id": "358683",
+   "name": "HONOR X9d 5G 12GB/256GB",
+   "model_name": "HONOR X9d 5G 12GB/256GB",
+   "variant": "12GB/256GB/Vàng",
+   "brand": "Honor",
+   "url": "https://www.thegioididong.com/dtdd/honor-x9d-5g-12gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/358683/honor-x9d-5g-12gb-512gb-thumb.png",
+   "frame_img": null,
+   "video": null,
+   "price": 12490000,
+   "original": 13490000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "6.79\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12490000,
+     "original": 13490000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 14985,
+   "sold": "Đã bán 15k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "12GB/256GB",
+       "url": "dtdd/honor-x9d-5g-12gb-256gb",
+       "codes": [
+        "0131491004941",
+        "0131491004939",
+        "0131491004940"
+       ]
+      },
+      {
+       "name": "8GB/256GB",
+       "url": "dtdd/honor-x9d-5g-8gb-256gb",
+       "codes": [
+        "0131491004942",
+        "0131491004943"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Vàng",
+       "color": "#F4E8CF",
+       "codes": [
+        "0131491004941",
+        "0131491004943"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491004942",
+        "0131491004939"
+       ]
+      },
+      {
+       "name": "Đỏ",
+       "color": "#F8203E",
+       "codes": [
+        "0131491004940"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "code": "0131491005271",
+   "model_id": "200384",
+   "cms_id": "367204",
+   "name": "Tecno Spark 50 4GB/128GB",
+   "model_name": "Tecno Spark 50 4GB/128GB",
+   "variant": "Đen",
+   "brand": "Tecno",
+   "url": "https://www.thegioididong.com/dtdd/tecno-spark-50-4gb-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/367204/tecno-spark-50-4gb-128gb-den-thumb.png",
+   "frame_img": null,
+   "video": null,
+   "price": 4590000,
+   "original": 4990000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "HD+",
+    "6.78\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4590000,
+     "original": 4990000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-05T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1027,
+   "sold": "Đã bán 1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dtdd/tecno-spark-50-4gb-128gb",
+       "color": "#000000",
+       "codes": [
+        "0131491005271"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "dtdd/tecno-spark-50-4gb-128gb",
+       "color": "#7B7B7B",
+       "codes": [
+        "0131491005272"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "code": "0131491005245",
+   "model_id": "200376",
+   "cms_id": "366919",
+   "name": "Nubia Air 5G 8GB/256GB",
+   "model_name": "Nubia Air 5G 8GB/256GB",
+   "variant": "Đen",
+   "brand": "Nubia",
+   "url": "https://www.thegioididong.com/dtdd/nubia-air-5g-8gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/366919/nubia-air-5g-8gb-256gb-den-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.78\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 434,
+   "sold": "Đã bán 431",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "dtdd/nubia-air-5g-8gb-256gb",
+       "color": "#000000",
+       "codes": [
+        "0131491005245"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "dtdd/nubia-air-5g-8gb-256gb",
+       "color": "#F4E8CF",
+       "codes": [
+        "0131491005246"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "code": "0131491005300",
+   "model_id": "202148",
+   "cms_id": "367975",
+   "name": "Motorola Edge 70 Fusion 8GB/128GB Xanh bạc hà",
+   "model_name": "Motorola Edge 70 Fusion",
+   "variant": "128 GB/Xanh Bạc Hà",
+   "brand": "Motorola",
+   "url": "https://www.thegioididong.com/dtdd/motorola-edge-70-fusion-8gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/motorola-edge-70-fusion-xanh-bac-ha-thumbnew100007.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10990000,
+   "original": 11990000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.78\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10990000,
+     "original": 11990000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T15:00:00",
+     "end": "2026-11-25T18:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T18:00:00",
+     "end": "2026-11-25T19:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T19:00:00",
+     "end": "2026-11-25T21:30:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T21:30:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T05:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T05:00:00",
+     "end": "2026-11-26T06:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T06:00:00",
+     "end": "2026-11-26T09:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T09:00:00",
+     "end": "2026-11-26T12:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T12:00:00",
+     "end": "2026-11-26T15:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T15:00:00",
+     "end": "2026-11-26T18:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T18:00:00",
+     "end": "2026-11-26T19:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T19:00:00",
+     "end": "2026-11-26T21:30:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 10490000,
+     "original": 11990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T21:30:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 944,
+   "sold": "Đã bán 939",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "dtdd/motorola-edge-70-fusion-8gb-128gb",
+       "codes": [
+        "0131491005300",
+        "0131491005302",
+        "0131491005301"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "dtdd/motorola-edge-70-fusion-8gb-256gb",
+       "codes": [
+        "0131491005305",
+        "0131491005303",
+        "0131491005304"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Bạc Hà",
+       "color": "#8FD9C4",
+       "codes": [
+        "0131491005300",
+        "0131491005303"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#3C4042",
+       "codes": [
+        "0131491005302",
+        "0131491005305"
+       ]
+      },
+      {
+       "name": "Xanh lam",
+       "color": "#C7EFF5",
+       "codes": [
+        "0131491005301",
+        "0131491005304"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "code": "0131491003784",
+   "model_id": "201258",
+   "cms_id": "281570",
+   "name": "iPhone 15 128GB",
+   "model_name": "iPhone 15 128GB",
+   "variant": "128 GB/Xanh dương nhạt",
+   "brand": "iPhone (Apple)",
+   "url": "https://www.thegioididong.com/dtdd/iphone-15",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/281570/iphone-15-xanh-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 21990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Super Retina XDR",
+    "6.1\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 21990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 154301,
+   "sold": "Đã bán 154,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "dtdd/iphone-15",
+       "codes": [
+        "0131491003784",
+        "0131491003785",
+        "0131491003786"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "dtdd/iphone-15-256gb",
+       "codes": [
+        "0131491003791",
+        "0131491003790",
+        "0131491003789"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh dương nhạt",
+       "color": "#D1F4FF",
+       "codes": [
+        "0131491003784",
+        "0131491003789"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491003785",
+        "0131491003790"
+       ]
+      },
+      {
+       "name": "Hồng nhạt",
+       "color": "#EBD0D2",
+       "codes": [
+        "0131491003786",
+        "0131491003791"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "code": "0131491004806",
+   "model_id": "201298",
+   "cms_id": "342670",
+   "name": "iPhone Air 256GB",
+   "model_name": "Điện thoại iPhone Air",
+   "variant": "256 GB/Trắng Mây",
+   "brand": "iPhone (Apple)",
+   "url": "https://www.thegioididong.com/dtdd/iphone-air",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/342670/iphone-air-trang-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22990000,
+   "original": 34990000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Super Retina XDR",
+    "6.5\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22990000,
+     "original": 34990000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 15062,
+   "sold": "Đã bán 15k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/iphone-air",
+       "codes": [
+        "0131491004806",
+        "0131491004807",
+        "0131491004805",
+        "0131491004808"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/iphone-air-512gb",
+       "codes": [
+        "0131491004812",
+        "0131491004810",
+        "0131491004813",
+        "0131491004811"
+       ]
+      },
+      {
+       "name": "1 TB",
+       "url": "dtdd/iphone-air-1tb",
+       "codes": [
+        "0131491004802",
+        "0131491004800",
+        "0131491004803",
+        "0131491004801"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng Mây",
+       "color": "#F5F5F5",
+       "codes": [
+        "0131491004806",
+        "0131491004811",
+        "0131491004801"
+       ]
+      },
+      {
+       "name": "Vàng nhạt",
+       "color": "#FEFCF5",
+       "codes": [
+        "0131491004807",
+        "0131491004812",
+        "0131491004802"
+       ]
+      },
+      {
+       "name": "Đen Không Gian",
+       "color": "#000000",
+       "codes": [
+        "0131491004805",
+        "0131491004810",
+        "0131491004800"
+       ]
+      },
+      {
+       "name": "Xanh da trời",
+       "color": "#007FFF",
+       "codes": [
+        "0131491004808",
+        "0131491004813",
+        "0131491004803"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "code": "0131491005046",
+   "model_id": "201330",
+   "cms_id": "361947",
+   "name": "Samsung Galaxy S26 5G 12GB/256GB",
+   "model_name": "Samsung Galaxy S26 5G 12GB/256GB",
+   "variant": "256 GB/Xanh Dương",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/dtdd/samsung-galaxy-s26-12gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/361947/samsung-galaxy-s26-12gb-256gb-xanh-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 26990000,
+   "original": 29990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 90.000₫"
+   ],
+   "chips": [
+    "Full HD+",
+    "6.3\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 26990000,
+     "original": 29990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 90.000₫"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 477,
+     "scenario": 4,
+     "price": 20490000,
+     "original": 29990000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 90.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4996,
+   "sold": "Đã bán 5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/samsung-galaxy-s26-12gb-256gb",
+       "codes": [
+        "0131491005046",
+        "0131491005047",
+        "0131491005048",
+        "0131491005049"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/samsung-galaxy-s26-12gb-512gb",
+       "codes": [
+        "0131491005052",
+        "0131491005053",
+        "0131491005050",
+        "0131491005051"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "0131491005046",
+        "0131491005050"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491005047",
+        "0131491005051"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005048",
+        "0131491005052"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005049",
+        "0131491005053"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "code": "0131491005227",
+   "model_id": "201343",
+   "cms_id": "365402",
+   "name": "OPPO Find X9s 12GB/512GB",
+   "model_name": "OPPO Find X9s 12GB/256GB",
+   "variant": "512 GB/Cam nhạt",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/dtdd/oppo-find-x9s-12gb-512gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/365402/oppo-find-x9s-cam-thumb-1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 26990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 90.000₫"
+   ],
+   "chips": [
+    "1.5K+",
+    "6.59\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 26990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 90.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T15:00:00",
+     "end": "2026-11-25T18:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T18:00:00",
+     "end": "2026-11-25T19:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T19:00:00",
+     "end": "2026-11-25T21:30:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T21:30:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T05:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T05:00:00",
+     "end": "2026-11-26T06:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T06:00:00",
+     "end": "2026-11-26T09:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T09:00:00",
+     "end": "2026-11-26T12:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T12:00:00",
+     "end": "2026-11-26T15:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T15:00:00",
+     "end": "2026-11-26T18:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T18:00:00",
+     "end": "2026-11-26T19:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T19:00:00",
+     "end": "2026-11-26T21:30:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 26490000,
+     "original": 26990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T21:30:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 10602,
+   "sold": "Đã bán 10,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "512 GB",
+       "url": "dtdd/oppo-find-x9s-12gb-512gb",
+       "codes": [
+        "0131491005227",
+        "0131491005229"
+       ]
+      },
+      {
+       "name": "256 GB",
+       "url": "dtdd/oppo-find-x9s",
+       "codes": [
+        "0131491005230",
+        "0131491005232",
+        "0131491005231"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Cam nhạt",
+       "color": "#FAA551",
+       "codes": [
+        "0131491005227",
+        "0131491005230"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#7B7B7B",
+       "codes": [
+        "0131491005232",
+        "0131491005229"
+       ]
+      },
+      {
+       "name": "Tím nhạt",
+       "color": "#DFC7FF",
+       "codes": [
+        "0131491005231"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "code": "0131491004860",
+   "model_id": "201308",
+   "cms_id": "357576",
+   "name": "vivo V60 Lite 5G 8GB/256GB",
+   "model_name": "vivo V60 Lite 5G 8GB/256GB",
+   "variant": "8GB/256GB/Hồng",
+   "brand": "vivo",
+   "url": "https://www.thegioididong.com/dtdd/vivo-v60-lite-8gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/357576/vivo-v60-lite-pink-thumbai.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9990000,
+   "original": 10490000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "Full HD+",
+    "6.77\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9990000,
+     "original": 10490000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 43435,
+   "sold": "Đã bán 43,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8GB/256GB",
+       "url": "dtdd/vivo-v60-lite-8gb-256gb",
+       "codes": [
+        "0131491004860",
+        "0131491004861",
+        "0131491004862"
+       ]
+      },
+      {
+       "name": "12GB/512GB",
+       "url": "dtdd/vivo-v60-lite-12gb-512gb",
+       "codes": [
+        "0131491004863",
+        "0131491004865",
+        "0131491004864"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "color": "#FFE3E3",
+       "codes": [
+        "0131491004860",
+        "0131491004863"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "0131491004861",
+        "0131491004864"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491004862",
+        "0131491004865"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "code": "0131491005183",
+   "model_id": "201341",
+   "cms_id": "364187",
+   "name": "realme C100 4G 8GB/128GB Nâu",
+   "model_name": "Điện thoại realme C100 4G",
+   "variant": "8GB/128GB/Nâu",
+   "brand": "Realme",
+   "url": "https://www.thegioididong.com/dtdd/realme-c100-4g-8gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/realme-c100-nau-thumb224538.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8890000,
+   "original": 9290000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "HD+",
+    "6.8\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8890000,
+     "original": 9290000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 32737,
+   "sold": "Đã bán 32,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8GB/128GB",
+       "url": "dtdd/realme-c100-4g-8gb-128gb",
+       "codes": [
+        "0131491005183",
+        "0131491005184",
+        "0131491005185"
+       ]
+      },
+      {
+       "name": "6GB/128GB",
+       "url": "dtdd/realme-c100-4g-6gb-128gb",
+       "codes": [
+        "0131491005181",
+        "0131491005180",
+        "0131491005182"
+       ]
+      },
+      {
+       "name": "8GB/256GB",
+       "url": "dtdd/realme-c100-4g-8gb-256gb",
+       "codes": [
+        "0131491005186",
+        "0131491005187",
+        "0131491005188"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Nâu",
+       "color": "#8A1B01",
+       "codes": [
+        "0131491005183",
+        "0131491005180",
+        "0131491005186"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005181",
+        "0131491005187",
+        "0131491005184"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005182",
+        "0131491005188",
+        "0131491005185"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "code": "0131491004875",
+   "model_id": "200348",
+   "cms_id": "358026",
+   "name": "Honor X7d 5G 8GB/256GB",
+   "model_name": "Honor X7d 5G 8GB/256GB",
+   "variant": "Bạc",
+   "brand": "Honor",
+   "url": "https://www.thegioididong.com/dtdd/honor-x7d-5g-8gb-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/358026/honor-x7d-5g-bac-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7490000,
+   "original": 7990000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "HD+",
+    "6.77\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7490000,
+     "original": 7990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 8844,
+   "sold": "Đã bán 8,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "url": "dtdd/honor-x7d-5g-8gb-256gb",
+       "color": "#F0F0F0",
+       "codes": [
+        "0131491004875"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dtdd/honor-x7d-5g-8gb-256gb",
+       "color": "#000000",
+       "codes": [
+        "0131491004877"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "dtdd/honor-x7d-5g-8gb-256gb",
+       "color": "#F4E8CF",
+       "codes": [
+        "0131491004876"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "code": "0131491005291",
+   "model_id": "233414",
+   "cms_id": "367811",
+   "name": "Nubia V80 Max 6GB/128GB",
+   "model_name": "Điện thoại Nubia V80 Max",
+   "variant": "6GB/128GB/Đen",
+   "brand": "Nubia",
+   "url": "https://www.thegioididong.com/dtdd/nubia-v80-max-6gb-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/367811/nubia-v80-max-6gb-128gb-den-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3990000,
+   "original": 4590000,
+   "discount_pct": 13,
+   "labels": [
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "HD+",
+    "6.9\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3990000,
+     "original": 4590000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-23T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3963,
+   "sold": "Đã bán 4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "6GB/128GB",
+       "url": "dtdd/nubia-v80-max-6gb-128gb",
+       "codes": [
+        "0131491005291",
+        "0131491005292"
+       ]
+      },
+      {
+       "name": "4GB/128GB",
+       "url": "dtdd/nubia-v80-max-4gb-128gb",
+       "codes": [
+        "0131491005253",
+        "0131491005252",
+        "0131491005254",
+        "0131491005251",
+        "0131491005255"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491005291",
+        "0131491005255"
+       ]
+      },
+      {
+       "name": "Vàng nhạt",
+       "color": "#FCF9A9",
+       "codes": [
+        "0131491005253"
+       ]
+      },
+      {
+       "name": "Xanh Thiên Thanh",
+       "color": "#93D1EE",
+       "codes": [
+        "0131491005252"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "0131491005254",
+        "0131491005292"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005251"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "code": "0131491005208",
+   "model_id": "201342",
+   "cms_id": "364632",
+   "name": "Tecno Spark Go 3 4GB/64GB",
+   "model_name": "Tecno Spark Go 3 4GB/64GB",
+   "variant": "64 GB/Đen",
+   "brand": "Tecno",
+   "url": "https://www.thegioididong.com/dtdd/tecno-spark-go-3-4gb-64gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/364632/tecno-spark-go-3-den-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3340000,
+   "original": 3690000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "HD+",
+    "6.75\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3340000,
+     "original": 3690000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-05T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8266,
+   "sold": "Đã bán 8,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "64 GB",
+       "url": "dtdd/tecno-spark-go-3-4gb-64gb",
+       "codes": [
+        "0131491005208",
+        "0131491005210",
+        "0131491005209"
+       ]
+      },
+      {
+       "name": "128 GB",
+       "url": "dtdd/tecno-spark-go-3-4gb-128gb",
+       "codes": [
+        "0131491005212",
+        "0131491005211",
+        "0131491005213"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491005208",
+        "0131491005211"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "0131491005210",
+        "0131491005213"
+       ]
+      },
+      {
+       "name": "Xám",
+       "color": "#808080",
+       "codes": [
+        "0131491005209",
+        "0131491005212"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "code": "0131491005105",
+   "model_id": "200361",
+   "cms_id": "362373",
+   "name": "Motorola G57 Power 5G 8GB/128GB Xanh dương",
+   "model_name": "Motorola G57 Power 5G 8GB/128GB",
+   "variant": "Xanh dương đậm",
+   "brand": "Motorola",
+   "url": "https://www.thegioididong.com/dtdd/motorola-g57-power-5g-8gb-128gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/motorola-g57-power-xanh-duong-thumbn095748.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6290000,
+   "original": 6990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "Full HD+",
+    "6.72\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6290000,
+     "original": 6990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-24T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2901,
+   "sold": "Đã bán 2,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh dương đậm",
+       "url": "dtdd/motorola-g57-power-5g-8gb-128gb",
+       "color": "#001F61",
+       "codes": [
+        "0131491005105"
+       ]
+      },
+      {
+       "name": "Xanh rêu",
+       "url": "dtdd/motorola-g57-power-5g-8gb-128gb",
+       "color": "#557853",
+       "codes": [
+        "0131491005104"
+       ]
+      },
+      {
+       "name": "Xanh Bạc Hà",
+       "url": "dtdd/motorola-g57-power-5g-8gb-128gb",
+       "color": "#8FD9C4",
+       "codes": [
+        "0131491005103"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "code": "0131491004220",
+   "model_id": "201261",
+   "cms_id": "329135",
+   "name": "iPhone 16 128GB",
+   "model_name": "iPhone 16 128GB",
+   "variant": "128 GB/Đen",
+   "brand": "iPhone (Apple)",
+   "url": "https://www.thegioididong.com/dtdd/iphone-16",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/329135/iphone-16-black.png",
+   "frame_img": null,
+   "video": null,
+   "price": 24990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Super Retina XDR",
+    "6.1\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 24990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 33409,
+   "sold": "Đã bán 33,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "128 GB",
+       "url": "dtdd/iphone-16",
+       "codes": [
+        "0131491004220",
+        "0131491004221",
+        "0131491004222",
+        "0131491004223",
+        "0131491004224"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#3C4042",
+       "codes": [
+        "0131491004220"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491004221"
+       ]
+      },
+      {
+       "name": "Xanh mòng két",
+       "color": "#B0D4D2",
+       "codes": [
+        "0131491004222"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "color": "#FFE3E3",
+       "codes": [
+        "0131491004223"
+       ]
+      },
+      {
+       "name": "Xanh Lưu Ly",
+       "color": "#9AADF6",
+       "codes": [
+        "0131491004224"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "code": "0131491005121",
+   "model_id": "201301",
+   "cms_id": "342692",
+   "name": "iPhone 17e 256GB",
+   "model_name": "iPhone 17e 256GB",
+   "variant": "256 GB/Đen",
+   "brand": "iPhone (Apple)",
+   "url": "https://www.thegioididong.com/dtdd/iphone-17e-256gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/342692/iphone-17e-256gb-den-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 21990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Super Retina XDR",
+    "6.1\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 21990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3993,
+   "sold": "Đã bán 4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "256 GB",
+       "url": "dtdd/iphone-17e-256gb",
+       "codes": [
+        "0131491005121",
+        "0131491005122",
+        "0131491005120"
+       ]
+      },
+      {
+       "name": "512 GB",
+       "url": "dtdd/iphone-17e-512gb",
+       "codes": [
+        "0131491005124",
+        "0131491005125",
+        "0131491005123"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#363839",
+       "codes": [
+        "0131491005121",
+        "0131491005125"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005122",
+        "0131491005124"
+       ]
+      },
+      {
+       "name": "Hồng nhạt",
+       "color": "#F07355",
+       "codes": [
+        "0131491005120",
+        "0131491005123"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "code": "0131491005008",
+   "model_id": "201320",
+   "cms_id": "360244",
+   "name": "OPPO A6x 4GB/64GB",
+   "model_name": "OPPO A6x 4GB/64GB",
+   "variant": "4GB/64GB/Titan Tím",
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/dtdd/oppo-a6x-4gb-64gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/360244/oppo-a6x-titan-tim-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 90.000₫"
+   ],
+   "chips": [
+    "HD+",
+    "6.75\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 90.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 4740000,
+     "original": 4990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 90.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 193435,
+   "sold": "Đã bán 193,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "4GB/64GB",
+       "url": "dtdd/oppo-a6x-4gb-64gb",
+       "codes": [
+        "0131491005008",
+        "0131491005007",
+        "0131491005009"
+       ]
+      },
+      {
+       "name": "4GB/128GB",
+       "url": "dtdd/oppo-a6x-4gb-128gb",
+       "codes": [
+        "0131491005005",
+        "0131491005004",
+        "0131491005006"
+       ]
+      },
+      {
+       "name": "6GB/256GB",
+       "url": "dtdd/oppo-a6x-6gb-256gb",
+       "codes": [
+        "0131491005003",
+        "0131491005002"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Titan Tím",
+       "color": "#6B5B95",
+       "codes": [
+        "0131491005008",
+        "0131491005005",
+        "0131491005003"
+       ]
+      },
+      {
+       "name": "Xanh",
+       "color": "#DDF0FC",
+       "codes": [
+        "0131491005007",
+        "0131491005004",
+        "0131491005002"
+       ]
+      },
+      {
+       "name": "Tím",
+       "color": "#A17ECC",
+       "codes": [
+        "0131491005009",
+        "0131491005006"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "code": "0131491004901",
+   "model_id": "200347",
+   "cms_id": "357862",
+   "name": "vivo X300 Pro 5G 16GB/512GB",
+   "model_name": "vivo X300 Pro 5G 16GB/512GB",
+   "variant": "Nâu nhạt",
+   "brand": "vivo",
+   "url": "https://www.thegioididong.com/dtdd/vivo-x300-pro",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/357862/vivo-x300-pro-nau-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 31490000,
+   "original": 34990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.78\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 31490000,
+     "original": 34990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1498,
+   "sold": "Đã bán 1,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Nâu nhạt",
+       "url": "dtdd/vivo-x300-pro",
+       "color": "#8C8679",
+       "codes": [
+        "0131491004901"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dtdd/vivo-x300-pro",
+       "color": "#000000",
+       "codes": [
+        "0131491004900"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "code": "0131491005031",
+   "model_id": "201329",
+   "cms_id": "361703",
+   "name": "realme 16 5G 8GB/256GB Đen",
+   "model_name": "Điện thoại realme 16 5G",
+   "variant": "8 GB/Đen",
+   "brand": "Realme",
+   "url": "https://www.thegioididong.com/dtdd/realme-16-5g-8gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/relame-16-den-thumb094354.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13590000,
+   "original": 13990000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "Full HD+",
+    "6.57\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13590000,
+     "original": 13990000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T15:00:00",
+     "end": "2026-11-25T18:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T18:00:00",
+     "end": "2026-11-25T19:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T19:00:00",
+     "end": "2026-11-25T21:30:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T21:30:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T05:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T05:00:00",
+     "end": "2026-11-26T06:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T06:00:00",
+     "end": "2026-11-26T09:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T09:00:00",
+     "end": "2026-11-26T12:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T12:00:00",
+     "end": "2026-11-26T15:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T15:00:00",
+     "end": "2026-11-26T18:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T18:00:00",
+     "end": "2026-11-26T19:00:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T19:00:00",
+     "end": "2026-11-26T21:30:00",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 13090000,
+     "original": 13990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T21:30:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 15186,
+   "sold": "Đã bán 15,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "8 GB",
+       "url": "dtdd/realme-16-5g-8gb-256gb",
+       "codes": [
+        "0131491005031",
+        "0131491005030"
+       ]
+      },
+      {
+       "name": "12 GB",
+       "url": "dtdd/realme-16-5g-12gb-256gb",
+       "codes": [
+        "0131491005032",
+        "0131491005033"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0131491005031",
+        "0131491005033"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "color": "#FBF7F4",
+       "codes": [
+        "0131491005030",
+        "0131491005032"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "code": "0131491005118",
+   "model_id": "200370",
+   "cms_id": "363438",
+   "name": "realme P4 Power 5G 12GB/256GB Bạc",
+   "model_name": "realme P4 Power 5G 12GB/256GB",
+   "variant": "Bạc",
+   "brand": "Realme",
+   "url": "https://www.thegioididong.com/dtdd/realme-p4-power-5g-12gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/realme-p4-power-bac-thumb235514.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12990000,
+   "original": 15990000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.8\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12990000,
+     "original": 15990000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-09T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 12490000,
+     "original": 15990000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5158,
+   "sold": "Đã bán 5,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "url": "dtdd/realme-p4-power-5g-12gb-256gb",
+       "color": "#F0F0F0",
+       "codes": [
+        "0131491005118"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "dtdd/realme-p4-power-5g-12gb-256gb",
+       "color": "#FFA500",
+       "codes": [
+        "0131491005119"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "code": "0131491005247",
+   "model_id": "200378",
+   "cms_id": "366923",
+   "name": "Nubia V80 Design 4GB/128GB",
+   "model_name": "Nubia V80 Design 4GB/128GB",
+   "variant": "Vàng nhạt",
+   "brand": "Nubia",
+   "url": "https://www.thegioididong.com/dtdd/nubia-v80-design-4gb-128gb",
+   "img": "https://cdn.tgdd.vn/Products/Images/42/366923/nubia-v80-design-4gb-128gb-vang-thumb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3790000,
+   "original": 4290000,
+   "discount_pct": 11,
+   "labels": [
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "HD+",
+    "6.75\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3790000,
+     "original": 4290000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-23T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5588,
+   "sold": "Đã bán 5,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Vàng nhạt",
+       "url": "dtdd/nubia-v80-design-4gb-128gb",
+       "color": "#FCF9A9",
+       "codes": [
+        "0131491005247"
+       ]
+      },
+      {
+       "name": "Cam nhạt",
+       "url": "dtdd/nubia-v80-design-4gb-128gb",
+       "color": "#FAA551",
+       "codes": [
+        "0131491005250"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "dtdd/nubia-v80-design-4gb-128gb",
+       "color": "#000000",
+       "codes": [
+        "0131491005249"
+       ]
+      },
+      {
+       "name": "Xanh",
+       "url": "dtdd/nubia-v80-design-4gb-128gb",
+       "color": "#DDF0FC",
+       "codes": [
+        "0131491005248"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 48,
+   "code": "0131491005106",
+   "model_id": "200362",
+   "cms_id": "362374",
+   "name": "Motorola Edge 70 8GB/256GB Xám",
+   "model_name": "Motorola Edge 70 8GB/256GB",
+   "variant": "Xám",
+   "brand": "Motorola",
+   "url": "https://www.thegioididong.com/dtdd/motorola-edge-70-8gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/motorola-edge-70-xam-thumbnew095513.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11990000,
+   "original": 13990000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 40.000₫"
+   ],
+   "chips": [
+    "1.5K",
+    "6.67\""
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11990000,
+     "original": 13990000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 40.000₫"
+     ],
+     "start": "2026-11-24T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2325,
+   "sold": "Đã bán 2,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "dtdd/motorola-edge-70-8gb-256gb",
+       "color": "#808080",
+       "codes": [
+        "0131491005106"
+       ]
+      },
+      {
+       "name": "Xanh ngọc",
+       "url": "dtdd/motorola-edge-70-8gb-256gb",
+       "color": "#A6FCE2",
+       "codes": [
+        "0131491005107"
+       ]
+      },
+      {
+       "name": "Xanh bộ đội",
+       "url": "dtdd/motorola-edge-70-8gb-256gb",
+       "color": "#0F8042",
+       "codes": [
+        "0131491005108"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

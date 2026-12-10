@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/typography.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/base.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/brand-override.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/dmx-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+  <style>
+    html, body { margin:0; background:#F2F4F7; font-family:Inter, sans-serif; color:#333333; -webkit-font-smoothing:antialiased; }
+    * { box-sizing:border-box; }
+    a { color:var(--zen-fg-link); text-decoration:none; } a:hover { color:var(--zen-brand-light); text-decoration:underline; }
+    button, input, textarea { font-family:inherit; }
+    @keyframes f40-shimmer { 0% { opacity:.55 } 50% { opacity:1 } 100% { opacity:.55 } }
+  </style>
+</helmet>
+
+<div data-screen-label="F40 Đơn hàng" data-id="f40-page" style="max-width:640px;margin:0 auto;padding:12px 16px 40px;display:flex;flex-direction:column;gap:12px;font-family:Inter,sans-serif;color:var(--zen-fg)">
+
+  <sc-if value="{{ standalone }}" hint-placeholder-val="{{ false }}">
+  <div data-id="f40-demo-bar" style="display:flex;flex-direction:column;gap:6px;padding:10px 12px;border-radius:16px;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border-pale)">
+    <div style="display:flex;align-items:center;gap:6px;font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg-base)">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconMagicWand01Line" size="14" hint-size="14px,14px"></x-import>DEMO F40 · ĐIỂM VÀO
+      <span style="flex:1"></span>
+      <button onClick="{{ reset }}" style="border:0;background:transparent;padding:0 4px;min-height:28px;white-space:nowrap;flex:none;font-size:12px;font-weight:600;color:var(--zen-fg-accent);cursor:pointer">Đặt lại đơn mẫu</button>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:6px">
+      <sc-for list="{{ entries }}" as="e" hint-placeholder-count="4">
+        <button onClick="{{ e.go }}" aria-pressed="{{ e.on }}" style="{{ e.style }}">{{ e.label }}</button>
+      </sc-for>
+    </div>
+    <sc-if value="{{ standalone }}" hint-placeholder-val="{{ true }}">
+      <label style="display:flex;align-items:center;gap:8px;font-size:12px;line-height:16px;color:var(--zen-fg-base);cursor:pointer">
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Toggle" checked="{{ authed }}" on-change="{{ toggleAuth }}" size="small" aria-label="Đã đăng nhập" hint-size="36px,20px"></x-import>Đã đăng nhập (tắt = khách vãng lai, cần OTP)
+      </label>
+    </sc-if>
+  </div>
+  </sc-if>
+
+  <sc-if value="{{ loading }}" hint-placeholder-val="{{ true }}">
+    <div style="height:120px;border-radius:16px;background:var(--zen-bg-subtle);animation:f40-shimmer 1.4s ease infinite"></div>
+    <div style="height:220px;border-radius:16px;background:var(--zen-bg-subtle);animation:f40-shimmer 1.4s ease infinite"></div>
+  </sc-if>
+
+  <sc-if value="{{ isList }}" hint-placeholder-val="{{ false }}">
+    <h1 style="margin:4px 0 0;font-size:24px;line-height:32px;font-weight:600;letter-spacing:-0.72px">Đơn hàng của tôi</h1>
+    <sc-if value="{{ listNeedLogin }}" hint-placeholder-val="{{ false }}">
+      <div style="background:var(--zen-bg);border-radius:16px;padding:20px 16px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center">
+        <span style="display:inline-flex;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconReceiptLine" size="32" hint-size="32px,32px"></x-import></span>
+        <div style="font-size:16px;line-height:22px;font-weight:600">Đăng nhập để xem đơn hàng</div>
+        <div style="font-size:14px;line-height:20px;color:var(--zen-fg-base);max-width:320px">Đơn đặt không đăng nhập vẫn sửa được qua link trong tin nhắn xác nhận đơn.</div>
+        <div style="width:100%;max-width:280px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ login }}" hint-size="100%,52px">Đăng nhập</x-import></div>
+      </div>
+    </sc-if>
+    <sc-for list="{{ listRows }}" as="o" hint-placeholder-count="3">
+      <button data-id="{{ o.id }}" onClick="{{ o.open }}" style="display:flex;flex-direction:column;gap:8px;width:100%;padding:14px;border:0;border-radius:16px;background:var(--zen-bg);box-shadow:var(--zen-shadow-basic);cursor:pointer;text-align:left;color:var(--zen-fg)" style-hover="box-shadow:var(--zen-shadow-secondary)">
+        <div style="display:flex;align-items:center;gap:8px;width:100%">
+          <span style="font-size:13px;line-height:18px;font-weight:600;flex:1;min-width:0">{{ o.code }} <span style="font-weight:400;color:var(--zen-fg-light)">· {{ o.date }}</span></span>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="{{ o.theme }}" background="subtle" size="small" hint-size="auto,24px">{{ o.status }}</x-import>
+        </div>
+        <div style="font-size:14px;line-height:20px;font-weight:500">{{ o.title }}</div>
+        <div style="display:flex;align-items:center;gap:8px;width:100%">
+          <span style="display:inline-flex;align-items:center;gap:4px;font-size:12px;line-height:16px;flex:1;min-width:0;color:{{ o.hintColor }}"><span style="display:inline-flex;flex:none"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ o.hintIcon }}" size="14" hint-size="14px,14px"></x-import></span><span style="flex:1;min-width:0">{{ o.hint }}</span></span>
+          <span style="font-size:15px;line-height:20px;font-weight:600">{{ o.total }}</span>
+        </div>
+      </button>
+    </sc-for>
+  </sc-if>
+
+  <sc-if value="{{ isDetail }}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;align-items:center;gap:4px;margin-left:-8px">
+      <button onClick="{{ goList }}" aria-label="Về danh sách đơn" style="width:44px;height:44px;border:0;background:transparent;border-radius:1000px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)" style-hover="background:var(--zen-bg-pale)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronLeft01Line" size="24" hint-size="24px,24px"></x-import></button>
+      <div style="flex:1;min-width:0">
+        <h1 style="margin:0;font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.6px">Chi tiết đơn hàng</h1>
+        <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ code }} · đặt lúc {{ placedAt }}</div>
+      </div>
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="{{ statusTheme }}" background="subtle" size="small" hint-size="auto,24px">{{ statusLabel }}</x-import>
+    </div>
+
+    <sc-if value="{{ flashSaved }}" hint-placeholder-val="{{ false }}">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.AlertBanner" theme="positive" size="medium" title="Đã cập nhật đơn hàng" description="{{ flashText }}" hint-size="100%,80px"></x-import>
+    </sc-if>
+    <sc-if value="{{ flashKept }}" hint-placeholder-val="{{ false }}">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.AlertBanner" theme="info" size="small" title="Đơn giữ nguyên như cũ" description="Bạn chưa lưu nên không có thay đổi nào được áp vào đơn." hint-size="100%,64px"></x-import>
+    </sc-if>
+    <sc-if value="{{ flashCancelled }}" hint-placeholder-val="{{ false }}">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.AlertBanner" theme="negative" size="small" title="Đã hủy đơn" description="{{ flashText }}" hint-size="100%,64px"></x-import>
+    </sc-if>
+
+    <div data-id="f40-status" style="background:var(--zen-bg);border-radius:16px;padding:14px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:12px">
+      <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px">
+        <sc-for list="{{ steps }}" as="st" hint-placeholder-count="5">
+          <div style="display:flex;flex-direction:column;gap:6px">
+            <span style="display:block;height:4px;border-radius:1000px;background:{{ st.bar }}"></span>
+            <span style="font-size:11px;line-height:14px;font-weight:{{ st.weight }};color:{{ st.color }}">{{ st.label }}</span>
+          </div>
+        </sc-for>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px">
+        <span style="width:36px;height:36px;border-radius:1000px;background:var(--zen-bg-pale);display:flex;align-items:center;justify-content:center;flex:none;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconPackageLine" size="20" hint-size="20px,20px"></x-import></span>
+        <div style="flex:1;min-width:0">
+          <div style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">Giao &amp; lắp dự kiến</div>
+          <div style="font-size:15px;line-height:20px;font-weight:600">{{ slotText }}</div>
+        </div>
+      </div>
+    </div>
+
+    <sc-if value="{{ eligOpen }}" hint-placeholder-val="{{ false }}">
+      <div data-id="f40-elig" style="display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border-radius:16px;background:var(--zen-bg-accent-subtle)">
+        <span style="display:inline-flex;flex:none;color:var(--zen-fg-accent);margin-top:1px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconEdit02Line" size="18" hint-size="18px,18px"></x-import></span>
+        <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+          <div style="font-size:14px;line-height:20px;font-weight:600">Cần đổi thông tin? Sửa ngay, không phải hủy đơn</div>
+          <div style="font-size:13px;line-height:18px;color:var(--zen-fg-base)">{{ eligText }}</div>
+        </div>
+      </div>
+    </sc-if>
+    <sc-if value="{{ eligLocked }}" hint-placeholder-val="{{ false }}">
+      <div data-id="f40-locked" style="display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:16px;background:var(--zen-bg);box-shadow:var(--zen-shadow-basic)">
+        <div style="display:flex;align-items:flex-start;gap:10px">
+          <span style="display:inline-flex;flex:none;color:var(--zen-fg-base);margin-top:1px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconLock01Line" size="18" hint-size="18px,18px"></x-import></span>
+          <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:14px;line-height:20px;font-weight:600">{{ lockTitle }}</div>
+            <div style="font-size:13px;line-height:18px;color:var(--zen-fg-base)">{{ lockText }}</div>
+          </div>
+        </div>
+        <sc-if value="{{ lockCall }}" hint-placeholder-val="{{ true }}">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ callCs }}" hint-size="100%,44px">{{ B.say.callCs }}</x-import>
+        </sc-if>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ modeView }}" hint-placeholder-val="{{ true }}">
+      <div data-id="f40-recipient" style="background:var(--zen-bg);border-radius:16px;padding:14px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:12px">
+        <div style="font-size:16px;line-height:22px;font-weight:600">Thông tin nhận hàng</div>
+        <sc-for list="{{ infoRows }}" as="r" hint-placeholder-count="5">
+          <div style="display:flex;align-items:flex-start;gap:10px">
+            <span style="display:inline-flex;flex:none;color:var(--zen-fg-light);margin-top:1px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ r.icon }}" size="18" hint-size="18px,18px"></x-import></span>
+            <div style="flex:1;min-width:0">
+              <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ r.label }}</div>
+              <div style="font-size:14px;line-height:20px;text-wrap:pretty">{{ r.value }}</div>
+            </div>
+            <sc-if value="{{ r.locked }}" hint-placeholder-val="{{ false }}"><span title="Không sửa được ở trạng thái này" style="display:inline-flex;flex:none;color:var(--zen-fg-disabled);margin-top:2px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconLock01Line" size="16" hint-size="16px,16px"></x-import></span></sc-if>
+          </div>
+        </sc-for>
+        <sc-if value="{{ canEdit }}" hint-placeholder-val="{{ false }}">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ startEdit }}" hint-size="100%,52px">Sửa thông tin đơn</x-import>
+        </sc-if>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ modeOtp }}" hint-placeholder-val="{{ false }}">
+      <div data-id="f40-otp" style="background:var(--zen-bg);border-radius:16px;padding:16px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;align-items:center;gap:8px;font-size:16px;line-height:22px;font-weight:600"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconLock01Line" size="18" hint-size="18px,18px"></x-import>Xác thực trước khi sửa đơn</div>
+        <div style="font-size:14px;line-height:20px;color:var(--zen-fg-base)">Để chắc người sửa là người đặt, {{ B.short }} gửi mã 6 số tới số điện thoại đặt hàng <strong style="font-weight:600;color:var(--zen-fg)">{{ otpPhone }}</strong>.</div>
+        <sc-if value="{{ otpNotSent }}" hint-placeholder-val="{{ true }}">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ sendOtp }}" hint-size="100%,52px">Gửi mã OTP</x-import>
+        </sc-if>
+        <sc-if value="{{ otpSent }}" hint-placeholder-val="{{ false }}">
+          <input value="{{ otp }}" onChange="{{ onOtp }}" inputmode="numeric" maxlength="6" placeholder="Nhập 6 số" aria-label="Mã OTP" style="{{ otpStyle }}">
+          <sc-if value="{{ otpErr }}" hint-placeholder-val="{{ false }}"><div style="font-size:13px;line-height:18px;color:var(--zen-negative)">{{ otpErr }}</div></sc-if>
+          <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Demo: nhập 6 số bất kỳ, trừ 000000.</div>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" disabled="{{ otpShort }}" on-click="{{ verifyOtp }}" hint-size="100%,52px">Xác nhận</x-import>
+        </sc-if>
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="tertiary" size="medium" full-width="{{ true }}" on-click="{{ exitEdit }}" hint-size="100%,44px">Để sau</x-import>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ modeEdit }}" hint-placeholder-val="{{ false }}">
+      <div data-id="f40-edit" style="background:var(--zen-bg);border-radius:16px;padding:14px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:16px">
+        <div style="display:flex;flex-direction:column;gap:2px">
+          <div style="font-size:16px;line-height:22px;font-weight:600">Sửa thông tin nhận hàng</div>
+          <div style="font-size:13px;line-height:18px;color:var(--zen-fg-base)">{{ editSub }}</div>
+        </div>
+
+        <sc-if value="{{ open.slot }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:14px;line-height:20px;font-weight:600">Giờ giao</div>
+            <sc-for list="{{ slotDays }}" as="sd" hint-placeholder-count="3">
+              <div style="display:flex;flex-direction:column;gap:6px">
+                <div style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">{{ sd.label }}</div>
+                <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px">
+                  <sc-for list="{{ sd.wins }}" as="w" hint-placeholder-count="4">
+                    <button onClick="{{ w.pick }}" aria-pressed="{{ w.on }}" style="{{ w.style }}">{{ w.label }}</button>
+                  </sc-for>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ open.phone }}" hint-placeholder-val="{{ true }}">
+          <label style="display:flex;flex-direction:column;gap:6px">
+            <span style="font-size:14px;line-height:20px;font-weight:600">SĐT người nhận</span>
+            <input value="{{ d.phone }}" onChange="{{ onPhone }}" inputmode="tel" aria-label="SĐT người nhận" style="{{ phoneStyle }}">
+            <sc-if value="{{ phoneErr }}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;line-height:18px;color:var(--zen-negative)">Số điện thoại cần đủ 10 số, bắt đầu bằng 0.</span></sc-if>
+          </label>
+        </sc-if>
+
+        <sc-if value="{{ open.name }}" hint-placeholder-val="{{ true }}">
+          <label style="display:flex;flex-direction:column;gap:6px">
+            <span style="font-size:14px;line-height:20px;font-weight:600">Tên người nhận</span>
+            <input value="{{ d.name }}" onChange="{{ onName }}" aria-label="Tên người nhận" style="{{ nameStyle }}">
+            <sc-if value="{{ nameErr }}" hint-placeholder-val="{{ false }}"><span style="font-size:13px;line-height:18px;color:var(--zen-negative)">Nhập tên người nhận hàng.</span></sc-if>
+          </label>
+        </sc-if>
+
+        <sc-if value="{{ open.address }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:14px;line-height:20px;font-weight:600">Địa chỉ giao</div>
+            <sc-for list="{{ addrRows }}" as="a" hint-placeholder-count="4">
+              <button onClick="{{ a.pick }}" aria-pressed="{{ a.on }}" style="{{ a.style }}">
+                <span style="{{ a.dot }}"></span>
+                <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+                  <span style="font-size:14px;line-height:20px;text-wrap:pretty">{{ a.text }}</span>
+                  <sc-if value="{{ a.isCurrent }}" hint-placeholder-val="{{ false }}"><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Địa chỉ hiện tại của đơn</span></sc-if>
+                </span>
+              </button>
+            </sc-for>
+            <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Đổi địa chỉ có thể đổi phí giao, lắp và khuyến mãi. Bạn xem chênh lệch trước khi lưu.</div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ open.note }}" hint-placeholder-val="{{ true }}">
+          <label style="display:flex;flex-direction:column;gap:6px">
+            <span style="font-size:14px;line-height:20px;font-weight:600">Ghi chú giao/lắp</span>
+            <textarea value="{{ d.note }}" onChange="{{ onNote }}" rows="3" maxlength="200" aria-label="Ghi chú giao/lắp" placeholder="VD: gọi trước 30 phút, nhà hẻm nhỏ" style="padding:10px 14px;border-radius:12px;border:0;font-size:15px;line-height:20px;outline:none;resize:vertical;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border);color:var(--zen-fg)" style-focus="box-shadow:inset 0 0 0 2px var(--zen-brand)"></textarea>
+          </label>
+        </sc-if>
+
+        <sc-if value="{{ hasLockedFields }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:12px;background:var(--zen-bg-pale)">
+            <div style="display:flex;align-items:center;gap:6px;font-size:13px;line-height:18px;font-weight:600;color:var(--zen-fg-base)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconLock01Line" size="14" hint-size="14px,14px"></x-import>Không đổi được lúc này</div>
+            <sc-for list="{{ lockedRows }}" as="l" hint-placeholder-count="3">
+              <div style="font-size:13px;line-height:18px;color:var(--zen-fg-base)"><span style="color:var(--zen-fg)">{{ l.label }}:</span> {{ l.value }}</div>
+            </sc-for>
+            <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ lockReason }}</div>
+          </div>
+        </sc-if>
+
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="display:flex;align-items:flex-start;gap:6px;font-size:12px;line-height:16px;color:var(--zen-fg-base)"><span style="display:inline-flex;flex:none;margin-top:1px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconInfoCircleLine" size="14" hint-size="14px,14px"></x-import></span>{{ limitNote }}</div>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" disabled="{{ saveDisabled }}" on-click="{{ primary }}" hint-size="100%,52px">{{ primaryLabel }}</x-import>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="large" full-width="{{ true }}" on-click="{{ exitEdit }}" hint-size="100%,52px">Thoát, giữ nguyên đơn</x-import>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ modeReview }}" hint-placeholder-val="{{ false }}">
+      <div data-id="f40-review" style="background:var(--zen-bg);border-radius:16px;padding:14px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:14px">
+        <div style="font-size:16px;line-height:22px;font-weight:600">Xem lại thay đổi</div>
+        <sc-for list="{{ changeRows }}" as="c" hint-placeholder-count="2">
+          <div style="display:flex;flex-direction:column;gap:4px;padding-bottom:10px;box-shadow:inset 0 -1px 0 var(--zen-border-pale)">
+            <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ c.label }}</div>
+            <div style="font-size:13px;line-height:18px;color:var(--zen-fg-light);text-decoration:line-through;text-wrap:pretty">{{ c.from }}</div>
+            <div style="font-size:14px;line-height:20px;font-weight:500;text-wrap:pretty">{{ c.to }}</div>
+          </div>
+        </sc-for>
+
+        <sc-if value="{{ calcLoading }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="font-size:13px;line-height:18px;color:var(--zen-fg-base)">Đang tính lại phí giao, lắp và khuyến mãi…</div>
+            <div style="height:14px;border-radius:8px;background:var(--zen-bg-subtle);animation:f40-shimmer 1.4s ease infinite"></div>
+            <div style="height:14px;width:70%;border-radius:8px;background:var(--zen-bg-subtle);animation:f40-shimmer 1.4s ease infinite"></div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ calcBlocked }}" hint-placeholder-val="{{ false }}">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.AlertBanner" theme="negative" size="medium" title="Không đổi được sang địa chỉ này" description="{{ blockText }}" hint-size="100%,100px"></x-import>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ backToEdit }}" hint-size="100%,52px">Chọn địa chỉ khác</x-import>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="large" full-width="{{ true }}" on-click="{{ callCs }}" hint-size="100%,52px">{{ B.say.callCs }}</x-import>
+        </sc-if>
+
+        <sc-if value="{{ calcOk }}" hint-placeholder-val="{{ false }}">
+          <sc-if value="{{ hasDelta }}" hint-placeholder-val="{{ false }}">
+            <div data-id="f40-delta" style="display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:12px;background:var(--zen-bg-pale)">
+              <sc-for list="{{ deltaRows }}" as="r" hint-placeholder-count="3">
+                <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:13px;line-height:20px"><span style="color:var(--zen-fg-base)">{{ r.label }}</span><span style="font-weight:{{ r.weight }};color:{{ r.color }};text-align:right">{{ r.value }}</span></div>
+              </sc-for>
+              <div style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">Phần chênh lệch cộng vào tiền thu khi giao, không cần thanh toán thêm bây giờ.</div>
+            </div>
+          </sc-if>
+          <sc-if value="{{ noDelta }}" hint-placeholder-val="{{ false }}">
+            <div style="display:flex;align-items:center;gap:6px;font-size:13px;line-height:18px;color:var(--zen-positive)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconCheckCircleLine" size="16" hint-size="16px,16px"></x-import>Không phát sinh chi phí, khuyến mãi giữ nguyên.</div>
+          </sc-if>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ confirmSave }}" hint-size="100%,52px">{{ confirmLabel }}</x-import>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="large" full-width="{{ true }}" on-click="{{ backToEdit }}" hint-size="100%,52px">Quay lại sửa</x-import>
+        </sc-if>
+        <button onClick="{{ exitEdit }}" style="border:0;background:transparent;min-height:44px;font-size:14px;font-weight:500;color:var(--zen-fg-base);cursor:pointer">Thoát, giữ nguyên đơn</button>
+      </div>
+    </sc-if>
+
+    <div data-id="f40-items" style="background:var(--zen-bg);border-radius:16px;padding:14px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:10px">
+      <div style="font-size:16px;line-height:22px;font-weight:600">Sản phẩm</div>
+      <sc-for list="{{ items }}" as="it" hint-placeholder-count="2">
+        <div style="display:flex;align-items:flex-start;gap:12px">
+          <div style="width:52px;height:52px;border-radius:12px;background:var(--zen-bg-pale);display:flex;align-items:center;justify-content:center;flex:none;color:var(--zen-fg-light)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconBoxLine" size="22" hint-size="22px,22px"></x-import></div>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:14px;line-height:20px;text-wrap:pretty">{{ it.name }}</div>
+            <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ it.variant }} · SL {{ it.qty }}</div>
+          </div>
+          <div style="font-size:14px;line-height:20px;font-weight:600;flex:none">{{ it.price }}</div>
+        </div>
+      </sc-for>
+      <div style="font-size:13px;line-height:18px;color:var(--zen-fg-base)">{{ service }}</div>
+      <sc-if value="{{ hasGift }}" hint-placeholder-val="{{ false }}">
+        <div style="display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:18px;color:var(--zen-fg-base)"><span style="display:inline-flex;flex:none;color:var(--zen-fg-accent);margin-top:1px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconGift01Line" size="14" hint-size="14px,14px"></x-import></span>{{ gift }}</div>
+      </sc-if>
+      <div style="display:flex;flex-direction:column;gap:6px;padding-top:10px;box-shadow:inset 0 1px 0 var(--zen-border-pale)">
+        <sc-for list="{{ sumRows }}" as="r" hint-placeholder-count="4">
+          <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:{{ r.size }};line-height:20px"><span style="color:var(--zen-fg-base)">{{ r.label }}</span><span style="font-weight:{{ r.weight }};color:{{ r.color }}">{{ r.value }}</span></div>
+        </sc-for>
+      </div>
+    </div>
+
+    <div data-id="f40-history" style="background:var(--zen-bg);border-radius:16px;padding:14px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:10px">
+      <div style="font-size:16px;line-height:22px;font-weight:600">Lịch sử đơn</div>
+      <sc-for list="{{ historyRows }}" as="h" hint-placeholder-count="3">
+        <div style="display:flex;gap:10px">
+          <span style="width:8px;height:8px;border-radius:1000px;margin-top:6px;flex:none;background:{{ h.dot }}"></span>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:14px;line-height:20px;text-wrap:pretty">{{ h.text }}</div>
+            <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ h.at }}</div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+
+    <sc-if value="{{ canCancel }}" hint-placeholder-val="{{ false }}">
+      <sc-if value="{{ cancelClosed }}" hint-placeholder-val="{{ true }}">
+        <button data-id="f40-cancel-open" onClick="{{ openCancel }}" style="border:0;background:transparent;min-height:44px;font-size:14px;font-weight:500;color:var(--zen-negative);cursor:pointer">Hủy đơn hàng</button>
+      </sc-if>
+      <sc-if value="{{ cancelOpen }}" hint-placeholder-val="{{ false }}">
+        <div data-id="f40-cancel" style="background:var(--zen-bg);border-radius:16px;padding:14px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:10px">
+          <div style="font-size:16px;line-height:22px;font-weight:600">Vì sao bạn muốn hủy đơn?</div>
+          <sc-for list="{{ reasonRows }}" as="rs" hint-placeholder-count="5">
+            <button onClick="{{ rs.pick }}" aria-pressed="{{ rs.on }}" style="{{ rs.style }}"><span style="{{ rs.dot }}"></span>{{ rs.label }}</button>
+          </sc-for>
+          <sc-if value="{{ deflect }}" hint-placeholder-val="{{ false }}">
+            <div data-id="f40-deflect" style="display:flex;flex-direction:column;gap:10px;padding:12px;border-radius:12px;background:var(--zen-bg-accent-subtle)">
+              <div style="font-size:14px;line-height:20px;font-weight:600">Không cần hủy đơn</div>
+              <div style="font-size:13px;line-height:18px;color:var(--zen-fg-base)">{{ deflectText }}</div>
+              <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ deflectEdit }}" hint-size="100%,52px">Sửa thông tin đơn</x-import>
+            </div>
+          </sc-if>
+          <sc-if value="{{ deflectCall }}" hint-placeholder-val="{{ false }}">
+            <div style="display:flex;flex-direction:column;gap:10px;padding:12px;border-radius:12px;background:var(--zen-bg-pale)">
+              <div style="font-size:13px;line-height:18px;color:var(--zen-fg-base)">Đơn này không tự sửa được nữa, nhưng CSKH vẫn đổi giúp được mà không cần hủy.</div>
+              <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" full-width="{{ true }}" on-click="{{ callCs }}" hint-size="100%,44px">{{ B.say.callCs }}</x-import>
+            </div>
+          </sc-if>
+          <sc-if value="{{ hasReason }}" hint-placeholder-val="{{ false }}">
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="large" full-width="{{ true }}" on-click="{{ confirmCancel }}" hint-size="100%,52px">{{ cancelLabel }}</x-import>
+          </sc-if>
+          <button onClick="{{ closeCancel }}" style="border:0;background:transparent;min-height:44px;font-size:14px;font-weight:500;color:var(--zen-fg-base);cursor:pointer">Không hủy nữa</button>
+        </div>
+      </sc-if>
+    </sc-if>
+
+    <div style="font-size:12px;line-height:18px;color:var(--zen-fg-light);text-align:center">Cần hỗ trợ? Gọi <a href="{{ B.telSale }}">{{ B.hotline.sale }}</a> (8:00 – 21:30) kèm mã đơn <strong style="font-weight:600">{{ code }}</strong></div>
+  </sc-if>
+
+  <sc-if value="{{ notFound }}" hint-placeholder-val="{{ false }}">
+    <div style="background:var(--zen-bg);border-radius:16px;padding:20px 16px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center">
+      <div style="font-size:16px;line-height:22px;font-weight:600">Không tìm thấy đơn {{ code }}</div>
+      <div style="font-size:14px;line-height:20px;color:var(--zen-fg-base)">Link có thể đã cũ. Mở lại từ danh sách đơn hoặc gọi {{ B.hotline.sale }}.</div>
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" on-click="{{ goList }}" hint-size="200px,44px">Về đơn hàng của tôi</x-import>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;editLimit&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:1,&quot;min&quot;:1,&quot;max&quot;:3,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Luật sửa đơn (F40)&quot;},&quot;lockHours&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:4,&quot;min&quot;:0,&quot;max&quot;:24,&quot;tsType&quot;:&quot;number&quot;,&quot;unit&quot;:&quot;giờ&quot;,&quot;section&quot;:&quot;Luật sửa đơn (F40)&quot;},&quot;startEntry&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;list&quot;,&quot;options&quot;:[&quot;list&quot;,&quot;result&quot;,&quot;sms&quot;,&quot;cancel&quot;],&quot;tsType&quot;:&quot;'list'|'result'|'sms'|'cancel'&quot;,&quot;section&quot;:&quot;Demo&quot;},&quot;app&quot;:{&quot;editor&quot;:null,&quot;tsType&quot;:&quot;object&quot;}}">
+class Component extends DCLogic {
+  state = { M: null, orders: [], now: Date.now(), sv: { code: null, src: null }, demoAuth: true, mode: 'view', draft: null, calc: null,
+    flash: null, cancelOpen: false, reason: null, otp: '', otpSent: false, otpErr: '', otpOk: {} };
+
+  componentDidMount() {
+    import(new URL('./order-edit-data.js', location.href).href).then((M) => {
+      const orders = M.loadOrders(), st = String(this.props.startEntry || 'list');
+      this.setState({ M, orders, sv: this.entryRoute(st, orders), demoAuth: st !== 'sms' }, () => this.onRoute());
+    }).catch((e) => console.error('order-edit-data', e));
+    this._tick = setInterval(() => this.setState({ now: Date.now() }), 30000);
+  }
+  componentWillUnmount() { clearInterval(this._tick); clearTimeout(this._calcT); }
+  componentDidUpdate() { this.onRoute(); }
+  entryRoute(st, orders) { const c = orders[0] && orders[0].code; return st === 'list' ? { code: null, src: null } : { code: c, src: st }; }
+
+  app() { return this.props.app || null; }
+  route() { const a = this.app(); if (!a) return this.state.sv; const r = a.route || {}; return { code: (r.params || [])[0] || null, src: (r.query || {}).src || null, edit: (r.query || {}).edit === '1' }; }
+  // Đổi đơn / đổi điểm vào thì dọn trạng thái sửa; điểm vào "cancel" mở sẵn khối hủy, edit=1 mở sẵn form sửa
+  onRoute() {
+    if (!this.state.M) return;
+    const r = this.route(), key = (r.code || '') + '|' + (r.src || '') + '|' + (r.edit ? 1 : 0);
+    if (key === this._key) return; this._key = key;
+    this.setState({ mode: 'view', draft: null, calc: null, flash: null, cancelOpen: r.src === 'cancel', reason: null, otp: '', otpSent: false, otpErr: '' }, () => { if (r.edit) this.startEdit(); });
+  }
+  authed() { const a = this.app(); return a ? !!(a.auth && a.auth.on) : this.state.demoAuth; }
+  opts() { return { limit: Number(this.props.editLimit) || 1, lockHours: this.props.lockHours != null ? Number(this.props.lockHours) : 4 }; }
+  nav(code, src) {
+    const a = this.app();
+    if (a) return a.go('#/don-hang' + (code ? '/' + code : '') + (src ? '?src=' + src : ''));
+    this.setState({ sv: { code, src } });
+  }
+  toast(t, th) { const a = this.app(); if (a && a.toast) a.toast(t, th); }
+  // Đơn vừa đặt ở Core Flow chưa có trong dữ liệu mẫu: dựng từ đơn mẫu đầu tiên để demo tiếp được
+  find(code) {
+    const s = this.state, o = s.orders.find((x) => x.code === code); if (o) return o;
+    // Đơn vừa đặt ở Checkout hoặc trong Trợ lý ĐMX: mã có thật trong phiên nhưng chưa có trong dữ liệu mẫu
+    if (this.app() && /^[A-Z0-9-]{6,}$/i.test(code || '') && s.orders[0]) { const t = s.orders[0];
+      return { ...t, code, placedAt: Date.now() - 60000, statusAt: Date.now() - 30000, edits: [], history: [{ at: Date.now() - 60000, text: 'Đặt hàng thành công' }, { at: Date.now() - 30000, text: window.dmxBrand.short + ' đã xác nhận đơn' }] }; }
+    return null;
+  }
+  upsert(o) { const s = this.state, has = s.orders.some((x) => x.code === o.code), orders = has ? s.orders.map((x) => (x.code === o.code ? o : x)) : [o, ...s.orders]; this.setState({ orders }); s.M.saveOrders(orders); }
+  cur() { const r = this.route(); return r.code ? this.find(r.code) : null; }
+
+  startEdit = () => {
+    const o = this.cur(); if (!o) return; const M = this.state.M;
+    M.track('order_edit_open', { order: o.code, source: this.route().src || 'detail' });
+    const draft = { slot: { ...o.slot }, phone: o.recipient.phone, name: o.recipient.name, addressId: o.addressId, note: o.note || '' };
+    const needOtp = !this.authed() && !this.state.otpOk[o.code];
+    this.setState({ mode: needOtp ? 'otp' : 'edit', draft, flash: null, cancelOpen: false, reason: null });
+  };
+  exitEdit = () => {
+    const s = this.state, o = this.cur(), changed = o && s.draft ? s.M.diff(o, s.draft) : [];
+    if (changed.length) s.M.track('order_edit_abandon', { field: changed.map((c) => c.k).join(',') });
+    clearTimeout(this._calcT);
+    this.setState({ mode: 'view', draft: null, calc: null, flash: changed.length ? { kind: 'kept' } : null });
+  };
+  setD(patch) { this.setState({ draft: { ...this.state.draft, ...patch } }); }
+  primary = () => {
+    const s = this.state, o = this.cur(), ch = s.M.diff(o, s.draft);
+    if (!ch.length) return;
+    if (ch.some((c) => c.k === 'address')) {
+      this.setState({ mode: 'review', calc: 'loading' });
+      clearTimeout(this._calcT); this._calcT = setTimeout(() => this.setState({ calc: s.M.recalc(o, this.state.draft) }), 900);
+      return;
+    }
+    this.save(o, ch, { delta: 0, ship: o.ship });
+  };
+  save(o, ch, k) {
+    const s = this.state, M = s.M, d = s.draft, at = Date.now();
+    const text = 'Bạn đã sửa ' + ch.map((c) => c.label.toLowerCase()).join(', ') + (k.delta ? ' · phí giao +' + M.fmt(k.delta) + ' thu khi giao' : '');
+    const next = { ...o, slot: { ...d.slot }, recipient: { name: d.name.trim(), phone: d.phone }, addressId: d.addressId, note: d.note.trim(), ship: k.ship || 0,
+      edits: [...o.edits, { at, fields: ch.map((c) => c.k) }], history: [...o.history, { at, text, edit: true }] };
+    this.upsert(next);
+    M.track('order_edit_save', { order: o.code, field: ch.map((c) => c.k).join(',') });
+    if (k.delta) M.track('order_edit_delta_confirm', { fee_delta: k.delta, promo_changed: false });
+    this.setState({ mode: 'view', draft: null, calc: null, flash: { kind: 'saved', text: 'Tin nhắn xác nhận đã gửi tới ' + M.maskPhone(next.recipient.phone) + ' qua Zalo và SMS.' + (k.delta ? ' Tiền thu khi giao mới: ' + M.fmt(M.total(next)) + '.' : '') } });
+    this.toast('Đã cập nhật đơn ' + o.code, 'positive');
+  }
+  confirmCancel = () => {
+    const s = this.state, o = this.cur(), M = s.M, at = Date.now(), r = M.CANCEL_REASONS.find((x) => x.id === s.reason);
+    M.track('order_cancel_reason', { reason: s.reason });
+    this.upsert({ ...o, status: 'cancelled', statusAt: at, history: [...o.history, { at, text: 'Bạn đã hủy đơn · ' + (r ? r.label.toLowerCase() : '') }] });
+    this.setState({ cancelOpen: false, reason: null, flash: { kind: 'cancelled', text: 'Đơn không thu tiền nên không phát sinh hoàn tiền.' } });
+  };
+
+  renderVals() {
+    const s = this.state, M = s.M, a = this.app(), r = this.route(), standalone = !a;
+    const chipBase = 'white-space:nowrap;flex:none;min-height:32px;padding:0 12px;border-radius:1000px;border:0;cursor:pointer;font-size:12px;font-weight:500;';
+    const first = s.orders[0] ? s.orders[0].code : null;
+    const entries = [['list', 'Lịch sử đơn'], ['result', 'Từ trang đặt hàng thành công'], ['sms', 'Link SMS/Zalo'], ['cancel', 'Từ nút hủy đơn']].map(([id, label]) => {
+      const on = id === 'list' ? !r.code : r.code === first && r.src === id;
+      return { label, on: on ? 'true' : 'false', style: chipBase + (on ? 'background:var(--zen-bg-solid);color:#FFFFFF' : 'background:var(--zen-bg-pale);color:var(--zen-fg)'),
+        go: () => { if (id === 'sms' && standalone) this.setState({ demoAuth: false }); this._key = null; this.nav(id === 'list' ? null : first, id === 'list' ? null : id); } };
+    });
+    const common = { standalone, entries, authed: this.authed(), toggleAuth: () => this.setState({ demoAuth: !s.demoAuth, otpOk: {} }),
+      reset: () => { if (!M) return; const orders = M.resetOrders(); this._key = null; this.setState({ orders, otpOk: {} }, () => this.onRoute()); this.toast('Đã đặt lại ' + orders.length + ' đơn mẫu'); },
+      goList: () => this.nav(null), callCs: () => { if (M) M.track('order_edit_cs_call', {}); this.toast('Đang gọi ' + window.dmxBrand.hotline.sale + ' (demo)'); } };
+    const OFF = { loading: false, isList: false, isDetail: false, notFound: false, listNeedLogin: false, listRows: [] };
+    if (!M) return { ...common, ...OFF, loading: true };
+    const now = s.now, opt = this.opts(), fmt = M.fmt;
+    const hint = (o) => { const e = M.eligibility(o, now, opt);
+      if (e.can) return { hint: 'Sửa được đến ' + M.hm(e.deadline) + ' ' + M.dd(e.deadline), hintIcon: 'IconEdit02Line', hintColor: 'var(--zen-fg-accent)' };
+      const t = { shipped: 'Đã xuất kho · chỉ xem', delivering: 'Đang giao · chỉ xem', delivered: 'Đã giao · xem bảo hành trong Tài khoản', limit: 'Đã dùng lượt sửa', time: 'Sắp giao · hết hạn sửa', cancelled: 'Đơn đã hủy' }[e.kind] || '';
+      return { hint: t, hintIcon: 'IconLock01Line', hintColor: 'var(--zen-fg-light)' }; };
+
+    if (!r.code) {
+      const need = !this.authed();
+      return { ...common, ...OFF, isList: true, listNeedLogin: need, login: () => (a ? a.auth.login('orders') : this.setState({ demoAuth: true })),
+        listRows: need ? [] : s.orders.map((o) => { const st = M.STATUS[o.status];
+          return { id: 'f40-order-' + o.code, code: o.code, date: M.dd(o.placedAt), status: st.label, theme: st.theme, total: fmt(M.total(o)),
+            title: o.items[0].name + (o.items.length > 1 ? ' + ' + (o.items.length - 1) + ' sản phẩm' : ''), ...hint(o), open: () => this.nav(o.code) }; }) };
+    }
+    const o = this.find(r.code);
+    if (!o) return { ...common, ...OFF, notFound: true, code: r.code };
+
+    const e = M.eligibility(o, now, opt), st = M.STATUS[o.status], d = s.draft;
+    const open = {}; M.FIELDS.forEach((f) => { open[f.k] = e.open.includes(f.k); });
+    const addr = M.address(o.addressId);
+    const values = { slot: M.slotLabel(o.slot), phone: o.recipient.phone, name: o.recipient.name, address: addr.text, note: o.note || 'Không có' };
+    const infoRows = M.FIELDS.map((f) => ({ icon: f.icon, label: f.label, value: values[f.k], locked: e.can && !open[f.k] }));
+    const lockTitle = { shipped: 'Đơn đã xuất kho lúc ' + M.hm(o.statusAt) + ', ' + M.dd(o.statusAt), delivering: 'Tài xế đang giao', delivered: 'Đơn đã giao xong', limit: 'Đơn đã dùng lượt sửa', time: 'Đã quá hạn tự sửa', cancelled: 'Đơn đã hủy' }[e.kind] || '';
+    const lockText = { shipped: 'Hàng đã rời kho nên không sửa trên web được nữa. Cần đổi giờ hẹn hoặc người nhận, gọi CSKH để nhân viên báo trực tiếp cho tài xế.',
+      delivering: 'Hàng đang trên đường tới. Cần đổi giờ hẹn hoặc người nhận, gọi CSKH để nhân viên báo trực tiếp cho tài xế.',
+      delivered: 'Đơn đã giao và lắp xong. Cần bảo hành, vào Tài khoản › Sổ bảo hành để xem hạn và đặt lịch KTV.',
+      limit: 'Mỗi đơn tự sửa được ' + e.limit + ' lần. Cần đổi thêm, gọi CSKH để được hỗ trợ.',
+      time: 'Còn dưới ' + e.lockH + ' giờ tới giờ giao, đội giao lắp đã nhận lịch. Cần đổi, gọi CSKH.',
+      cancelled: 'Đơn không còn hiệu lực. Bạn có thể đặt lại sản phẩm từ trang chủ.' }[e.kind] || '';
+    const partial = e.open.length < M.FIELDS.length;
+    const eligText = 'Sửa được đến ' + M.hm(e.deadline) + ', ' + M.dd(e.deadline) + ' (' + e.lockH + ' giờ trước giờ giao) · còn ' + e.left + ' lượt sửa.' + (partial && M.LOCK_REASON[o.status] ? ' ' + M.LOCK_REASON[o.status] : '');
+    const steps = M.STEPS.map((label, i) => { const done = st.step >= 0 && i <= st.step, cur = i === st.step;
+      return { label, bar: done ? 'var(--zen-brand)' : 'var(--zen-bg-subtle)', weight: cur ? '600' : '400', color: cur ? 'var(--zen-fg)' : done ? 'var(--zen-fg-base)' : 'var(--zen-fg-light)' }; });
+    const flash = s.flash || {};
+    const sumRows = [
+      { label: 'Tạm tính', value: fmt(M.subtotal(o)) },
+      { label: 'Phí giao & lắp', value: o.ship ? fmt(o.ship) : 'Miễn phí' },
+      { label: 'Khuyến mãi', value: '-' + fmt(o.promo), color: 'var(--zen-positive)' },
+      { label: 'Tiền thu khi nhận hàng', value: fmt(M.total(o)), weight: '600', color: 'var(--zen-negative)', size: '15px' },
+    ].map((x) => ({ weight: '500', color: 'var(--zen-fg)', size: '13px', ...x }));
+    const historyRows = o.history.slice().reverse().map((h, i) => ({ text: h.text, at: M.hm(h.at) + ' · ' + M.dd(h.at), dot: h.edit ? 'var(--zen-brand)' : i === 0 ? 'var(--zen-fg)' : 'var(--zen-border-strong)' }));
+    const radioDot = (on) => 'width:20px;height:20px;border-radius:1000px;flex:none;' + (on ? 'box-shadow:inset 0 0 0 6px var(--zen-brand)' : 'box-shadow:inset 0 0 0 2px var(--zen-border-strong)');
+    const optBox = (on) => 'display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:10px 12px;border:0;border-radius:12px;cursor:pointer;text-align:left;font-size:14px;line-height:20px;color:var(--zen-fg);' + (on ? 'background:var(--zen-bg-accent-subtle);box-shadow:inset 0 0 0 2px var(--zen-brand)' : 'background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border)');
+    const reasonRows = M.CANCEL_REASONS.map((x) => ({ label: x.label, on: s.reason === x.id ? 'true' : 'false', pick: () => this.setState({ reason: x.id }), style: optBox(s.reason === x.id), dot: radioDot(s.reason === x.id) }));
+    const inBox = (err) => 'height:48px;padding:0 14px;border-radius:12px;border:0;font-size:15px;outline:none;background:var(--zen-bg);color:var(--zen-fg);box-shadow:inset 0 0 0 ' + (err ? '2px var(--zen-negative)' : '1px var(--zen-border)');
+
+    const vals = { ...common, ...OFF, isDetail: true, code: o.code, placedAt: M.hm(o.placedAt) + ' ' + M.dd(o.placedAt), statusLabel: st.label, statusTheme: st.theme,
+      steps, slotText: M.slotLabel(o.slot), infoRows, canEdit: e.can, startEdit: this.startEdit,
+      eligOpen: e.can && s.mode === 'view', eligText, eligLocked: !e.can && s.mode === 'view', lockTitle, lockText, lockCall: e.kind !== 'cancelled',
+      flashSaved: flash.kind === 'saved', flashKept: flash.kind === 'kept', flashCancelled: flash.kind === 'cancelled', flashText: flash.text || '',
+      modeView: s.mode === 'view', modeOtp: s.mode === 'otp', modeEdit: s.mode === 'edit' && !!d, modeReview: s.mode === 'review' && !!d, exitEdit: this.exitEdit,
+      items: o.items.map((it) => ({ name: it.name, variant: it.variant, qty: it.qty, price: fmt(it.price * it.qty) })), service: o.service, hasGift: !!o.gift, gift: o.gift, sumRows, historyRows,
+      canCancel: ['pending', 'confirmed', 'packing'].includes(o.status) && s.mode === 'view', cancelOpen: s.cancelOpen, cancelClosed: !s.cancelOpen, openCancel: () => this.setState({ cancelOpen: true, flash: null }), closeCancel: () => this.setState({ cancelOpen: false, reason: null }),
+      reasonRows, hasReason: !!s.reason, deflect: s.reason === 'info' && e.can, deflectCall: s.reason === 'info' && !e.can,
+      deflectText: 'Bạn tự sửa ' + e.open.map((k) => M.FIELDS.find((f) => f.k === k).label.toLowerCase()).join(', ') + ' ngay trên đơn này, giữ nguyên giá và khuyến mãi đã có.',
+      deflectEdit: () => { M.track('order_cancel_deflect', { order: o.code }); this.startEdit(); }, cancelLabel: s.reason === 'info' ? 'Vẫn hủy đơn' : 'Xác nhận hủy đơn', confirmCancel: this.confirmCancel,
+      otpPhone: M.maskPhone(o.recipient.phone), otpSent: s.otpSent, otpNotSent: !s.otpSent, otp: s.otp, otpErr: s.otpErr, otpShort: s.otp.length !== 6, otpStyle: inBox(!!s.otpErr) + ';letter-spacing:6px;font-weight:600;text-align:center',
+      sendOtp: () => { this.setState({ otpSent: true }); this.toast('Đã gửi mã tới ' + M.maskPhone(o.recipient.phone) + ' (demo)'); },
+      onOtp: (ev) => this.setState({ otp: ev.target.value.replace(/\D/g, '').slice(0, 6), otpErr: '' }),
+      verifyOtp: () => { if (s.otp === '000000') return this.setState({ otpErr: 'Mã chưa đúng. Kiểm tra tin nhắn và nhập lại.' }); this.setState({ otpOk: { ...s.otpOk, [o.code]: true }, mode: 'edit', otp: '', otpSent: false }); },
+      open, d: d || { phone: '', name: '', note: '' },
+    };
+    if (!d) return { ...vals, slotDays: [], addrRows: [], lockedRows: [], changeRows: [], deltaRows: [] };
+
+    const ch = M.diff(o, d), phoneErr = !/^0\d{9}$/.test(d.phone), nameErr = d.name.trim().length < 2, money = ch.some((c) => c.k === 'address');
+    const slotDays = M.slotChoices(now, e.lockH).map((day) => ({ label: day.label, wins: day.wins.map((w) => { const on = d.slot.at == null && d.slot.day === day.day && d.slot.w === w.w;
+      return { label: w.label, on: on ? 'true' : 'false', pick: () => this.setD({ slot: { day: day.day, w: w.w } }),
+        style: 'min-height:44px;padding:0 8px;border:0;border-radius:12px;cursor:pointer;font-size:13px;font-weight:500;' + (on ? 'background:var(--zen-bg-accent-subtle);color:var(--zen-fg);box-shadow:inset 0 0 0 2px var(--zen-brand)' : 'background:var(--zen-bg);color:var(--zen-fg);box-shadow:inset 0 0 0 1px var(--zen-border)') }; }) }));
+    const addrRows = M.ADDRESSES.map((x) => ({ text: x.text, isCurrent: x.id === o.addressId, on: d.addressId === x.id ? 'true' : 'false', pick: () => this.setD({ addressId: x.id }), style: optBox(d.addressId === x.id), dot: radioDot(d.addressId === x.id) }));
+    const lockedRows = M.FIELDS.filter((f) => !open[f.k]).map((f) => ({ label: f.label, value: values[f.k] }));
+    const k = s.calc && s.calc !== 'loading' ? s.calc : null;
+    const newTotal = k ? M.total({ ...o, ship: k.ship }) : 0;
+    return { B: window.dmxBrand, /* 2026-11-25: lớp thương hiệu (brand.js) — template đọc {{ B.name }}… */ ...vals, slotDays, addrRows, lockedRows, hasLockedFields: lockedRows.length > 0, lockReason: M.LOCK_REASON[o.status] || '',
+      editSub: 'Chỉ hiện những thông tin đơn ' + st.label.toLowerCase() + ' cho phép đổi.',
+      onPhone: (ev) => this.setD({ phone: ev.target.value.replace(/\D/g, '').slice(0, 10) }), onName: (ev) => this.setD({ name: ev.target.value.slice(0, 60) }), onNote: (ev) => this.setD({ note: ev.target.value }),
+      phoneErr: open.phone && phoneErr, nameErr: open.name && nameErr, phoneStyle: inBox(phoneErr), nameStyle: inBox(nameErr),
+      limitNote: e.limit === 1 ? 'Mỗi đơn chỉ tự sửa được 1 lần. Sửa hết những gì cần đổi rồi lưu một lần.' : 'Đơn còn ' + e.left + '/' + e.limit + ' lượt sửa.',
+      saveDisabled: !ch.length || (open.phone && phoneErr) || (open.name && nameErr), primaryLabel: money ? 'Xem chênh lệch chi phí' : ch.length ? 'Lưu thay đổi' : 'Chưa có thay đổi', primary: this.primary,
+      changeRows: ch, calcLoading: s.calc === 'loading', calcBlocked: !!(k && k.promoLost), calcOk: !!(k && !k.promoLost), hasDelta: !!(k && k.delta > 0), noDelta: !!(k && !k.promoLost && !k.delta),
+      blockText: k && k.promoLost ? '"' + k.promoLost.gift + '" không áp dụng tại ' + k.promoLost.area + '. Đổi địa chỉ sẽ mất quà nên web không tự đổi. CSKH sẽ tư vấn cách giữ ưu đãi.' : '',
+      deltaRows: k ? [
+        { label: 'Phí giao & lắp cũ', value: o.ship ? fmt(o.ship) : 'Miễn phí' },
+        { label: 'Phí giao & lắp mới', value: fmt(k.ship) },
+        { label: 'Chênh lệch', value: '+' + fmt(k.delta), color: 'var(--zen-negative)', weight: '600' },
+        { label: 'Tiền thu khi nhận hàng mới', value: fmt(newTotal), weight: '600' },
+      ].map((x) => ({ color: 'var(--zen-fg)', weight: '500', ...x })) : [],
+      confirmLabel: k && k.delta ? 'Đồng ý +' + fmt(k.delta) + ' và lưu' : 'Xác nhận và lưu',
+      confirmSave: () => { if (k) this.save(o, ch, k); }, backToEdit: () => { clearTimeout(this._calcT); this.setState({ mode: 'edit', calc: null }); },
+    };
+  }
+}
+</script>
+</body>
+</html>

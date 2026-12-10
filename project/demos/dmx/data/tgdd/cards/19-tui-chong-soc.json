@@ -1,0 +1,3106 @@
+{
+ "slug": "tui-chong-soc",
+ "name": "Balo, túi chống sốc",
+ "cate_id": "39",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/tui-chong-soc",
+ "total_on_site": 259,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "1845975000181",
+   "model_id": "192574",
+   "cms_id": "339538",
+   "name": "Túi chống sốc Laptop 16 inch Togo TCS16-TD",
+   "model_name": "Túi chống sốc Laptop 16 inch Togo TCS16-TD",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-16-inch-togo-tcs16-td",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000181-thumb530-20261116-2083ab12.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 199000,
+   "original": 210000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 199000,
+     "original": 210000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 82072,
+   "sold": "Đã bán 82,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "1845975000186",
+   "model_id": "192579",
+   "cms_id": "339547",
+   "name": "Balo Laptop 15.6 inch Togo TGB08",
+   "model_name": "Balo Laptop 15.6 inch Togo TGB08",
+   "variant": "Màu be",
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-15-6-inch-togo-tgb08",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000186-thumb530-20261116-fa302a6b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 273000,
+   "original": 390000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải 900D",
+    "Chống nước",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 273000,
+     "original": 390000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3301,
+   "sold": "Đã bán 3,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Màu be",
+       "url": "tui-chong-soc/balo-laptop-15-6-inch-togo-tgb08",
+       "color": "#FFF2E5",
+       "codes": [
+        "1845975000186"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "tui-chong-soc/balo-laptop-15-6-inch-togo-tgb08",
+       "color": "#FFE3E3",
+       "codes": [
+        "1845975000505"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/balo-laptop-15-6-inch-togo-tgb08",
+       "color": "#000000",
+       "codes": [
+        "1845975000503"
+       ]
+      },
+      {
+       "name": "Xanh Navy",
+       "url": "tui-chong-soc/Balo Laptop 15.6 inch Togo TGB08, Balo Laptop Togo TGB08",
+       "color": "#060042",
+       "codes": [
+        "1845975000504"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "code": "1845975000182",
+   "model_id": "192575",
+   "cms_id": "339545",
+   "name": "Balo Laptop 16 inch Togo TGB06",
+   "model_name": "Balo Laptop 16 inch Togo TGB06",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-16-inch-togo-tgb06",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000182-thumb530-20261116-78e0002e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải 600PU",
+    "Chống nước",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7383,
+   "sold": "Đã bán 7,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "1845975000034",
+   "model_id": "192559",
+   "cms_id": "328398",
+   "name": "Balo Laptop 15.6 inch Targus TBB595GL Urban Convertible",
+   "model_name": "Balo Laptop 15.6 inch Targus TBB595GL Urban Convertible",
+   "variant": null,
+   "brand": "Targus",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-15-6-inch-targus-tbb595gl-urban-convertible",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000034-thumb530-20261116-b5a5e8ed.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1112000,
+   "original": 1390000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Targus"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1112000,
+     "original": 1390000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 29,
+   "sold": "Đã bán 29",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "1845975000013",
+   "model_id": "192553",
+   "cms_id": "327240",
+   "name": "Túi xách chống sốc Tomtoc 14 inch A42D3D1 (A42-C01D)",
+   "model_name": "Túi xách chống sốc Tomtoc 14 inch A42D3D1 (A42-C01D)",
+   "variant": null,
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-tomtoc-14-inch-a42d3d1-a42-c01d",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000013-thumb530-20261116-d0fb87a7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1106000,
+   "original": 1229000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Chống nước",
+    "Chống sốc",
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1106000,
+     "original": 1229000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 308,
+   "sold": "Đã bán 308",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "1845975000012",
+   "model_id": "192552",
+   "cms_id": "327239",
+   "name": "Balo Laptop 16 inch Tomtoc Explorer-T60 T60M1D1",
+   "model_name": "Balo Laptop 16 inch Tomtoc Explorer-T60 T60M1D1",
+   "variant": null,
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-tomtoc-explorer-t60-16-inch-t60m1d1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000012-thumb530-20261116-070431a2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1341000,
+   "original": 1490000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1341000,
+     "original": 1490000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 107,
+   "sold": "Đã bán 106",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "1845975000038",
+   "model_id": "200014",
+   "cms_id": "329077",
+   "name": "Túi chống sốc Laptop 15.6 inch Jinya Classic",
+   "model_name": "Túi chống sốc Laptop 15.6 inch Jinya Classic",
+   "variant": "Đen",
+   "brand": "Jinya",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-15-6-inch-jinya-classic",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000038-thumb530-20261116-d6a48b52.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 448000,
+   "original": 560000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Da cao cấp, vải Neoprene",
+    "Chống nước",
+    "Chống sốc",
+    "Jinya"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 448000,
+     "original": 560000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1274,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-15-6-inch-jinya-classic",
+       "color": "#000000",
+       "codes": [
+        "1845975000038"
+       ]
+      },
+      {
+       "name": "Xám đậm",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-15-6-inch-jinya-classic",
+       "color": "#303030",
+       "codes": [
+        "1845975000043"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "code": "1845975000027",
+   "model_id": "192556",
+   "cms_id": "327934",
+   "name": "Túi xách chống sốc Macbook Pro 14 inch Tomtoc A14D2B1",
+   "model_name": "Túi xách chống sốc Macbook Pro 14 inch Tomtoc A14D2B1",
+   "variant": null,
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-macbook-pro-14-inch-tomtoc-a14d2b1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000027-thumb530-20261116-b6b18910.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 976000,
+   "original": 1050000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 976000,
+     "original": 1050000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 235,
+   "sold": "Đã bán 235",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "1845975000041",
+   "model_id": "200015",
+   "cms_id": "329078",
+   "name": "Túi chống sốc Laptop 15.6 inch Jinya Work",
+   "model_name": "Túi chống sốc Laptop 15.6 inch Jinya Work",
+   "variant": "Xanh lá",
+   "brand": "Jinya",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-15-6-inch-jinya-work",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000041-thumb530-20261116-9075e544.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 496000,
+   "original": 620000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Chống nước",
+    "Chống sốc",
+    "Jinya"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 496000,
+     "original": 620000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 362,
+   "sold": "Đã bán 362",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh lá",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-15-6-inch-jinya-work",
+       "color": "#A7CC8E",
+       "codes": [
+        "1845975000041"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-15-6-inch-jinya-work",
+       "color": "#000000",
+       "codes": [
+        "1845975000039"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-15-6-inch-jinya-work",
+       "color": "#A3C3FF",
+       "codes": [
+        "1845975000042"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "code": "1845975000184",
+   "model_id": "192577",
+   "cms_id": "339537",
+   "name": "Túi xách chống sốc Laptop 16 inch Togo TCSN02",
+   "model_name": "Túi xách chống sốc Laptop 16 inch Togo TCSN02",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-16-inch-togo-tcsn02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000184-thumb530-20261116-5d0c7117.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 275000,
+   "original": 290000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 275000,
+     "original": 290000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 49614,
+   "sold": "Đã bán 49,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "1845975000180",
+   "model_id": "192573",
+   "cms_id": "339549",
+   "name": "Túi chống sốc Laptop 14 inch Togo TCS14",
+   "model_name": "Túi chống sốc Laptop 14 inch Togo TCS14",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-14-inch-togo-tcs14",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000180-thumb530-20261116-3037670a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 199000,
+   "original": 210000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 199000,
+     "original": 210000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 28072,
+   "sold": "Đã bán 28,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "1845975000513",
+   "model_id": "215215",
+   "cms_id": "369345",
+   "name": "Túi chống sốc Laptop 15.6 inch Togo TCSN04-01",
+   "model_name": "Túi chống sốc Laptop 15.6 inch Togo TCSN04-01",
+   "variant": "Đen",
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-15-6-inch-togo-tcsn04-01",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000513-thumb530-20261116-fce9aad1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 189000,
+   "original": 210000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nước",
+    "Chống sốc",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 189000,
+     "original": 210000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3532,
+   "sold": "Đã bán 3,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-15-6-inch-togo-tcsn04-01",
+       "color": "#000000",
+       "codes": [
+        "1845975000513"
+       ]
+      },
+      {
+       "name": "Xanh Navy",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-15-6-inch-togo-tcsn04-01",
+       "color": "#060042",
+       "codes": [
+        "1845975000514"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "code": "1845975000165",
+   "model_id": "200036",
+   "cms_id": "338407",
+   "name": "Túi xách chống sốc Laptop 14 inch Innostyle DailyFlow Carrying S100",
+   "model_name": "Túi xách chống sốc Laptop 14 inch Innostyle DailyFlow Carrying S100",
+   "variant": "Đen",
+   "brand": "Innostyle",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-14-inch-innostyle-dailyflow-carrying-s100",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000165-thumb530-20261116-563fa565.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 299000,
+   "original": 399000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Innostyle"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 299000,
+     "original": 399000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6797,
+   "sold": "Đã bán 6,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-14-inch-innostyle-dailyflow-carrying-s100",
+       "color": "#000000",
+       "codes": [
+        "1845975000165"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-14-inch-innostyle-dailyflow-carrying-s100",
+       "color": "#7B7B7B",
+       "codes": [
+        "1845975000164"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "code": "1845975000512",
+   "model_id": "215216",
+   "cms_id": "369346",
+   "name": "Túi chống sốc Laptop 15.6 inch Togo Kéo Ngang có Ngăn Phụ",
+   "model_name": "Túi chống sốc Laptop 15.6 inch Togo Kéo Ngang có Ngăn Phụ",
+   "variant": "Xanh Navy",
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-15-6-inch-togo-keo-ngang-co-ngan-phu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000512-thumb530-20261116-8a8110dd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 142000,
+   "original": 150000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải 600PU",
+    "Chống sốc",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 142000,
+     "original": 150000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5816,
+   "sold": "Đã bán 5,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "1845975000183",
+   "model_id": "192576",
+   "cms_id": "339548",
+   "name": "Túi xách chống sốc Laptop 14 inch Togo TCSN01",
+   "model_name": "Túi xách chống sốc Laptop 14 inch Togo TCSN01",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-14-inch-togo-tcsn01",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000183-thumb530-20261116-78ac9287.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 246000,
+   "original": 290000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 246000,
+     "original": 290000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11397,
+   "sold": "Đã bán 11,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "1845975000166",
+   "model_id": "200046",
+   "cms_id": "338498",
+   "name": "Túi xách chống sốc Laptop 16 inch Innostyle DailyFlow Carrying S100",
+   "model_name": "Túi xách chống sốc Laptop 16 inch Innostyle DailyFlow Carrying S100",
+   "variant": "Xám",
+   "brand": "Innostyle",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-16-inch-innostyle-dailyflow-carrying-s100",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000166-thumb530-20261116-edd789e3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 351000,
+   "original": 469000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Chống nước",
+    "Chống sốc",
+    "Innostyle"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 351000,
+     "original": 469000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6524,
+   "sold": "Đã bán 6,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-16-inch-innostyle-dailyflow-carrying-s100",
+       "color": "#7B7B7B",
+       "codes": [
+        "1845975000166"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-16-inch-innostyle-dailyflow-carrying-s100",
+       "color": "#000000",
+       "codes": [
+        "1845975000167"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "code": "1845975000509",
+   "model_id": "215214",
+   "cms_id": "369344",
+   "name": "Túi chống sốc Laptop 14 inch Togo TCSN03",
+   "model_name": "Túi chống sốc Laptop 14 inch Togo TCSN03",
+   "variant": "Đen",
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-14-inch-togo-tcsn03",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000509-thumb530-20261116-c3dcac94.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 199000,
+   "original": 210000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester kim cương",
+    "Chống nước",
+    "Chống sốc",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 199000,
+     "original": 210000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2350,
+   "sold": "Đã bán 2,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-14-inch-togo-tcsn03",
+       "color": "#000000",
+       "codes": [
+        "1845975000509"
+       ]
+      },
+      {
+       "name": "Xanh Navy",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-14-inch-togo-tcsn03",
+       "color": "#060042",
+       "codes": [
+        "1845975000511"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-14-inch-togo-tcsn03",
+       "color": "#FFE3E3",
+       "codes": [
+        "1845975000510"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "code": "1845975000501",
+   "model_id": "192578",
+   "cms_id": "369341",
+   "name": "Balo Laptop 15.6 inch Togo TGB07",
+   "model_name": "Balo Laptop Togo TGB07",
+   "variant": "15.6 inch/Hồng",
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-15-6-inch-togo-tgb07",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000501-thumb530-20261116-9d199361.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 195000,
+   "original": 390000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải 900D",
+    "Chống nước",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 195000,
+     "original": 390000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8270,
+   "sold": "Đã bán 8,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "15.6 inch",
+       "url": "tui-chong-soc/balo-laptop-15-6-inch-togo-tgb07",
+       "codes": [
+        "1845975000501",
+        "1845975000502"
+       ]
+      },
+      {
+       "name": "16 inch",
+       "url": "tui-chong-soc/balo-laptop-16-inch-togo-tgb07",
+       "codes": [
+        "1845975000185"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "color": "#FFE3E3",
+       "codes": [
+        "1845975000501"
+       ]
+      },
+      {
+       "name": "Xanh Navy",
+       "color": "#060042",
+       "codes": [
+        "1845975000502"
+       ]
+      },
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "1845975000185"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "code": "1845975000035",
+   "model_id": "192560",
+   "cms_id": "328646",
+   "name": "Balo Laptop 15.6 inch Togo TGB05",
+   "model_name": "Balo Laptop 15.6 inch Togo TGB05",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-15-6-inch-togo-tgb05",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000035-thumb530-20261116-a9afe4cd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 273000,
+   "original": 390000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải 600PVC",
+    "Chống sốc",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 273000,
+     "original": 390000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 16994,
+   "sold": "Đã bán 17k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "1845975000508",
+   "model_id": "215217",
+   "cms_id": "369604",
+   "name": "Túi chống sốc Laptop 14 inch Togo Kéo Ngang có Ngăn Phụ",
+   "model_name": "Túi chống sốc Laptop 14 inch Togo Kéo Ngang có Ngăn Phụ",
+   "variant": "Xanh Navy",
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-14-inch-togo-keo-ngang-co-ngan-phu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000508-thumb530-20261116-432e7b05.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 142000,
+   "original": 150000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải 600PU",
+    "Chống sốc",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 142000,
+     "original": 150000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2730,
+   "sold": "Đã bán 2,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "1845975000602",
+   "model_id": "293965",
+   "cms_id": "99999",
+   "name": "Túi xách chống sốc Laptop Togo 15.6",
+   "model_name": "Túi xách chống sốc Laptop Togo 15.6 inch TX03-15.6",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-15-6-inch-togo-tx03-15-6",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000602-thumb530-20261116-bc012c84.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 315000,
+   "original": 350000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải dù xốp",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 315000,
+     "original": 350000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 168,
+   "sold": "Đã bán 168",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "1845975000179",
+   "model_id": "192572",
+   "cms_id": "339544",
+   "name": "Balo Laptop 16 inch Arctic Hunter GB00433",
+   "model_name": "Balo Laptop 16 inch Arctic Hunter GB00433",
+   "variant": null,
+   "brand": "Arctic Hunter",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-16-inch-arctic-hunter-gb00433",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000179-thumb530-20261116-dcf9bc00.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 483000,
+   "original": 690000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Arctic Hunter"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 483000,
+     "original": 690000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4650,
+   "sold": "Đã bán 4,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "1845975000270",
+   "model_id": "192604",
+   "cms_id": "362909",
+   "name": "Túi xách chống sốc Laptop 14 inch Togo TX01-14",
+   "model_name": "Túi xách chống sốc Laptop 14 inch Togo TX01-14",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-14-inch-togo-tx01-14",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000270-thumb530-20261116-b5f22594.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 304000,
+   "original": 320000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Chống nước",
+    "Chống sốc",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 304000,
+     "original": 320000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1522,
+   "sold": "Đã bán 1,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "1845975000601",
+   "model_id": "293523",
+   "cms_id": "99999",
+   "name": "Túi xách chống sốc Laptop Togo 14 inch",
+   "model_name": "Túi xách chống sốc Laptop Togo 14 inch TX03-14",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-14-inch-togo-tx03-14",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000601-thumb530-20261116-d5f50899.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 288000,
+   "original": 320000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 288000,
+     "original": 320000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 96,
+   "sold": "Đã bán 96",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0160017001289",
+   "model_id": "201215",
+   "cms_id": "246128",
+   "name": "Túi chống sốc Laptop 13.3 inch Targus CityGear TSS930GL-80",
+   "model_name": "Túi chống sốc Laptop 13.3 inch Targus CityGear TSS930GL-80",
+   "variant": "13.3 inch",
+   "brand": "Targus",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-133-targus-citygear-tss930gl-80",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160017001289-thumb530-20261116-ce35e7c2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 244000,
+   "original": 489000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nước",
+    "Chống sốc",
+    "Targus"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 244000,
+     "original": 489000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5095,
+   "sold": "Đã bán 5,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "13.3 inch",
+       "url": "tui-chong-soc/tui-chong-soc-133-targus-citygear-tss930gl-80",
+       "codes": [
+        "0160017001289"
+       ]
+      },
+      {
+       "name": "15.6 inch",
+       "url": "tui-chong-soc/tui-chong-soc-156-inch-targus-citygear-tss994gl-80",
+       "codes": [
+        "0160017001294"
+       ]
+      },
+      {
+       "name": "14 inch",
+       "url": "tui-chong-soc/tui-chong-soc-14-inch-targus-citygear-tss931gl-80",
+       "codes": [
+        "0160017001290"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "code": "1845975000271",
+   "model_id": "192605",
+   "cms_id": "362910",
+   "name": "Túi xách chống sốc Laptop 15.6 inch Togo TX02",
+   "model_name": "Túi xách chống sốc Laptop 15.6 inch Togo TX02",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-15-6-inch-togo-tx02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000271-thumb530-20261116-b5f22594.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 315000,
+   "original": 350000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Chống nước",
+    "Chống sốc",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 315000,
+     "original": 350000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2976,
+   "sold": "Đã bán 3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "1845975000064",
+   "model_id": "200005",
+   "cms_id": "326688",
+   "name": "Túi chống sốc Macbook Pro M2/M1 14 inch Tomtoc A18D2",
+   "model_name": "Túi chống sốc Macbook Pro M2/M1 14 inch Tomtoc A18D2",
+   "variant": "Hồng",
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-macbook-pro-m2-m1-14-inch-tomtoc-a18d2b2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000064-thumb530-20261116-390534f7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 558000,
+   "original": 620000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 558000,
+     "original": 620000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1906,
+   "sold": "Đã bán 1,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "tui-chong-soc/tui-chong-soc-macbook-pro-m2-m1-14-inch-tomtoc-a18d2b2",
+       "color": "#FFE3E3",
+       "codes": [
+        "1845975000064"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "tui-chong-soc/tui-chong-soc-macbook-pro-m2-m1-14-inch-tomtoc-a18d2b2",
+       "color": "#A3C3FF",
+       "codes": [
+        "1845975000007"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-chong-soc-macbook-pro-m2-m1-14-inch-tomtoc-a18d2b2",
+       "color": "#000000",
+       "codes": [
+        "1845975000063"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "code": "1845975000506",
+   "model_id": "215212",
+   "cms_id": "369342",
+   "name": "Balo Laptop 14 inch Togo TGB10",
+   "model_name": "Balo Laptop 14 inch Togo TGB10",
+   "variant": "Xanh đen",
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-14-inch-togo-tgb10",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000506-thumb530-20261116-6d461a52.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 232000,
+   "original": 290000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải dù xốp",
+    "Chống nước",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 232000,
+     "original": 290000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 649,
+   "sold": "Đã bán 649",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "1845975000269",
+   "model_id": "192603",
+   "cms_id": "362908",
+   "name": "Balo Laptop 16 inch Togo TGB09",
+   "model_name": "Balo Laptop 16 inch Togo TGB09",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-16-inchtogo-tgb09",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000269-thumb530-20261116-fdbe5777.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 367000,
+   "original": 490000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Chống nước",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 367000,
+     "original": 490000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 597,
+   "sold": "Đã bán 597",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "1845975000507",
+   "model_id": "215213",
+   "cms_id": "369343",
+   "name": "Balo Laptop 15.6 inch Togo TGB11",
+   "model_name": "Balo Laptop 15.6 inch Togo TGB11",
+   "variant": "Xanh đen",
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-15-6-inch-togo-tgb11",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000507-thumb530-20261116-2ea0216e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 312000,
+   "original": 390000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải dù xốp",
+    "Chống nước",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 312000,
+     "original": 390000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 351,
+   "sold": "Đã bán 351",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0165975000080",
+   "model_id": "203646",
+   "cms_id": "318582",
+   "name": "Túi chống sốc Laptop 15.6 inch Togo kéo ngang",
+   "model_name": "Túi chống sốc Laptop 15.6 inch Togo kéo ngang",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-15-6-inch-togo-keo-ngang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0165975000080-thumb530-20261116-acb90559.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 142000,
+   "original": 150000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống sốc",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 142000,
+     "original": 150000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 47387,
+   "sold": "Đã bán 47,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "1845975000284",
+   "model_id": "200068",
+   "cms_id": "363016",
+   "name": "Túi xách chống sốc Laptop Handbag 14 inch Tomtoc USA Terra Puffy A28D3",
+   "model_name": "Túi xách chống sốc Laptop Handbag 14 inch Tomtoc USA Terra Puffy A28D3",
+   "variant": "Nâu đất",
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-handbag-14-inch-tomtoc-usa-terra-puffy-a28d3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000284-thumb530-20261116-ef8e897a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1071000,
+   "original": 1190000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Terra",
+    "Chống sốc",
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1071000,
+     "original": 1190000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 76,
+   "sold": "Đã bán 76",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng ruốc",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-handbag-14-inch-tomtoc-usa-terra-puffy-a28d3",
+       "color": "#FFB6C1",
+       "codes": [
+        "1845975000282"
+       ]
+      },
+      {
+       "name": "Màu be",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-handbag-14-inch-tomtoc-usa-terra-puffy-a28d3",
+       "color": "#D6C08F",
+       "codes": [
+        "1845975000281"
+       ]
+      },
+      {
+       "name": "Nâu đất",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-handbag-14-inch-tomtoc-usa-terra-puffy-a28d3",
+       "color": "#372920",
+       "codes": [
+        "1845975000284"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-handbag-14-inch-tomtoc-usa-terra-puffy-a28d3",
+       "color": "#3C4042",
+       "codes": [
+        "1845975000280"
+       ]
+      },
+      {
+       "name": "Xanh da trời nhạt",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-handbag-14-inch-tomtoc-usa-terra-puffy-a28d3",
+       "color": "#9CA6BA",
+       "codes": [
+        "1845975000283"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "code": "1845975000275",
+   "model_id": "200066",
+   "cms_id": "363013",
+   "name": "Túi xách chống sốc Macbook 14 inch Tomtoc Briefcase A22D3",
+   "model_name": "Túi xách chống sốc Macbook 14 inch Tomtoc Briefcase A22D3",
+   "variant": "Xám",
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-macbook-14-inch-tomtoc-briefcase-a22d3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000275-thumb530-20261116-e0fe4125.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 639000,
+   "original": 710000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Chống sốc",
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 639000,
+     "original": 710000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 250,
+   "sold": "Đã bán 250",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "tui-chong-soc/tui-xach-chong-soc-macbook-14-inch-tomtoc-briefcase-a22d3",
+       "color": "#7B7B7B",
+       "codes": [
+        "1845975000275"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-xach-chong-soc-macbook-14-inch-tomtoc-briefcase-a22d3",
+       "color": "#3C4042",
+       "codes": [
+        "1845975000274"
+       ]
+      },
+      {
+       "name": "Xanh Navy",
+       "url": "tui-chong-soc/tui-xach-chong-soc-macbook-14-inch-tomtoc-briefcase-a22d3",
+       "color": "#060042",
+       "codes": [
+        "1845975000273"
+       ]
+      },
+      {
+       "name": "Xanh dương nhạt",
+       "url": "tui-chong-soc/tui-xach-chong-soc-macbook-14-inch-tomtoc-briefcase-a22d3",
+       "color": "#D1F4FF",
+       "codes": [
+        "1845975000272"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "code": "1845975000015",
+   "model_id": "200009",
+   "cms_id": "327241",
+   "name": "Túi xách chống sốc kèm túi phụ kiện Innostyle GuardianTech 14 inch GT-C21",
+   "model_name": "Túi xách chống sốc kèm túi phụ kiện Innostyle GuardianTech 14 inch GT-C21",
+   "variant": "Tím Lavender",
+   "brand": "Innostyle",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-innostyle-guardiantech-14-inch-gt-c21",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000015-thumb530-20261116-82d049ba.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 594000,
+   "original": 699000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Innostyle"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 594000,
+     "original": 699000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 929,
+   "sold": "Đã bán 929",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Tím Lavender",
+       "url": "tui-chong-soc/tui-chong-soc-innostyle-guardiantech-14-inch-gt-c21",
+       "color": "#6A31A9",
+       "codes": [
+        "1845975000015"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-chong-soc-innostyle-guardiantech-14-inch-gt-c21",
+       "color": "#000000",
+       "codes": [
+        "1845975000014"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "code": "1845975000004",
+   "model_id": "192549",
+   "cms_id": "326479",
+   "name": "Balo Laptop 15.6 inch Targus Safire Essential TBB580GL",
+   "model_name": "Balo Laptop 15.6 inch Targus Safire Essential TBB580GL",
+   "variant": null,
+   "brand": "Targus",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-15-6-inch-targus-safire-essential-tbb580gl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000004-thumb530-20261116-d9c226c8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 483000,
+   "original": 690000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải cao su tổng hợp, vải dù xốp",
+    "Chống nước",
+    "Targus"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 483000,
+     "original": 690000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1816,
+   "sold": "Đã bán 1,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0165975000066",
+   "model_id": "192544",
+   "cms_id": "316136",
+   "name": "Túi chống sốc laptop 15.6 inch Zadez ZLC-831 Gaming",
+   "model_name": "Túi chống sốc laptop 15.6 inch Zadez ZLC-831 Gaming",
+   "variant": null,
+   "brand": "Zadez",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-15-6-inch-zadez-zlc-831-gaming",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0165975000066-thumb530-20261116-a2df5e83.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 178000,
+   "original": 210000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Nylon",
+    "Chống sốc",
+    "Zadez"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 178000,
+     "original": 210000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6243,
+   "sold": "Đã bán 6,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "1845975000607",
+   "model_id": "233381",
+   "cms_id": "371352",
+   "name": "Túi xách chống sốc Laptop 16 inch Tomtoc (USA) Defender Premium Briefcase A22F3",
+   "model_name": "Túi xách chống sốc Laptop 16 inch Tomtoc (USA) Defender Premium Briefcase A22F3",
+   "variant": "Xanh nhạt",
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-16-inch-tomtoc-usa-defender-premium-briefcase-a22f3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000607-thumb530-20261116-ea8982a3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 711000,
+   "original": 790000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 711000,
+     "original": 790000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 26,
+   "sold": "Đã bán 26",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-16-inch-tomtoc-usa-defender-premium-briefcase-a22f3",
+       "color": "#7B7B7B",
+       "codes": [
+        "1845975000610"
+       ]
+      },
+      {
+       "name": "Xanh nhạt",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-16-inch-tomtoc-usa-defender-premium-briefcase-a22f3",
+       "color": "#CDF7E0",
+       "codes": [
+        "1845975000607"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "code": "1845975000241",
+   "model_id": "192587",
+   "cms_id": "359488",
+   "name": "Túi chống sốc Laptop 16 inch Zadez ZLC-8372B",
+   "model_name": "Túi chống sốc Laptop 16 inch Zadez ZLC-8372B",
+   "variant": null,
+   "brand": "Zadez",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-16-inch-zadez-zlc-8372b",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000241-thumb530-20261116-b09c8590.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 351000,
+   "original": 390000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Da nhân tạo, vải Polyester",
+    "Chống sốc",
+    "Zadez"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 351000,
+     "original": 390000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 894,
+   "sold": "Đã bán 894",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "1845975000617",
+   "model_id": "233377",
+   "cms_id": "371356",
+   "name": "Túi xách chống sốc Laptop 14 inch Tomtoc (USA) Essence-A34 A34D2",
+   "model_name": "Túi xách chống sốc Laptop 14 inch Tomtoc (USA) Essence-A34 A34D2",
+   "variant": "Đen",
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-laptop-14-inch-tomtoc-usa-essence-a34-a34d2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000617-thumb530-20261116-293cb227.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1023000,
+   "original": 1100000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1023000,
+     "original": 1100000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 13,
+   "sold": "Đã bán 13",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-14-inch-tomtoc-usa-essence-a34-a34d2",
+       "color": "#000000",
+       "codes": [
+        "1845975000617"
+       ]
+      },
+      {
+       "name": "Xanh Navy",
+       "url": "tui-chong-soc/tui-xach-chong-soc-laptop-14-inch-tomtoc-usa-essence-a34-a34d2",
+       "color": "#060042",
+       "codes": [
+        "1845975000618"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "code": "1845975000279",
+   "model_id": "200067",
+   "cms_id": "363015",
+   "name": "Túi xách chống sốc Macbook 16 inch Tomtoc Briefcase A22F2",
+   "model_name": "Túi xách chống sốc Macbook 16 inch Tomtoc Briefcase A22F2",
+   "variant": "Xám",
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-xach-chong-soc-macbook-16-inch-tomtoc-briefcase-a22f2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000279-thumb530-20261116-e0fe4125.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 657000,
+   "original": 730000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Chống sốc",
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 657000,
+     "original": 730000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 210,
+   "sold": "Đã bán 210",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "tui-chong-soc/tui-xach-chong-soc-macbook-16-inch-tomtoc-briefcase-a22f2",
+       "color": "#7B7B7B",
+       "codes": [
+        "1845975000279"
+       ]
+      },
+      {
+       "name": "Xanh Navy",
+       "url": "tui-chong-soc/tui-xach-chong-soc-macbook-16-inch-tomtoc-briefcase-a22f2",
+       "color": "#060042",
+       "codes": [
+        "1845975000277"
+       ]
+      },
+      {
+       "name": "Xanh dương nhạt",
+       "url": "tui-chong-soc/tui-xach-chong-soc-macbook-16-inch-tomtoc-briefcase-a22f2",
+       "color": "#D1F4FF",
+       "codes": [
+        "1845975000276"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-xach-chong-soc-macbook-16-inch-tomtoc-briefcase-a22f2",
+       "color": "#3C4042",
+       "codes": [
+        "1845975000278"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "code": "1845975000176",
+   "model_id": "200050",
+   "cms_id": "338735",
+   "name": "Balo Laptop 15.6 inch Targus Geolite Essential TSB960GL",
+   "model_name": "Balo Laptop 15.6 inch Targus Geolite Essential TSB960GL",
+   "variant": "Xanh đen",
+   "brand": "Targus",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-15-6-inch-targus-geolite-essential-tsb960gl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000176-thumb530-20261116-b7d34422.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 630000,
+   "original": 900000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải tái chế",
+    "Targus"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 630000,
+     "original": 900000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 180,
+   "sold": "Đã bán 180",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh đen",
+       "url": "tui-chong-soc/balo-laptop-15-6-inch-targus-geolite-essential-tsb960gl",
+       "color": "#17213E",
+       "codes": [
+        "1845975000176"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/balo-laptop-15-6-inch-targus-geolite-essential-tsb960gl",
+       "color": "#000000",
+       "codes": [
+        "1845975000175"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "code": "1845975000016",
+   "model_id": "200010",
+   "cms_id": "327243",
+   "name": "Túi xách chống sốc kèm túi phụ kiện Innostyle GuardianTech 16 inch GT-C21",
+   "model_name": "Túi xách chống sốc kèm túi phụ kiện Innostyle GuardianTech 16 inch GT-C21",
+   "variant": "Đen",
+   "brand": "Innostyle",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-innostyle-guardiantech-16-inch-gt-c21",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000016-thumb530-20261116-f5739d3e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 637000,
+   "original": 750000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Polyester",
+    "Innostyle"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 637000,
+     "original": 750000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 899,
+   "sold": "Đã bán 899",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-chong-soc-innostyle-guardiantech-16-inch-gt-c21",
+       "color": "#000000",
+       "codes": [
+        "1845975000016"
+       ]
+      },
+      {
+       "name": "Tím Lavender",
+       "url": "tui-chong-soc/tui-chong-soc-innostyle-guardiantech-16-inch-gt-c21",
+       "color": "#6A31A9",
+       "codes": [
+        "1845975000017"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "code": "0165975000079",
+   "model_id": "192545",
+   "cms_id": "318580",
+   "name": "Túi chống sốc Laptop 14 inch Togo kéo ngang",
+   "model_name": "Túi chống sốc Laptop 14 inch Togo kéo ngang",
+   "variant": null,
+   "brand": "Togo",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-14-inch-togo-keo-ngang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0165975000079-thumb530-20261116-c8ef1be9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 142000,
+   "original": 150000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống sốc",
+    "Togo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 142000,
+     "original": 150000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 10982,
+   "sold": "Đã bán 11k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "1845975000604",
+   "model_id": "233371",
+   "cms_id": "371348",
+   "name": "Túi chống sốc Macbook/Ultrabook 13 inch Tomtoc (USA) Terra A27C3",
+   "model_name": "Túi chống sốc Macbook/Ultrabook 13 inch Tomtoc (USA) Terra A27C3",
+   "variant": "Vàng nhạt",
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-macbook-ultrabook-13-inch-tomtoc-usa-terra-a27c3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000604-thumb530-20261116-60873d4f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 675000,
+   "original": 750000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 675000,
+     "original": 750000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9,
+   "sold": "Đã bán 9",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Vàng nhạt",
+       "url": "tui-chong-soc/tui-chong-soc-macbook-ultrabook-13-inch-tomtoc-usa-terra-a27c3",
+       "color": "#FCF9A9",
+       "codes": [
+        "1845975000604"
+       ]
+      },
+      {
+       "name": "Hồng phấn",
+       "url": "tui-chong-soc/tui-chong-soc-macbook-ultrabook-13-inch-tomtoc-usa-terra-a27c3",
+       "color": "#F0DAEE",
+       "codes": [
+        "1845975000603"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "code": "1845975000612",
+   "model_id": "233339",
+   "cms_id": "371354",
+   "name": "Túi chống sốc Macbook 14 inch Tomtoc (USA) Essence-A35 A35D2",
+   "model_name": "Túi chống sốc Macbook 14 inch Tomtoc (USA) Essence-A35 A35D2",
+   "variant": null,
+   "brand": "Tomtoc",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-macbook-14-inch-tomtoc-usa-essence-a35-a35d2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000612-thumb530-20261116-c2b96f77.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 855000,
+   "original": 950000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tomtoc"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 855000,
+     "original": 950000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8,
+   "sold": "Đã bán 8",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "1840432000032",
+   "model_id": "210064",
+   "cms_id": "369564",
+   "name": "Balo Laptop 17 inch Thule Accent Recycled Convertible TACLB2116 Đen",
+   "model_name": "Balo Tablet 11 inch Thule Accent Recycled Convertible TACLB2116 Đen",
+   "variant": "Đen",
+   "brand": "THULE",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-tablet-11-inch-thule-accent-recycled-convertible-taclb2116-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840432000032-thumb530-20261116-d61cdf10.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải Nylon tái chế",
+    "Chống nước",
+    "Chống sốc",
+    "THULE"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 464,
+     "scenario": 4,
+     "price": 3192000,
+     "original": 3990000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "1845975000516",
+   "model_id": "209308",
+   "cms_id": "368285",
+   "name": "Balo Laptop 16 inch Targus TBB660",
+   "model_name": "Balo Laptop 16 inch Targus TBB660",
+   "variant": "Xám nhạt",
+   "brand": "Targus",
+   "url": "https://www.thegioididong.com/tui-chong-soc/balo-laptop-16-inch-targus-tbb660",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000516-thumb530-20261116-22b501fc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1000000,
+   "original": 1250000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải tái chế",
+    "Chống nước",
+    "Targus"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1000000,
+     "original": 1250000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám nhạt",
+       "url": "tui-chong-soc/balo-laptop-16-inch-targus-tbb660",
+       "color": "#E7E6E4",
+       "codes": [
+        "1845975000516"
+       ]
+      },
+      {
+       "name": "Xanh Navy",
+       "url": "tui-chong-soc/balo-laptop-16-inch-targus-tbb660",
+       "color": "#060042",
+       "codes": [
+        "1845975000515"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 48,
+   "code": "1845975000520",
+   "model_id": "209307",
+   "cms_id": "368284",
+   "name": "Túi chống sốc Laptop 14 inch Targus TBS970",
+   "model_name": "Túi chống sốc Laptop 14 inch Targus TBS970",
+   "variant": "Đen",
+   "brand": "Targus",
+   "url": "https://www.thegioididong.com/tui-chong-soc/tui-chong-soc-laptop-14-inch-targus-tbs970",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1845975000520-thumb530-20261116-ca830b8a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 413000,
+   "original": 590000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Vải tái chế",
+    "Chống nước",
+    "Targus"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 413000,
+     "original": 590000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 129,
+   "sold": "Đã bán 129",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-14-inch-targus-tbs970",
+       "color": "#000000",
+       "codes": [
+        "1845975000520"
+       ]
+      },
+      {
+       "name": "Xanh dương đậm",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-14-inch-targus-tbs970",
+       "color": "#001F61",
+       "codes": [
+        "1845975000519"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "tui-chong-soc/tui-chong-soc-laptop-14-inch-targus-tbs970",
+       "color": "#A7CC8E",
+       "codes": [
+        "1845975000518"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

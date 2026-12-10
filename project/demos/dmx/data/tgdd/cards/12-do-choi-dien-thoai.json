@@ -1,0 +1,2944 @@
+{
+ "slug": "do-choi-dien-thoai",
+ "name": "Phụ kiện điện thoại khác",
+ "cate_id": "36",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/do-choi-dien-thoai",
+ "total_on_site": 54,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0160079000046",
+   "model_id": "196243",
+   "cms_id": "364198",
+   "name": "Thiết bị định vị thông minh Xiaomi Tag Dual 4 Pack BHR08SKGL",
+   "model_name": "Thiết bị định vị thông minh Xiaomi Tag Dual 4 Pack BHR08SKGL",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-xiaomi-tag-dual-4-pack-bhr08skgl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000046-thumb530-20261116-05445885.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1450000,
+   "original": 1690000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1450000,
+     "original": 1690000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 51,
+   "sold": "Đã bán 51",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "1840017000020",
+   "model_id": "193448",
+   "cms_id": "360552",
+   "name": "Đế Điện Thoại Xoay 360 CS SP003 AVA+",
+   "model_name": "Đế Điện Thoại Xoay 360 CS SP003 AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-dien-thoai-xoay-360-cs-sp003-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000020-thumb530-20261116-5a612d3d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 70000,
+   "original": 90000,
+   "discount_pct": 22,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 70000,
+     "original": 90000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8540,
+   "sold": "Đã bán 8,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "1840017000021",
+   "model_id": "193449",
+   "cms_id": "360553",
+   "name": "Đế Điện Thoại Xoay 360 CS SP007 AVA+",
+   "model_name": "Đế Điện Thoại Xoay 360 CS SP007 AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-dien-thoai-xoay-360-cs-sp007-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000021-thumb530-20261116-7affef07.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 70000,
+   "original": 90000,
+   "discount_pct": 22,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 70000,
+     "original": 90000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6634,
+   "sold": "Đã bán 6,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "1840017000022",
+   "model_id": "193450",
+   "cms_id": "360554",
+   "name": "Đế Điện Thoại Xoay 360 CS SP011 AVA+",
+   "model_name": "Đế Điện Thoại Xoay 360 CS SP011 AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-dien-thoai-xoay-360-cs-sp011-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000022-thumb530-20261116-40d8c4cd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 70000,
+   "original": 90000,
+   "discount_pct": 22,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 70000,
+     "original": 90000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4987,
+   "sold": "Đã bán 5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0160079000038",
+   "model_id": "193441",
+   "cms_id": "360233",
+   "name": "Giá đỡ điện thoại đeo cổ AVA+ JCS1132",
+   "model_name": "Giá đỡ điện thoại đeo cổ AVA+ JCS1132",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/gia-do-dien-thoai-deo-co-ava-jcs1132",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000038-thumb530-20261116-5d2be8d7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 100000,
+   "original": 290000,
+   "discount_pct": 65,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 100000,
+     "original": 290000,
+     "discount_pct": 65,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 527,
+   "sold": "Đã bán 527",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0160079000030",
+   "model_id": "196238",
+   "cms_id": "356827",
+   "name": "Thiết bị định vị thông minh Smart Finder Ugreen CM816 45297",
+   "model_name": "Thiết bị định vị thông minh Smart Finder Ugreen CM816 45297",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-smart-finder-ugreen-cm816-45297",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000030-thumb530-20261116-567f8dee.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 200000,
+   "original": 250000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 200000,
+     "original": 250000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2604,
+   "sold": "Đã bán 2,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "1840017000016",
+   "model_id": "193445",
+   "cms_id": "358801",
+   "name": "Đế Laptop Havit ST7304",
+   "model_name": "Đế Laptop Havit ST7304",
+   "variant": null,
+   "brand": "Havit",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-laptop-havit-st7304-bac",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000016-thumb530-20261116-b0be8ecb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 170000,
+   "original": 190000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 170000,
+     "original": 190000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2998,
+   "sold": "Đã bán 3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0160079000041",
+   "model_id": "196239",
+   "cms_id": "361705",
+   "name": "Thiết bị định vị thông minh Smart Finder Ugreen CM520 60387",
+   "model_name": "Thiết bị định vị thông minh Smart Finder Ugreen CM520 60387",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-smart-finder-ugreen-cm520-60387",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000041-thumb530-20261116-9e0408c3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 210000,
+   "original": 290000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 210000,
+     "original": 290000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1894,
+   "sold": "Đã bán 1,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0160079000045",
+   "model_id": "196242",
+   "cms_id": "364197",
+   "name": "Thiết bị định vị thông minh Xiaomi Tag Dual 1 Pack BHR08SPGL",
+   "model_name": "Thiết bị định vị thông minh Xiaomi Tag Dual 1 Pack BHR08SPGL",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-xiaomi-tag-dual-1-pack-bhr08spgl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000045-thumb530-20261116-6e446fd7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 590000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 590000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 734,
+   "sold": "Đã bán 734",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "1840017000017",
+   "model_id": "193446",
+   "cms_id": "358802",
+   "name": "Đế Laptop Havit ST7400",
+   "model_name": "Đế Laptop Havit ST7400",
+   "variant": null,
+   "brand": "Havit",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-laptop-havit-st7400-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000017-thumb530-20261116-1fbbed1d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 180000,
+   "original": 250000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 180000,
+     "original": 250000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1017,
+   "sold": "Đã bán 1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0160017001373",
+   "model_id": "200493",
+   "cms_id": "310465",
+   "name": "Đế Laptop Orico PFB-A24",
+   "model_name": "Đế Laptop Orico PFB-A24",
+   "variant": "Đen",
+   "brand": "Orico",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-laptop-orico-pfb-a24",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160017001373-thumb530-20261116-feffc92a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 135000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 135000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 7756,
+   "sold": "Đã bán 7,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0160079000042",
+   "model_id": "196240",
+   "cms_id": "361704",
+   "name": "Thiết bị định vị thông minh Smart Finder Dual Slim Pro Ugreen CM915 75644",
+   "model_name": "Thiết bị định vị thông minh Smart Finder Dual Slim Pro Ugreen CM915 75644",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-smart-finder-dual-slim-pro-ugreen-cm915-75644",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000042-thumb530-20261116-ae310228.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 550000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 550000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 463,
+   "sold": "Đã bán 462",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "1840017000023",
+   "model_id": "193451",
+   "cms_id": "360549",
+   "name": "Đế Máy Tính Bảng Xoay 360 JC N9 AVA+",
+   "model_name": "Đế Máy Tính Bảng Xoay 360 JC N9 AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-may-tinh-bang-xoay-360-jc-n9-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000023-thumb530-20261116-f9e27589.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 200000,
+   "original": 220000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 200000,
+     "original": 220000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 717,
+   "sold": "Đã bán 717",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0160011000017",
+   "model_id": "209778",
+   "cms_id": "369160",
+   "name": "Giá Đỡ Điện Thoại Kẹp Cửa Gió Xe Hơi Havit ST7211",
+   "model_name": "Giá Đỡ Điện Thoại Kẹp Cửa Gió Xe Hơi Havit ST7211 Đen",
+   "variant": "Đen",
+   "brand": "Havit",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/gia-do-dien-thoai-kep-cua-gio-xe-hoi-havit-st7211",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000017-thumb530-20261116-c6980f50.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 120000,
+   "original": 150000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 120000,
+     "original": 150000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 170,
+   "sold": "Đã bán 170",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0164659000100",
+   "model_id": "196249",
+   "cms_id": "363620",
+   "name": "Thiết bị định vị thông minh AirTag 2 1 Cái MFE94",
+   "model_name": "Thiết bị định vị thông minh AirTag 2 1 Cái MFE94",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/airtag/thiet-bi-dinh-vi-thong-minh-airtag-2-1-cai-mfe94",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/10618/363620/thiet-bi-dinh-vi-thong-minh-airtag-2-1-cai-mfe94-thumb-639083906201749819-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 890000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 890000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1070,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "1840017000015",
+   "model_id": "193444",
+   "cms_id": "358800",
+   "name": "Đế Laptop Xoay 360 Havit ST7411",
+   "model_name": "Đế Laptop Xoay 360 Havit ST7411",
+   "variant": null,
+   "brand": "Havit",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-laptop-xoay-360-havit-st7411-bac",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000015-thumb530-20261116-850ae361.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 522,
+   "sold": "Đã bán 522",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "1840017000025",
+   "model_id": "193453",
+   "cms_id": "360551",
+   "name": "Đế Máy Tính Bảng Xoay 360 JC D68 AVA+",
+   "model_name": "Đế Máy Tính Bảng Xoay 360 JC D68 AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-may-tinh-bang-xoay-360-jc-d68-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000025-thumb530-20261116-f7d76640.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 310000,
+   "original": 390000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 310000,
+     "original": 390000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 301,
+   "sold": "Đã bán 301",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0160011000016",
+   "model_id": "209777",
+   "cms_id": "369159",
+   "name": "Giá Đỡ Điện Thoại Hút Chân Không Từ Tính Xe Hơi Havit ST7204",
+   "model_name": "Giá Đỡ Điện Thoại Hút Chân Không Từ Tính Xe Hơi Havit ST7204 Đen",
+   "variant": "Đen",
+   "brand": "Havit",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/gia-do-dien-thoai-hut-chan-khong-tu-tinh-xe-hoi-havit-st7204",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000016-thumb530-20261116-86feb447.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 270000,
+   "original": 390000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 270000,
+     "original": 390000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 134,
+   "sold": "Đã bán 134",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0160079000097",
+   "model_id": "209774",
+   "cms_id": "369155",
+   "name": "Giá Đỡ Điện Thoại Magnetic Kết Hợp Đế Hít Silicone Ulanzi MA39",
+   "model_name": "Giá Đỡ Điện Thoại Magnetic Kết Hợp Đế Hít Silicone Ulanzi MA39 Đen",
+   "variant": "Đen",
+   "brand": "Ulanzi",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/gia-do-dien-thoai-magnetic-ket-hop-de-hit-silicone-ulanzi-ma39",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000097-thumb530-20261116-7e42c27a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 290000,
+   "original": 390000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 290000,
+     "original": 390000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 86,
+   "sold": "Đã bán 86",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0160079000094",
+   "model_id": "209773",
+   "cms_id": "369154",
+   "name": "Giá Đỡ Điện Thoại Kiêm Tripod Mini Magnetic 24cm Ulanzi MA60",
+   "model_name": "Giá Đỡ Điện Thoại Kiêm Tripod Mini Magnetic 24cm Ulanzi MA60",
+   "variant": "Đen",
+   "brand": "Ulanzi",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/gia-do-dien-thoai-kiem-tripod-mini-magnetic-24cm-ulanzi-ma60",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000094-thumb530-20261116-e08f543f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 490000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 490000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 86,
+   "sold": "Đã bán 86",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "gia-do-dien-thoai/gia-do-dien-thoai-kiem-tripod-mini-magnetic-24cm-ulanzi-ma60",
+       "color": "#000000",
+       "codes": [
+        "0160079000094"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "url": "gia-do-dien-thoai/gia-do-dien-thoai-kiem-tripod-mini-magnetic-24cm-ulanzi-ma60",
+       "color": "#F0F0F0",
+       "codes": [
+        "0160079000095"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "gia-do-dien-thoai/gia-do-dien-thoai-kiem-tripod-mini-magnetic-24cm-ulanzi-ma60",
+       "color": "#FFA500",
+       "codes": [
+        "0160079000096"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "code": "1840017000024",
+   "model_id": "193452",
+   "cms_id": "360550",
+   "name": "Đế Máy Tính Bảng Xoay 360 JC D158 AVA+",
+   "model_name": "Đế Máy Tính Bảng Xoay 360 JC D158 AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-may-tinh-bang-xoay-360-jc-d158-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000024-thumb530-20261116-48281143.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": 290000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": 290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 323,
+   "sold": "Đã bán 323",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "1840017000018",
+   "model_id": "193447",
+   "cms_id": "360548",
+   "name": "Đế Laptop Xoay 360 JC L98A AVA+",
+   "model_name": "Đế Laptop Xoay 360 JC L98A AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-laptop-xoay-360-jc-l98a-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000018-thumb530-20261116-b49706d7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 812,
+   "sold": "Đã bán 810",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0160079000101",
+   "model_id": "209940",
+   "cms_id": "369349",
+   "name": "Giá Đỡ Điện Thoại Magnetic Gấp Gọn Ulanzi MA02",
+   "model_name": "Giá Đỡ Điện Thoại Magnetic Gấp Gọn Ulanzi MA02",
+   "variant": "Đen",
+   "brand": "Ulanzi",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/gia-do-dien-thoai-magnetic-gap-gon-ulanzi-ma02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000101-thumb530-20261116-4402f4fb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 300000,
+   "original": 350000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 300000,
+     "original": 350000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 78,
+   "sold": "Đã bán 78",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "1840410000271",
+   "model_id": "201176",
+   "cms_id": "358769",
+   "name": "Túi đựng AirPods Pro 3 PC TPU UNIQ GLASE PRO",
+   "model_name": "Túi đựng AirPods Pro 3 PC TPU UNIQ GLASE PRO",
+   "variant": "Trắng",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-3-pc-tpu-uniq-glase-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000271-thumb530-20261116-7e91c478.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 312000,
+   "original": 390000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ",
+    "Chất liệu: TPU + PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 312000,
+     "original": 390000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 168,
+   "sold": "Đã bán 168",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pc-tpu-uniq-glase-pro",
+       "color": "#FBF7F4",
+       "codes": [
+        "1840410000271"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pc-tpu-uniq-glase-pro",
+       "color": "#7B7B7B",
+       "codes": [
+        "1840410000272"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "code": "1840410000221",
+   "model_id": "201172",
+   "cms_id": "331972",
+   "name": "Túi đựng AirPods 4 Silicone PC UNIQ Lino Hybrid Liquid",
+   "model_name": "Túi đựng AirPods 4 Silicone PC UNIQ Lino Hybrid Liquid",
+   "variant": "Xám",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-4-silicone-pc-uniq-lino-hybrid-liquid",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000221-thumb530-20261116-d065fe5a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 360000,
+   "original": 450000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ",
+    "Chất liệu: Silicone"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 360000,
+     "original": 450000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 560,
+   "sold": "Đã bán 560",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "tui-dung-airpods/tui-dung-airpods-4-silicone-pc-uniq-lino-hybrid-liquid",
+       "color": "#7B7B7B",
+       "codes": [
+        "1840410000221"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "tui-dung-airpods/tui-dung-airpods-4-silicone-pc-uniq-lino-hybrid-liquid",
+       "color": "#A7CC8E",
+       "codes": [
+        "1840410000223"
+       ]
+      },
+      {
+       "name": "Hồng phấn",
+       "url": "tui-dung-airpods/tui-dung-airpods-4-silicone-pc-uniq-lino-hybrid-liquid",
+       "color": "#F0DAEE",
+       "codes": [
+        "1840410000222"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "code": "1840410000076",
+   "model_id": "196250",
+   "cms_id": "265727",
+   "name": "Vỏ bảo vệ AirTag Silicon JM Đỏ",
+   "model_name": "Vỏ bảo vệ AirTag Silicon JM Đỏ",
+   "variant": null,
+   "brand": "Jm",
+   "url": "https://www.thegioididong.com/airtag/vo-bao-ve-silicon-jm",
+   "img": "https://cdn.tgdd.vn/Products/Images/10618/265727/vo-bao-ve-silicon-jm-1.-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25000,
+   "original": 50000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25000,
+     "original": 50000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 56,
+   "sold": "Đã bán 47",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "1840410000279",
+   "model_id": "201180",
+   "cms_id": "358773",
+   "name": "Túi đựng AirPods Pro 3 PC TPU UNIQ VEREN",
+   "model_name": "Túi đựng AirPods Pro 3 PC TPU UNIQ VEREN",
+   "variant": "Xám",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-3-pc-tpu-uniq-veren",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000279-thumb530-20261116-69568fe4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 472000,
+   "original": 590000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ",
+    "Chất liệu: TPU + PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 472000,
+     "original": 590000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 13,
+   "sold": "Đã bán 13",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pc-tpu-uniq-veren",
+       "color": "#808080",
+       "codes": [
+        "1840410000279"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pc-tpu-uniq-veren",
+       "color": "#FBF7F4",
+       "codes": [
+        "1840410000280"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "code": "1840410000277",
+   "model_id": "201178",
+   "cms_id": "358771",
+   "name": "Túi đựng AirPods Pro 3 TPU UNIQ IRIDESCIA",
+   "model_name": "Túi đựng AirPods Pro 3 TPU UNIQ IRIDESCIA",
+   "variant": "Màu kết hợp",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-3-tpu-uniq-iridescia",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000277-thumb530-20261116-535d20fc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 392000,
+   "original": 490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ",
+    "Chất liệu: Nhựa cứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 392000,
+     "original": 490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 60,
+   "sold": "Đã bán 60",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Màu kết hợp",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-tpu-uniq-iridescia",
+       "color": "#CC0000",
+       "codes": [
+        "1840410000277"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-tpu-uniq-iridescia",
+       "color": "#FFE3E3",
+       "codes": [
+        "1840410000278"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "code": "1840410000266",
+   "model_id": "201175",
+   "cms_id": "358768",
+   "name": "Túi đựng AirPods Pro 3 SILICONE PC UNIQ LINO LIQUID",
+   "model_name": "Túi đựng AirPods Pro 3 SILICONE PC UNIQ LINO LIQUID",
+   "variant": "Xám than",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-3-silicone-pc-uniq-lino-liquid",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000266-thumb530-20261116-bb953f8f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 392000,
+   "original": 490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ",
+    "Chất liệu: LIQUID SILICONE + PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 392000,
+     "original": 490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 154,
+   "sold": "Đã bán 154",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám than",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-silicone-pc-uniq-lino-liquid",
+       "color": "#777777",
+       "codes": [
+        "1840410000266"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-silicone-pc-uniq-lino-liquid",
+       "color": "#FFA500",
+       "codes": [
+        "1840410000270"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-silicone-pc-uniq-lino-liquid",
+       "color": "#FFE3E3",
+       "codes": [
+        "1840410000269"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "code": "1840410000262",
+   "model_id": "201174",
+   "cms_id": "358767",
+   "name": "Túi đựng AirPods Pro 3 PU PC UNIQ LYDEN VEX",
+   "model_name": "Túi đựng AirPods Pro 3 PU PC UNIQ LYDEN VEX",
+   "variant": "Nâu",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-3-pu-pc-uniq-lyden-vex",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000262-thumb530-20261116-f3d22b18.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 552000,
+   "original": 690000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ",
+    "Chất liệu: PU + PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 552000,
+     "original": 690000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 119,
+   "sold": "Đã bán 119",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Nâu",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pu-pc-uniq-lyden-vex",
+       "color": "#8A1B01",
+       "codes": [
+        "1840410000262"
+       ]
+      },
+      {
+       "name": "Nâu đất",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pu-pc-uniq-lyden-vex",
+       "color": "#372920",
+       "codes": [
+        "1840410000264"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pu-pc-uniq-lyden-vex",
+       "color": "#3C4042",
+       "codes": [
+        "1840410000261"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pu-pc-uniq-lyden-vex",
+       "color": "#FFFF00",
+       "codes": [
+        "1840410000265"
+       ]
+      },
+      {
+       "name": "Xanh",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pu-pc-uniq-lyden-vex",
+       "color": "#DDF0FC",
+       "codes": [
+        "1840410000263"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "code": "1840410000218",
+   "model_id": "201171",
+   "cms_id": "331971",
+   "name": "Túi đựng AirPods 4 Silicone PC kèm móc UNIQ Nexo Active Hybrid",
+   "model_name": "Túi đựng AirPods 4 Silicone PC kèm móc UNIQ Nexo Active Hybrid",
+   "variant": "Đen",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-4-silicone-pc-kem-moc-uniq-nexo-active-hybrid",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000218-thumb530-20261116-616dde23.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 392000,
+   "original": 490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ",
+    "Chất liệu: Silicone"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 392000,
+     "original": 490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 361,
+   "sold": "Đã bán 359",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tui-dung-airpods/tui-dung-airpods-4-silicone-pc-kem-moc-uniq-nexo-active-hybrid",
+       "color": "#000000",
+       "codes": [
+        "1840410000218"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "tui-dung-airpods/tui-dung-airpods-4-silicone-pc-kem-moc-uniq-nexo-active-hybrid",
+       "color": "#FFA500",
+       "codes": [
+        "1840410000220"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "tui-dung-airpods/tui-dung-airpods-4-silicone-pc-kem-moc-uniq-nexo-active-hybrid",
+       "color": "#A3C3FF",
+       "codes": [
+        "1840410000219"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "code": "1840410000276",
+   "model_id": "201179",
+   "cms_id": "358772",
+   "name": "Túi đựng AirPods Pro 3 PC TPU UNIQ CLYDE",
+   "model_name": "Túi đựng AirPods Pro 3 PC TPU UNIQ CLYDE",
+   "variant": "Xanh Dương",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-3-pc-tpu-uniq-clyde",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000276-thumb530-20261116-59d1c803.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 552000,
+   "original": 690000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ",
+    "Chất liệu: TPU + PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 552000,
+     "original": 690000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 135,
+   "sold": "Đã bán 135",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pc-tpu-uniq-clyde",
+       "color": "#A3C3FF",
+       "codes": [
+        "1840410000276"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-pc-tpu-uniq-clyde",
+       "color": "#3C4042",
+       "codes": [
+        "1840410000275"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "code": "1840410000273",
+   "model_id": "201177",
+   "cms_id": "358770",
+   "name": "Túi đựng AirPods Pro 3 TPU UNIQ GLASE",
+   "model_name": "Túi đựng AirPods Pro 3 TPU UNIQ GLASE",
+   "variant": "Trắng",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-3-tpu-uniq-glase",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000273-thumb530-20261116-d1a6ec3e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 232000,
+   "original": 290000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ",
+    "Chất liệu: Nhựa cứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 232000,
+     "original": 290000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 181,
+   "sold": "Đã bán 181",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-tpu-uniq-glase",
+       "color": "#FBF7F4",
+       "codes": [
+        "1840410000273"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-3-tpu-uniq-glase",
+       "color": "#808080",
+       "codes": [
+        "1840410000274"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "code": "1840410000182",
+   "model_id": "201169",
+   "cms_id": "328649",
+   "name": "Túi đựng AirPods Pro 2 nhựa PC TPU UniQ Clyde Lock Case",
+   "model_name": "Túi đựng AirPods Pro 2 nhựa PC TPU UniQ Clyde Lock Case",
+   "variant": "Đen",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-2-nhua-pc-tpu-uniq-clyde-lock-case",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000182-thumb530-20261116-3ce7faab.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 427000,
+   "original": 610000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ",
+    "Chất liệu: Nhựa cứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 427000,
+     "original": 610000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 359,
+   "sold": "Đã bán 359",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-nhua-pc-tpu-uniq-clyde-lock-case",
+       "color": "#000000",
+       "codes": [
+        "1840410000182"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-nhua-pc-tpu-uniq-clyde-lock-case",
+       "color": "#808080",
+       "codes": [
+        "1840410000183"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-nhua-pc-tpu-uniq-clyde-lock-case",
+       "color": "#FFFF00",
+       "codes": [
+        "1840410000184"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-nhua-pc-tpu-uniq-clyde-lock-case",
+       "color": "#A3C3FF",
+       "codes": [
+        "1840410000187"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-nhua-pc-tpu-uniq-clyde-lock-case",
+       "color": "#FFE3E3",
+       "codes": [
+        "1840410000185"
+       ]
+      },
+      {
+       "name": "Xanh mint",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-nhua-pc-tpu-uniq-clyde-lock-case",
+       "color": "#D9FFEE",
+       "codes": [
+        "1840410000186"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "code": "1840017000009",
+   "model_id": "200494",
+   "cms_id": "337333",
+   "name": "Đế Laptop JCPAL JCP6257",
+   "model_name": "Đế Laptop JCPAL JCP6257",
+   "variant": "Đen",
+   "brand": "Jcpal",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/de-laptop-jcpal-jcp6257",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840017000009-thumb530-20261116-c2e10571.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 620000,
+   "original": 685000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 620000,
+     "original": 685000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 174,
+   "sold": "Đã bán 174",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "gia-do-dien-thoai/de-laptop-jcpal-jcp6257",
+       "color": "#000000",
+       "codes": [
+        "1840017000009"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "url": "gia-do-dien-thoai/de-laptop-jcpal-jcp6257",
+       "color": "#F0F0F0",
+       "codes": [
+        "0160017001317"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "code": "0162831000497",
+   "model_id": "196244",
+   "cms_id": "355088",
+   "name": "Móc khóa AirTag Vải tinh dệt Apple Cam Fox",
+   "model_name": "Móc khóa AirTag Vải tinh dệt Apple Cam Fox",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/airtag/vo-bao-ve-airtag-vai-tinh-det-apple-cam-fox",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162831000497-thumb530-20261116-899cff69.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1090000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1090000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0160079000098",
+   "model_id": "209931",
+   "cms_id": "369325",
+   "name": "Giá Đỡ Điện Thoại Magnetic Kết Hợp Đế Hít Đa Năng Ulanzi SK-23",
+   "model_name": "Giá Đỡ Điện Thoại Magnetic Kết Hợp Đế Hít Đa Năng Ulanzi SK-23",
+   "variant": "Đen",
+   "brand": "Ulanzi",
+   "url": "https://www.thegioididong.com/gia-do-dien-thoai/gia-do-dien-thoai-magnetic-ket-hop-de-hit-da-nang-ulanzi-sk-23",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000098-thumb530-20261116-18a9f131.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 310000,
+   "original": 450000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 310000,
+     "original": 450000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 18,
+   "sold": "Đã bán 18",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "1840410000227",
+   "model_id": "201173",
+   "cms_id": "331973",
+   "name": "Túi đựng AirPods 4 Nhựa PC TPU LAUT Aero Protect",
+   "model_name": "Túi đựng AirPods 4 Nhựa PC TPU LAUT Aero Protect",
+   "variant": "Tím",
+   "brand": "Laut",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-4-nhua-pc-tpu-laut-aero-protect",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000227-thumb530-20261116-1026e8ca.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 448000,
+   "original": 560000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: LAUT",
+    "Chất liệu: Nhựa cứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 448000,
+     "original": 560000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 59,
+   "sold": "Đã bán 59",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Tím",
+       "url": "tui-dung-airpods/tui-dung-airpods-4-nhua-pc-tpu-laut-aero-protect",
+       "color": "#A17ECC",
+       "codes": [
+        "1840410000227"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "tui-dung-airpods/tui-dung-airpods-4-nhua-pc-tpu-laut-aero-protect",
+       "color": "#FBF7F4",
+       "codes": [
+        "1840410000225"
+       ]
+      },
+      {
+       "name": "Hồng phấn",
+       "url": "tui-dung-airpods/tui-dung-airpods-4-nhua-pc-tpu-laut-aero-protect",
+       "color": "#F0DAEE",
+       "codes": [
+        "1840410000226"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "code": "1840410000188",
+   "model_id": "201170",
+   "cms_id": "328650",
+   "name": "Túi đựng AirPods Pro 2 da PU nhựa PC UNIQ Coehl Haven",
+   "model_name": "Túi đựng AirPods Pro 2 da PU nhựa PC UNIQ Coehl Haven",
+   "variant": "Kem",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-2-da-pu-nhua-pc-uniq-coehl-haven",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000188-thumb530-20261116-a4a2c9b1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 553000,
+   "original": 790000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: UNIQ"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 553000,
+     "original": 790000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 81,
+   "sold": "Đã bán 81",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Kem",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-da-pu-nhua-pc-uniq-coehl-haven",
+       "color": "#FFF2E5",
+       "codes": [
+        "1840410000188"
+       ]
+      },
+      {
+       "name": "Da",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-da-pu-nhua-pc-uniq-coehl-haven",
+       "color": "#FFDEAD",
+       "codes": [
+        "1840410000189"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-da-pu-nhua-pc-uniq-coehl-haven",
+       "color": "#A3C3FF",
+       "codes": [
+        "1840410000190"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "code": "1840431009623",
+   "model_id": "201166",
+   "cms_id": "306976",
+   "name": "Túi đựng AirPods 3 Nhựa dẻo TPU SwitchEasy Artist",
+   "model_name": "Túi đựng AirPods 3 Nhựa dẻo TPU SwitchEasy Artist",
+   "variant": "Trắng - Đen",
+   "brand": "Switcheasy",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-3-nhua-deo-tpu-switcheasy-artist",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840431009623-thumb530-20261116-73c23958.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 311000,
+   "original": 445000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: SwitchEasy",
+    "Chất liệu: Nhựa dẻo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 311000,
+     "original": 445000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "1840431009515",
+   "model_id": "201165",
+   "cms_id": "306602",
+   "name": "Túi đựng AirPods Pro 2 Nhựa cứng viền dẻo Laut HUEX PASTEL",
+   "model_name": "Túi đựng AirPods Pro 2 Nhựa cứng viền dẻo Laut HUEX PASTEL",
+   "variant": "Hồng",
+   "brand": "Laut",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-2-nhua-cung-vien-deo-laut-huex-pastel",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840431009515-thumb530-20261116-c3670267.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 451000,
+   "original": 645000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: LAUT",
+    "Chất liệu: Nhựa cứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 451000,
+     "original": 645000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-nhua-cung-vien-deo-laut-huex-pastel",
+       "color": "#FFE3E3",
+       "codes": [
+        "1840431009515"
+       ]
+      },
+      {
+       "name": "Tím",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-2-nhua-cung-vien-deo-laut-huex-pastel",
+       "color": "#A17ECC",
+       "codes": [
+        "1840431009516"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "code": "1840431009506",
+   "model_id": "201164",
+   "cms_id": "306570",
+   "name": "Túi đựng AirPods 3 Nhựa cứng viền dẻo Laut HUEX",
+   "model_name": "Túi đựng AirPods 3 Nhựa cứng viền dẻo Laut HUEX",
+   "variant": "Hồng",
+   "brand": "Laut",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-3-nhua-cung-vien-deo-laut-huex",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840431009506-thumb530-20261116-329b8409.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 399000,
+   "original": 570000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: LAUT",
+    "Chất liệu: Nhựa cứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 399000,
+     "original": 570000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "tui-dung-airpods/tui-dung-airpods-3-nhua-cung-vien-deo-laut-huex",
+       "color": "#FFE3E3",
+       "codes": [
+        "1840431009506"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-dung-airpods/tui-dung-airpods-3-nhua-cung-vien-deo-laut-huex",
+       "color": "#000000",
+       "codes": [
+        "1840431009507"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "code": "1840431009502",
+   "model_id": "201163",
+   "cms_id": "306568",
+   "name": "Túi đựng AirPods 3 Nhựa cứng viền dẻo LAUT CAPSULE IMPKT",
+   "model_name": "Túi đựng AirPods 3 Nhựa cứng viền dẻo LAUT CAPSULE IMPKT",
+   "variant": "Xanh Dương",
+   "brand": "Laut",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-3-nhua-cung-vien-deo-laut-capsule-impkt",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840431009502-thumb530-20261116-9432238e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 458000,
+   "original": 655000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: LAUT",
+    "Chất liệu: Nhựa cứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 458000,
+     "original": 655000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12,
+   "sold": "Đã bán 12",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh Dương",
+       "url": "tui-dung-airpods/tui-dung-airpods-3-nhua-cung-vien-deo-laut-capsule-impkt",
+       "color": "#A3C3FF",
+       "codes": [
+        "1840431009502"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "tui-dung-airpods/tui-dung-airpods-3-nhua-cung-vien-deo-laut-capsule-impkt",
+       "color": "#7B7B7B",
+       "codes": [
+        "1840431009504"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tui-dung-airpods/tui-dung-airpods-3-nhua-cung-vien-deo-laut-capsule-impkt",
+       "color": "#000000",
+       "codes": [
+        "1840431009505"
+       ]
+      },
+      {
+       "name": "Xanh rêu",
+       "url": "tui-dung-airpods/tui-dung-airpods-3-nhua-cung-vien-deo-laut-capsule-impkt",
+       "color": "#557853",
+       "codes": [
+        "1840431009503"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "code": "1840410000032",
+   "model_id": "201161",
+   "cms_id": "233386",
+   "name": "Túi đựng Airpods 1 & 2 nhựa dẻo TPU OSMIA CK-F048",
+   "model_name": "Túi đựng Airpods 1 & 2 nhựa dẻo TPU OSMIA CK-F048",
+   "variant": "Đỏ",
+   "brand": "Osmia",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-1-2-nhua-deo-tpu-ck-f048-osmia",
+   "img": "https://cdn.tgdd.vn/Products/Images/7925/233386/tui-dung-airpods-1-2-nhua-deo-tpu-ck-f048-osmia-070621-050601-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25000,
+   "original": 50000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: OSMIA",
+    "Chất liệu: Nhựa dẻo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25000,
+     "original": 50000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 27,
+   "sold": "Đã bán 18",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "1840410000041",
+   "model_id": "201157",
+   "cms_id": "233364",
+   "name": "Túi đựng Airpods Pro Nhựa dẻo Carton JM",
+   "model_name": "Túi đựng Airpods Pro Nhựa dẻo Carton JM",
+   "variant": "Cam",
+   "brand": "Jm",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-nhua-deo-carton-jm",
+   "img": "https://cdn.tgdd.vn/Products/Images/7925/233364/tui-dung-airpods-pro-nhua-deo-carton-silicone-jm-074121-034126-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 32000,
+   "original": 65000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: JM",
+    "Chất liệu: Nhựa dẻo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 32000,
+     "original": 65000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 44,
+   "sold": "Đã bán 39",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Cam",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-nhua-deo-carton-jm",
+       "color": "#FFA500",
+       "codes": [
+        "1840410000041"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-nhua-deo-carton-jm",
+       "color": "#A7CC8E",
+       "codes": [
+        "1840410000039"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "code": "1840410000035",
+   "model_id": "201156",
+   "cms_id": "233360",
+   "name": "Túi đựng Airpods Pro Nhựa dẻo TPU kèm móc JM NAP18",
+   "model_name": "Túi đựng Airpods Pro Nhựa dẻo TPU kèm móc JM NAP18",
+   "variant": "Hồng",
+   "brand": "Jm",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/pro-nhua-deo-tpu-nap18",
+   "img": "https://cdn.tgdd.vn/Products/Images/7925/233360/tui-dung-airpods-pro-nhua-deo-tpu-nap18-071421-031431-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25000,
+   "original": 50000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: JM",
+    "Chất liệu: Nhựa dẻo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25000,
+     "original": 50000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 87,
+   "sold": "Đã bán 81",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "tui-dung-airpods/pro-nhua-deo-tpu-nap18",
+       "color": "#FFE3E3",
+       "codes": [
+        "1840410000035"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "tui-dung-airpods/pro-nhua-deo-tpu-nap18",
+       "color": "#F4E8CF",
+       "codes": [
+        "1840410000037"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "code": "0160017001242",
+   "model_id": "201155",
+   "cms_id": "226382",
+   "name": "Túi đựng AirPods Pro Nhựa dẻo TPU kèm móc JM SN12",
+   "model_name": "Túi đựng AirPods Pro Nhựa dẻo TPU kèm móc JM SN12",
+   "variant": "Hồng",
+   "brand": "Jm",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-nhua-deo-tpu-kem-moc-jm-sn12",
+   "img": "https://cdn.tgdd.vn/Products/Images/7925/226382/tui-dung-airpods-pro-nhua-deo-tpu-kem-moc-jm-sn12-285220-025247-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25000,
+   "original": 50000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: JM"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25000,
+     "original": 50000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 84,
+   "sold": "Đã bán 77",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-nhua-deo-tpu-kem-moc-jm-sn12",
+       "color": "#FFE3E3",
+       "codes": [
+        "0160017001242"
+       ]
+      },
+      {
+       "name": "Xanh mint",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-nhua-deo-tpu-kem-moc-jm-sn12",
+       "color": "#D9FFEE",
+       "codes": [
+        "0160017001243"
+       ]
+      },
+      {
+       "name": "Xanh lá đậm",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-nhua-deo-tpu-kem-moc-jm-sn12",
+       "color": "#386B3F",
+       "codes": [
+        "0160017001246"
+       ]
+      },
+      {
+       "name": "Xanh ngọc",
+       "url": "tui-dung-airpods/tui-dung-airpods-pro-nhua-deo-tpu-kem-moc-jm-sn12",
+       "color": "#A6FCE2",
+       "codes": [
+        "0160017001244"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 48,
+   "code": "0160017001232",
+   "model_id": "201154",
+   "cms_id": "226178",
+   "name": "Túi đựng AirPods Pro Nhựa dẻo kèm móc JM AP02",
+   "model_name": "Túi đựng AirPods Pro Nhựa dẻo kèm móc JM AP02",
+   "variant": "Hồng",
+   "brand": "Jm",
+   "url": "https://www.thegioididong.com/tui-dung-airpods/tui-dung-airpods-pro-silicone-kem-moc-jm-ap02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160017001232-thumb530-20261116-e63dfa60.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 32000,
+   "original": 65000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Thương hiệu: JM",
+    "Chất liệu: Silicone"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 32000,
+     "original": 65000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.8,
+   "rating_count": 47,
+   "sold": "Đã bán 35",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/typography.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/base.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+</helmet>
+<section data-id="pdp-room-match" style="background:var(--zen-bg);border-radius:20px;padding:16px;font-family:Inter,sans-serif;color:var(--zen-fg)">
+  <div style="font-size:12px;line-height:16px;font-weight:600;color:#333333;text-transform:uppercase">Chọn đúng công suất</div>
+  <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px">
+    <h2 style="margin:4px 0 0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px">{{ rm.title }}</h2>
+    <sc-if value="{{ rm.saved }}" hint-placeholder-val="{{ false }}">
+      <span style="flex:none;margin-top:8px;font-size:11px;line-height:16px;color:var(--zen-fg-light)">theo nhà bạn đã lưu</span>
+    </sc-if>
+    <button onClick="{{ rm.toggleCollapse }}" aria-expanded="{{ rm.open }}" style="flex:none;display:flex;align-items:center;gap:4px;min-height:36px;padding:0 10px;border:0;border-radius:1000px;background:var(--zen-bg-pale);color:var(--zen-fg-base);font-size:12px;font-weight:600;cursor:pointer">{{ rm.collapseLabel }}<x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ rm.collapseIcon }}" size="14" hint-size="14px,14px"></x-import></button>
+  </div>
+  <sc-if value="{{ rm.open }}" hint-placeholder-val="{{ true }}">
+  <p style="margin:6px 0 0;font-size:14px;line-height:20px;color:var(--zen-fg-base)">{{ rm.desc }}</p>
+
+  <sc-if value="{{ rm.isA }}" hint-placeholder-val="{{ true }}">
+    <sc-if value="{{ rm.noResult }}" hint-placeholder-val="{{ true }}">
+      <button onClick="{{ rm.openSheet }}" style="width:100%;min-height:40px;margin-top:12px;border:0;border-radius:1000px;background:var(--zen-brand);color:#FFFFFF;font-size:14px;font-weight:600;cursor:pointer">Tính giúp tôi</button>
+    </sc-if>
+  </sc-if>
+
+  <sc-if value="{{ rm.isB }}" hint-placeholder-val="{{ false }}">
+    <div style="margin-top:14px">
+      <div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px">
+        <span style="font-size:13px;font-weight:600">1 · Diện tích phòng</span>
+        <span style="font-size:13px;font-weight:600;color:var(--zen-fg-accent)">{{ rm.areaText }}</span>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+        <sc-for list="{{ rm.areaChips }}" as="c" hint-placeholder-count="5">
+          <button onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="{{ c.style }}">{{ c.label }}</button>
+        </sc-for>
+        <label style="display:flex;align-items:center;gap:4px;min-height:44px;padding:0 12px;border-radius:1000px;background:var(--zen-bg-pale)">
+          <input type="number" inputMode="decimal" value="{{ rm.areaValue }}" onChange="{{ rm.setArea }}" min="5" max="100" step="0.5" placeholder="Khác" aria-label="Diện tích phòng theo mét vuông" style="width:56px;height:40px;border:0;background:transparent;font-size:15px;font-weight:600;color:var(--zen-fg);outline:none">
+          <span style="font-size:13px;font-weight:600">m²</span>
+        </label>
+      </div>
+    </div>
+    <div style="margin-top:14px">
+      <div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px">
+        <span style="font-size:13px;font-weight:600">2 · Trần cao</span>
+        <span style="font-size:13px;color:var(--zen-fg-light)">{{ rm.ceilNote }}</span>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+        <sc-for list="{{ rm.ceilChips }}" as="c" hint-placeholder-count="3">
+          <button onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="{{ c.style }}">{{ c.label }}</button>
+        </sc-for>
+      </div>
+    </div>
+    <div style="margin-top:14px">
+      <div style="font-size:13px;font-weight:600">3 · Hướng nắng của phòng</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+        <sc-for list="{{ rm.sunChips }}" as="c" hint-placeholder-count="5">
+          <button onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="{{ c.style }}">{{ c.label }}</button>
+        </sc-for>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ rm.isC }}" hint-placeholder-val="{{ false }}">
+    <div style="margin-top:12px;padding:12px;border-radius:16px;background:var(--zen-bg-pale)">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <span style="font-size:14px;line-height:20px;font-weight:500">Phòng bạn rộng</span>
+        <label style="display:flex;align-items:center;gap:4px;height:44px;padding:0 12px;border-radius:12px;background:var(--zen-bg);box-shadow:inset 0 0 0 2px var(--zen-brand)">
+          <input type="number" inputMode="decimal" value="{{ rm.areaValue }}" onChange="{{ rm.setArea }}" min="5" max="100" step="0.5" placeholder="20" aria-label="Diện tích phòng theo mét vuông" style="width:54px;height:40px;border:0;background:transparent;font-size:17px;font-weight:600;color:var(--zen-fg);outline:none">
+          <span style="font-size:14px;font-weight:600">m²</span>
+        </label>
+        <span style="font-size:14px;line-height:20px;font-weight:500">, hướng</span>
+        <select value="{{ rm.sun }}" onChange="{{ rm.setSun }}" aria-label="Hướng nắng của phòng" style="height:44px;padding:0 10px;border:0;border-radius:12px;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border-strong);font-size:14px;font-weight:500;color:var(--zen-fg)">
+          <sc-for list="{{ rm.sunOpts }}" as="o" hint-placeholder-count="5">
+            <option value="{{ o.id }}">{{ o.short }}</option>
+          </sc-for>
+        </select>
+      </div>
+      <sc-if value="{{ rm.hasResult }}" hint-placeholder-val="{{ false }}">
+        <div style="margin-top:10px;display:flex;flex-direction:column;gap:4px">
+          <div style="font-size:15px;line-height:21px;font-weight:600">{{ rm.resultLine }}</div>
+          <div style="font-size:13px;line-height:19px;color:var(--zen-fg-base)">{{ rm.costLine }}</div>
+          <button onClick="{{ rm.toggleWhy }}" style="align-self:flex-start;min-height:36px;padding:0;border:0;background:transparent;font-size:13px;font-weight:600;color:var(--zen-fg-accent);cursor:pointer;text-align:left">{{ rm.whyLabel }}</button>
+          <sc-if value="{{ rm.whyOpen }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:10px 12px;border-radius:12px;background:var(--zen-bg);font-size:12px;line-height:18px;color:var(--zen-fg-base)">
+              <div>{{ rm.why1 }}</div><div>{{ rm.why2 }}</div><div>{{ rm.why3 }}</div>
+            </div>
+          </sc-if>
+        </div>
+      </sc-if>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ rm.outOfRange }}" hint-placeholder-val="{{ false }}">
+    <div style="margin-top:12px;padding:12px;border-radius:12px;background:var(--zen-bg-pale);font-size:13px;line-height:19px;color:var(--zen-fg)">{{ rm.outOfRangeText }}</div>
+  </sc-if>
+
+  <sc-if value="{{ rm.showResultCard }}" hint-placeholder-val="{{ false }}">
+    <div style="{{ rm.resultCardStyle }}">
+      <sc-if value="{{ rm.hasVerdict }}" hint-placeholder-val="{{ false }}">
+        <div role="status" tabindex="-1" ref="{{ rm.verdictRef }}" style="{{ rm.verdictStyle }}">
+          <span style="{{ rm.verdictDotStyle }}">{{ rm.verdictMark }}</span>
+          <div style="flex:1;min-width:0">
+            <div style="font-weight:600">{{ rm.verdictText }}</div>
+            <sc-if value="{{ rm.verdictWhy }}" hint-placeholder-val="{{ false }}"><div style="font-size:12px;line-height:17px;margin-top:2px;font-weight:400">{{ rm.verdictWhy }}</div></sc-if>
+          </div>
+          <sc-if value="{{ rm.hasSwap }}" hint-placeholder-val="{{ false }}">
+            <button onClick="{{ rm.swap }}" style="{{ rm.swapStyle }}">{{ rm.swapLabel }}</button>
+          </sc-if>
+        </div>
+      </sc-if>
+      <sc-if value="{{ rm.isB }}" hint-placeholder-val="{{ false }}">
+        <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+          <span style="font-size:13px;color:var(--zen-fg-base)">Phòng bạn cần</span>
+          <span style="font-size:28px;line-height:32px;font-weight:600;letter-spacing:-0.84px;color:var(--zen-fg-accent)">{{ rm.suggestText }}</span>
+          <span style="font-size:13px;color:var(--zen-fg-base)">{{ rm.rangeLabel }}</span>
+        </div>
+      </sc-if>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:8px">
+        <sc-if value="{{ rm.isA }}" hint-placeholder-val="{{ true }}">
+          <div style="padding:12px;border-radius:12px;background:var(--zen-bg-accent-subtle)">
+            <div style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">Công suất nên chọn</div>
+            <div style="font-size:19px;line-height:24px;font-weight:600;letter-spacing:-0.45px">{{ rm.suggestText }}</div>
+            <div style="font-size:11px;line-height:15px;color:var(--zen-fg-light)">{{ rm.rangeLabel }}</div>
+          </div>
+        </sc-if>
+        <sc-if value="{{ rm.hasEnergy }}" hint-placeholder-val="{{ true }}">
+          <div style="padding:12px;border-radius:12px;background:var(--zen-bg)">
+            <div style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">Tiền điện mỗi tháng</div>
+            <div style="font-size:19px;line-height:24px;font-weight:600;letter-spacing:-0.45px">{{ rm.monthText }}</div>
+            <div style="font-size:11px;line-height:15px;color:var(--zen-fg-light)">{{ rm.kwhText }}</div>
+          </div>
+        </sc-if>
+      </div>
+      <sc-if value="{{ rm.hasEnergy }}" hint-placeholder-val="{{ true }}">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px">
+          <span style="font-size:13px;color:var(--zen-fg-base)">Bật {{ rm.hoursText }} mỗi ngày</span>
+          <span style="font-size:12px;color:var(--zen-fg-light)">{{ rm.hourRangeText }}</span>
+        </div>
+        <input type="range" min="{{ rm.hourMin }}" max="{{ rm.hourMax }}" step="1" value="{{ rm.hours }}" onChange="{{ rm.setHours }}" aria-label="Số giờ dùng mỗi ngày" style="width:100%;height:44px;margin:0;accent-color:var(--zen-brand)">
+      </sc-if>
+      <div style="position:relative;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px">
+        <sc-if value="{{ rm.hasSaving }}" hint-placeholder-val="{{ false }}">
+          <span style="flex:1;min-width:160px;font-size:13px;line-height:19px;color:var(--zen-positive);font-weight:500">{{ rm.savingText }}</span>
+        </sc-if>
+        <button onClick="{{ rm.toggleAssume }}" aria-expanded="{{ rm.assumeOpen }}" aria-label="Xem giả định của con số này" style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;flex:none;border:0;border-radius:1000px;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border);color:var(--zen-fg-base);font-size:12px;font-weight:600;cursor:pointer">i</button>
+        <span style="flex:none;font-size:11px;line-height:16px;color:var(--zen-fg-light)">{{ rm.assumeHint }}</span>
+        <sc-if value="{{ rm.assumeOpen }}" hint-placeholder-val="{{ false }}">
+          <div role="tooltip" style="position:absolute;left:0;bottom:28px;z-index:30;width:min(320px,100%);padding:10px 12px;border-radius:12px;background:var(--zen-fg);color:#FFFFFF;font-size:11px;line-height:17px;box-shadow:var(--zen-shadow-secondary)">{{ rm.assumeText }}</div>
+        </sc-if>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+        <sc-if value="{{ rm.isA }}" hint-placeholder-val="{{ true }}">
+          <button onClick="{{ rm.openSheet }}" style="min-height:44px;padding:0 16px;border:0;border-radius:1000px;background:var(--zen-bg);color:var(--zen-fg);font-size:14px;font-weight:500;cursor:pointer;box-shadow:inset 0 0 0 1px var(--zen-border)">Sửa thông tin phòng</button>
+        </sc-if>
+        <button onClick="{{ rm.clear }}" style="min-height:44px;padding:0 16px;border:0;border-radius:1000px;background:transparent;color:var(--zen-fg-base);font-size:14px;cursor:pointer">Xoá thông tin nhà tôi</button>
+      </div>
+    </div>
+  </sc-if>
+
+  </sc-if>
+
+  <sc-if value="{{ rm.sheetOpen }}" hint-placeholder-val="{{ false }}">
+    <div data-dmx-sheet="" onClick="{{ rm.closeSheet }}" style="position:fixed;inset:0;z-index:300;background:var(--zen-bg-scrim);display:flex;align-items:flex-end;justify-content:center;animation:dmx-fade 120ms ease">
+      <div role="dialog" aria-label="Phòng của bạn" onClick="{{ rm.stop }}" style="width:100%;max-width:640px;max-height:calc(var(--dmx-vh, 1vh) * 88);overflow-y:auto;background:var(--zen-bg);border-radius:28px 28px 0 0;padding:8px 16px 24px;animation:dmx-sheet-up 200ms cubic-bezier(.2,.8,.2,1)">
+        <!-- QC 2026-12-01 (đợt 4): thanh nắm mọi bottom sheet cao 8px --><div data-dmx-grab="" aria-hidden="true" style="display:flex;justify-content:center;align-items:center;height:8px;margin:-4px -16px 8px"><span style="display:block;width:40px;height:4px;border-radius:2px;background:#D0D5DD"></span></div>
+        <h2 style="margin:0 0 4px;font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.6px">Phòng của bạn</h2>
+        <p style="margin:0 0 16px;font-size:13px;line-height:18px;color:var(--zen-fg-base)">Ba thông tin này quyết định công suất — máy đã lắp thì không đổi được vì đổi ý.</p>
+
+        <div style="font-size:13px;font-weight:600;margin-bottom:8px">Diện tích phòng</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+          <sc-for list="{{ rm.draftAreaChips }}" as="c" hint-placeholder-count="5">
+            <button onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="{{ c.style }}">{{ c.label }}</button>
+          </sc-for>
+        </div>
+        <label style="display:flex;align-items:center;gap:8px;min-height:48px;padding:0 14px;border-radius:12px;background:var(--zen-bg-pale)">
+          <span style="font-size:13px;color:var(--zen-fg-base);flex:none">Hoặc nhập</span>
+          <input type="number" inputMode="decimal" value="{{ rm.draftAreaValue }}" onChange="{{ rm.setDraftArea }}" min="5" max="100" step="0.5" aria-label="Diện tích phòng theo mét vuông" style="flex:1;min-width:0;height:44px;border:0;background:transparent;font-size:16px;font-weight:600;color:var(--zen-fg);outline:none">
+          <span style="font-size:14px;font-weight:600;flex:none">m²</span>
+        </label>
+
+        <div style="font-size:13px;font-weight:600;margin:16px 0 8px">Trần cao</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <sc-for list="{{ rm.draftCeilChips }}" as="c" hint-placeholder-count="3">
+            <button onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="{{ c.style }}">{{ c.label }}</button>
+          </sc-for>
+        </div>
+
+        <div style="font-size:13px;font-weight:600;margin:16px 0 8px">Hướng nắng</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <sc-for list="{{ rm.draftSunChips }}" as="c" hint-placeholder-count="5">
+            <button onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="{{ c.style }}">{{ c.label }}</button>
+          </sc-for>
+        </div>
+
+        <sc-if value="{{ rm.draftOutOfRange }}" hint-placeholder-val="{{ false }}">
+          <div style="margin-top:12px;padding:12px;border-radius:12px;background:var(--zen-bg-pale);font-size:13px;line-height:19px">{{ rm.outOfRangeText }}</div>
+        </sc-if>
+
+        <button onClick="{{ rm.apply }}" disabled="{{ rm.applyDisabled }}" style="{{ rm.applyStyle }}">{{ rm.applyLabel }}</button>
+        <div style="margin-top:8px;text-align:center;font-size:11px;line-height:16px;color:var(--zen-fg-light)">{{ rm.tableNote }}</div>
+      </div>
+    </div>
+  </sc-if>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:412,&quot;height&quot;:560},&quot;rm&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;RoomMatchVM&quot;}}"></script>
+</body>
+</html>

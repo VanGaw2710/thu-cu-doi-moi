@@ -1,0 +1,2837 @@
+{
+ "slug": "ban-phim",
+ "name": "Bàn phím",
+ "cate_id": "66",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/ban-phim",
+ "total_on_site": 173,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0164900000214",
+   "model_id": "192798",
+   "cms_id": "359226",
+   "name": "Bàn Phím Bluetooth Logitech Slim Solar K980",
+   "model_name": "Bàn Phím Bluetooth Logitech Slim Solar K980",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-logitech-slim-solar-k980",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000214-thumb530-20261116-e9967109.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2390000,
+   "original": 2690000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap nhựa",
+    "Logitech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2390000,
+     "original": 2690000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 23,
+   "sold": "Đã bán 23",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0164900000163",
+   "model_id": "200098",
+   "cms_id": "341121",
+   "name": "Bộ Bàn Phím Chuột Bluetooth Logitech MK250",
+   "model_name": "Bộ Bàn Phím Chuột Bluetooth Logitech MK250",
+   "variant": "Đen",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/ban-phim/bo-ban-phim-chuot-bluetooth-logitech-mk250",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000163-thumb530-20261116-c7a89092.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 650000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Logitech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 650000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3756,
+   "sold": "Đã bán 3,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "ban-phim/bo-ban-phim-chuot-bluetooth-logitech-mk250",
+       "color": "#000000",
+       "codes": [
+        "0164900000163"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "ban-phim/bo-ban-phim-chuot-bluetooth-logitech-mk250",
+       "color": "#FFE3E3",
+       "codes": [
+        "0164900000165"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "ban-phim/bo-ban-phim-chuot-bluetooth-logitech-mk250",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164900000164"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "code": "0164900000194",
+   "model_id": "192782",
+   "cms_id": "357611",
+   "name": "Bàn Phím Cơ Có Dây Gaming Razer BlackWidow V4 X Green Switch",
+   "model_name": "Bàn Phím Cơ Có Dây Gaming Razer BlackWidow V4 X Green Switch",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-co-day-gaming-razer-blackwidow-v4-x-green-switch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000194-thumb530-20261116-b754c6df.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2590000,
+   "original": 3290000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS 2 lớp",
+    "Switch Razer Green Clicky",
+    "Razer"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2590000,
+     "original": 3290000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.8,
+   "rating_count": 23,
+   "sold": "Đã bán 22",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0164900000198",
+   "model_id": "192786",
+   "cms_id": "357640",
+   "name": "Bàn Phím Cơ Có Dây Gaming Razer BlackWidow V4 75% White Edition",
+   "model_name": "Bàn Phím Cơ Có Dây Gaming Razer BlackWidow V4 75% White Edition",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-co-day-gaming-razer-blackwidow-v4-75-white-edition",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000198-thumb530-20261116-76197f80.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3690000,
+   "original": 4490000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS 2 lớp",
+    "Switch Razer Tactile",
+    "Razer"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3690000,
+     "original": 4490000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0164900000142",
+   "model_id": "192754",
+   "cms_id": "339125",
+   "name": "Bàn Phím Có Dây Gaming Dareu LK145",
+   "model_name": "Bàn Phím Có Dây Gaming Dareu LK145",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-day-gaming-dareu-lk145",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000142-thumb530-20261116-129b58c8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 325000,
+   "original": 390000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Switch giả cơ (Membrane)",
+    "Dareu"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 325000,
+     "original": 390000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 7000,
+   "sold": "Đã bán 7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0164659000065",
+   "model_id": "200083",
+   "cms_id": "325540",
+   "name": "Magic Keyboard cho iPad Pro M4/M5 11 inch",
+   "model_name": "Magic Keyboard cho iPad Pro M4/M5 11 inch",
+   "variant": "Trắng",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/ban-phim/magic-keyboard-cho-ipad-pro-m4-11-inch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164659000065-thumb530-20261116-7d8af47e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Apple"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 577,
+   "sold": "Đã bán 577",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "ban-phim/magic-keyboard-cho-ipad-pro-m4-11-inch",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164659000065"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "ban-phim/magic-keyboard-cho-ipad-pro-m4-11-inch",
+       "color": "#000000",
+       "codes": [
+        "0164659000066"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "code": "0164659000076",
+   "model_id": "192705",
+   "cms_id": "332193",
+   "name": "Bàn Phím Apple Magic Keyboard USB C MXCL3",
+   "model_name": "Bàn Phím Apple Magic Keyboard USB C MXCL3",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-apple-magic-keyboard-usb-c-mxcl3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164659000076-thumb530-20261116-cadd2528.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Apple"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2290000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 355,
+   "sold": "Đã bán 355",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0164900000174",
+   "model_id": "192768",
+   "cms_id": "342573",
+   "name": "Bàn Phím Cơ Có Dây Akko FUN60 Pro SP White Akko Glare Magnetic Switches 5936",
+   "model_name": "Bàn Phím Cơ Có Dây Akko FUN60 Pro SP White Akko Glare Magnetic Switches 5936",
+   "variant": null,
+   "brand": "Akko",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-co-day-akko-fun60-pro-sp-white",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000174-thumb530-20261116-646bab3a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 650000,
+   "original": 700000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT",
+    "Switch Glare Magnetic",
+    "Akko"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 650000,
+     "original": 700000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 136,
+   "sold": "Đã bán 136",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0164900000222",
+   "model_id": "200111",
+   "cms_id": "361813",
+   "name": "Bàn Phím Cơ Bluetooth Machenike KG98 RGB Purple-Gold Switch",
+   "model_name": "Bàn Phím Cơ Bluetooth Machenike KG98 RGB Purple-Gold Switch",
+   "variant": "Đen",
+   "brand": "Machenike",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-bluetooth-machenike-kg98-rgb-purple-gold-switch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000222-thumb530-20261116-c9dfca34.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1405000,
+   "original": 1590000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT 2 lớp",
+    "Switch Purple Gold",
+    "Machenike"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1405000,
+     "original": 1590000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 205,
+   "sold": "Đã bán 205",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "ban-phim/ban-phim-co-bluetooth-machenike-kg98-rgb-purple-gold-switch",
+       "color": "#000000",
+       "codes": [
+        "0164900000222"
+       ]
+      },
+      {
+       "name": "Màu kết hợp",
+       "url": "ban-phim/ban-phim-co-bluetooth-machenike-kg98-rgb-purple-gold-switch",
+       "color": "#CC0000",
+       "codes": [
+        "0164900000223"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "code": "0164900000228",
+   "model_id": "200116",
+   "cms_id": "362516",
+   "name": "Bàn Phím Bluetooth HyperWork SilentKey Mini",
+   "model_name": "Bàn Phím Bluetooth HyperWork SilentKey Mini",
+   "variant": "Đen",
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-hyperwork-silentkey-mini",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000228-thumb530-20261116-5e907359.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 745000,
+   "original": 790000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Switch Scissor",
+    "Hyperwork"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 745000,
+     "original": 790000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1109,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "ban-phim/ban-phim-bluetooth-hyperwork-silentkey-mini",
+       "color": "#000000",
+       "codes": [
+        "0164900000228"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "ban-phim/ban-phim-bluetooth-hyperwork-silentkey-mini",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164900000229"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "code": "0164900000065",
+   "model_id": "200082",
+   "cms_id": "323008",
+   "name": "Bàn Phím Bluetooth Logitech K380s",
+   "model_name": "Bàn Phím Bluetooth Logitech K380s",
+   "variant": "Hồng",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-logitech-k380s",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000065-thumb530-20261116-c398872e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 870000,
+   "original": 970000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap nhựa",
+    "Logitech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 870000,
+     "original": 970000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4116,
+   "sold": "Đã bán 4,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "ban-phim/ban-phim-bluetooth-logitech-k380s",
+       "color": "#FFE3E3",
+       "codes": [
+        "0164900000065"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "ban-phim/ban-phim-bluetooth-logitech-k380s",
+       "color": "#000000",
+       "codes": [
+        "0164900000064"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "code": "0164900000203",
+   "model_id": "192791",
+   "cms_id": "357642",
+   "name": "Bàn Phím Cơ Có Dây Gaming Razer BlackWidow V4 Pro Green Switch",
+   "model_name": "Bàn Phím Cơ Có Dây Gaming Razer BlackWidow V4 Pro Green Switch",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-co-day-gaming-razer-blackwidow-v4-pro-green-switch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000203-thumb530-20261116-ed4fde2d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4990000,
+   "original": 5890000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS 2 lớp",
+    "Switch Razer Green Clicky",
+    "Razer"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4990000,
+     "original": 5890000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10,
+   "sold": "Đã bán 10",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0164900000196",
+   "model_id": "192784",
+   "cms_id": "357645",
+   "name": "Bàn Phím Cơ Bluetooth Razer BlackWidow V4 Tenkeyless HyperSpeed Orange Tactile Switch",
+   "model_name": "Bàn Phím Cơ Bluetooth Razer BlackWidow V4 Tenkeyless HyperSpeed Orange Tactile Switch",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-razer-blackwidow-v4-tenkeyless-hyperspeed-orange-tactile-switch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000196-thumb530-20261116-c91dad3f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3740000,
+   "original": 3990000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS 2 lớp",
+    "Switch Razer Gen-3 Tactile",
+    "Razer"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3740000,
+     "original": 3990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0164900000204",
+   "model_id": "192792",
+   "cms_id": "357643",
+   "name": "Bàn Phím Cơ Có Dây Gaming Razer BlackWidow V4 Pro Yellow Switch",
+   "model_name": "Bàn Phím Cơ Có Dây Gaming Razer BlackWidow V4 Pro Yellow Switch",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-co-day-gaming-razer-blackwidow-v4-pro-yellow-switch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000204-thumb530-20261116-2d231fe3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5340000,
+   "original": 5890000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS 2 lớp",
+    "Switch Razer Yellow Linear",
+    "Razer"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5340000,
+     "original": 5890000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0164900000025",
+   "model_id": "192707",
+   "cms_id": "279466",
+   "name": "Bàn Phím Có Dây Gaming Asus TUF K1",
+   "model_name": "Bàn Phím Có Dây Gaming Asus TUF K1",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/ban-phim/co-day-gaming-asus-tuf-k1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000025-thumb530-20261116-9be8b541.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 850000,
+   "original": 970000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Asus"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 850000,
+     "original": 970000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2126,
+   "sold": "Đã bán 2,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0164900000173",
+   "model_id": "192767",
+   "cms_id": "342572",
+   "name": "Bàn Phím Cơ Có Dây Akko FUN60 Pro SP Black Akko Glare Magnetic Switches 5943",
+   "model_name": "Bàn Phím Cơ Có Dây Akko FUN60 Pro SP Black Akko Glare Magnetic Switches 5943",
+   "variant": null,
+   "brand": "Akko",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-co-day-akko-fun60-pro-sp-black",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000173-thumb530-20261116-a2c0c0e7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 600000,
+   "original": 700000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT",
+    "Switch Glare Magnetic",
+    "Akko"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 600000,
+     "original": 700000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 119,
+   "sold": "Đã bán 119",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0164900000176",
+   "model_id": "200101",
+   "cms_id": "342574",
+   "name": "Bàn Phím Cơ Bluetooth Akko FUN60 Max SP Glare Magnetic Switches",
+   "model_name": "Bàn Phím Cơ Bluetooth Akko FUN60 Max SP Glare Magnetic Switches",
+   "variant": "Trắng",
+   "brand": "Akko",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-bluetooth-akko-fun60-max-sp-glare-magnetic-switches",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000176-thumb530-20261116-f29c5529.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1090000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT 2 lớp",
+    "Switch Glare Magnetic",
+    "Akko"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1090000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 139,
+   "sold": "Đã bán 139",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "ban-phim/ban-phim-co-bluetooth-akko-fun60-max-sp-glare-magnetic-switches",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164900000176"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "ban-phim/ban-phim-co-bluetooth-akko-fun60-max-sp-glare-magnetic-switches",
+       "color": "#000000",
+       "codes": [
+        "0164900000175"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "code": "0164900000075",
+   "model_id": "200087",
+   "cms_id": "326735",
+   "name": "Bàn Phím Bluetooth Logitech Signature K650",
+   "model_name": "Bàn Phím Bluetooth Logitech Signature K650",
+   "variant": "Trắng",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-logitech-signature-k650",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000075-thumb530-20261116-300e01df.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1160000,
+   "original": 1460000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Logitech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1160000,
+     "original": 1460000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 857,
+   "sold": "Đã bán 856",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "ban-phim/ban-phim-bluetooth-logitech-signature-k650",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164900000075"
+       ]
+      },
+      {
+       "name": "Xám than",
+       "url": "ban-phim/ban-phim-bluetooth-logitech-signature-k650",
+       "color": "#777777",
+       "codes": [
+        "0164900000076"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "code": "0164900000082",
+   "model_id": "192720",
+   "cms_id": "328231",
+   "name": "Bàn Phím Cơ Có Dây Gaming Corsair K70 PRO BLK-MX Red-RGB",
+   "model_name": "Bàn Phím Cơ Có Dây Gaming Corsair K70 PRO BLK-MX Red-RGB",
+   "variant": null,
+   "brand": "Corsair",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-day-gaming-corsair-k70-pro-blk-mx-red-rgb",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/4547/328231/ban-phim-co-day-gaming-corsair-k70-pro-blk-mx-red-rgb-051224-104714-064-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3995000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT",
+    "Switch Cherry MX Red",
+    "Corsair"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3995000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 31,
+   "sold": "Đã bán 31",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0164900000100",
+   "model_id": "200089",
+   "cms_id": "331136",
+   "name": "Bộ Bàn Phím Chuột Bluetooth Logitech Pop Icon",
+   "model_name": "Bộ Bàn Phím Chuột Bluetooth Logitech Pop Icon",
+   "variant": "Hồng",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/ban-phim/bo-ban-phim-chuot-bluetooth-logitech-pop-icon",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000100-thumb530-20261116-4423a67d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1290000,
+   "original": 2110000,
+   "discount_pct": 38,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Logitech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1290000,
+     "original": 2110000,
+     "discount_pct": 38,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 246,
+   "sold": "Đã bán 244",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0164900000091",
+   "model_id": "192724",
+   "cms_id": "328492",
+   "name": "Bàn Phím Cơ Có Dây Gaming Asus RA07 TUF K3 GEN II",
+   "model_name": "Bàn Phím Cơ Có Dây Gaming Asus RA07 TUF K3 GEN II",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-co-day-gaming-asus-ra07-tuf-k3-gen-ii",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000091-thumb530-20261116-f742ddab.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1260000,
+   "original": 1560000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Switch Red",
+    "Asus"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1260000,
+     "original": 1560000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 306,
+   "sold": "Đã bán 305",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0164900000114",
+   "model_id": "192735",
+   "cms_id": "331864",
+   "name": "Bàn Phím Cơ Bluetooth Akko MonsGeek MG108B Bun Wonderland",
+   "model_name": "Bàn Phím Cơ Bluetooth Akko MonsGeek MG108B Bun Wonderland",
+   "variant": null,
+   "brand": "Akko",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-bluetooth-akko-monsgeek-mg108b-bun-wonderland",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/4547/331864/ban-phim-co-bluetooth-akko-monsgeek-mg108b-bun-wonderland-111124-105336-025-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1905000,
+   "original": 2150000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT",
+    "Switch Akko V3 Piano Pro",
+    "Akko"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1905000,
+     "original": 2150000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.8,
+   "rating_count": 78,
+   "sold": "Đã bán 75",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0164900000153",
+   "model_id": "200093",
+   "cms_id": "339139",
+   "name": "Bàn Phím Bluetooth Logitech Wave Keys Ergonomic",
+   "model_name": "Bàn Phím Bluetooth Logitech Wave Keys Ergonomic",
+   "variant": "Đen",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-logitech-wave-keys-ergonomic",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000153-thumb530-20261116-a9937416.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1410000,
+   "original": 1610000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Logitech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1410000,
+     "original": 1610000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 52,
+   "sold": "Đã bán 52",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "ban-phim/ban-phim-bluetooth-logitech-wave-keys-ergonomic",
+       "color": "#000000",
+       "codes": [
+        "0164900000153"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "ban-phim/ban-phim-bluetooth-logitech-wave-keys-ergonomic",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164900000154"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "code": "0164900000063",
+   "model_id": "192713",
+   "cms_id": "323006",
+   "name": "Bộ Bàn Phím Chuột Không Dây Logitech MK240",
+   "model_name": "Bộ Bàn Phím Chuột Không Dây Logitech MK240",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/ban-phim/bo-ban-phim-chuot-khong-day-logitech-mk240",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000063-thumb530-20261116-cc16b95c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 570000,
+   "original": 590000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap nhựa",
+    "Logitech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 570000,
+     "original": 590000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4286,
+   "sold": "Đã bán 4,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0164900000069",
+   "model_id": "200086",
+   "cms_id": "326669",
+   "name": "Bàn Phím Bluetooth Asus Marshmallow KW100",
+   "model_name": "Bàn Phím Bluetooth Asus Marshmallow KW100",
+   "variant": "Nâu nhạt",
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-asus-marshmallow-kw100",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000069-thumb530-20261116-51d9e727.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 720000,
+   "original": 970000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Asus"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 720000,
+     "original": 970000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1336,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Nâu nhạt",
+       "url": "ban-phim/ban-phim-bluetooth-asus-marshmallow-kw100",
+       "color": "#8C8679",
+       "codes": [
+        "0164900000069"
+       ]
+      },
+      {
+       "name": "Xanh mint",
+       "url": "ban-phim/ban-phim-bluetooth-asus-marshmallow-kw100",
+       "color": "#D9FFEE",
+       "codes": [
+        "0164900000068"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "code": "0164900000152",
+   "model_id": "200097",
+   "cms_id": "339155",
+   "name": "Bàn Phím Cơ Bluetooth Logitech G515",
+   "model_name": "Bàn Phím Cơ Bluetooth Logitech G515",
+   "variant": "Trắng",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-bluetooth-logitech-g515",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000152-thumb530-20261116-2de5c06a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2790000,
+   "original": 3425000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Switch GL",
+    "Logitech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2790000,
+     "original": 3425000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 28,
+   "sold": "Đã bán 28",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "ban-phim/ban-phim-co-bluetooth-logitech-g515",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164900000152"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "ban-phim/ban-phim-co-bluetooth-logitech-g515",
+       "color": "#000000",
+       "codes": [
+        "0164900000151"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "code": "0164900000140",
+   "model_id": "192752",
+   "cms_id": "339126",
+   "name": "Bàn Phím Bluetooth Dareu LK150D",
+   "model_name": "Bàn Phím Bluetooth Dareu LK150D",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-dareu-lk150d",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000140-thumb530-20261116-ca14178f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 555000,
+   "original": 590000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Switch Scissor",
+    "Dareu"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 555000,
+     "original": 590000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 930,
+   "sold": "Đã bán 929",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0164900000139",
+   "model_id": "192751",
+   "cms_id": "338172",
+   "name": "Bộ Bàn Phím Chuột Không Dây Philips SPT6348",
+   "model_name": "Bộ Bàn Phím Chuột Không Dây Philips SPT6348",
+   "variant": null,
+   "brand": "Philips",
+   "url": "https://www.thegioididong.com/ban-phim/bo-ban-phim-chuot-khong-day-philips-spt6348",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000139-thumb530-20261116-f4887e5b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 540000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Philips"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 540000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 922,
+   "sold": "Đã bán 914",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0164900000143",
+   "model_id": "192755",
+   "cms_id": "339121",
+   "name": "Bàn Phím Cơ Bluetooth Dareu EK87 Pro",
+   "model_name": "Bàn Phím Cơ Bluetooth Dareu EK87 Pro",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-bluetooth-dareu-ek87-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000143-thumb530-20261116-6e95d114.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1260000,
+   "original": 1460000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT",
+    "Switch DareU Cloud",
+    "Dareu"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1260000,
+     "original": 1460000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 196,
+   "sold": "Đã bán 196",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0164900000149",
+   "model_id": "192760",
+   "cms_id": "339154",
+   "name": "Bàn Phím Cơ Có Dây Logitech G413 SE",
+   "model_name": "Bàn Phím Cơ Có Dây Logitech G413 SE",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-co-day-logitech-g413-se",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000149-thumb530-20261116-2d5c893b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1705000,
+   "original": 1855000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT",
+    "Logitech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1705000,
+     "original": 1855000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 127,
+   "sold": "Đã bán 127",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0164900000062",
+   "model_id": "192712",
+   "cms_id": "323001",
+   "name": "Bàn Phím Có Dây Logitech K120",
+   "model_name": "Bàn Phím Có Dây Logitech K120",
+   "variant": null,
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-day-logitech-k120",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000062-thumb530-20261116-2273e8f4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 165000,
+   "original": 195000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap nhựa",
+    "Logitech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 165000,
+     "original": 195000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 66993,
+   "sold": "Đã bán 67k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0164900000365",
+   "model_id": "209312",
+   "cms_id": "368606",
+   "name": "Bàn Phím Có Dây EDRA EK506",
+   "model_name": "Bàn Phím Có Dây EDRA EK506",
+   "variant": "Đen",
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-day-edra-ek506",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000365-thumb530-20261116-333320ec.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": 195000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS 2 lớp",
+    "EDRA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": 195000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 724,
+   "sold": "Đã bán 724",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "ban-phim/ban-phim-co-day-edra-ek506",
+       "color": "#000000",
+       "codes": [
+        "0164900000365"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "ban-phim/ban-phim-co-day-edra-ek506",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164900000366"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "code": "0164900000141",
+   "model_id": "192753",
+   "cms_id": "339127",
+   "name": "Bàn Phím Bluetooth Dareu LK160D",
+   "model_name": "Bàn Phím Bluetooth Dareu LK160D",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-dareu-lk160d",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000141-thumb530-20261116-80c3c3b0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 520000,
+   "original": 590000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Switch Scissor",
+    "Dareu"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 520000,
+     "original": 590000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3476,
+   "sold": "Đã bán 3,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0164900000217",
+   "model_id": "200106",
+   "cms_id": "361164",
+   "name": "Bàn Phím Bluetooth Philips SPK6407",
+   "model_name": "Bàn Phím Bluetooth Philips SPK6407",
+   "variant": "Đen",
+   "brand": "Philips",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-philips-spk6407",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000217-thumb530-20261116-d8a49a31.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 700000,
+   "discount_pct": 42,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Philips"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 700000,
+     "discount_pct": 42,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 518,
+     "scenario": 4,
+     "price": 390000,
+     "original": 700000,
+     "discount_pct": 44,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 434,
+   "sold": "Đã bán 434",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "ban-phim/ban-phim-bluetooth-philips-spk6407",
+       "color": "#000000",
+       "codes": [
+        "0164900000217"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "ban-phim/ban-phim-bluetooth-philips-spk6407",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164900000218"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "code": "0164900100426",
+   "model_id": "293251",
+   "cms_id": "372207",
+   "name": "Bàn Phím Cơ Có Dây AULA F75 RGB",
+   "model_name": "Bàn Phím Cơ Có Dây AULA F75 RGB",
+   "variant": null,
+   "brand": "AULA",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-co-day-aula-f75-rgb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900100426-thumb530-20261116-2284f08a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 670000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Switch Outemu Red",
+    "AULA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 670000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 34,
+   "sold": "Đã bán 34",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0164900000179",
+   "model_id": "192771",
+   "cms_id": "344719",
+   "name": "Bàn Phím Có Dây Gaming Rapoo V50s 98",
+   "model_name": "Bàn Phím Có Dây Gaming Rapoo V50s 98",
+   "variant": null,
+   "brand": "Rapoo",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-day-gaming-rapoo-v50s-98",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000179-thumb530-20261116-b5c6a2ff.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 335000,
+   "original": 385000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Rapoo"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 335000,
+     "original": 385000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1775,
+   "sold": "Đã bán 1,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0164900100425",
+   "model_id": "293249",
+   "cms_id": "372206",
+   "name": "Bàn Phím Cơ Không Dây AULA F75 Max RGB",
+   "model_name": "Bàn Phím Cơ Không Dây AULA F75 Max RGB",
+   "variant": null,
+   "brand": "AULA",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-khong-day-aula-f75-max-rgb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900100425-thumb530-20261116-404852d8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1280000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT 2 lớp",
+    "Switch Reaper",
+    "AULA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1280000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 45,
+   "sold": "Đã bán 45",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0164900000380",
+   "model_id": "209031",
+   "cms_id": "368611",
+   "name": "Bàn Phím Cơ Bluetooth EDRA EK375S",
+   "model_name": "Bàn Phím Cơ Bluetooth EDRA EK375S",
+   "variant": null,
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-bluetooth-edra-ek375s",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000380-thumb530-20261116-1e745cd1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 700000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS 2 lớp",
+    "Switch EDRA",
+    "EDRA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 700000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 245,
+   "sold": "Đã bán 243",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0164900000403",
+   "model_id": "292929",
+   "cms_id": "372179",
+   "name": "Bàn phím cơ không dây EDRA EK375WA Xám",
+   "model_name": "Bàn phím cơ không dây EDRA EK375WA",
+   "variant": "Xám",
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-khong-day-edra-ek375wa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000403-thumb530-20261116-694b22c6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 595000,
+   "original": 650000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT 2 lớp",
+    "Switch Jixian Sleeve",
+    "EDRA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 595000,
+     "original": 650000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 120,
+   "sold": "Đã bán 120",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "ban-phim/ban-phim-co-khong-day-edra-ek375wa",
+       "color": "#7B7B7B",
+       "codes": [
+        "0164900000403"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "ban-phim/ban-phim-co-khong-day-edra-ek375wa",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164900000404"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "code": "0164900000230",
+   "model_id": "192804",
+   "cms_id": "362515",
+   "name": "Bàn Phím Bluetooth HyperWork Core Type",
+   "model_name": "Bàn Phím Bluetooth HyperWork Core Type",
+   "variant": null,
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-hyperwork-core-type",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000230-thumb530-20261116-e13d7679.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 315000,
+   "original": 340000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Switch Silent",
+    "Hyperwork"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 315000,
+     "original": 340000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1375,
+   "sold": "Đã bán 1,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "0164900000227",
+   "model_id": "200115",
+   "cms_id": "362514",
+   "name": "Bàn Phím Bluetooth HyperWork SilentKey",
+   "model_name": "Bàn Phím Bluetooth HyperWork SilentKey",
+   "variant": "Trắng",
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-hyperwork-silentkey",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000227-thumb530-20261116-17247e04.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 825000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Switch Scissor",
+    "Hyperwork"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 825000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 341,
+   "sold": "Đã bán 341",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "ban-phim/ban-phim-bluetooth-hyperwork-silentkey",
+       "color": "#000000",
+       "codes": [
+        "0164900000226"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "ban-phim/ban-phim-bluetooth-hyperwork-silentkey",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164900000227"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "code": "0164900100423",
+   "model_id": "293245",
+   "cms_id": "372204",
+   "name": "Bàn Phím Cơ Không Dây AULA F75 RGB",
+   "model_name": "Bàn Phím Cơ Không Dây AULA F75 RGB",
+   "variant": null,
+   "brand": "AULA",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-khong-day-aula-f75-rgb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900100423-thumb530-20261116-7e748628.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1125000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Switch Reaper",
+    "AULA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1125000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 25,
+   "sold": "Đã bán 25",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0164900000225",
+   "model_id": "192803",
+   "cms_id": "362904",
+   "name": "Bàn Phím Bluetooth HyperWork HyperOne Gen 3",
+   "model_name": "Bàn Phím Bluetooth HyperWork HyperOne Gen 3",
+   "variant": null,
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-hyperwork-hyperone-gen-3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000225-thumb530-20261116-7c76f610.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 845000,
+   "original": 900000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Switch Scissor",
+    "Hyperwork"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 845000,
+     "original": 900000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 336,
+   "sold": "Đã bán 336",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "0164900100422",
+   "model_id": "293243",
+   "cms_id": "372203",
+   "name": "Bàn Phím Cơ Không Dây AULA F108 Pro RGB",
+   "model_name": "Bàn Phím Cơ Không Dây AULA F108 Pro RGB",
+   "variant": null,
+   "brand": "AULA",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-khong-day-aula-f108-pro-rgb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900100422-thumb530-20261116-5e465980.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1645000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT 2 lớp",
+    "Switch Raindrop",
+    "AULA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1645000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11,
+   "sold": "Đã bán 11",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "0164900000344",
+   "model_id": "192826",
+   "cms_id": "365035",
+   "name": "Bàn Phím Bluetooth Dareu LK165D",
+   "model_name": "Bàn Phím Bluetooth Dareu LK165D",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-bluetooth-dareu-lk165d",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000344-thumb530-20261116-3ca3a66b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000,
+   "original": 570000,
+   "discount_pct": 29,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS",
+    "Switch Scissor",
+    "Dareu"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 400000,
+     "original": 570000,
+     "discount_pct": 29,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 291,
+   "sold": "Đã bán 291",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "0164900100427",
+   "model_id": "293253",
+   "cms_id": "372208",
+   "name": "Bàn Phím Cơ Không Dây AULA F99 RGB",
+   "model_name": "Bàn Phím Cơ Không Dây AULA F99 RGB",
+   "variant": null,
+   "brand": "AULA",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-khong-day-aula-f99-rgb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900100427-thumb530-20261116-b2b55c00.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1235000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap PBT",
+    "Switch Gray Wood V3",
+    "AULA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1235000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 21,
+   "sold": "Đã bán 21",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "0164900000376",
+   "model_id": "209034",
+   "cms_id": "368614",
+   "name": "Bàn Phím Cơ Không Dây EDRA EK368WA",
+   "model_name": "Bàn Phím Cơ Không Dây EDRA EK368WA",
+   "variant": null,
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/ban-phim/ban-phim-co-khong-day-edra-ek368wa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164900000376-thumb530-20261116-84feedb5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000,
+   "original": 600000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Keycap ABS 2 lớp",
+    "Switch EDRA Linear Custom",
+    "EDRA"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 490000,
+     "original": 600000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 161,
+   "sold": "Đã bán 161",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0164659000067",
+   "model_id": "200084",
+   "cms_id": "325541",
+   "name": "Magic Keybroad cho iPad Pro M4/M5 13 inch",
+   "model_name": "Magic Keybroad cho iPad Pro M4/M5 13 inch",
+   "variant": "Trắng",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/ban-phim/magic-keybroad-cho-ipad-pro-m4-13-inch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164659000067-thumb530-20261116-663cc138.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9590000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Apple"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9590000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 319,
+   "sold": "Đã bán 319",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "ban-phim/magic-keybroad-cho-ipad-pro-m4-13-inch",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164659000067"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "ban-phim/magic-keybroad-cho-ipad-pro-m4-13-inch",
+       "color": "#000000",
+       "codes": [
+        "0164659000068"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

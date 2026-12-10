@@ -1,0 +1,2075 @@
+{
+ "slug": "micro-cac-loai",
+ "name": "Micro",
+ "cate_id": "42",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/micro-cac-loai",
+ "total_on_site": 38,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0164128000111",
+   "model_id": "194652",
+   "cms_id": "366831",
+   "name": "Thiết bị thu âm không dây DJI Mic Mini 2 (1 TX + 1 RX)_DMMT02&DMMR01",
+   "model_name": "Thiết bị thu âm không dây DJI Mic Mini 2 (1 TX + 1 RX)_DMMT02&DMMR01",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-dji-mic-mini-2-1-tx-1-rx-dmmt02-dmmr01",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000111-thumb530-20261116-7d66b3cb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1745000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1745000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 119,
+   "sold": "Đã bán 119",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0164128000114",
+   "model_id": "194655",
+   "cms_id": "366833",
+   "name": "Thiết bị thu âm không dây DJI Mic Mini 2 (1 TX + 1 Mobile RX + 1 Hộp sạc Mic)_DMMT02&DMMR02&DMMCS2_1TX",
+   "model_name": "Thiết bị thu âm không dây DJI Mic Mini 2 (1 TX + 1 Mobile RX + 1 Hộp sạc Mic)_DMMT02&DMMR02&DMMCS2_1TX",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/micro-thu-am/dji-mic-mini-2-1-tx-1-mobile-rx-1-hop-sac-mic-dmmt02-dmmr02-dmmcs2-1tx",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000114-thumb530-20261116-3c42814a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1745000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1745000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 408,
+   "sold": "Đã bán 408",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0164128000112",
+   "model_id": "194653",
+   "cms_id": "366832",
+   "name": "Thiết bị thu âm không dây DJI Mic Mini 2 (2 TX + 1 RX + 1 Hộp sạc Mic)_DMMT02&DMMR01&DMMC02",
+   "model_name": "Thiết bị thu âm không dây DJI Mic Mini 2 (2 TX + 1 RX + 1 Hộp sạc Mic)_DMMT02&DMMR01&DMMC02",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-dji-mic-mini-2-2-tx-1-rx-1-hop-sac-mic",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000112-thumb530-20261116-f1566ed9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2925000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2925000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 467,
+   "sold": "Đã bán 467",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0164128000113",
+   "model_id": "194654",
+   "cms_id": "366834",
+   "name": "Thiết bị thu âm không dây DJI Mic Mini 2 (2 TX + 1 Mobile RX + 1 Hộp sạc Mic)",
+   "model_name": "Thiết bị thu âm không dây DJI Mic Mini 2 (2 TX + 1 Mobile RX + 1 Hộp sạc Mic)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-dji-mic-mini-2-2-tx-1-mobile-rx-1-hop-sac-mic",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000113-thumb530-20261116-f485de9d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2340000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2340000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 292,
+   "sold": "Đã bán 292",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0164128000164",
+   "model_id": "224548",
+   "cms_id": "370769",
+   "name": "Thiết bị thu âm không dây DJI Mic Mini 2S (1 TX + 1 RX)_DMMT03&DMMR03",
+   "model_name": "Thiết bị thu âm không dây DJI Mic Mini 2S (1 TX + 1 RX)_DMMT03&DMMR03",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-dji-mic-mini-2s-1-tx-1-rx-dmmt03-dmmr03",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000164-thumb530-20261116-a3926adf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3340000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3340000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0164128000165",
+   "model_id": "224557",
+   "cms_id": "370770",
+   "name": "Thiết bị thu âm không dây DJI Mic Mini 2S (2 TX + 1 RX + Charging Case)_DMMT03&DMMR03&DMMC03",
+   "model_name": "Thiết bị thu âm không dây DJI Mic Mini 2S (2 TX + 1 RX + Charging Case)_DMMT03&DMMR03&DMMC03",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-dji-mic-mini-2s-2-dmmt03-dmmr03-dmmc03",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000165-thumb530-20261116-a9553814.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5860000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5860000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12,
+   "sold": "Đã bán 12",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0164128000166",
+   "model_id": "224561",
+   "cms_id": "370771",
+   "name": "Thiết bị thu âm không dây DJI Mic Mini 2S (1 TX + 1 Mobile RX + Charging Case)_DMMT03&DMMR02&DMMCS2",
+   "model_name": "Thiết bị thu âm không dây DJI Mic Mini 2S (1 TX + 1 Mobile RX + Charging Case)_DMMT03&DMMR02&DMMCS2",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-dji-mic-mini-2s-dmmt03-dmmr02-dmmcs2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000166-thumb530-20261116-b4f588b8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3340000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3340000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0164128000173",
+   "model_id": "233845",
+   "cms_id": "371373",
+   "name": "Thiết bị thu âm không dây Insta360 Mic Pro (2TX + 1RX + Charging Case)",
+   "model_name": "Thiết bị thu âm không dây Insta360 Mic Pro (2TX + 1RX + Charging Case)",
+   "variant": "Đen",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-insta360-mic-pro-2tx-1rx-charging-case",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000173-thumb530-20261116-86077832.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9650000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9650000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0164128000174",
+   "model_id": "233314",
+   "cms_id": "371374",
+   "name": "Thiết bị thu âm không dây Insta360 Mic Air (1TX + 1RX)",
+   "model_name": "Thiết bị thu âm không dây Insta360 Mic Air (1TX + 1RX)",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-insta360-mic-air-1tx-1rx",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000174-thumb530-20261116-2c2d054d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2050000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2050000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0164128000066",
+   "model_id": "200615",
+   "cms_id": "332522",
+   "name": "Thiết bị thu âm không dây DJI Mic 2 (1TX + 1RX) _ DMT02&DMR02",
+   "model_name": "Thiết bị thu âm không dây DJI Mic 2 (1TX + 1RX) _ DMT02&DMR02",
+   "variant": "Đen",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-dji-mic-2-1tx-1rx-dmt02-dmr02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000066-thumb530-20261116-2ebe6b4c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4695000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4695000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 91,
+   "sold": "Đã bán 91",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0164128000078",
+   "model_id": "194650",
+   "cms_id": "354284",
+   "name": "Thiết bị thu âm không dây DJI Mic 3 (1 TX + 1 RX)_DMT03&DMR03",
+   "model_name": "Thiết bị thu âm không dây DJI Mic 3 (1 TX + 1 RX)_DMT03&DMR03",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-dji-mic-3-1-tx-1-rx-dmt03-dmr03",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000078-thumb530-20261116-1aab8332.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4710000,
+   "original": 5550000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4710000,
+     "original": 5550000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 48,
+   "sold": "Đã bán 48",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0164128000079",
+   "model_id": "194651",
+   "cms_id": "354285",
+   "name": "Thiết bị thu âm không dây DJI Mic 3 (2 TX + 1 RX + 1 Hộp sạc Mic)_DMT03&DMR03&DMC03",
+   "model_name": "Thiết bị thu âm không dây DJI Mic 3 (2 TX + 1 RX + 1 Hộp sạc Mic)_DMT03&DMR03&DMC03",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-dji-2-tx-1-rx-1-hop-sac-mic-dmt03-dmr03-dmc03",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000079-thumb530-20261116-6ac2af41.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8230000,
+   "original": 9820000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8230000,
+     "original": 9820000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 95,
+   "sold": "Đã bán 95",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0164128000092",
+   "model_id": "200620",
+   "cms_id": "362150",
+   "name": "Micro không dây Boya mini 2-01",
+   "model_name": "Micro không dây Boya mini 2-01",
+   "variant": "Đen",
+   "brand": "Boya",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-khong-day-boya-mini-2-01",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000092-thumb530-20261116-0bc05fdb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1390000,
+   "original": 1490000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1390000,
+     "original": 1490000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 238,
+   "sold": "Đã bán 238",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0160079000020",
+   "model_id": "194642",
+   "cms_id": "336323",
+   "name": "Micro không dây BOYA LINK",
+   "model_name": "Micro không dây BOYA LINK",
+   "variant": null,
+   "brand": "Boya",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-khong-day-boya-link",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000020-thumb530-20261116-6a247704.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2190000,
+   "original": 2345000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2190000,
+     "original": 2345000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 160,
+   "sold": "Đã bán 160",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0160079000021",
+   "model_id": "194643",
+   "cms_id": "336324",
+   "name": "Micro không dây BOYA BY-V1 V2.0",
+   "model_name": "Micro không dây BOYA BY-V1 V2.0",
+   "variant": null,
+   "brand": "Boya",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-khong-day-boya-by-v1-v2-0",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000021-thumb530-20261116-c17573b0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 690000,
+   "original": 735000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 690000,
+     "original": 735000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 281,
+   "sold": "Đã bán 281",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0160079000022",
+   "model_id": "194644",
+   "cms_id": "336325",
+   "name": "Micro không dây BOYA BY-V10 V2.0",
+   "model_name": "Micro không dây BOYA BY-V10 V2.0",
+   "variant": null,
+   "brand": "Boya",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-khong-day-boya-by-v10-v2-0",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000022-thumb530-20261116-b10010a0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 690000,
+   "original": 735000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 690000,
+     "original": 735000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 430,
+   "sold": "Đã bán 430",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0160079000023",
+   "model_id": "194645",
+   "cms_id": "336336",
+   "name": "Micro không dây BOYA BY-V2 V2.0",
+   "model_name": "Micro không dây BOYA BY-V2 V2.0",
+   "variant": null,
+   "brand": "Boya",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-khong-day-boya-by-v2-v2-0",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000023-thumb530-20261116-a531967f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 920000,
+   "original": 970000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 920000,
+     "original": 970000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 215,
+   "sold": "Đã bán 215",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0160079000027",
+   "model_id": "194647",
+   "cms_id": "336340",
+   "name": "Micro thu âm Podcast/livestream Boya K3",
+   "model_name": "Micro thu âm Podcast/livestream Boya K3",
+   "variant": null,
+   "brand": "Boya",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-thu-am-podcast-livestream-boya-k3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000027-thumb530-20261116-9b52bbc4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 730000,
+   "original": 775000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 730000,
+     "original": 775000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 291,
+   "sold": "Đã bán 290",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0164779000195",
+   "model_id": "196476",
+   "cms_id": "336966",
+   "name": "Cặp micro không dây Alpha Works D2",
+   "model_name": "Cặp micro không dây Alpha Works D2",
+   "variant": null,
+   "brand": "Alpha Works",
+   "url": "https://www.thegioididong.com/micro/cap-micro-khong-day-alpha-works-d2",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/2065/336966/cap-micro-khong-day-alpha-works-d2-thumb-638804836830454242-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2440000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2440000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2717,
+   "sold": "Đã bán 2,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0161031000474",
+   "model_id": "223755",
+   "cms_id": "370453",
+   "name": "Micro thu âm Bluetooth JBL Easysing Mic Mini",
+   "model_name": "Micro thu âm Bluetooth JBL Easysing Mic Mini",
+   "variant": null,
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-thu-am-bluetooth-jbl-easysing-mic-mini",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0161031000474-thumb530-20261116-e62a1f83.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 35,
+   "sold": "Đã bán 35",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0161031000475",
+   "model_id": "223756",
+   "cms_id": "370454",
+   "name": "Micro thu âm JBL Easysing Mic Mini Duo",
+   "model_name": "Micro thu âm JBL Easysing Mic Mini Duo",
+   "variant": null,
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-thu-am-bluetooth-jbl-easysing-mic-mini-duo",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0161031000475-thumb530-20261116-a2128736.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 18,
+   "sold": "Đã bán 18",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0160079000071",
+   "model_id": "209143",
+   "cms_id": "368769",
+   "name": "Bộ micro có dây Maono RGB PD200XS White (1 bộ thu + giá đỡ)",
+   "model_name": "Bộ micro có dây Maono RGB PD200XS White (1 bộ thu + giá đỡ)",
+   "variant": null,
+   "brand": "Maono",
+   "url": "https://www.thegioididong.com/micro-thu-am/bo-micro-co-day-maono-rgb-pd200xs-white-1-bo-thu-gia-do",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000071-thumb530-20261116-5c64cfdf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2300000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2300000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 1955000,
+     "original": 2300000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9,
+   "sold": "Đã bán 9",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0164128100192",
+   "model_id": "293876",
+   "cms_id": "372400",
+   "name": "Thiết bị thu âm không dây Insta360 Mic (2TX + 1RX)",
+   "model_name": "Thiết bị thu âm không dây Insta360 Mic (2TX + 1RX)",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-insta360-mic-2tx-1rx",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128100192-thumb530-20261116-274f3022.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7290000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7290000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0164128100191",
+   "model_id": "293870",
+   "cms_id": "372398",
+   "name": "Thiết bị thu âm không dây Insta360 Mic (1TX + 1RX)",
+   "model_name": "Thiết bị thu âm không dây Insta360 Mic (1TX + 1RX)",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/micro-thu-am/thiet-bi-thu-am-khong-day-insta360-mic-1tx-1rx",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128100191-thumb530-20261116-274f3022.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4190000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4190000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0160079000078",
+   "model_id": "209151",
+   "cms_id": "368777",
+   "name": "Micro có dây Maono RGB PD200X White (1 bộ thu)",
+   "model_name": "Micro có dây Maono RGB PD200X White (1 bộ thu)",
+   "variant": null,
+   "brand": "Maono",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-co-day-maono-rgb-pd200x-white-1-bo-thu",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202608/micro-co-day-maono-rgb-pd200x-white-1-bo-thu-thumb133800.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1950000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1950000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 462,
+     "scenario": 4,
+     "price": 1655000.0,
+     "original": 1950000.0,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0160079000077",
+   "model_id": "209150",
+   "cms_id": "368776",
+   "name": "Micro có dây Maono RGB PD200X Black (1 bộ thu)",
+   "model_name": "Micro có dây Maono RGB PD200X Black (1 bộ thu)",
+   "variant": null,
+   "brand": "Maono",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-co-day-maono-rgb-pd200x-black-1-bo-thu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000077-thumb530-20261116-c52a790c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1950000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1950000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 1655000,
+     "original": 1950000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0160079000076",
+   "model_id": "209149",
+   "cms_id": "368775",
+   "name": "Micro có dây Maono RGB PD100X (1 bộ thu)",
+   "model_name": "Micro có dây Maono RGB PD100X (1 bộ thu)",
+   "variant": null,
+   "brand": "Maono",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-co-day-maono-rgb-pd100x-1-bo-thu",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/11998/368775/micro-co-day-maono-rgb-pd100x-1-bo-thu-thumb-639184009406121602-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1350000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1350000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 462,
+     "scenario": 4,
+     "price": 1145000.0,
+     "original": 1350000.0,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0160079000075",
+   "model_id": "209148",
+   "cms_id": "368774",
+   "name": "Micro có dây Maono RGB DGM20 White (1 bộ thu)",
+   "model_name": "Micro có dây Maono RGB DGM20 White (1 bộ thu)",
+   "variant": null,
+   "brand": "Maono",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-co-day-maono-rgb-dgm20-white-1-bo-thu",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000075-thumb530-20261116-4c67c484.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1000000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1000000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 850000,
+     "original": 1000000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5,
+   "sold": "Đã bán 5",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0160079000074",
+   "model_id": "209147",
+   "cms_id": "368773",
+   "name": "Micro có dây Maono RGB DGM20 Black (1 bộ thu)",
+   "model_name": "Micro có dây Maono RGB DGM20 Black (1 bộ thu)",
+   "variant": null,
+   "brand": "Maono",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-co-day-maono-rgb-dgm20-black-1-bo-thu",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/11998/368773/micro-co-day-maono-rgb-dgm20-black-1-bo-thu-thumb-639184004440101415-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1000000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1000000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 462,
+     "scenario": 4,
+     "price": 850000.0,
+     "original": 1000000.0,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0160079000073",
+   "model_id": "209146",
+   "cms_id": "368772",
+   "name": "Giá đỡ micro thu âm Maono BA20 White",
+   "model_name": "Giá đỡ micro thu âm Maono BA20 White",
+   "variant": null,
+   "brand": "Maono",
+   "url": "https://www.thegioididong.com/micro-thu-am/gia-do-micro-thu-am-maono-ba20-white",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000073-thumb530-20261116-2252e5e0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 400000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 462,
+     "scenario": 4,
+     "price": 340000.0,
+     "original": 400000.0,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0160079000072",
+   "model_id": "209145",
+   "cms_id": "368771",
+   "name": "Giá đỡ micro thu âm Maono BA20 Black",
+   "model_name": "Giá đỡ micro thu âm Maono BA20 Black",
+   "variant": null,
+   "brand": "Maono",
+   "url": "https://www.thegioididong.com/micro-thu-am/gia-do-micro-thu-am-maono-ba20-black",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000072-thumb530-20261116-35b9b5a3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 400000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 400000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 340000,
+     "original": 400000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0160079000070",
+   "model_id": "209142",
+   "cms_id": "368768",
+   "name": "Bộ micro có dây Maono RGB PD200XS Black (1 bộ thu + giá đỡ)",
+   "model_name": "Bộ micro có dây Maono RGB PD200XS Black (1 bộ thu + giá đỡ)",
+   "variant": null,
+   "brand": "Maono",
+   "url": "https://www.thegioididong.com/micro-thu-am/bo-micro-co-day-maono-rgb-pd200xs-black-1-bo-thu-gia-do",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/11998/368768/bo-micro-co-day-maono-rgb-pd200xs-black-1-bo-thu-gia-do-thumb-639183985427687031-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2300000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2300000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 462,
+     "scenario": 4,
+     "price": 1955000,
+     "original": 2300000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "0160079000069",
+   "model_id": "209141",
+   "cms_id": "368767",
+   "name": "Bộ micro có dây Maono RGB DGM20S White (1 bộ thu + giá đỡ)",
+   "model_name": "Bộ micro có dây Maono RGB DGM20S White (1 bộ thu + giá đỡ)",
+   "variant": null,
+   "brand": "Maono",
+   "url": "https://www.thegioididong.com/micro-thu-am/bo-micro-co-day-maono-rgb-dgm20s-white-1-bo-thu-gia-do",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160079000069-thumb530-20261116-55dd5063.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1300000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1300000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 1105000,
+     "original": 1300000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0164128000118",
+   "model_id": "202069",
+   "cms_id": "367978",
+   "name": "Micro thu âm AKG C22 USB",
+   "model_name": "Micro thu âm AKG C22 USB",
+   "variant": null,
+   "brand": "AKG",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-thu-am-akg-c22-usb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000118-thumb530-20261116-e9adb195.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2850000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2850000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0164128000094",
+   "model_id": "200619",
+   "cms_id": "361751",
+   "name": "Micro thu âm RAZER Seiren V3 Mini - Đen",
+   "model_name": "Micro thu âm RAZER Seiren V3 Mini - Đen",
+   "variant": "Đen",
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-thu-am-razer-seiren-v3-mini-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000094-thumb530-20261116-56186413.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1490000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1490000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 1160000.0,
+     "original": 1490000.0,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 21,
+   "sold": "Đã bán 21",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "micro-thu-am/micro-thu-am-razer-seiren-v3-mini-trang",
+       "color": "#FFE3E3",
+       "codes": [
+        "0164128000096"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "micro-thu-am/micro-thu-am-razer-seiren-v3-mini-den",
+       "color": "#000000",
+       "codes": [
+        "0164128000094"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "micro-thu-am/micro-thu-am-razer-seiren-v3-mini-hong",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164128000098"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "code": "0164128000097",
+   "model_id": "200618",
+   "cms_id": "361775",
+   "name": "Micro thu âm RAZER Seiren V3 Chroma - Hồng",
+   "model_name": "Micro thu âm RAZER Seiren V3 Chroma - Đen",
+   "variant": "Hồng",
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/micro-thu-am/micro-thu-am-razer-seiren-v3-chroma-hong",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000097-thumb530-20261116-7bec4f48.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3990000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3990000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 3110000.0,
+     "original": 3990000.0,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "micro-thu-am/micro-thu-am-razer-seiren-v3-chroma-hong",
+       "color": "#FFE3E3",
+       "codes": [
+        "0164128000097"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "micro-thu-am/micro-thu-am-razer-seiren-v3-chroma-trang",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164128000099"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "code": "0164779000235",
+   "model_id": "196478",
+   "cms_id": "339983",
+   "name": "Micro không dây Sony ULTMIC1",
+   "model_name": "Micro không dây Sony ULTMIC1",
+   "variant": null,
+   "brand": "Sony",
+   "url": "https://www.thegioididong.com/micro/micro-khong-day-sony-ultmic1",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/2065/339983/micro-khong-day-sony-ultmic1-thumb-638870589827673153-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4190000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4190000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 135,
+   "sold": "Đã bán 135",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0164779000279",
+   "model_id": "196477",
+   "cms_id": "359761",
+   "name": "Cặp micro không dây Alpha Works AW-A6",
+   "model_name": "Cặp micro không dây Alpha Works AW-A6",
+   "variant": null,
+   "brand": "Alpha Works",
+   "url": "https://www.thegioididong.com/micro/cap-micro-khong-day-karaoke-alpha-works-aw-a6",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/dmx/Products/Images/2065/359761/cap-micro-khong-day-karaoke-alpha-works-aw-a6-261125-033555-768-300x300.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1990000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 322,
+   "sold": "Đã bán 322",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

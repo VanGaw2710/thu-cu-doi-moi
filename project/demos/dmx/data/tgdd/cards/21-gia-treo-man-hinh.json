@@ -1,0 +1,887 @@
+{
+ "slug": "gia-treo-man-hinh",
+ "name": "Giá treo màn hình",
+ "cate_id": "52",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/gia-treo-man-hinh",
+ "total_on_site": 17,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0162771000233",
+   "model_id": "209051",
+   "cms_id": "368646",
+   "name": "Giá treo màn hình EDRA EMA7304 Đen",
+   "model_name": "Giá treo màn hình EDRA EMA7304 Đen",
+   "variant": null,
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-edra-ema7304",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/368646/gia-treo-man-hinh-edra-ema7304-thumb-639185162543680022-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 300000,
+   "original": 595000,
+   "discount_pct": 49,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "13-34 inch",
+    "Piston",
+    "Nhôm/Nhựa/Thép"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 300000,
+     "original": 595000,
+     "discount_pct": 49,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 341,
+   "sold": "Đã bán 341",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0162771000186",
+   "model_id": "193457",
+   "cms_id": "336814",
+   "name": "Giá treo màn hình WARRIOR WA MH0801 Đen",
+   "model_name": "Giá treo màn hình WARRIOR WA MH0801 Đen",
+   "variant": null,
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-warrior-wa",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/336814/gia-treo-man-hinh-warrior-wa-180425-105416-291-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 330000,
+   "original": 480000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 330000,
+     "original": 480000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1332,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0162771000235",
+   "model_id": "208949",
+   "cms_id": "368185",
+   "name": "Giá treo màn hình Brateck LDT97-C012E Đen",
+   "model_name": "Giá treo màn hình Brateck LDT97-C012E Đen",
+   "variant": null,
+   "brand": "Brateck",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-brateck-ldt97-c012e-den",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/368185/gia-treo-man-hinh-brateck-ldt97-c012e-den-thumb-639171430864626597-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 270000,
+   "original": 390000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "17-32 inch",
+    "Lò xo",
+    "Nhựa/Thép"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 270000,
+     "original": 390000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 342,
+   "sold": "Đã bán 341",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0162771000234",
+   "model_id": "209052",
+   "cms_id": "368647",
+   "name": "Giá treo màn hình EDRA EMA7310 Đen",
+   "model_name": "Giá treo màn hình EDRA EMA7310 Đen",
+   "variant": null,
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-edra-ema7310",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/368647/gia-treo-man-hinh-edra-ema7310-thumb-639185258928382944-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 300000,
+   "original": 595000,
+   "discount_pct": 49,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "13-32 inch",
+    "Lò xo",
+    "Nhôm/Nhựa/Thép"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 300000,
+     "original": 595000,
+     "discount_pct": 49,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 242,
+   "sold": "Đã bán 242",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0162771000238",
+   "model_id": "223296",
+   "cms_id": "370404",
+   "name": "Giá treo màn hình Brateck BT-AMA-B1",
+   "model_name": "Giá treo màn hình Brateck BT-AMA-B1",
+   "variant": null,
+   "brand": "Brateck",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-brateck-bt-ama-b1",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/370404/gia-treo-man-hinh-brateck-bt-ama-b1-den-thumb-639220439716364879-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 270000,
+   "original": 500000,
+   "discount_pct": 46,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Lò xo",
+    "Thép dập nguội/Sơn tĩnh điện/Nhựa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 270000,
+     "original": 500000,
+     "discount_pct": 46,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 130,
+   "sold": "Đã bán 130",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0162771000222",
+   "model_id": "193473",
+   "cms_id": "364068",
+   "name": "Giá treo màn hình WARRIOR WA MH0901",
+   "model_name": "Giá treo màn hình WARRIOR WA MH0901",
+   "variant": null,
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-warrior-wa-mh0901",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/364068/gia-treo-man-hinh-warrior-wa-mh0901-thumb-639098835127232599-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 340000,
+   "original": 500000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 340000,
+     "original": 500000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 299,
+   "sold": "Đã bán 299",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0162771000187",
+   "model_id": "193458",
+   "cms_id": "337159",
+   "name": "Giá treo màn hình WARRIOR WA MH0802 Trắng",
+   "model_name": "Giá treo màn hình WARRIOR WA MH0802 Trắng",
+   "variant": null,
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-warrior-wa-mh0802-trang",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/337159/gia-treo-man-hinh-warrior-wa-mh0802-trang-180425-044451-228-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 330000,
+   "original": 480000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 330000,
+     "original": 480000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 144,
+   "sold": "Đã bán 144",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0162771000199",
+   "model_id": "193462",
+   "cms_id": "336827",
+   "name": "Giá treo màn hình HyperWork Core Arm HPW-SA01 Đen",
+   "model_name": "Giá treo màn hình HyperWork Core Arm HPW-SA01 Đen",
+   "variant": null,
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-hyperwork-core-arm-hpw-sa01-den",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/336827/gia-treo-man-hinh-hyperwork-core-arm-hpw-sa01-den-180725-101015-317-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 520000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 520000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1154,
+   "sold": "Đã bán 1,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0162771000236",
+   "model_id": "221896",
+   "cms_id": "369896",
+   "name": "Giá treo màn hình Hyperwork T6 V2",
+   "model_name": "Giá treo màn hình Hyperwork T6 V2",
+   "variant": "Đen",
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-hyperwork-t6-v2",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202608/gia-treo-man-hinh-hyperwork-t6-v2-thumb001311.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 475000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Piston",
+    "Nhựa/Thép/Nhôm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 475000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 62,
+   "sold": "Đã bán 62",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0162771000230",
+   "model_id": "209301",
+   "cms_id": "368257",
+   "name": "Giá treo màn hình đôi HyperWork T6 Pro Dual",
+   "model_name": "Giá treo màn hình đôi HyperWork T6 Pro Dual",
+   "variant": "Trắng - Xám",
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-doi-hyperwork-t6-pro-dual",
+   "img": "https://cdn.tgdd.vn/2026/08/timerseo/0162771000230.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1180000,
+   "original": 1275000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "17-32 inch",
+    "Piston",
+    "Nhôm/Nhựa/Thép"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1180000,
+     "original": 1275000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 20,
+   "sold": "Đã bán 20",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng - Xám",
+       "url": "gia-treo-man-hinh/gia-treo-man-hinh-doi-hyperwork-t6-pro-dual",
+       "color": "#FFFFFF",
+       "codes": [
+        "0162771000230"
+       ]
+      },
+      {
+       "name": "Đen - Xám",
+       "url": "gia-treo-man-hinh/gia-treo-man-hinh-doi-hyperwork-t6-pro-dual",
+       "color": "#4D4D4F",
+       "codes": [
+        "0162771000229"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "code": "0162771000219",
+   "model_id": "200504",
+   "cms_id": "364067",
+   "name": "Giá treo màn hình HyperWork T9 Pro III",
+   "model_name": "Giá treo màn hình HyperWork T9 Pro III",
+   "variant": "Đen",
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-hyperwork-t9-pro-iii",
+   "img": "https://cdn.tgdd.vn/2026/08/timerseo/0162771000219.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000,
+   "original": 2490000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "24-57 inch",
+    "Topside",
+    "Nhôm/Nhựa/Thép"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2290000,
+     "original": 2490000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12,
+   "sold": "Đã bán 12",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0162771000224",
+   "model_id": "193475",
+   "cms_id": "364071",
+   "name": "Giá treo màn hình WARRIOR WA MH0903",
+   "model_name": "Giá treo màn hình WARRIOR WA MH0903",
+   "variant": null,
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-warrior-wa-mh0903",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/364071/gia-treo-man-hinh-warrior-wa-mh0903-thumb-639098839007526108-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 340000,
+   "original": 500000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 340000,
+     "original": 500000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 33,
+   "sold": "Đã bán 33",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0162771000223",
+   "model_id": "193474",
+   "cms_id": "364069",
+   "name": "Giá treo màn hình WARRIOR WA MH0902",
+   "model_name": "Giá treo màn hình WARRIOR WA MH0902",
+   "variant": null,
+   "brand": "Warrior",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-warrior-wa-mh0902",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/364069/gia-treo-man-hinh-warrior-wa-mh0902-thumb-639098836953454019-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 340000,
+   "original": 500000,
+   "discount_pct": 32,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 340000,
+     "original": 500000,
+     "discount_pct": 32,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 57,
+   "sold": "Đã bán 57",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0162771000209",
+   "model_id": "200503",
+   "cms_id": "345513",
+   "name": "Giá treo màn hình Human Motion T6 Pro 2025 HPW-T6P.2025",
+   "model_name": "Giá treo màn hình Human Motion T6 Pro 2025 HPW-T6P.2025",
+   "variant": "Đen - Xám",
+   "brand": "Human Motion",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-human-motion-t6-pro-2025-hpw-t6p-2025",
+   "img": "https://cdn.tgdd.vn/2026/08/timerseo/0162771000209.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 750000,
+   "original": 890000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "17-32 inch",
+    "Piston",
+    "Nhôm/Nhựa/Thép"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 750000,
+     "original": 890000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 354,
+   "sold": "Đã bán 354",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0162771000217",
+   "model_id": "193471",
+   "cms_id": "345515",
+   "name": "Giá treo màn hình North Bayou NB-L70",
+   "model_name": "Giá treo màn hình North Bayou NB-L70",
+   "variant": null,
+   "brand": "North Bayou",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-north-bayou-nb-l70",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/345515/gia-treo-man-hinh-north-bayou-nb-l70-thumb-638938007979584918-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1740000,
+   "original": 2340000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1740000,
+     "original": 2340000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0162771000216",
+   "model_id": "193470",
+   "cms_id": "345514",
+   "name": "Giá treo màn hình North Bayou NB-G80",
+   "model_name": "Giá treo màn hình North Bayou NB-G80",
+   "variant": null,
+   "brand": "North Bayou",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-north-bayou-nb-g80",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/345514/gia-treo-man-hinh-north-bayou-nb-g80-thumb-638937283558242140-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1670000,
+   "original": 2290000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1670000,
+     "original": 2290000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0162771000215",
+   "model_id": "193469",
+   "cms_id": "345516",
+   "name": "Giá treo màn hình North Bayou NB-A7",
+   "model_name": "Giá treo màn hình North Bayou NB-A7",
+   "variant": null,
+   "brand": "North Bayou",
+   "url": "https://www.thegioididong.com/gia-treo-man-hinh/gia-treo-man-hinh-north-bayou-nb-a7",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13658/345516/gia-treo-man-hinh-north-bayou-nb-a7-thumb-638938013916376015-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1090000,
+   "original": 1390000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1090000,
+     "original": 1390000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 68,
+   "sold": "Đã bán 68",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

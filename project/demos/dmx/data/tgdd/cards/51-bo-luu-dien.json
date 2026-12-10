@@ -1,0 +1,496 @@
+{
+ "slug": "bo-luu-dien",
+ "name": "Bộ lưu điện",
+ "cate_id": "53",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/bo-luu-dien",
+ "total_on_site": 9,
+ "crawled_at": "2026-11-25 16:15",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0160012000814",
+   "model_id": "231351",
+   "cms_id": "371073",
+   "name": "Trạm sạc di động DJI 1024Wh POWER 1000 V2 DYM1000V2H",
+   "model_name": "Trạm sạc di động DJI 1024Wh POWER 1000 V2 DYM1000V2H",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/bo-luu-dien/tram-sac-di-dong-dji-1024wh-power-1000-v2-dym1000v2h",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202609/tram-sac-di-dong-dji-1024wh-power-1000-v2-dym1000v2h-thumb122442.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5,
+   "sold": "Đã bán 5",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0160012000816",
+   "model_id": "228258",
+   "cms_id": "371074",
+   "name": "Trạm sạc di động DJI 1008Wh POWER 1000 Mini DYM1000M",
+   "model_name": "Trạm sạc di động DJI 1008Wh POWER 1000 Mini DYM1000M",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/bo-luu-dien/tram-sac-di-dong-dji-1008wh-power-1000-mini-dym1000m",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000816-thumb530-20261116-849b0553.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13000000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13000000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "3646859000004",
+   "model_id": "192844",
+   "cms_id": "359117",
+   "name": "Trạm sạc di động Ecoflow 600W/286WH River 3 Plus",
+   "model_name": "Trạm sạc di động Ecoflow 600W/286WH River 3 Plus",
+   "variant": null,
+   "brand": "Ecoflow",
+   "url": "https://www.thegioididong.com/bo-luu-dien/tram-sac-di-dong-ecoflow-600w-286wh-river-3-plus",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3646859000004-thumb530-20261116-a388ec3d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8290000,
+   "original": 8490000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8290000,
+     "original": 8490000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 35,
+   "sold": "Đã bán 35",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0160012000827",
+   "model_id": "258590",
+   "cms_id": "371985",
+   "name": "Trạm sạc di động Ecoflow 500W 960Wh Delta 3 Air 1000",
+   "model_name": "Trạm sạc di động Ecoflow 500W 960Wh Delta 3 Air 1000",
+   "variant": null,
+   "brand": "Ecoflow",
+   "url": "https://www.thegioididong.com/bo-luu-dien/tram-sac-di-dong-ecoflow-500w-960wh-delta-3-air-1000",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000827-thumb530-20261116-dc056f8f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13190000,
+   "original": 13590000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13190000,
+     "original": 13590000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 471,
+     "scenario": 4,
+     "price": 12000000,
+     "original": 13590000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0160012000825",
+   "model_id": "258586",
+   "cms_id": "371983",
+   "name": "Trạm sạc di động Ecoflow 300W 245Wh River 3 UPS",
+   "model_name": "Trạm sạc di động Ecoflow 300W 245Wh River 3 UPS",
+   "variant": null,
+   "brand": "Ecoflow",
+   "url": "https://www.thegioididong.com/bo-luu-dien/tram-sac-di-dong-ecoflow-300w-245wh-river-3-ups",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000825-thumb530-20261116-3d9d84b6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5390000,
+   "original": 5490000,
+   "discount_pct": 1,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5390000,
+     "original": 5490000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0160012000824",
+   "model_id": "234442",
+   "cms_id": "371606",
+   "name": "Trạm sạc di động EcoFlow 4000W/4096WH Delta Pro 3",
+   "model_name": "Trạm sạc di động EcoFlow 4000W/4096WH Delta Pro 3",
+   "variant": null,
+   "brand": "Ecoflow",
+   "url": "https://www.thegioididong.com/bo-luu-dien/bo-cung-cap-nguon-lien-tuc-ecoflow-4000w-4096wh-delta-pro-3-xam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000824-thumb530-20261116-552ceeba.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 71990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 71990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 68000000,
+     "original": 71990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0160012000823",
+   "model_id": "234200",
+   "cms_id": "371605",
+   "name": "Trạm sạc di động Ecoflow 3000W 2048 WH Delta 3 Max Plus",
+   "model_name": "Trạm sạc di động Ecoflow 3000W 2048 WH Delta 3 Max Plus",
+   "variant": null,
+   "brand": "Ecoflow",
+   "url": "https://www.thegioididong.com/bo-luu-dien/tram-sac-di-dong-ecoflow-3000w-2048-wh-delta-3-max-plus-xam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160012000823-thumb530-20261116-d392bb71.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 38990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 38990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 37000000,
+     "original": 38990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "3646859000008",
+   "model_id": "192848",
+   "cms_id": "363641",
+   "name": "Bộ lưu điện UPS Schneider Electric Line interactive 1200VA / 650W BVG1200I-MSN",
+   "model_name": "Bộ lưu điện UPS Schneider Electric Line interactive 1200VA / 650W BVG1200I-MSN",
+   "variant": null,
+   "brand": "Schneider Electric",
+   "url": "https://www.thegioididong.com/bo-luu-dien/ups-schneider-electric-line-interactive-1200va-650w-bvg1200i-msn",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3646859000008-thumb530-20261116-d1014504.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2890000,
+   "original": 3390000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2890000,
+     "original": 3390000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 49,
+   "sold": "Đã bán 49",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "3646859000006",
+   "model_id": "192846",
+   "cms_id": "359119",
+   "name": "Trạm sạc di động Ecoflow 1800W/1024WH Delta 3",
+   "model_name": "Trạm sạc di động Ecoflow 1800W/1024WH Delta 3",
+   "variant": null,
+   "brand": "Ecoflow",
+   "url": "https://www.thegioididong.com/bo-luu-dien/tram-sac-di-dong-ecoflow-1800w-1024wh-delta-3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3646859000006-thumb530-20261116-3f2758e7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 17490000,
+   "original": 17990000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 17490000,
+     "original": 17990000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 23,
+   "sold": "Đã bán 23",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

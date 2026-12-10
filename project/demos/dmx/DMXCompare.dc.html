@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/typography.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/base.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+</helmet>
+<div data-screen-label="Compare" data-id="compare-page" style="max-width:960px;margin:0 auto;padding:8px 16px 0;display:flex;flex-direction:column;gap:12px;font-family:Inter,sans-serif;color:var(--zen-fg)">
+  <sc-if value="{{ isEmpty }}" hint-placeholder-val="{{ false }}">
+    <div data-id="compare-empty-state" style="background:var(--zen-bg);border-radius:20px;padding:24px;margin-top:24px">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.EmptyState" icon="{{ icons.compare }}" title="Chưa có sản phẩm nào để so sánh" description="Thêm sản phẩm từ danh sách để bắt đầu so sánh" actions="{{ emptyActions }}" size="large" hint-size="100%,280px"></x-import>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ hasItems }}" hint-placeholder-val="{{ true }}">
+    <div style="display:flex;align-items:center;gap:8px"><button onClick="{{ back }}" aria-label="Quay lại" style="width:44px;height:44px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconArrowLeftLine" size="22" hint-size="22px,22px"></x-import></button><h1 style="margin:0;flex:1;min-width:0;font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.6px">{{ title }}</h1><button data-id="compare-share" onClick="{{ share }}" aria-label="Gửi cho người nhà" style="width:44px;height:44px;flex:none;border:0;border-radius:1000px;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)" style-hover="background:var(--zen-bg-pale)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconShare01Line" size="20" hint-size="20px,20px"></x-import></button></div>
+
+    <sc-if value="{{ fromFam }}" hint-placeholder-val="{{ false }}">
+      <div data-id="compare-family-banner" style="display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:16px;background:var(--zen-bg-accent-subtle);font-size:13px;line-height:19px;font-weight:500;color:var(--zen-fg)">
+        <span style="display:inline-flex;flex:none;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconMessageCircleLine" size="18" hint-size="18px,18px"></x-import></span>Người thân gửi bạn xem bảng so sánh này
+      </div>
+    </sc-if>
+
+    <div data-id="compare-view-controls" style="position:sticky;top:var(--dmx-hdr-h,56px);z-index:20;background:var(--zen-bg-alt);padding:4px 0;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Segmented" items="{{ modeItems }}" value="{{ mode }}" on-change="{{ setMode }}" size="small" hint-size="160px,32px"></x-import>
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Checkbox" label="Xem điểm khác biệt" checked="{{ diff }}" disabled="{{ diffDisabled }}" on-change="{{ toggleDiff }}" hint-size="auto,24px"></x-import>
+    </div>
+
+    <sc-if value="{{ needMore }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.AlertBanner" theme="warning" size="small" description="Thêm ít nhất 1 sản phẩm nữa để bắt đầu so sánh" hint-size="100%,48px"></x-import></sc-if>
+
+    <div data-id="compare-meta" style="position:sticky;top:calc(var(--dmx-hdr-h,56px) + 48px);z-index:19;background:var(--zen-bg-alt);display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-bottom:8px">
+      <div data-id="compare-meta-pinned">
+        <div style="background:var(--zen-bg);border-radius:16px;padding:12px;box-shadow:0 0 0 2px var(--zen-fg);display:flex;flex-direction:column;gap:6px;height:100%">
+          <div style="display:flex;align-items:center;justify-content:space-between"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="neutral" background="solid" size="xsmall" hint-size="auto,20px">Mốc so sánh</x-import><button onClick="{{ pinned.remove }}" aria-label="{{ pinned.removeLabel }}" style="width:44px;height:44px;margin:-10px -10px -10px 0;border:0;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg-light)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex:none;display:block"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></button></div>
+          <div onClick="{{ pinned.open }}" style="cursor:pointer;height:72px;border-radius:12px;background:var(--zen-bg-pale);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:18px;color:var(--zen-fg-light)">{{ pinned.brand }}</div>
+          <div style="font-size:12px;line-height:16px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-height:32px">{{ pinned.name }}</div>
+          <div style="font-size:16px;font-weight:600;letter-spacing:-0.32px">{{ pinned.price }}</div>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="small" full-width="{{ true }}" on-click="{{ pinned.open }}" hint-size="100%,40px">Mua ngay</x-import>
+        </div>
+      </div>
+      <div data-id="compare-meta-pager" style="min-width:0">
+        <sc-if value="{{ hasOther }}" hint-placeholder-val="{{ true }}">
+          <div style="background:var(--zen-bg);border-radius:16px;padding:12px;box-shadow:inset 0 0 0 1px var(--zen-border);display:flex;flex-direction:column;gap:6px;height:100%">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:4px">
+              <div style="display:flex;align-items:center;gap:2px"><button onClick="{{ prev }}" aria-label="Sản phẩm trước" disabled="{{ prevDisabled }}" style="width:32px;height:32px;border:0;background:var(--zen-bg-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronLeft01Line" size="16" hint-size="16px,16px"></x-import></button><span style="font-size:12px;color:var(--zen-fg-base);min-width:32px;text-align:center">{{ pagerText }}</span><button onClick="{{ next }}" aria-label="Sản phẩm sau" disabled="{{ nextDisabled }}" style="width:32px;height:32px;border:0;background:var(--zen-bg-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRight01Line" size="16" hint-size="16px,16px"></x-import></button></div>
+              <div style="display:flex"><button onClick="{{ other.pin }}" aria-label="{{ other.pinLabel }}" style="width:36px;height:36px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg-base)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconBookmarkLine" size="18" hint-size="18px,18px"></x-import></button><button onClick="{{ other.remove }}" aria-label="{{ other.removeLabel }}" style="width:36px;height:36px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg-light)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex:none;display:block"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></button></div>
+            </div>
+            <div onClick="{{ other.open }}" style="cursor:pointer;height:72px;border-radius:12px;background:var(--zen-bg-pale);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:18px;color:var(--zen-fg-light)">{{ other.brand }}</div>
+            <div style="font-size:12px;line-height:16px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-height:32px">{{ other.name }}</div>
+            <div style="font-size:16px;font-weight:600;letter-spacing:-0.32px">{{ other.price }}</div>
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="small" full-width="{{ true }}" on-click="{{ other.open }}" hint-size="100%,40px">Mua ngay</x-import>
+          </div>
+        </sc-if>
+        <sc-if value="{{ noOther }}" hint-placeholder-val="{{ false }}">
+          <button data-id="compare-board-add-slot" onClick="{{ addMore }}" style="width:100%;height:100%;min-height:200px;border:2px dashed var(--zen-border-strong);border-radius:16px;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;cursor:pointer;color:var(--zen-fg-base);font-size:13px;font-weight:500"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconPlusCircleLine" size="28" hint-size="28px,28px"></x-import>Thêm sản phẩm</button>
+        </sc-if>
+      </div>
+    </div>
+
+    <div data-id="compare-board-grid" style="background:var(--zen-bg);border-radius:20px;padding:4px 16px 16px">
+      <sc-for list="{{ sections }}" as="g" hint-placeholder-count="3">
+        <div>
+          <sc-if value="{{ g.showHeader }}" hint-placeholder-val="{{ false }}">
+            <button onClick="{{ g.toggle }}" aria-expanded="{{ g.open }}" style="display:flex;align-items:center;justify-content:space-between;width:100%;min-height:44px;padding:0;border:0;background:transparent;cursor:pointer;font-size:12px;font-weight:600;letter-spacing:0;text-transform:uppercase;color:var(--zen-fg-base)"><span>{{ g.label }}</span><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ g.icon }}" size="16" hint-size="16px,16px"></x-import></button>
+          </sc-if>
+          <sc-if value="{{ g.open }}" hint-placeholder-val="{{ true }}">
+            <sc-for list="{{ g.rows }}" as="r" hint-placeholder-count="3">
+              <div data-id="compare-board-row" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 0;box-shadow:inset 0 -1px 0 var(--zen-border-pale)">
+                <div style="{{ r.aStyle }}"><div style="font-size:11px;line-height:14px;color:var(--zen-fg-light)">{{ r.label }}</div><div style="display:flex;align-items:center;gap:4px;font-size:14px;font-weight:500"><sc-if value="{{ r.aWin }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconArrowUpLine" size="14" hint-size="14px,14px" style="color:var(--zen-positive)"></x-import></sc-if>{{ r.a }}</div><sc-if value="{{ r.aHint }}" hint-placeholder-val="{{ false }}"><div style="font-size:11px;line-height:14px;color:var(--zen-fg-accent)">{{ r.aHint }}</div></sc-if></div>
+                <div style="{{ r.bStyle }}"><div style="font-size:11px;line-height:14px;color:var(--zen-fg-light)">{{ r.label }}</div><div style="display:flex;align-items:center;gap:4px;font-size:14px;font-weight:500"><sc-if value="{{ r.bWin }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconArrowUpLine" size="14" hint-size="14px,14px" style="color:var(--zen-positive)"></x-import></sc-if>{{ r.b }}</div><sc-if value="{{ r.bHint }}" hint-placeholder-val="{{ false }}"><div style="font-size:11px;line-height:14px;color:var(--zen-fg-accent)">{{ r.bHint }}</div></sc-if></div>
+              </div>
+            </sc-for>
+          </sc-if>
+        </div>
+      </sc-for>
+      <sc-if value="{{ allSame }}" hint-placeholder-val="{{ false }}"><div style="padding:16px 0;text-align:center;font-size:13px;color:var(--zen-fg-light)">Hai sản phẩm giống nhau ở mọi thông số đang hiển thị.</div></sc-if>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" leading-icon="{{ icons.plus }}" on-click="{{ addMore }}" disabled="{{ full }}" hint-size="auto,48px">{{ addLabel }}</x-import><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="flat" size="medium" on-click="{{ clear }}" hint-size="auto,48px">Xoá tất cả</x-import></div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;app&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;App&quot;}}">
+class Component extends DCLogic {
+  state = { mode: 'simple', diff: false, page: 0, collapsed: {} };
+  num(v) { const m = String(v ?? '').replace(',', '.').match(/[\d.]+/); return m ? parseFloat(m[0]) : NaN; }
+  winner(spec, a, b) {
+    if (a == null || b == null || a === b) return null;
+    if (spec.better === 'yes') return a === 'Có' && b !== 'Có' ? 'a' : b === 'Có' && a !== 'Có' ? 'b' : null;
+    if (spec.better === 'higher' || spec.better === 'lower') { const x = this.num(a), y = this.num(b); if (isNaN(x) || isNaN(y) || x === y) return null; const aWins = spec.better === 'higher' ? x > y : x < y; return aWins ? 'a' : 'b'; }
+    return null;
+  }
+  renderVals() {
+    const { app } = this.props; if (!app || !app.D) return {};
+    const D = app.D, ids = app.compareIds, items = ids.map((id) => D.findProduct(id)).filter(Boolean);
+    if (!items.length) return { app, isEmpty: true, hasItems: false, icons: { compare: app.ic('IconLayoutAlt01Line', 32) }, emptyActions: React.createElement(ZENKaizDesignSystem_fbdf93.Button, { level: 'primary', size: 'medium', onClick: () => app.go('#/listing/tivi') }, 'Xem danh sách sản phẩm') };
+    const pinnedP = items.find((p) => p.id === app.pinnedId) || items[0], cate = D.CATE_MAP[pinnedP.cate];
+    const others = items.filter((p) => p.id !== pinnedP.id), page = Math.min(this.state.page, Math.max(0, others.length - 1)), otherP = others[page] || null;
+    const card = (p, level) => ({ brand: p.brand, name: p.name, price: D.fmt(p.price), open: () => app.go('#/pdp/' + p.id), remove: () => app.toggleCompare(p), removeLabel: 'Xoá ' + p.name + ' khỏi so sánh', pin: () => { app.pinCompare(p.id); this.setState({ page: 0 }); }, pinLabel: 'Ghim ' + p.name });
+    const simple = this.state.mode === 'simple', diff = this.state.diff && !!otherP;
+    const fmtv = (s, v) => v == null || v === '' ? '—' : v + (s.unit && v !== '—' ? ' ' + s.unit : '');
+    let total = 0;
+    const sections = cate.specGroups.map((g) => {
+      const FLh = app.flow && app.flow.byCate && app.flow.byCate[cate.slug] ? app.flow.byCate[cate.slug].compareHide : [];
+      const rows = g.specs.filter((s) => (!simple || s.simple) && FLh.indexOf(s.key) < 0).map((s) => { const a = pinnedP.specs[s.key], b = otherP ? otherP.specs[s.key] : null; const w = otherP ? this.winner(s, a, b) : null;
+        const win = 'border-radius:10px;padding:6px 8px;background:var(--zen-bg-accent-subtle)', plain = 'padding:6px 8px';
+        return { label: s.label, a: fmtv(s, a), b: otherP ? fmtv(s, b) : '—', aWin: w === 'a', bWin: w === 'b', aStyle: w === 'a' ? win : plain, bStyle: w === 'b' ? win : plain, aHint: simple && s.hint && a ? s.hint(a) : '', bHint: simple && s.hint && b ? s.hint(b) : '', same: otherP && fmtv(s, a) === fmtv(s, b) }; })
+        .filter((r) => !diff || !r.same);
+      total += rows.length; const open = !this.state.collapsed[g.id];
+      return { label: g.label, rows, showHeader: !simple && rows.length > 0, open: simple || open, icon: open ? 'IconChevronUp01Line' : 'IconChevronDown01Line', toggle: () => this.setState({ collapsed: { ...this.state.collapsed, [g.id]: open } }) };
+    }).filter((g) => g.rows.length > 0);
+    const full = items.length >= app.compareMax;
+    return {
+      app, isEmpty: false, hasItems: true, back: app.back, title: 'So sánh ' + cate.lower + ' (' + items.length + '/' + app.compareMax + ')',
+      // F26 — bảng so sánh gửi link trần, mang theo ids + máy được đánh dấu (máy đang ghim)
+      fromFam: app.route.query.from === 'fam',
+      share: () => app.openSheet('share', { kind: 'compare', ids: items.slice(0, 3).map((p) => p.id), pin: pinnedP.id, pinName: pinnedP.name }),
+      modeItems: [{ value: 'simple', label: 'Đơn giản' }, { value: 'technical', label: 'Kỹ thuật' }], mode: this.state.mode, setMode: (m) => this.setState({ mode: m }),
+      diff: this.state.diff, diffDisabled: items.length < 2, toggleDiff: (e) => this.setState({ diff: e && e.target ? e.target.checked : !this.state.diff }), needMore: items.length < 2,
+      pinned: card(pinnedP), hasOther: !!otherP, noOther: !otherP, other: otherP ? card(otherP) : {}, pagerText: (page + 1) + '/' + others.length, prev: () => this.setState({ page: Math.max(0, page - 1) }), next: () => this.setState({ page: Math.min(others.length - 1, page + 1) }), prevDisabled: page === 0, nextDisabled: page >= others.length - 1,
+      sections, allSame: diff && total === 0, addMore: () => app.go('#/listing/' + cate.slug), addLabel: full ? 'Đã đủ ' + app.compareMax + ' sản phẩm' : 'Thêm ' + cate.lower, full, clear: app.clearCompare, icons: { plus: app.ic('IconPlusLine', 18), compare: app.ic('IconLayoutAlt01Line', 32) },
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,2642 @@
+{
+ "slug": "may-tinh-de-ban",
+ "name": "Máy tính để bàn",
+ "cate_id": "47",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/may-tinh-de-ban",
+ "total_on_site": 51,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "3643563000462",
+   "model_id": "194629",
+   "cms_id": "366558",
+   "name": "SingPC R53A595SF-W R5 3400G",
+   "model_name": "SingPC R53A595SF-W R5 3400G/16GB/512GB/Bàn phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-r53a595sf-w-r5-3400g-16gb-512gb-ban-phim-chuot-win11pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000462-thumb530-20261116-828befce.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10990000,
+   "original": 12700000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10990000,
+     "original": 12700000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 393,
+   "sold": "Đã bán 392",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "3643563000450",
+   "model_id": "194617",
+   "cms_id": "364499",
+   "name": "ASUS AIO V440VA Core 5 210H 23.8 inch (V440VAK-WPC407W)",
+   "model_name": "ASUS AIO V440VA Core 5 210H/16GB/512GB/23.8''Full HD/Bàn phím/Chuột/Win11 (V440VAK-WPC407W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-aio-v440va-core-5-210h-23-8-inch-v440vak-wpc407w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000450-thumb530-20261116-67e9c1cd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 24990000,
+   "original": 31990000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 24990000,
+     "original": 31990000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 69,
+   "sold": "Đã bán 69",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "3643563000342",
+   "model_id": "194583",
+   "cms_id": "329465",
+   "name": "ROSA Crystal A10 Ryzen 3 3200G",
+   "model_name": "ROSA Crystal A10 Ryzen 3 3200G/8GB/256GB/Win11 Pro",
+   "variant": null,
+   "brand": "Rosa",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/rosa-crystal-a10-ryzen-3-3200g-8gb-256gb-win11",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000342-thumb530-20261116-a8ef1dcc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8190000,
+   "original": 9490000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.300.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8190000,
+     "original": 9490000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 979,
+   "sold": "Đã bán 979",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "3643563000457",
+   "model_id": "194624",
+   "cms_id": "365957",
+   "name": "HP AIO cr2012d Ultra 5 225U 23.8 inch (C20CBPA)",
+   "model_name": "HP AIO cr2012d Ultra 5 225U/16GB/512GB/23.8\"Full HD/Touch/Bàn phím/Chuột/Win11 (C20CBPA)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/hp-aio-cr2012d-ultra-5-225u-23-8-inch-c20cbpa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000457-thumb530-20261116-5dc88d95.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 31590000,
+   "original": 32590000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 31590000,
+     "original": 32590000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 15,
+   "sold": "Đã bán 15",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "3643563000351",
+   "model_id": "194586",
+   "cms_id": "330873",
+   "name": "SingPC i512H682SF-W i5 12450H",
+   "model_name": "SingPC i512H682SF-W i5 12450H/8GB/256GB/Bàn phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-i512h682sf-w-i5-12450h",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000351-thumb530-20261116-106f2ddd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11990000,
+   "original": 13300000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11990000,
+     "original": 13300000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1484,
+   "sold": "Đã bán 1,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "3643563000466",
+   "model_id": "208767",
+   "cms_id": "366824",
+   "name": "ROSA Crystal A11 R5 5500GT",
+   "model_name": "ROSA Crystal A11 R5 5500GT/8GB/256GB/Win11",
+   "variant": null,
+   "brand": "Rosa",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/rosa-crystal-a11-r5-5500gt-8gb-256gb-win11",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000466-thumb530-20261116-a773d13b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10990000,
+   "original": 11990000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.300.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10990000,
+     "original": 11990000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 10290000,
+     "original": 11990000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.300.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 44,
+   "sold": "Đã bán 44",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "3643563000448",
+   "model_id": "194616",
+   "cms_id": "363817",
+   "name": "ASUS V501SV Core 5 210H (V501SV-05210H040W)",
+   "model_name": "ASUS V501SV Core 5 210H/16GB/512GB/Bàn Phím/Chuột/Win11 (V501SV-05210H040W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-v501sv-core-5-210h-v501sv-05210h040w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000448-thumb530-20261116-5d3edfa6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22490000,
+   "original": 27090000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.300.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22490000,
+     "original": 27090000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 42,
+   "sold": "Đã bán 42",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "3643563000458",
+   "model_id": "194625",
+   "cms_id": "365958",
+   "name": "HP AIO cr2011d Ultra 7 255U 23.8 inch (C20C9PA)",
+   "model_name": "HP AIO cr2011d Ultra 7 255U/16GB/512GB/23.8\"Full HD/Bàn phím/Chuột/Win11 (C20C9PA)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/hp-aio-cr2011d-ultra-7-255u-23-8-inch-c20c9pa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000458-thumb530-20261116-c2bca5b9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 33590000,
+   "original": 34590000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 33590000,
+     "original": 34590000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12,
+   "sold": "Đã bán 12",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "3643563000468",
+   "model_id": "223679",
+   "cms_id": "369954",
+   "name": "MSI MAG Infinite E1 14-238VN i5 14400F (9S6-B91111-238)",
+   "model_name": "MSI MAG Infinite E1 14-238VN i5 14400F/16GB/512GB/RTX5050 8GB/Bàn phím/Chuột/Win11 (9S6-B91111-238)",
+   "variant": null,
+   "brand": "Msi",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/msi-mag-infinite-e1-14-238vn-i5-14400f-9s6-b91111-238",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000468-thumb530-20261116-22bbf9fb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 31990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 4.200.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 31990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 4.200.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "3643563000352",
+   "model_id": "194587",
+   "cms_id": "330875",
+   "name": "SingPC i713H695SF-W i7 13620H",
+   "model_name": "SingPC i713H695SF-W i7 13620H/16GB/512GB/Bàn phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-i713h695sf-w-i7-13620h",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000352-thumb530-20261116-106f2ddd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 15990000,
+   "original": 19500000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 15990000,
+     "original": 19500000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1267,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "3643563000413",
+   "model_id": "194594",
+   "cms_id": "335909",
+   "name": "ROSA Rezo I110 Core i3 12100F",
+   "model_name": "ROSA Rezo I110 Core i3 12100F/8GB/SSD 256GB/RTX3050 6GB/Win11 Pro",
+   "variant": null,
+   "brand": "Rosa",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/rosa-rezo-i110-core-i3-12100f-8gb-ssd-256gb-rtx3050-6gb-win11",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000413-thumb530-20261116-6a05c6a1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16990000,
+   "original": 19790000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.800.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16990000,
+     "original": 19790000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.800.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 87,
+   "sold": "Đã bán 87",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "3643563000446",
+   "model_id": "194614",
+   "cms_id": "363814",
+   "name": "ASUS V501MV Core 3 100U (V501MV-03100U014W)",
+   "model_name": "ASUS V501MV Core 3 100U/8GB/512GB/Bàn Phím/Chuột/Win11 (V501MV-03100U014W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-v501mv-core-3-100u-v501mv-03100u014w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000446-thumb530-20261116-99094512.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16190000,
+   "original": 20290000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.300.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16190000,
+     "original": 20290000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 21,
+   "sold": "Đã bán 21",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "3643563000459",
+   "model_id": "194626",
+   "cms_id": "365959",
+   "name": "HP AIO cr2010d Ultra 7 255U 23.8 inch (C20C8PA)",
+   "model_name": "HP AIO cr2010d Ultra 7 255U/16GB/512GB/23.8\"Full HD/Touch/Bàn phím/Chuột/Win11 (C20C8PA)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/hp-aio-cr2011d-ultra-7-255u-23-8-inch-c20c8pa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000459-thumb530-20261116-1a6b190a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 34590000,
+   "original": 35590000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 34590000,
+     "original": 35590000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12,
+   "sold": "Đã bán 12",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "3643563000469",
+   "model_id": "223680",
+   "cms_id": "369955",
+   "name": "MSI Pro DP180 14A-1482XVN i5 14400 (9S6-B0A741-1482_W11)",
+   "model_name": "MSI Pro DP180 14A-1482XVN i5 14400/8GB/512GB/Bàn phím/Chuột/Win11 (9S6-B0A741-1482_W11)",
+   "variant": null,
+   "brand": "Msi",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/msi-pro-dp180-14a-1482xvn-i5-14400-9s6-b0a741-1482-w11",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000469-thumb530-20261116-21d38e7b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22990000,
+   "original": 24990000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.700.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22990000,
+     "original": 24990000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.700.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "3643563000461",
+   "model_id": "194628",
+   "cms_id": "366557",
+   "name": "SingPC R53A582SF-W R5 3400G",
+   "model_name": "SingPC R53A582SF-W R5 3400G/8GB/256GB/Bàn phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-r53a582sf-w-r5-3400g-8gb-256gb-ban-phim-chuot-win11pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000461-thumb530-20261116-5f6614ae.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8990000,
+   "original": 10000000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8990000,
+     "original": 10000000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 220,
+   "sold": "Đã bán 220",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "3643563000453",
+   "model_id": "194620",
+   "cms_id": "364993",
+   "name": "ASUS AIO V440VA Core 3 100U 23.8 inch (V440VAK-WPC406W)",
+   "model_name": "ASUS AIO V440VA Core 3 100U/8GB/512GB/23.8''Full HD/Bàn phím/Chuột/Win11 (V440VAK-WPC406W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-aio-v440va-core-3-100u-23-8-inch-v440vak-wpc406w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000453-thumb530-20261116-40c27d44.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19990000,
+   "original": 24490000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19990000,
+     "original": 24490000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 72,
+   "sold": "Đã bán 72",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "3643563000414",
+   "model_id": "194595",
+   "cms_id": "335910",
+   "name": "ROSA Rezo I120 Core i5 12400F",
+   "model_name": "ROSA Rezo I120 Core i5 12400F/16GB/SSD 500GB/RTX3050 6GB/Win11 Pro",
+   "variant": null,
+   "brand": "Rosa",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/rosa-rezo-i120-core-i5-12400f-16gb-ssd-500gb-rtx3050-6gb-win11",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000414-thumb530-20261116-27ef3cbf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22990000,
+   "original": 26290000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.800.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 500 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22990000,
+     "original": 26290000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.800.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 161,
+   "sold": "Đã bán 161",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "3643563000424",
+   "model_id": "194601",
+   "cms_id": "341116",
+   "name": "SingPC AIO M24Ei5129M5-W i5 12400 23.8 inch",
+   "model_name": "SingPC AIO M24Ei5129M5-W i5 12400/16GB/512GB/23.8\" FullHD/Bàn Phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-aio-m24ei5129m5-w-i5-12400",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000424-thumb530-20261116-e491dbb8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19490000,
+   "original": 21500000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19490000,
+     "original": 21500000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 344,
+   "sold": "Đã bán 344",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "3643563000447",
+   "model_id": "194615",
+   "cms_id": "363816",
+   "name": "ASUS V501MV Core 5 210H (V501MV-05210H048W)",
+   "model_name": "ASUS V501MV Core 5 210H/8GB/512GB/Bàn Phím/Chuột/Win11 (V501MV-05210H048W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-v501mv-core-5-210h-v501mv-05210h048w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000447-thumb530-20261116-5d3edfa6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19690000,
+   "original": 23090000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.300.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19690000,
+     "original": 23090000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 37,
+   "sold": "Đã bán 37",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "3643563000435",
+   "model_id": "194604",
+   "cms_id": "358730",
+   "name": "ROSA Rezo I131 Core i7 12700F",
+   "model_name": "ROSA Rezo I131 Core i7 12700F/16GB/500GB/RTX 3050 6GB/Win11Pro",
+   "variant": null,
+   "brand": "Rosa",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/rosa-rezo-i131-core-i7-12700f-16gb-500gb-rtx-3050-6gb-win11pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000435-thumb530-20261116-989a2258.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 29490000,
+   "original": 34990000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.800.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 500 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 29490000,
+     "original": 34990000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.800.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 28,
+   "sold": "Đã bán 28",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "3643563000460",
+   "model_id": "194627",
+   "cms_id": "366556",
+   "name": "SingPC R33M582SF-W R3 3200G",
+   "model_name": "SingPC R33M582SF-W R3 3200G/8GB/256GB/Bàn phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-r33m582sf-w-r3-3200g-8gb-256gb-ban-phim-chuot-win11pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000460-thumb530-20261116-4756308e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8190000,
+   "original": 9800000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8190000,
+     "original": 9800000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 218,
+   "sold": "Đã bán 217",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "3643563000436",
+   "model_id": "194605",
+   "cms_id": "358731",
+   "name": "ROSA x ASUS Rezo I120 Core i5 12400F",
+   "model_name": "ROSA x ASUS Rezo I120 Core i5 12400F/16GB/500GB/RTX 5050 8GB/Win11Pro",
+   "variant": null,
+   "brand": "Rosa",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/rosa-x-asus-rezo-i120-core-i5-12400f-16gb-500gb-rtx-5050-8gb-win11pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000436-thumb530-20261116-14c8f049.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25990000,
+   "original": 30990000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.800.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 500 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25990000,
+     "original": 30990000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.800.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 38,
+   "sold": "Đã bán 38",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "3643563000452",
+   "model_id": "194619",
+   "cms_id": "364500",
+   "name": "ASUS AIO V440VA Core 7 240H 23.8 inch (V440VAK-WPC408W)",
+   "model_name": "ASUS AIO V440VA Core 7 240H/16GB/512GB/23.8\"Full HD//Bàn phím/Chuột/Win11 (V440VAK-WPC408W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-aio-v440va-core-7-240h-23-8-inch-v440vak-wpc408w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000452-thumb530-20261116-67e9c1cd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 28990000,
+   "original": 35290000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 28990000,
+     "original": 35290000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 50,
+   "sold": "Đã bán 50",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "3643563000463",
+   "model_id": "194630",
+   "cms_id": "366559",
+   "name": "SingPC R55M595SF-W R5 5500GT",
+   "model_name": "SingPC R55M595SF-W R5 5500GT/16GB/512GB/Bàn phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-r55m595sf-w-r5-5500gt-16gb-512gb-ban-phim-chuot-win11pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000463-thumb530-20261116-828befce.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13690000,
+   "original": 15200000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13690000,
+     "original": 15200000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 246,
+   "sold": "Đã bán 244",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "3643563000451",
+   "model_id": "194618",
+   "cms_id": "364501",
+   "name": "ASUS AIO V440VA Core 5 210H 23.8 inch (V440VAT-WPD089W)",
+   "model_name": "ASUS AIO V440VA Core 5 210H/16GB/512GB/23.8\"Full HD/Touch/Bàn phím/Chuột/Win11 (V440VAT-WPD089W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-aio-v440va-core-5-210h-23-8-inch-v440vat-wpd089w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000451-thumb530-20261116-67e9c1cd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25690000,
+   "original": 34990000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25690000,
+     "original": 34990000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 23,
+   "sold": "Đã bán 23",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "3643563000441",
+   "model_id": "194609",
+   "cms_id": "361292",
+   "name": "SingPC AIO M24N18M2-W N100 23.8 inch",
+   "model_name": "SingPC AIO M24N18M2-W N100/8GB/256GB/23.8\" Full HD/Bàn Phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-aio-m24n18m2-w-n100-23-8-inch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000441-thumb530-20261116-bb4bb44d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11090000,
+   "original": 12500000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11090000,
+     "original": 12500000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 228,
+   "sold": "Đã bán 228",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "3643563000437",
+   "model_id": "194606",
+   "cms_id": "358732",
+   "name": "ROSA x ASUS Rezo I121 Core i5 12400F",
+   "model_name": "ROSA x ASUS Rezo I121 Core i5 12400F/16GB/500GB/RTX 5060 8GB/Win11Pro",
+   "variant": null,
+   "brand": "Rosa",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/rosa-x-asus-rezo-i121-core-i5-12400f-16gb-500gb-rtx-5060-8gb-win11pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000437-thumb530-20261116-bc2afe1e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 30490000,
+   "original": 35290000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.800.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 500 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 30490000,
+     "original": 35290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.800.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 56,
+   "sold": "Đã bán 56",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "3643563000442",
+   "model_id": "194610",
+   "cms_id": "361295",
+   "name": "SingPC AIO M24N19M5-W N100 23.8 inch",
+   "model_name": "SingPC AIO M24N19M5-W N100/16GB/512GB/23.8\" Full HD/Bàn Phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-aio-m24n19m5-w-n100-23-8-inch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000442-thumb530-20261116-bb4bb44d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13590000,
+   "original": 15000000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13590000,
+     "original": 15000000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 188,
+   "sold": "Đã bán 188",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "3643563000454",
+   "model_id": "194621",
+   "cms_id": "364994",
+   "name": "ASUS V501MV Core 7 240H (V501MV-07240H073W)",
+   "model_name": "ASUS V501MV Core 7 240H/16GB/512GB/Bàn phím/Chuột/Win11 (V501MV-07240H073W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-v501mv-core-7-240h-v501mv-07240h073w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000454-thumb530-20261116-bb40cf22.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25490000,
+   "original": 30290000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 2.300.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25490000,
+     "original": 30290000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 2.300.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 16,
+   "sold": "Đã bán 16",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "3643563000396",
+   "model_id": "194590",
+   "cms_id": "334320",
+   "name": "MiniPC SingPC i12450H682-W i5 12450H",
+   "model_name": "MiniPC SingPC i12450H682-W i5 12450H/8GB/256GB/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/minipc-singpc-i12450h682-w-i5-12450h",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000396-thumb530-20261116-69c9af98.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10890000,
+   "original": 12500000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10890000,
+     "original": 12500000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 262,
+   "sold": "Đã bán 262",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "3643563000472",
+   "model_id": "223681",
+   "cms_id": "369958",
+   "name": "ASUS AIO V440VA Core 5 210H 23.8 inch (V440VA-WPC043W)",
+   "model_name": "ASUS AIO V440VA Core 5 210H/8GB/512GB/23.8\"Full HD/Bàn phím/Chuột/Win11 (V440VA-WPC043W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-aio-v440va-core-5-210h-23-8-inch-v440va-wpc043w",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202608/asus-aio-v440va-core-5-210h-23-8-inch-v440va-wpc043w-thumb-639222320848698776-600x600045154.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22490000,
+   "original": 27390000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 22490000,
+     "original": 27390000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "3643563000422",
+   "model_id": "194599",
+   "cms_id": "341119",
+   "name": "SingPC R33B482SF-W R3 3200G",
+   "model_name": "SingPC R33B482SF-W R3 3200G/8GB/256GB/Bàn Phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-r33b482sf-w-r3-3200g",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000422-thumb530-20261116-bbc7cbf4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8190000,
+   "original": 9800000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8190000,
+     "original": 9800000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 666,
+   "sold": "Đã bán 663",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "3643563000470",
+   "model_id": "223626",
+   "cms_id": "369956",
+   "name": "ASUS AIO VM640GA R5 AI 430 23.8 inch (VM640GA-WPC009W)",
+   "model_name": "ASUS AIO VM640GA R5 AI 430/16GB/512GB/23.8\"Full HD/Bàn phím/Chuột/Win11 (VM640GA-WPC009W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-aio-vm640ga-r5-ai-430-23-8-inch-vm640ga-wpc009w",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202608/asus-aio-vm640ga-r5-ai-430-23-8-inch-vm640ga-wpc009w-thumb-639222117254351344-600x600182238.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 26490000,
+   "original": 33990000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 26490000,
+     "original": 33990000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "3643563000440",
+   "model_id": "194608",
+   "cms_id": "361290",
+   "name": "SingPC AIO M24Ai512H9M5-W i5 12450H 23.8 inch",
+   "model_name": "SingPC AIO M24Ai512H9M5-W i5 12450H/16GB/512GB/23.8\" Full HD/Bàn Phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-aio-m24ai512h9m5-w-i5-12450h-23-8-inch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000440-thumb530-20261116-b17cc6b3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19490000,
+   "original": 20500000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19490000,
+     "original": 20500000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 47,
+   "sold": "Đã bán 47",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "3643563000465",
+   "model_id": "194632",
+   "cms_id": "366561",
+   "name": "SingPC i713HX795SF-W i7 13650HX",
+   "model_name": "SingPC i713HX795SF-W i7 13650HX/16GB/512GB/Bàn phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-i713hx795sf-w-i7-13650hx-16gb-512gb-ban-phim-chuot-win11pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000465-thumb530-20261116-f2d1e53f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 17990000,
+   "original": 20300000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 17990000,
+     "original": 20300000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 61,
+   "sold": "Đã bán 61",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "3643563000464",
+   "model_id": "194631",
+   "cms_id": "366560",
+   "name": "SingPC R56M595SF-W R5 5600GT",
+   "model_name": "SingPC R56M595SF-W R5 5600GT/16GB/512GB/Bàn phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-r56m595sf-w-r5-5600gt-16gb-512gb-ban-phim-chuot-win11pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000464-thumb530-20261116-a60256a7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14290000,
+   "original": 15800000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14290000,
+     "original": 15800000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 79,
+   "sold": "Đã bán 79",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "3643563000432",
+   "model_id": "194602",
+   "cms_id": "357648",
+   "name": "MiniPC SingPC NUC U512U695-W Ultra 5 125U",
+   "model_name": "MiniPC SingPC NUC U512U695-W Ultra 5 125U/16GB/512GB/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/minipc-singpc-nuc-u512u695-w-ultra-5-125u",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000432-thumb530-20261116-a8c14adb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 15690000,
+   "original": 18000000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 15690000,
+     "original": 18000000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 23,
+   "sold": "Đã bán 23",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "3643563000433",
+   "model_id": "194603",
+   "cms_id": "357649",
+   "name": "MiniPC SingPC NUC U715U695-W Ultra 7 155U",
+   "model_name": "MiniPC SingPC NUC U715U695-W Ultra 7 155U/16GB/512GB/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/minipc-singpc-nuc-u715u695-w-ultra-7-155u",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000433-thumb530-20261116-a8c14adb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 17990000,
+   "original": 19300000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.500.000₫"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 17990000,
+     "original": 19300000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 22,
+   "sold": "Đã bán 22",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "3641273000587",
+   "model_id": "232815",
+   "cms_id": "370872",
+   "name": "Mac mini M6 16GB/256GB",
+   "model_name": "Mac mini M6 16GB/256GB",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/mac-mini-m6-16gb-256gb",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/5698/370872/mac-mini-m6-16gb-256gb-260826-092015-702-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 24690000,
+   "original": 24990000,
+   "discount_pct": 1,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 24690000,
+     "original": 24990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 33,
+   "sold": "Đã bán 33",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "3641273000588",
+   "model_id": "232816",
+   "cms_id": "370873",
+   "name": "Mac mini M6 16GB/512GB",
+   "model_name": "Mac mini M6 16GB/512GB",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/mac-mini-m6-16gb-512gb",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/5698/370873/mac-mini-m6-16gb-512gb-thumb-639233334188802747-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 30190000,
+   "original": 30490000,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 30190000,
+     "original": 30490000,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11,
+   "sold": "Đã bán 11",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "3643563000443",
+   "model_id": "194611",
+   "cms_id": "361943",
+   "name": "MSI Pro DP180 i5 14400 (9S6-B0A761-1220)",
+   "model_name": "MSI Pro DP180 i5 14400/8GB/512GB/Bàn phím/Chuột/Win11 (9S6-B0A761-1220)",
+   "variant": null,
+   "brand": "Msi",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/msi-pro-dp180-i5-14400-9s6-b0a761-1220",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000443-thumb530-20261116-630a966a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14990000,
+   "original": 15990000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.700.000₫"
+   ],
+   "chips": [
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14990000,
+     "original": 15990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.700.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.8,
+   "rating_count": 58,
+   "sold": "Đã bán 56",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "3641273000596",
+   "model_id": "232818",
+   "cms_id": "370875",
+   "name": "Mac mini M5 Pro 24GB/512GB",
+   "model_name": "Mac mini M5 Pro 24GB/512GB",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/mac-mini-m5-pro-24gb-512gb",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/5698/370875/mac-mini-m5-pro-24gb-512gb-270826-110637-650-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 47190000,
+   "original": 47990000,
+   "discount_pct": 1,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "RAM 24 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 47190000,
+     "original": 47990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-23T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "3643563100480",
+   "model_id": "294503",
+   "cms_id": "99999",
+   "name": "SingPC A30A5281SF-W Athlon 3000G",
+   "model_name": "SingPC A30A5281SF-W Athlon 3000G/8GB/128GB/Bàn phím/Chuột/Win11Pro",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/singpc-a30a5281sf-w-athlon-3000g",
+   "img": "https://cdnv2.tgdd.vn/webmwg/dmx/Product/Image/singpc-a30a5281sf-w-athlon-3000g-thumb639305559191901589.webp",
+   "frame_img": null,
+   "video": null,
+   "price": 7490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "3643563100485",
+   "model_id": "293668",
+   "cms_id": "372303",
+   "name": "iMac 24 inch M6 16GB/256GB 10-core GPU",
+   "model_name": "iMac 24 inch M6 10 GPU",
+   "variant": "16GB/256GB/Hồng",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/imac-24-inch-m6-16gb-256gb-10-core-gpu",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202610/imac-m6-4164638.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 41490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 41490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "16GB/256GB",
+       "url": "may-tinh-de-ban/imac-24-inch-m6-16gb-256gb-10-core-gpu",
+       "codes": [
+        "3643563100485",
+        "3643563100486",
+        "3643563100482",
+        "3643563100484"
+       ]
+      },
+      {
+       "name": "16GB/512GB",
+       "url": "may-tinh-de-ban/imac-24-inch-m6-16gb-512gb-10-core-gpu",
+       "codes": [
+        "3643563100489",
+        "3643563100490",
+        "3643563100491"
+       ]
+      },
+      {
+       "name": "24GB/256GB",
+       "url": "may-tinh-de-ban/imac-24-inch-m6-24gb-256gb-10-core-gpu",
+       "codes": [
+        "3643563100497"
+       ]
+      },
+      {
+       "name": "24GB/512GB",
+       "url": "may-tinh-de-ban/imac-24-inch-m6-24gb-512gb-10-core-gpu",
+       "codes": [
+        "3643563100503",
+        "3643563100505"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "color": "#FFE3E3",
+       "codes": [
+        "3643563100485"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "color": "#F4E8CF",
+       "codes": [
+        "3643563100486"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "3643563100482",
+        "3643563100489",
+        "3643563100503"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "color": "#A3C3FF",
+       "codes": [
+        "3643563100484",
+        "3643563100491",
+        "3643563100505"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "color": "#A7CC8E",
+       "codes": [
+        "3643563100490",
+        "3643563100497"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "code": "3641273000599",
+   "model_id": "232827",
+   "cms_id": "370899",
+   "name": "Mac mini M5 Pro 48GB/1TB",
+   "model_name": "Mac mini M5 Pro 48GB/1TB",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/mac-mini-m5-pro-48gb-1tb",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/5698/370899/mac-mini-m5-pro-48gb-1tb-260826-060557-096-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 72390000,
+   "original": 72690000,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "RAM 48 GB",
+    "SSD 1 TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 72390000,
+     "original": 72690000,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "3641273000597",
+   "model_id": "232825",
+   "cms_id": "370897",
+   "name": "Mac mini M5 Pro 24GB/1TB",
+   "model_name": "Mac mini M5 Pro 24GB/1TB",
+   "variant": null,
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/mac-mini-m5-pro-24gb-1tb",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/5698/370897/mac-mini-m5-pro-24gb-1tb-280826-104447-839-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 55690000,
+   "original": 55990000,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "RAM 24 GB",
+    "SSD 1 TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 55690000,
+     "original": 55990000,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "3643563000471",
+   "model_id": "223627",
+   "cms_id": "369957",
+   "name": "ASUS AIO VM640GA R7 AI 445 23.8 inch (VM640GA-WPC010W)",
+   "model_name": "ASUS AIO VM640GA R7 AI 445/16GB/512GB/23.8\"Full HD/Bàn phím/Chuột/Win11 (VM640GA-WPC010W)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/asus-aio-vm640ga-r7-ai-445-23-8-inch-vm640ga-wpc010w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3643563000471-thumb530-20261116-962884e3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 27990000,
+   "original": 35490000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 27990000,
+     "original": 35490000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "3641273000352",
+   "model_id": "209230",
+   "cms_id": "331494",
+   "name": "Mac mini M4 16GB/512GB",
+   "model_name": "Mac mini M4",
+   "variant": "16GB/512GB",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/may-tinh-de-ban/mac-mini-m4-16gb-512gb",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/5698/331494/mac-mini-m4-16gb-512gb-bac-mu9e3sa-a-thumb-331494-638659173790375652-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 26490000,
+   "original": 27490000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 26490000,
+     "original": 27490000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-14T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 25990000,
+     "original": 27490000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 860,
+   "sold": "Đã bán 856",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "16GB/512GB",
+       "url": "may-tinh-de-ban/mac-mini-m4-16gb-512gb",
+       "codes": [
+        "3641273000352"
+       ]
+      },
+      {
+       "name": "16GB/1TB",
+       "url": "may-tinh-de-ban/mac-mini-m4-16gb-1tb",
+       "codes": [
+        "3641273000555"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

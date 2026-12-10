@@ -1,0 +1,2969 @@
+{
+ "slug": "tai-nghe-gaming",
+ "name": "Tai nghe",
+ "cate_id": "68",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  },
+  {
+   "filterId": 204,
+   "filterTypeId": 1,
+   "attrbuteCode": "product_type_filter_master",
+   "sortName": "",
+   "url": "gaming",
+   "name": "Gaming",
+   "priceFilterModel": []
+  }
+ ],
+ "url": "https://www.thegioididong.com/tai-nghe-gaming",
+ "total_on_site": 40,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0164540000251",
+   "model_id": "196188",
+   "cms_id": "337180",
+   "name": "Tai nghe Chụp Tai Gaming Asus ROG PELTA",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming Asus ROG PELTA",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-asus-rog-pelta",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000251-thumb530-20261116-3337bb25.jpg",
+   "frame_img": "https://cdn.tgdd.vn/2026/10/timerseo/asus.png",
+   "video": null,
+   "price": 2990000,
+   "original": 3290000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 70h",
+    "nổi",
+    "Sạc nhanh, Đèn LED"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": 3290000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 2890000,
+     "original": 3290000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 59,
+   "sold": "Đã bán 59",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0160015000833",
+   "model_id": "196090",
+   "cms_id": "246765",
+   "name": "Tai nghe Dây Gaming Asus Rog Cetra II Core",
+   "model_name": "Tai nghe Có Dây Gaming Asus Rog Cetra II Core",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/tai-nghe/ep-gaming-asus-rog-cetra-ii-core-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160015000833-thumb530-20261116-9ce9f7f5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 970000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "ASUS Essence"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 970000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 750000,
+     "original": 970000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 999,
+   "sold": "Đã bán 970",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0164540000091",
+   "model_id": "200933",
+   "cms_id": "223020",
+   "name": "Tai nghe Chụp Tai Gaming Asus TUF H3",
+   "model_name": "Tai nghe Chụp Tai Gaming Asus TUF H3",
+   "variant": "Đen - Xám",
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-asus-tuf-h3-den-do",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000091-thumb530-20261116-b447c9d4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 840000,
+   "original": 970000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "vòm 7.1"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 840000,
+     "original": 970000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 790000,
+     "original": 970000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4162,
+   "sold": "Đã bán 4,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0164540000250",
+   "model_id": "196187",
+   "cms_id": "337182",
+   "name": "Tai nghe Chụp Tai Gaming Asus TUF H1 Gen II",
+   "model_name": "Tai nghe Chụp Tai Gaming Asus TUF H1 Gen II",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-asus-tuf-h1-gen-ii",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000250-thumb530-20261116-3f436d9f.jpg",
+   "frame_img": "https://cdn.tgdd.vn/2026/10/timerseo/asus.png",
+   "video": null,
+   "price": 990000,
+   "original": 1235000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "vòm 7.1",
+    "Đèn LED"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1235000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 356,
+   "sold": "Đã bán 356",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0160015000899",
+   "model_id": "196093",
+   "cms_id": "327799",
+   "name": "Tai nghe Chụp Tai Gaming HP HyperX Cloud Stinger Core II",
+   "model_name": "Tai nghe Chụp Tai Gaming HP HyperX Cloud Stinger Core II",
+   "variant": null,
+   "brand": "Hp Hyperx",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-co-day-gaming-hp-hyperx-cloud-stinger-core-ii",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160015000899-thumb530-20261116-31540e1c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 750000,
+   "original": 870000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "không gian"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 750000,
+     "original": 870000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 730000,
+     "original": 870000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5354,
+   "sold": "Đã bán 5,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0163346000835",
+   "model_id": "196174",
+   "cms_id": "366984",
+   "name": "Tai nghe Chụp Tai Dareu EH406",
+   "model_name": "Tai nghe Chụp Tai Dareu EH406",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-dareu-eh406",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000835-thumb530-20261116-34b45f62.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": 240000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Đèn LED"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": 240000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 185000,
+     "original": 240000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 650,
+   "sold": "Đã bán 650",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0160015000898",
+   "model_id": "200971",
+   "cms_id": "327793",
+   "name": "Tai nghe Dây Gaming HP HyperX Cloud Earbuds II",
+   "model_name": "Tai nghe Có dây Gaming HP HyperX Cloud Earbuds II",
+   "variant": "Đen",
+   "brand": "Hp Hyperx",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-co-day-hp-hyperx-cloud-earbuds-ii",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160015000898-thumb530-20261116-4d779d81.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 970000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 970000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 463,
+     "scenario": 4,
+     "price": 750000.0,
+     "original": 970000.0,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2308,
+   "sold": "Đã bán 2,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-co-day-hp-hyperx-cloud-earbuds-ii",
+       "color": "#000000",
+       "codes": [
+        "0160015000898"
+       ]
+      },
+      {
+       "name": "Đỏ",
+       "url": "tai-nghe/tai-nghe-co-day-hp-hyperx-cloud-earbuds-ii",
+       "color": "#F8203E",
+       "codes": [
+        "0160015000897"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "code": "0163346000839",
+   "model_id": "196176",
+   "cms_id": "367416",
+   "name": "Tai nghe Chụp Tai USB DAREU EH722X PRO",
+   "model_name": "Tai nghe Chụp Tai USB DAREU EH722X PRO",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-usb-dareu-eh722x-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000839-thumb530-20261116-6c0cbade.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 575000,
+   "original": 700000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "vòm giả lập 7.1",
+    "Khử ồn cuộc gọi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 575000,
+     "original": 700000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 555000,
+     "original": 700000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 116,
+   "sold": "Đã bán 116",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0160015000912",
+   "model_id": "201018",
+   "cms_id": "335706",
+   "name": "Tai nghe Dây Gaming JBL Quantum Qtum50C",
+   "model_name": "Tai nghe Có Dây Gaming JBL Quantum Qtum50C",
+   "variant": "Đen",
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-co-day-gaming-jbl-quantum-qtum50cblk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160015000912-thumb530-20261116-78e2c45e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 870000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 870000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 626,
+   "sold": "Đã bán 625",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-co-day-gaming-jbl-quantum-qtum50cblk",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160015000939"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-co-day-gaming-jbl-quantum-qtum50cblk",
+       "color": "#000000",
+       "codes": [
+        "0160015000912"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "code": "0163346000861",
+   "model_id": "209670",
+   "cms_id": "369215",
+   "name": "Tai nghe Chụp Tai USB EDRA EH406",
+   "model_name": "Tai nghe dây chụp tai USB EDRA EH406 Đen",
+   "variant": null,
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-usb-edra-eh406",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000861-thumb530-20261116-50a4b747.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 245000,
+   "original": 370000,
+   "discount_pct": 33,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 245000,
+     "original": 370000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 215000,
+     "original": 370000,
+     "discount_pct": 41,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 36,
+   "sold": "Đã bán 35",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0160015000911",
+   "model_id": "201017",
+   "cms_id": "335705",
+   "name": "Tai nghe Chụp Tai Gaming JBL Quantum QTum100M2",
+   "model_name": "Tai nghe Chụp Tai Gaming JBL Quantum QTum100M2",
+   "variant": "Đen",
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-jbl-quantum-qtum100m2blk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160015000911-thumb530-20261116-c17c51ec.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1165000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Phụ kiện: Micro"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1165000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 473,
+     "scenario": 4,
+     "price": 990000,
+     "original": 1165000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 586,
+   "sold": "Đã bán 586",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-jbl-quantum-qtum100m2blk",
+       "color": "#000000",
+       "codes": [
+        "0160015000911"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-jbl-quantum-qtum100m2blk",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164540000306"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "code": "0163346000840",
+   "model_id": "196177",
+   "cms_id": "367417",
+   "name": "Tai nghe Chụp Tai USB DAREU EH925L",
+   "model_name": "Tai nghe Chụp Tai USB DAREU EH925L",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-usb-dareu-eh925l",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000840-thumb530-20261116-e7e206fa.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 595000,
+   "original": 730000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "vòm giả lập 7.1",
+    "Khử ồn cuộc gọi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 595000,
+     "original": 730000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 575000,
+     "original": 730000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 144,
+   "sold": "Đã bán 144",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0164540000310",
+   "model_id": "201081",
+   "cms_id": "357872",
+   "name": "Tai nghe Chụp Tai Gaming Razer BlackShark V2 X",
+   "model_name": "Tai nghe Chụp Tai Gaming Razer BlackShark V2 X",
+   "variant": "Đen",
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-razer-blackshark-v2-x",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000310-thumb530-20261116-caa80add.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1050000,
+   "original": 1245000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1050000,
+     "original": 1245000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 463,
+     "scenario": 4,
+     "price": 990000,
+     "original": 1245000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 435,
+   "sold": "Đã bán 434",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-razer-blackshark-v2-x",
+       "color": "#000000",
+       "codes": [
+        "0164540000310"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-razer-blackshark-v2-x",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164540000311"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "code": "0160015000909",
+   "model_id": "200972",
+   "cms_id": "327801",
+   "name": "Tai nghe Chụp Tai Gaming HP HyperX Cloud III",
+   "model_name": "Tai nghe Chụp Tai Gaming HP HyperX Cloud III",
+   "variant": "Đỏ",
+   "brand": "Hp Hyperx",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-hp-hyperx-cloud-iii",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160015000909-thumb530-20261116-bf98caee.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2090000,
+   "original": 2440000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "không gian"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2090000,
+     "original": 2440000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 463,
+     "scenario": 4,
+     "price": 1990000,
+     "original": 2440000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 241,
+   "sold": "Đã bán 241",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đỏ",
+       "url": "tai-nghe/tai-nghe-chup-tai-hp-hyperx-cloud-iii",
+       "color": "#F8203E",
+       "codes": [
+        "0160015000909"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-chup-tai-hp-hyperx-cloud-iii",
+       "color": "#000000",
+       "codes": [
+        "0160015000910"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "code": "0160015000935",
+   "model_id": "196102",
+   "cms_id": "341110",
+   "name": "Tai nghe Chụp Tai Gaming Baseus GoPlay 1+ Max",
+   "model_name": "Tai nghe Chụp Tai Gaming Baseus GoPlay 1+ Max",
+   "variant": null,
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-baseus-goplay-1-max",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160015000935-thumb530-20261116-e1efc9dd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": 990000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "vòm 7.1, SNR"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": 990000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 237,
+   "sold": "Đã bán 237",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0164540100530",
+   "model_id": "292904",
+   "cms_id": "372163",
+   "name": "Tai nghe Chụp Tai Gaming JBL Quantum 520",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming JBL Quantum 520",
+   "variant": "Tím",
+   "brand": "Jbl",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-jbl-quantum-qtum520",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540100530-thumb530-20261116-9d6b6b6d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng tối đa 37h (Bluetooth)",
+    "Hi-Res Audio, không gian",
+    "Sạc nhanh",
+    "Bluetooth 5.4"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11,
+   "sold": "Đã bán 11",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Vàng đồng",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-jbl-quantum-qtum520",
+       "color": "#BAB4A9",
+       "codes": [
+        "0164540100528"
+       ]
+      },
+      {
+       "name": "Tím",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-jbl-quantum-qtum520",
+       "color": "#A17ECC",
+       "codes": [
+        "0164540100530"
+       ]
+      },
+      {
+       "name": "Xanh nhạt",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-jbl-quantum-qtum520",
+       "color": "#CDF7E0",
+       "codes": [
+        "0164540100529"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-jbl-quantum-qtum520",
+       "color": "#000000",
+       "codes": [
+        "0164540100527"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "code": "0163346000837",
+   "model_id": "201147",
+   "cms_id": "367415",
+   "name": "Tai nghe Chụp Tai USB DAREU EH469 RGB",
+   "model_name": "Tai nghe Chụp Tai USB DAREU EH469 RGB",
+   "variant": "Đen",
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-usb-dareu-eh469-rgb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000837-thumb530-20261116-5431444a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 360000,
+   "original": 460000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "vòm giả lập 7.1",
+    "Đèn RGB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 360000,
+     "original": 460000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 345000,
+     "original": 460000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 316,
+   "sold": "Đã bán 316",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0164540000315",
+   "model_id": "201082",
+   "cms_id": "357876",
+   "name": "Tai nghe Dây EP Razer Hammerhead V3 Earbuds",
+   "model_name": "Tai nghe Có dây EP Razer Hammerhead V3 Earbuds",
+   "variant": "Đen",
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-co-day-ep-razer-hammerhead-v3-earbuds",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000315-thumb530-20261116-81a5aabf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1250000,
+   "original": 1390000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1250000,
+     "original": 1390000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 1190000,
+     "original": 1390000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 219,
+   "sold": "Đã bán 215",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-co-day-ep-razer-hammerhead-v3-earbuds",
+       "color": "#000000",
+       "codes": [
+        "0164540000315"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-co-day-ep-razer-hammerhead-v3-earbuds",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164540000374"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "code": "0164540000122",
+   "model_id": "200975",
+   "cms_id": "327960",
+   "name": "Tai nghe Chụp Tai Gaming Sony INZONE H5 WH-G500",
+   "model_name": "Tai nghe Chụp Tai Gaming Sony INZONE H5 WH-G500",
+   "variant": "Trắng",
+   "brand": "Sony",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-sony-inzone-h5-wh-g500",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000122-thumb530-20261116-1ec38ce7.jpg",
+   "frame_img": "https://cdn.tgdd.vn/2026/10/timerseo/sony-15-1.png",
+   "video": null,
+   "price": 2690000,
+   "original": 3720000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 28h",
+    "không gian",
+    "Khử ồn cuộc gọi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2690000,
+     "original": 3720000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 463,
+     "scenario": 4,
+     "price": 2490000,
+     "original": 3720000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 88,
+   "sold": "Đã bán 88",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-sony-inzone-h5-wh-g500",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164540000122"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-sony-inzone-h5-wh-g500",
+       "color": "#000000",
+       "codes": [
+        "0164540000121"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "code": "0163346000865",
+   "model_id": "209814",
+   "cms_id": "369216",
+   "name": "Tai nghe Chụp Tai USB EDRA EH414W",
+   "model_name": "Tai nghe dây chụp tai USB EDRA EH414W Trắng",
+   "variant": "Trắng",
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-usb-edra-eh414w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000865-thumb530-20261116-22598c63.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 830000,
+   "original": 1040000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 830000,
+     "original": 1040000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 690000,
+     "original": 1040000,
+     "discount_pct": 33,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 28,
+   "sold": "Đã bán 28",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-chup-tai-usb-edra-eh414w",
+       "color": "#000000",
+       "codes": [
+        "0163346000864"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-chup-tai-usb-edra-eh414w",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163346000865"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "code": "0163346000866",
+   "model_id": "209671",
+   "cms_id": "369217",
+   "name": "Tai nghe Chụp Tai USB EDRA EH414 Pro",
+   "model_name": "Tai nghe dây chụp tai USB EDRA EH414 Pro Đen",
+   "variant": null,
+   "brand": "EDRA",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-usb-edra-eh414-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000866-thumb530-20261116-abe7e518.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 600000,
+   "original": 780000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 600000,
+     "original": 780000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 550000,
+     "original": 780000,
+     "discount_pct": 29,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 37,
+   "sold": "Đã bán 37",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0163346000728",
+   "model_id": "201099",
+   "cms_id": "359218",
+   "name": "Tai nghe Chụp Tai Gaming Logitech G321",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming Logitech G321",
+   "variant": "Đen",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-g321",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000728-thumb530-20261116-e99db20a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1350000,
+   "original": 1700000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 20h",
+    "Bluetooth 5.2"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1350000,
+     "original": 1700000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 132,
+   "sold": "Đã bán 132",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-g321",
+       "color": "#000000",
+       "codes": [
+        "0163346000728"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-g321",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163346000729"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "code": "0160015000884",
+   "model_id": "200943",
+   "cms_id": "313698",
+   "name": "Tai nghe Chụp Tai Gaming Sony INZONE H3 MDR-G300",
+   "model_name": "Tai nghe Chụp Tai Gaming Sony INZONE H3 MDR-G300",
+   "variant": "Trắng",
+   "brand": "Sony",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-sony-inzone-h3-mdr-g300",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160015000884-thumb530-20261116-98cd02ce.jpg",
+   "frame_img": "https://cdn.tgdd.vn/2026/10/timerseo/sony-15-1.png",
+   "video": null,
+   "price": 1190000,
+   "original": 1865000,
+   "discount_pct": 36,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "không gian"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": 1865000,
+     "discount_pct": 36,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 463,
+     "scenario": 4,
+     "price": 1050000,
+     "original": 1865000,
+     "discount_pct": 43,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 702,
+   "sold": "Đã bán 700",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-sony-inzone-h3-mdr-g300",
+       "color": "#FBF7F4",
+       "codes": [
+        "0160015000884"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-sony-inzone-h3-mdr-g300",
+       "color": "#000000",
+       "codes": [
+        "0160015000947"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "code": "0160015000813",
+   "model_id": "204840",
+   "cms_id": "225527",
+   "name": "Tai nghe Chụp Tai Gaming MozardX G1",
+   "model_name": "Tai nghe Chụp Tai Gaming MozardX G1",
+   "variant": null,
+   "brand": "Mozardx",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-mozardx-g1-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160015000813-thumb530-20261116-559dca04.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 579273,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "vòm 7.1",
+    "Đèn RGB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 579273,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.6,
+   "rating_count": 33,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0163346000799",
+   "model_id": "201127",
+   "cms_id": "362346",
+   "name": "Tai nghe Chụp Tai Gaming Corsair HS55 Stereo Carbon/CA-9011260-AP",
+   "model_name": "Tai nghe Chụp Tai Gaming Corsair HS55 Stereo Carbon/CA-9011260-AP",
+   "variant": "Đen",
+   "brand": "Corsair",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-corsair-hs55-stereo-carbon-ca-9011260-ap",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000799-thumb530-20261116-3b3fdf20.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1110000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Stereo"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 1110000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0164540000367",
+   "model_id": "201119",
+   "cms_id": "360560",
+   "name": "Tai nghe Chụp Tai Gaming HP HyperX Cloud Flight 2 B5VC",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming HP HyperX Cloud Flight 2 B5VC",
+   "variant": "Trắng",
+   "brand": "Hp Hyperx",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-hp-hyperx-cloud-flight-2-b5vc",
+   "img": "https://cdn.tgdd.vn/2026/08/timerseo/0164540000367.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 100h (tắt LED)",
+    "Đèn RGB"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 479,
+     "scenario": 4,
+     "price": 3090000,
+     "original": 3490000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-hp-hyperx-cloud-flight-2-b5vc",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164540000367"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-hp-hyperx-cloud-flight-2-b5vc",
+       "color": "#000000",
+       "codes": [
+        "0164540000368"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "code": "0164540000334",
+   "model_id": "201095",
+   "cms_id": "359195",
+   "name": "Tai nghe Chụp Tai Gaming Sony INZONE H9 II WH-G910N",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming Sony INZONE H9 II WH-G910N",
+   "variant": "Đen",
+   "brand": "Sony",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-sony-inzone-h9-ii-wh-g910n",
+   "img": "https://cdn.tgdd.vn/2026/08/timerseo/0164540000334.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7590000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Dùng 30h (tắt ANC)",
+    "ANC, không gian",
+    "Bluetooth 5.3"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 7590000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 479,
+     "scenario": 4,
+     "price": 5990000,
+     "original": 7590000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-sony-inzone-h9-ii-wh-g910n",
+       "color": "#000000",
+       "codes": [
+        "0164540000334"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-sony-inzone-h9-ii-wh-g910n",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164540000335"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "code": "0164540000313",
+   "model_id": "201080",
+   "cms_id": "357871",
+   "name": "Tai nghe Chụp Tai Gaming Razer Barracuda X Chroma",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming Razer Barracuda X Chroma",
+   "variant": "Đen",
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-razer-barracuda-x-chroma",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000313-thumb530-20261116-d035d877.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3250000,
+   "original": 3990000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 70h (tắt LED)",
+    "Đèn RGB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3250000,
+     "original": 3990000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 81,
+   "sold": "Đã bán 81",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-razer-barracuda-x-chroma",
+       "color": "#000000",
+       "codes": [
+        "0164540000313"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-razer-barracuda-x-chroma",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164540000314"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "code": "0164540000207",
+   "model_id": "201058",
+   "cms_id": "341796",
+   "name": "Tai nghe Chụp Tai Gaming Logitech G435",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming Logitech G435 (imei)",
+   "variant": "Trắng",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-g435-imei",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000207-thumb530-20261116-99b414da.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1420000,
+   "original": 1765000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 18h",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1420000,
+     "original": 1765000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 1390000,
+     "original": 1765000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 104,
+   "sold": "Đã bán 104",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-g435-imei",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164540000207"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-g435-imei",
+       "color": "#A3C3FF",
+       "codes": [
+        "0164540000208"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "code": "0164540000256",
+   "model_id": "201028",
+   "cms_id": "337461",
+   "name": "Tai nghe Chụp Tai Gaming HP HyperX Cloud Jet",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming HP HyperX Cloud Jet",
+   "variant": "Đen",
+   "brand": "Hp Hyperx",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-hp-hyperx-cloud-jet",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000256-thumb530-20261116-c2ebedab.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1790000,
+   "original": 1945000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 25h",
+    "Bluetooth 5.2"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1790000,
+     "original": 1945000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 1690000,
+     "original": 1945000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 117,
+   "sold": "Đã bán 117",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-hp-hyperx-cloud-jet",
+       "color": "#000000",
+       "codes": [
+        "0164540000256"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-hp-hyperx-cloud-jet",
+       "color": "#A3C3FF",
+       "codes": [
+        "0164540000257"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "code": "0163346000645",
+   "model_id": "201025",
+   "cms_id": "337176",
+   "name": "Tai nghe Chụp Tai Gaming Logitech Pro X 2",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming Logitech Pro X 2",
+   "variant": "Đen",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-pro-x-2",
+   "img": "https://cdn.tgdd.vn/2026/08/timerseo/0163346000645.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6085000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 50h",
+    "Sạc nhanh",
+    "Phụ kiện: Micro"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 6085000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-pro-x-2",
+       "color": "#000000",
+       "codes": [
+        "0163346000645"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-pro-x-2",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163346000646"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "code": "0163346000643",
+   "model_id": "201024",
+   "cms_id": "337175",
+   "name": "Tai nghe Chụp Tai Gaming Logitech G733",
+   "model_name": "Tai nghe Chụp Tai Gaming Logitech G733",
+   "variant": "Trắng",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-logitech-g733",
+   "img": "https://cdn.tgdd.vn/2026/08/timerseo/0163346000643.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3925000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 29h",
+    "vòm 7.1",
+    "Sạc nhanh, Đèn LED"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 3925000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10,
+   "sold": "Đã bán 10",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-logitech-g733",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163346000643"
+       ]
+      },
+      {
+       "name": "Tím",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-logitech-g733",
+       "color": "#A17ECC",
+       "codes": [
+        "0163346000644"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-chup-tai-gaming-logitech-g733",
+       "color": "#000000",
+       "codes": [
+        "0163346000642"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "code": "0163346000640",
+   "model_id": "201023",
+   "cms_id": "337174",
+   "name": "Tai nghe Chụp Tai Gaming Logitech G435",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming Logitech G435",
+   "variant": "Trắng",
+   "brand": "Logitech",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-g435",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000640-thumb530-20261116-a7522608.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1420000,
+   "original": 1765000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 18h",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1420000,
+     "original": 1765000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 1390000,
+     "original": 1765000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 53,
+   "sold": "Đã bán 53",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-g435",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163346000640"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-logitech-g435",
+       "color": "#000000",
+       "codes": [
+        "0163346000639"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "code": "0164540000120",
+   "model_id": "200974",
+   "cms_id": "327956",
+   "name": "Tai nghe TWS Gaming Sony INZONE Buds WF-G700N",
+   "model_name": "Tai nghe Bluetooth True Wireless Gaming Sony INZONE Buds WF-G700N",
+   "variant": "Trắng",
+   "brand": "Sony",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-true-wireless-gaming-sony-inzone-buds-wf-g700n",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000120-thumb530-20261116-1586a9c8.jpg",
+   "frame_img": "https://cdn.tgdd.vn/2026/10/timerseo/sony-15-1.png",
+   "video": null,
+   "price": 4700000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "Dùng 12h, 24h (hộp sạc)",
+    "ANC, không gian",
+    "Khử ồn cuộc gọi, IPX4"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 4700000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 479,
+     "scenario": 4,
+     "price": 3490000,
+     "original": 4700000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 37,
+   "sold": "Đã bán 37",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "tai-nghe/tai-nghe-bluetooth-true-wireless-gaming-sony-inzone-buds-wf-g700n",
+       "color": "#FBF7F4",
+       "codes": [
+        "0164540000120"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "tai-nghe/tai-nghe-bluetooth-true-wireless-gaming-sony-inzone-buds-wf-g700n",
+       "color": "#000000",
+       "codes": [
+        "0164540000119"
+       ]
+      },
+      {
+       "name": "Tím",
+       "url": "tai-nghe/tai-nghe-bluetooth-true-wireless-gaming-sony-inzone-buds-wf-g700n",
+       "color": "#A17ECC",
+       "codes": [
+        "0164540000425"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "code": "0164540000324",
+   "model_id": "196196",
+   "cms_id": "358762",
+   "name": "Tai nghe Chụp tai Gaming Razer Kraken V4 X",
+   "model_name": "Tai nghe Chụp tai Gaming Razer Kraken V4 X",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-razer-kraken-v4-x",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/54/358762/tai-nghe-chup-tai-gaming-razer-kraken-v4-x-thumb-638986250644221649-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2590000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "vòm 7.1",
+    "Đèn RGB"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2590000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 2390000,
+     "original": 2590000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0164540000317",
+   "model_id": "196193",
+   "cms_id": "357874",
+   "name": "Tai nghe Chụp Tai Gaming Razer Kraken Kitty V2 BT",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming Razer Kraken Kitty V2 BT",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-razer-kraken-kitty-v2-bt",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164540000317-thumb530-20261116-46ed81c1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2890000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 60h (tắt RGB)",
+    "Game Mode",
+    "Bluetooth 5.2"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2890000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 2490000.0,
+     "original": 2890000.0,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0163346000841",
+   "model_id": "196178",
+   "cms_id": "367418",
+   "name": "Tai nghe Chụp Tai DAREU EH925T",
+   "model_name": "Tai nghe Bluetooth Chụp Tai DAREU EH925T",
+   "variant": null,
+   "brand": "Dareu",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-dareu-eh925t",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000841-thumb530-20261116-1bc8256f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 895000,
+   "original": 1100000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 75h",
+    "Đèn RGB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 895000,
+     "original": 1100000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 860000,
+     "original": 1100000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 54,
+   "sold": "Đã bán 54",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0163346000793",
+   "model_id": "196166",
+   "cms_id": "361584",
+   "name": "Tai nghe chụp tai Gaming Dell Alienware Pro Light",
+   "model_name": "Tai nghe chụp tai Gaming Dell Alienware Pro Light",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-dell-alienware-pro-light",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000793-thumb530-20261116-7fac6757.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7190000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 75h (2.4 GHz, tắt ANC)",
+    "Hybrid ANC, Hi-Res Audio",
+    "Khử ồn gọi AI",
+    "Bluetooth 5.3"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 7190000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 6490000.0,
+     "original": 7190000.0,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0163346000792",
+   "model_id": "196165",
+   "cms_id": "361583",
+   "name": "Tai nghe chụp tai Gaming Dell Alienware Pro Dark",
+   "model_name": "Tai nghe chụp tai Gaming Dell Alienware Pro Dark",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-chup-tai-gaming-dell-alienware-pro-dark",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163346000792-thumb530-20261116-e9d7a95b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7190000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Dùng 75h (2.4 GHz, tắt ANC)",
+    "Hybrid ANC, Hi-Res Audio",
+    "Khử ồn gọi AI",
+    "Bluetooth 5.3"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 7190000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 468,
+     "scenario": 4,
+     "price": 6490000.0,
+     "original": 7190000.0,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "0160015000965",
+   "model_id": "196113",
+   "cms_id": "361648",
+   "name": "Tai nghe Bluetooth Chụp Tai Gaming Razer Kraken Kitty V2 Quartz",
+   "model_name": "Tai nghe Bluetooth Chụp Tai Gaming Razer Kraken Kitty V2 Quartz",
+   "variant": null,
+   "brand": "Razer",
+   "url": "https://www.thegioididong.com/tai-nghe/tai-nghe-bluetooth-chup-tai-gaming-razer-kraken-kitty-v2-quartz",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160015000965-thumb530-20261116-3abde15c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Surround Sound",
+    "Đèn RGB"
+   ],
+   "prices": [
+    {
+     "program": 303,
+     "scenario": 0,
+     "price": 2990000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 312,
+     "scenario": 4,
+     "price": 2480000,
+     "original": 2990000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": true,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

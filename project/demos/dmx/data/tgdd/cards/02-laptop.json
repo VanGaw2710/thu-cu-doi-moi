@@ -1,0 +1,2862 @@
+{
+ "slug": "laptop",
+ "name": "Laptop",
+ "cate_id": "17",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/laptop",
+ "total_on_site": 453,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0220042003457",
+   "model_id": "193861",
+   "cms_id": "355729",
+   "name": "HP 240R G10 Core 5 120U (C3RU7AT)",
+   "model_name": "HP 240R G10 - C3RU7AT (Core 5 120U, 16GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/laptop/hp-240r-g10-core-5-120u-c3ru7at",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003457-thumb530-20261116-3f664457.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 21290000,
+   "original": 29090000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 21290000,
+     "original": 29090000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-09T15:32:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6375,
+   "sold": "Đã bán 6,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0220042104187",
+   "model_id": "293569",
+   "cms_id": "372276",
+   "name": "Asus Vivobook 14 X1404VA Core 3 100U (EB2385W)",
+   "model_name": "Laptop Asus Vivobook 14 X1404VA - EB2385W (Core 3 100U, 8GB, 256GB, 14'' Full HD, Win11)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/laptop/asus-vivobook-14-x1404va-core-3-100u-eb2385w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042104187-thumb530-20261116-a24d9f3a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 15590000,
+   "original": 16490000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 15590000,
+     "original": 16490000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 263,
+   "sold": "Đã bán 262",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0220042003992",
+   "model_id": "209007",
+   "cms_id": "368556",
+   "name": "Dell 15 DC15255 R5 7530U (DC5R5973W1-2Y)",
+   "model_name": "Dell 15 DC15255 - DC5R5973W1-2Y (R5 7530U, 16GB, 512GB, Full HD 120Hz, OfficeHS24+365, Win11)",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/laptop/dell-15-dc15255-r5-7530u-dc5r5973w1-2y",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003992-thumb530-20261116-326bb4f6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 23990000,
+   "original": 25690000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 23990000,
+     "original": 25690000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 551,
+   "sold": "Đã bán 551",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0220042003702",
+   "model_id": "233437",
+   "cms_id": "363474",
+   "name": "MacBook Air 13 inch M5 16GB/512GB/8GPU 30W",
+   "model_name": "MacBook Air 13 inch M5 16GB",
+   "variant": "16GB/512GB/Bạc",
+   "brand": "Macbook",
+   "url": "https://www.thegioididong.com/laptop/macbook-air-13-inch-m5-16gb-512gb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003702-thumb530-20261116-6aff52da.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 33690000,
+   "original": 35990000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "13.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 33690000,
+     "original": 35990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7391,
+   "sold": "Đã bán 7,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "16GB/512GB",
+       "url": "laptop/macbook-air-13-inch-m5-16gb-512gb",
+       "codes": [
+        "0220042003702",
+        "0220042003701"
+       ]
+      },
+      {
+       "name": "16GB/512GB Sạc 70W",
+       "url": "laptop/macbook-air-13-inch-m5-16gb-512gb-70w",
+       "codes": [
+        "0220042003705",
+        "0220042003707",
+        "0220042003708",
+        "0220042003706"
+       ]
+      },
+      {
+       "name": "16GB/512GB Sạc 30W",
+       "url": "laptop/macbook-air-13-inch-m5-16gb-512gb",
+       "codes": [
+        "0220042003703",
+        "0220042003704"
+       ]
+      },
+      {
+       "name": "16GB/1TB",
+       "url": "laptop/macbook-air-13-inch-m5-16gb-1tb",
+       "codes": [
+        "0220042003709",
+        "0220042003712",
+        "0220042003710",
+        "0220042003711"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "0220042003702",
+        "0220042003706",
+        "0220042003710"
+       ]
+      },
+      {
+       "name": "Xanh da trời nhạt",
+       "color": "#9CA6BA",
+       "codes": [
+        "0220042003705",
+        "0220042003701",
+        "0220042003709"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "color": "#F4E8CF",
+       "codes": [
+        "0220042003703",
+        "0220042003707",
+        "0220042003711"
+       ]
+      },
+      {
+       "name": "Xanh đen",
+       "color": "#17213E",
+       "codes": [
+        "0220042003704",
+        "0220042003708",
+        "0220042003712"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "code": "0220042003571",
+   "model_id": "193937",
+   "cms_id": "361311",
+   "name": "HP 15 fc0023AU R5 7520U (D0BH1PA)",
+   "model_name": "HP 15 fc0023AU - D0BH1PA (R5 7520U, 16GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/laptop/hp-15-fc0023au-r5-7520u-d0bh1pa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003571-thumb530-20261116-f21d4179.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 21090000,
+   "original": 24690000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 21090000,
+     "original": 24690000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-09T15:41:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 8156,
+   "sold": "Đã bán 8,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0220042003649",
+   "model_id": "193956",
+   "cms_id": "362025",
+   "name": "Dell 15 DC15250 i5 1334U (DC5I5897W1)",
+   "model_name": "Dell 15 DC15250 - DC5I5897W1 (i5 1334U, 16GB, 512GB, Full HD+ 120Hz, OfficeH24+365, Win11)",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/laptop/dell-15-dc15250-i5-1334u-dc5i5897w1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003649-thumb530-20261116-d3c5e4c6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22990000,
+   "original": 24490000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22990000,
+     "original": 24490000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3982,
+   "sold": "Đã bán 4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0220042004028",
+   "model_id": "209957",
+   "cms_id": "369469",
+   "name": "Asus Vivobook S 16 S3607VA Core 5 210H (RP155W)",
+   "model_name": "Asus Vivobook S 16 S3607VA - RP155W (Core 5 210H, 16GB, 512GB, Full HD+ 144Hz, Win11)",
+   "variant": "Bạc",
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/laptop/asus-vivobook-s-16-s3607va-core-5-210h-rp155w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042004028-thumb530-20261116-f239bf4f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25490000,
+   "original": 34990000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "16 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25490000,
+     "original": 34990000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-05T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 219,
+   "sold": "Đã bán 219",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0220042003933",
+   "model_id": "194113",
+   "cms_id": "367375",
+   "name": "Acer Aspire Lite 14 AL14-44P-R0SP R7 7730U (NX.DMCSV.003)",
+   "model_name": "Acer Aspire Lite 14 AL14-44P-R0SP - NX.DMCSV.003 (R7 7730U, 8GB, 512GB, Full HD+, Win11)",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/laptop/acer-aspire-lite-14-al14-44p-r0sp-r7-7730u-nx-dmcsv-003",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003933-thumb530-20261116-fa5d018c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19490000,
+   "original": 22990000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 900.000₫"
+   ],
+   "chips": [
+    "14.5 inch",
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19490000,
+     "original": 22990000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 900.000₫"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 282,
+   "sold": "Đã bán 282",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0220042004015",
+   "model_id": "209668",
+   "cms_id": "369212",
+   "name": "MSI Modern 15 F1MG-1264VN Core 5 120U",
+   "model_name": "MSI Modern 15 F1MG-1264VN Core 5 120U/16GB/512GB/15.6\"F/Win11/Xám",
+   "variant": null,
+   "brand": "Msi",
+   "url": "https://www.thegioididong.com/laptop/msi-modern-15-f1mg-1264vn-core-5-120u",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042004015-thumb530-20261116-fe177ede.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 20990000,
+   "original": 22090000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 20990000,
+     "original": 22090000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 596,
+   "sold": "Đã bán 596",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0220042003674",
+   "model_id": "193976",
+   "cms_id": "362626",
+   "name": "Asus Zenbook 14 UM3406GA R7 AI 445 (QD073WS)",
+   "model_name": "Asus Zenbook 14 UM3406GA - QD073WS (R7 AI 445, 32GB, 1TB, WUXGA OLED, OfficeH24+365, Win11)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/laptop/asus-zenbook-14-um3406ga-r7-ai-445-qd073ws",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003674-thumb530-20261116-e7cc8daf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 35990000,
+   "original": 39990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 32 GB",
+    "SSD 1 TB",
+    "Copilot+ PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 35990000,
+     "original": 39990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 225,
+   "sold": "Đã bán 225",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0220042003922",
+   "model_id": "194104",
+   "cms_id": "367016",
+   "name": "Lenovo IdeaPad Slim 3 15IPH11 Ultra 5 322 (83UR00A4VN)",
+   "model_name": "Lenovo IdeaPad Slim 3 15IPH11 - 83UR00A4VN (Ultra 5 322, 16GB, 512GB, WUXGA, Win11)",
+   "variant": null,
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/laptop/lenovo-ideapad-slim-3-15iph11-ultra-5-322-83ur00a4vn",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003922-thumb530-20261116-a30e5b79.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 24990000,
+   "original": 31990000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.3 inch",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "Copilot+ PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 24990000,
+     "original": 31990000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3059,
+   "sold": "Đã bán 3,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0220042003311",
+   "model_id": "193759",
+   "cms_id": "341267",
+   "name": "HP OmniBook 5 AI 16 af1048TU Ultra 5 225U (BZ7Q9PA)",
+   "model_name": "HP OmniBook 5 AI 16 af1048TU - BZ7Q9PA (Ultra 5 225U, 16GB, 512GB, WUXGA, OfficeH24, Win11)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/laptop/hp-omnibook-5-ai-16-af1048tu-ultra-5-225u-bz7q9pa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003311-thumb530-20261116-556345ab.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 26990000,
+   "original": 31290000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "16 inch",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "AI Ready"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 26990000,
+     "original": 31290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2293,
+   "sold": "Đã bán 2,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0220042003938",
+   "model_id": "215205",
+   "cms_id": "368189",
+   "name": "SingPC M16-i382 i3 1215U",
+   "model_name": "Laptop SingPC M16-i382 (i3 1215U, 8GB, 256GB, WUXGA, Win11 Pro)",
+   "variant": "Bạc",
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/laptop/singpc-m16-i382-i3-1215u",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003938-thumb530-20261116-935cc168.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13490000,
+   "original": 15190000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 8 GB",
+    "SSD 256 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13490000,
+     "original": 15190000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1329,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0220042004012",
+   "model_id": "209060",
+   "cms_id": "368657",
+   "name": "Acer Aspire Lite 15 AL15-53P-56EC Core 5 120U (NX.DG3SV.002.16G)",
+   "model_name": "Acer Aspire Lite 15 AL15-53P-56EC - NX.DG3SV.002.16G (Core 5 120U, 16GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/laptop/acer-aspire-lite-15-al15-53p-56ec-core-5-120u-nx-dg3sv-002-16g",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042004012-thumb530-20261116-49bbff66.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 20490000,
+   "original": 24990000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 900.000₫"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 20490000,
+     "original": 24990000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 900.000₫"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 337,
+   "sold": "Đã bán 337",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0220042003833",
+   "model_id": "194031",
+   "cms_id": "364859",
+   "name": "Dell 15 DC15250 i5 1334U (71092479)",
+   "model_name": "Dell 15 DC15250 - 71092479 (i5 1334U, 16GB, 512GB, Full HD 120Hz, OfficeHS24+365B, Win11)",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/laptop/dell-15-dc15250-i5-1334u-71092479",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003833-thumb530-20261116-d3c5e4c6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22990000,
+   "original": 24490000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22990000,
+     "original": 24490000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2047,
+   "sold": "Đã bán 2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0220042003498",
+   "model_id": "193881",
+   "cms_id": "358132",
+   "name": "Asus Vivobook S14 S3407VA Core 5 210H (LY146W)",
+   "model_name": "Asus Vivobook S14 S3407VA - LY146W (Core 5 210H, 16GB, 512GB, WUXGA, Win11)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/laptop/asus-vivobook-s14-s3407va-core-5-210h-ly146w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003498-thumb530-20261116-443363b5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 21890000,
+   "original": 22990000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 21890000,
+     "original": 22990000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3049,
+   "sold": "Đã bán 3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0220042003733",
+   "model_id": "201364",
+   "cms_id": "363477",
+   "name": "MacBook Air 15 inch M5 16GB/512GB 35W",
+   "model_name": "MacBook Air 15 inch M5",
+   "variant": "16GB/512GB/Xanh da trời nhạt",
+   "brand": "Macbook",
+   "url": "https://www.thegioididong.com/laptop/macbook-air-15-inch-m5-16gb-512gb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003733-thumb530-20261116-a4a7af57.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 39490000,
+   "original": 41990000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "15.3 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 39490000,
+     "original": 41990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-23T00:00:00",
+     "end": "2026-11-28T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 783,
+   "sold": "Đã bán 783",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "16GB/512GB",
+       "url": "laptop/macbook-air-15-inch-m5-16gb-512gb",
+       "codes": [
+        "0220042003733",
+        "0220042003734",
+        "0220042003736",
+        "0220042003735"
+       ]
+      },
+      {
+       "name": "16GB/512GB Sạc 70W",
+       "url": "laptop/macbook-air-15-inch-m5-16gb-512gb-70w",
+       "codes": [
+        "0220042003739",
+        "0220042003738",
+        "0220042003737",
+        "0220042003740"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh da trời nhạt",
+       "color": "#9CA6BA",
+       "codes": [
+        "0220042003733",
+        "0220042003737"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "0220042003734",
+        "0220042003738"
+       ]
+      },
+      {
+       "name": "Xanh đen",
+       "color": "#17213E",
+       "codes": [
+        "0220042003736",
+        "0220042003740"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "color": "#F4E8CF",
+       "codes": [
+        "0220042003735",
+        "0220042003739"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "code": "0220042003813",
+   "model_id": "194011",
+   "cms_id": "364403",
+   "name": "Asus Zenbook 14 UX3405CA Ultra 7 255H (ST629W)",
+   "model_name": "Asus Zenbook 14 UX3405CA - ST629W (Ultra 7 255H, 32GB, 512GB, 3K OLED 120Hz, Win11)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/laptop/asus-zenbook-14-ux3405ca-ultra-7-255h-st629w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003813-thumb530-20261116-636b1cff.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 35590000,
+   "original": 38690000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 32 GB",
+    "SSD 512 GB",
+    "AI Ready"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 35590000,
+     "original": 38690000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 228,
+   "sold": "Đã bán 227",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0220042003420",
+   "model_id": "193835",
+   "cms_id": "342941",
+   "name": "MSI Modern 15 F13MG i5 1334U (667VN_16GB)",
+   "model_name": "MSI Modern 15 F13MG - 667VN_16GB (i5 1334U, 16GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Msi",
+   "url": "https://www.thegioididong.com/laptop/msi-modern-15-f13mg-i5-1334u-667vn-16gb",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/44/342941/msi-modern-15-f13mg-i5-1334u-667vn-16gb-thumb-2-638981132535627040-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 20090000,
+   "original": 21190000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 20090000,
+     "original": 21190000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1093,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0220042004123",
+   "model_id": "233411",
+   "cms_id": "371309",
+   "name": "Acer Aspire Lite 14 AL14-57P-59HB Core 5 320 (NX.X1XSV.002)",
+   "model_name": "Acer Aspire Lite 14 AL14-57P-59HB - NX.X1XSV.002 (Core 5 320, 16GB, 512GB, WUXGA 120Hz, Win11)",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/laptop/acer-aspire-lite-14-al14-57p-59hb-core-5-320-nx-x1xsv-002",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042004123-thumb530-20261116-a0ceceb8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22990000,
+   "original": 32490000,
+   "discount_pct": 29,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 900.000₫"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "AI Ready"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22990000,
+     "original": 32490000,
+     "discount_pct": 29,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 900.000₫"
+     ],
+     "start": "2026-11-19T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 23,
+   "sold": "Đã bán 23",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0220042003670",
+   "model_id": "193972",
+   "cms_id": "362621",
+   "name": "Asus TUF Gaming A15 FA506NCQ R7 170 (HN005W)",
+   "model_name": "Asus TUF Gaming A15 FA506NCQ - HN005W (R7 170, 16GB, 512GB, RTX 3050 4GB, Full HD 144Hz, Win11)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/laptop/asus-tuf-gaming-fa506ncq-r7-170-hn005w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003670-thumb530-20261116-1e813457.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 27990000,
+   "original": 29990000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 500.000₫"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RTX 3050 4GB",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "RTX AI PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 27990000,
+     "original": 29990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 500.000₫"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 27490000,
+     "original": 29990000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 27490000,
+     "original": 29990000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2700,
+   "sold": "Đã bán 2,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0220042003195",
+   "model_id": "193688",
+   "cms_id": "338204",
+   "name": "HP Gaming VICTUS 15 fa2731TX i5 13420H (B85LNPA)",
+   "model_name": "HP Gaming VICTUS 15 fa2731TX - B85LNPA (i5 13420H, 16GB, 512GB, RTX 3050 6GB, Full HD 144Hz, Win11)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/laptop/hp-victus-15-fa2731tx-i5-b85lnpa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003195-thumb530-20261116-db6a1fcd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 27990000,
+   "original": 32490000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.000.000₫"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RTX 3050 6GB",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "RTX AI PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 27990000,
+     "original": 32490000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3602,
+   "sold": "Đã bán 3,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0220042003556",
+   "model_id": "193929",
+   "cms_id": "360420",
+   "name": "Asus Vivobook 15 X1504VA Core 7 150U (BQ295W)",
+   "model_name": "Asus Vivobook 15 X1504VA - BQ295W (Core 7 150U, 16GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/laptop/asus-vivobook-15-x1504va-core-7-150u-bq295w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003556-thumb530-20261116-7330455a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 23190000,
+   "original": 25990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 23190000,
+     "original": 25990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2206,
+   "sold": "Đã bán 2,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0220042003180",
+   "model_id": "193679",
+   "cms_id": "337420",
+   "name": "HP 245 G10 R5 7530U (B8PF9AT)",
+   "model_name": "HP 245 G10 - B8PF9AT (R5 7530U, 8GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/laptop/hp-245-g10-r5-b8pf9at",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003180-thumb530-20261116-2c31b7a6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 18990000,
+   "original": 23490000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 18990000,
+     "original": 23490000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 8142,
+   "sold": "Đã bán 8,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0220042003669",
+   "model_id": "193971",
+   "cms_id": "362620",
+   "name": "Asus Vivobook Go 15 E1504FA R5 40 (BQ374W)",
+   "model_name": "Asus Vivobook Go 15 E1504FA - BQ374W (R5 40, 8GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/laptop/asus-vivobook-go-15-e1504fa-r5-40-bq374w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003669-thumb530-20261116-71255237.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 18990000,
+   "original": 22990000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 18990000,
+     "original": 22990000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-05T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 17990000,
+     "original": 22990000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 348,
+     "scenario": 1,
+     "price": 17990000,
+     "original": 22990000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-26T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2223,
+   "sold": "Đã bán 2,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0220042003463",
+   "model_id": "193866",
+   "cms_id": "357990",
+   "name": "Dell 15 DC15250 i5 1334U (CPH99)",
+   "model_name": "Dell 15 DC15250 - CPH99 (i5 1334U, 16GB, 512GB, Full HD 120Hz, OfficeH24+365B, Win11)",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/laptop/dell-15-dc15250-i5-1334u-cph99",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003463-thumb530-20261116-5af6a46b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22490000,
+   "original": 24490000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22490000,
+     "original": 24490000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3103,
+   "sold": "Đã bán 3,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0220042003935",
+   "model_id": "202032",
+   "cms_id": "367377",
+   "name": "Acer Aspire Lite 15 AL15-53P-56QH Core 5 120U (NX.DG3SV.001)",
+   "model_name": "Acer Aspire Lite 15 AL15-53P-56QH - NX.DG3SV.001 (Core 5 120U, 8GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/laptop/acer-aspire-lite-15-al15-53p-56qh-core-5-120u-nx-dg3sv-001",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003935-thumb530-20261116-c2c950dd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 18490000,
+   "original": 24990000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 900.000₫"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 18490000,
+     "original": 24990000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 900.000₫"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 556,
+   "sold": "Đã bán 556",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0220042003891",
+   "model_id": "194077",
+   "cms_id": "366090",
+   "name": "Acer Aspire Go 15 AG15-52P-52WT Ultra 5 115U (NX.JWKSV.001)",
+   "model_name": "Acer Aspire Go 15 AG15-52P-52WT - NX.JWKSV.001 (Ultra 5 115U, 16GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/laptop/acer-aspire-go-15-ag15-52p-52wt-ultra-5-115u-nx-jwksv-001",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003891-thumb530-20261116-60c5eeae.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22990000,
+   "original": 31990000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 900.000₫"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "AI Ready"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22990000,
+     "original": 31990000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 900.000₫"
+     ],
+     "start": "2026-11-19T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 493,
+     "scenario": 4,
+     "price": 21990000,
+     "original": 31990000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 900.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 294,
+   "sold": "Đã bán 294",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0220042104178",
+   "model_id": "293437",
+   "cms_id": "99999",
+   "name": "Asus Zenbook 14 UX3405CA Ultra 5 225H (ST1713W)",
+   "model_name": "Laptop Asus Zenbook 14 UX3405CA - ST1713W (Ultra 5 225H, 16GB, 512GB, Q 120Hz, Win11)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/laptop/asus-ux3405ca-ultra-5-225h-st1713w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042104178-thumb530-20261116-18ae544b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 32990000,
+   "original": 38990000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 32990000,
+     "original": 38990000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11,
+   "sold": "Đã bán 11",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0220042003769",
+   "model_id": "200524",
+   "cms_id": "363490",
+   "name": "MacBook Pro 14 inch M5 Max 36GB/2TB",
+   "model_name": "MacBook Pro 14 inch M5 Max 36GB/2TB",
+   "variant": "Bạc",
+   "brand": "Macbook",
+   "url": "https://www.thegioididong.com/laptop/macbook-pro-14-inch-m5-max-36gb-2tb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003769-thumb530-20261116-61b973ed.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 111190000,
+   "original": 112990000,
+   "discount_pct": 1,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "14.2 inch",
+    "RAM 36 GB",
+    "SSD 2 TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 111190000,
+     "original": 112990000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-23T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Bạc",
+       "url": "laptop/macbook-pro-14-inch-m5-max-36gb-2tb",
+       "color": "#F0F0F0",
+       "codes": [
+        "0220042003769"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "laptop/macbook-pro-14-inch-m5-max-36gb-2tb",
+       "color": "#000000",
+       "codes": [
+        "0220042003770"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "code": "0220042003980",
+   "model_id": "208956",
+   "cms_id": "368211",
+   "name": "Lenovo Ideapad Slim 3 15IWC11 Core 5 320 (83RR00CVVN)",
+   "model_name": "Lenovo Ideapad Slim 3 15IWC11 - 83RR00CVVN (Core 5 320, 8GB, 512GB, WUXGA, Win11)",
+   "variant": null,
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/laptop/lenovo-ideapad-slim-3-15iwc11-core-5-320-83rr00cvvn",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003980-thumb530-20261116-7e2eeeed.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 18990000,
+   "original": 25990000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.3 inch",
+    "RAM 8 GB",
+    "SSD 512 GB",
+    "AI Ready"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 18990000,
+     "original": 25990000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2445,
+   "sold": "Đã bán 2,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0220042003979",
+   "model_id": "208955",
+   "cms_id": "368210",
+   "name": "Lenovo IdeaPad Slim 3 15IWC11 Core 5 320 (83RR00AAVN)",
+   "model_name": "Lenovo IdeaPad Slim 3 15IWC11 - 83RR00AAVN (Core 5 320, 16GB, 512GB, WUXGA, Win11)",
+   "variant": null,
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/laptop/lenovo-ideapad-slim-3-15iwc11-core-5-320-83rr00aavn",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003979-thumb530-20261116-7e2eeeed.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22990000,
+   "original": 29990000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.3 inch",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "AI Ready"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22990000,
+     "original": 29990000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1688,
+   "sold": "Đã bán 1,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "0220042003941",
+   "model_id": "202026",
+   "cms_id": "367575",
+   "name": "HP 15 fd2127TU Ultra 5 225U (D72CCPA)",
+   "model_name": "HP 15 fd2127TU - D72CCPA (Ultra 5 225U, 16GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/laptop/hp-15-fd2127tu-ultra-5-225u-d72ccpa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003941-thumb530-20261116-9002e6c6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 24090000,
+   "original": 27190000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "AI Ready"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 24090000,
+     "original": 27190000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-09T15:41:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 974,
+   "sold": "Đã bán 974",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0220042004011",
+   "model_id": "209059",
+   "cms_id": "368656",
+   "name": "Acer Gaming Aspire 7 A715-59G-59RD Core 5 210H (NH.DXUSV.001)",
+   "model_name": "Acer Gaming Aspire 7 A715-59G-59RD - NH.DXUSV.001 (Core 5 210H, 16GB, 512GB, RTX 3050 4GB, Full HD 144Hz, Win11)",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/laptop/acer-gaming-aspire-7-a715-59g-59rd-core-5-210h-nh-dxusv-001",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042004011-thumb530-20261116-fbc5228f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25990000,
+   "original": 35990000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.900.000₫"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RTX 3050 4GB",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "RTX AI PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25990000,
+     "original": 35990000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.900.000₫"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1409,
+   "sold": "Đã bán 1,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0220042003472",
+   "model_id": "193875",
+   "cms_id": "358078",
+   "name": "HP OmniBook 5 Flip 14 fp0057TU Core 5 120U (BZ7Q6PA)",
+   "model_name": "HP OmniBook 5 Flip 14 fp0057TU - BZ7Q6PA (Core 5 120U, 16GB, 512GB, WUXGA, Cảm ứng, OfficeH24, Win11)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/laptop/hp-omnibook-5-flip-14-fp0057tu-core-5-120u-bz7q6pa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003472-thumb530-20261116-4b665b75.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 26990000,
+   "original": 29990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 26990000,
+     "original": 29990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2569,
+   "sold": "Đã bán 2,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0220042003562",
+   "model_id": "193935",
+   "cms_id": "360690",
+   "name": "Dell 14 DC14250 Core 5 120U (DC4C5386W)",
+   "model_name": "Dell 14 DC14250 - DC4C5386W (Core 5 120U, 16GB, 512GB, Full HD+, OfficeH24+365, Win11)",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/laptop/dell-14-dc14250-core-5-120u-dc4c5386w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003562-thumb530-20261116-3e6c6942.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 27990000,
+   "original": 29990000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 27990000,
+     "original": 29990000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 493,
+     "scenario": 4,
+     "price": 27290000,
+     "original": 29990000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2791,
+   "sold": "Đã bán 2,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0220042003857",
+   "model_id": "194046",
+   "cms_id": "365310",
+   "name": "Dell 15 DC15250 i5 1334U (DC15250-i5U165W11SLU-27)",
+   "model_name": "Dell 15 DC15250 - DC15250-i5U165W11SLU-27 (i5 1334U, 16GB, 512GB, Full HD 120Hz, OfficeHS24+365, Win11)",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/laptop/dell-15-dc15250-i5-1334u-dc15250-i5u165w11slu-27",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003857-thumb530-20261116-ca43e612.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22990000,
+   "original": 24490000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22990000,
+     "original": 24490000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1941,
+   "sold": "Đã bán 1,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0220042003939",
+   "model_id": "215207",
+   "cms_id": "368192",
+   "name": "SingPC M16-i595 i5 1235U",
+   "model_name": "Laptop SingPC M16-i595 (i5 1235U, 16GB, 512GB, WUXGA, Win11 Pro)",
+   "variant": "Vàng nhạt",
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/laptop/singpc-m16-i595-i5-1235u",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003939-thumb530-20261116-46f34f58.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 17690000,
+   "original": 19990000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 17690000,
+     "original": 19990000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 274,
+   "sold": "Đã bán 274",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0220042104238",
+   "model_id": "294098",
+   "cms_id": "99999",
+   "name": "Acer Gaming Nitro ProPanel ANV16-I12-53VH Core 5 205H (NH.U8QSV.001)",
+   "model_name": "Laptop Acer Gaming Nitro ProPanel ANV16-I12-53VH - NH.U8QSV.001 (Core 5 205H, 16GB, 512GB, RTX 3050 4GB, 16 inch WUXGA 165Hz, Win11)",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/laptop/acer-gaming-nitro-propanel-anv16-i12-53vh-core-5-205h-nh-u8qsv-001",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202611/acer-nitro-propanel-anv16-i12-53vh-core-5-205h-nh-u8qsv-001-thumb151415.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 29990000,
+   "original": 36990000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.900.000₫"
+   ],
+   "chips": [
+    "16 inch",
+    "RTX 3050 4GB",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 29990000,
+     "original": 36990000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.900.000₫"
+     ],
+     "start": "2026-11-17T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5,
+   "sold": "Đã bán 5",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "0220042004083",
+   "model_id": "232578",
+   "cms_id": "370864",
+   "name": "Acer Swift Air 14 SFA14-I31-52BV Core 5 320 (NX.W49SV.002)",
+   "model_name": "Laptop Acer Swift Air 14 SFA14-I31-52BV Core 5 320/12GB/512GB/14\"F/Win11/(NX.W49SV.002)/Xanh lá",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/laptop/acer-swift-air-14-sfa14-i31-52bv-core-5-320-nx-w49sv-002",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042004083-thumb530-20261116-0b30cfd1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 24990000,
+   "original": 33990000,
+   "discount_pct": 26,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 900.000₫"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 12 GB",
+    "SSD 512 GB",
+    "AI Ready"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 24990000,
+     "original": 33990000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 900.000₫"
+     ],
+     "start": "2026-11-19T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10,
+   "sold": "Đã bán 10",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "0220042004063",
+   "model_id": "223176",
+   "cms_id": "369984",
+   "name": "MSI Cyborg 15 Black Edition A13VEO i7 13620H (2608VN)",
+   "model_name": "MSI Cyborg 15 Black Edition A13VEO - 2608VN (i7 13620H, 16GB, 512GB, RTX 4050 6GB, Full HD 144Hz, Win11)",
+   "variant": "Đen",
+   "brand": "Msi",
+   "url": "https://www.thegioididong.com/laptop/msi-cyborg-15-black-edition-a13veo-i7-13620h-2608vn",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042004063-thumb530-20261116-fff03f32.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 31990000,
+   "original": 34990000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.000.000₫"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RTX 4050 6GB",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "RTX AI PC"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 31990000,
+     "original": 34990000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.000.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 285,
+   "sold": "Đã bán 284",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "0220042003772",
+   "model_id": "201363",
+   "cms_id": "363491",
+   "name": "MacBook Pro 16 inch M5 Pro 24GB/1TB",
+   "model_name": "MacBook Pro 16 inch M5 Pro",
+   "variant": "24GB/1TB/Đen",
+   "brand": "Macbook",
+   "url": "https://www.thegioididong.com/laptop/macbook-pro-16-inch-m5-pro-24gb-1tb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003772-thumb530-20261116-37614471.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 79690000,
+   "original": 81990000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "16.2 inch",
+    "RAM 24 GB",
+    "SSD 1 TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 79690000,
+     "original": 81990000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-23T00:00:00",
+     "end": "2026-11-26T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 80,
+   "sold": "Đã bán 80",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "24GB/1TB",
+       "url": "laptop/macbook-pro-16-inch-m5-pro-24gb-1tb",
+       "codes": [
+        "0220042003772",
+        "0220042003771"
+       ]
+      },
+      {
+       "name": "48GB/1TB",
+       "url": "laptop/macbook-pro-16-inch-m5-pro-48gb-1tb",
+       "codes": [
+        "0220042003773",
+        "0220042003774"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "color": "#000000",
+       "codes": [
+        "0220042003772",
+        "0220042003774"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "color": "#F0F0F0",
+       "codes": [
+        "0220042003771",
+        "0220042003773"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "code": "0220042004081",
+   "model_id": "224837",
+   "cms_id": "370862",
+   "name": "Acer Aspire Lite 15 AL15-410P-R1W8 Ryzen 5 3500U (NX.X0RSV.001)",
+   "model_name": "Laptop Acer Aspire Lite 15 AL15-410P-R1W8 - NX.X0RSV.001 (Ryzen 5 3500U, 8GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/laptop/acer-aspire-lite-15-al15-410p-r1w8-ryzen-5-3500u-nx-x0rsv-001",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042004081-thumb530-20261116-7616c4eb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 17990000,
+   "original": 20990000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 900.000₫"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 8 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 17990000,
+     "original": 20990000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 900.000₫"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 360,
+   "sold": "Đã bán 360",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "0220042003653",
+   "model_id": "193960",
+   "cms_id": "362398",
+   "name": "HP 15 fd1486TU Ultra 5 125H (D0BH3PA)",
+   "model_name": "HP 15 fd1486TU - D0BH3PA (Ultra 5 125H, 24GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/laptop/hp-15-fd1486tu-ultra-5-125h-d0bh3pa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003653-thumb530-20261116-94f875ed.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 21990000,
+   "original": 26690000,
+   "discount_pct": 17,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 24 GB",
+    "SSD 512 GB",
+    "AI Ready"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 21990000,
+     "original": 26690000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-09T15:41:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2042,
+   "sold": "Đã bán 2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "0220042003648",
+   "model_id": "193955",
+   "cms_id": "362024",
+   "name": "Dell Pro 14 Essential PV14250 Core 5 120U (PV14250-120U-16512W-BL)",
+   "model_name": "Dell Pro 14 Essential PV14250 - PV14250-120U-16512W-BL (Core 5 120U, 16GB, 512GB, Full HD+, OfficeH24+365, Win11)",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/laptop/dell-pro-14-essential-pv14250-core-5-120u-pv14250-120u-16512w-bl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003648-thumb530-20261116-fdb52ec0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 27490000,
+   "original": 28990000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "14 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 27490000,
+     "original": 28990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2357,
+   "sold": "Đã bán 2,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "0220042003940",
+   "model_id": "202027",
+   "cms_id": "367574",
+   "name": "HP 15 fd2126TU Ultra 5 225U (D72CBPA)",
+   "model_name": "HP 15 fd2126TU - D72CBPA (Ultra 5 225U, 16GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Hp",
+   "url": "https://www.thegioididong.com/laptop/hp-15-fd2126tu-ultra-5-225u-d72cbpa",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003940-thumb530-20261116-9002e6c6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 24090000,
+   "original": 27190000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB",
+    "AI Ready"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 24090000,
+     "original": 27190000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-09T15:41:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 999,
+   "sold": "Đã bán 999",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "0220042003656",
+   "model_id": "193963",
+   "cms_id": "362406",
+   "name": "Asus Vivobook Go 15 E1504FA R5 40 (BQ350W)",
+   "model_name": "Asus Vivobook Go 15 E1504FA - BQ350W (R5 40, 16GB, 512GB, Full HD, Win11)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/laptop/asus-vivobook-go-15-e1504fa-r5-40-bq350w",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003656-thumb530-20261116-0ec7e1e0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 21590000,
+   "original": 28490000,
+   "discount_pct": 24,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 21590000,
+     "original": 28490000,
+     "discount_pct": 24,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1754,
+   "sold": "Đã bán 1,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0220042003306",
+   "model_id": "193755",
+   "cms_id": "340562",
+   "name": "Dell 15 DC15250 i7 1355U (DC5I7748W1)",
+   "model_name": "Dell 15 DC15250 - DC5I7748W1 (i7 1355U, 16GB, 512GB, Full HD 120Hz, OfficeH24+365, Win11)",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/laptop/dell-15-dc15250-i7-dc5i7748w1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0220042003306-thumb530-20261116-01343904.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25490000,
+   "original": 26990000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ"
+   ],
+   "chips": [
+    "15.6 inch",
+    "RAM 16 GB",
+    "SSD 512 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25490000,
+     "original": 26990000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 5154,
+   "sold": "Đã bán 5,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

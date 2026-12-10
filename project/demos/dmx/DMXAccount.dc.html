@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/typography.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/base.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+  <style>@keyframes dmx-spin { to { transform: rotate(360deg) } }</style>
+  <style>/* 2026-11-30: ô nhập form đăng nhập (DS FormField) — đang gõ viền xanh */ [data-lg-field]:focus-within { box-shadow: inset 0 0 0 1px var(--zen-brand) !important }</style>
+</helmet>
+
+<!-- QC 2026-11-12 (#20, PO "Frame này tách làm 2 nè, header và body"): trang Tài khoản (đã đăng nhập) = header xanh tràn mép bo 2 góc dưới (account-page-header) + body (account-page-body).
+     Root bỏ padding khi ở profile (rootStyle) — form đăng nhập giữ padding cũ 12px 8px 40px -->
+<div data-screen-label="Tài khoản" data-id="account-page" style="{{ rootStyle }}">
+
+  <sc-if value="{{ isLogin }}" hint-placeholder-val="{{ true }}">
+    <!-- 2026-11-30 (BRD Đăng nhập v0.1 to-be — PO chốt Q1: mã 6 số · đếm ngược 60 giây, thay OTP 4 số / 49 giây của BRD04): thẻ dựng lại theo DS DMX-DS-new ›
+         LoginForm (FormField · OtpInput · OtpResend). 2 bước: SĐT → mã → về trang đích. PO 30/11: TGDĐ / ĐMX KHÔNG có bước tạo tài khoản — SĐT mới hay cũ như nhau. Dùng chung ĐMX + TGDĐ (?brand=tgdd).
+         Vỏ trang giữ QC 2026-11-30: desktop mascot 380 · cách 50 · thẻ 450 · mobile vòm nền header + mascot 240 ở bước SĐT. Mascot theo site (THẬT, CDN login_mascot 2 site 30/11) -->
+    <div data-id="login" style="{{ loginStyle }}">
+      <sc-if value="{{ lgDome }}" hint-placeholder-val="{{ true }}"><div aria-hidden="true" style="position:absolute;left:-8px;right:-8px;top:-13px;height:85px;background:var(--dmx-hdr-bg);border-radius:0 0 50% 50% / 0 0 28px 28px"></div></sc-if><!-- QC 2026-11-05: lề trang 16 → 8px nên nền xanh tràn mép theo -->
+      <sc-if value="{{ lgDesk }}" hint-placeholder-val="{{ false }}"><img data-id="login-mascot" src="{{ lgMascot }}" alt="" width="380" height="380" style="display:block;flex:none;width:380px;height:380px;object-fit:contain"></sc-if>
+
+      <!-- F46 (BRD04): thiết bị còn hạn nhớ → 1 chạm, không mã -->
+      <sc-if value="{{ stepOneTap }}" hint-placeholder-val="{{ false }}">
+        <section data-id="login-onetap" data-ds="LoginForm" style="{{ lgCard }}">
+          <sc-if value="{{ lgDome }}" hint-placeholder-val="{{ true }}"><img src="{{ lgMascotMob }}" alt="" width="240" height="240" style="width:240px;height:240px;flex:none;object-fit:contain;display:block"></sc-if>
+          <div style="{{ lgInner }}">
+            <h1 style="{{ lgS.h1 }}">Chào mừng trở lại</h1>
+            <div style="display:flex;align-items:center;gap:12px;border-radius:8px;box-shadow:inset 0 0 0 1px #D0D5DD;padding:10px 12px">
+              <span style="width:40px;height:40px;border-radius:1000px;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);display:flex;align-items:center;justify-content:center;font:600 14px/20px Inter,sans-serif;flex:none">MK</span>
+              <div style="flex:1;min-width:0">
+                <div style="font:600 15px/20px Inter,sans-serif;color:#333333">Minh Khang</div>
+                <div style="font:400 14px/20px Inter,sans-serif;color:#667085">{{ phoneMasked }}</div>
+              </div>
+            </div>
+            <button type="button" data-id="login-onetap-go" data-ds="Button" onClick="{{ oneTap }}" disabled="{{ busy }}" style="{{ lgS.btnOn }}">{{ oneTapLabel }}</button>
+            <p style="{{ lgS.hint }};text-align:center">Thiết bị này được nhớ đến {{ untilText }}, không cần mã xác thực</p>
+            <button type="button" onClick="{{ usePhone }}" style="{{ lgS.link }};align-self:center;min-height:44px">Dùng số điện thoại khác</button>
+          </div>
+        </section>
+      </sc-if>
+
+      <!-- Bước 1 · SĐT — câu kênh SMS dưới ô, dòng đồng ý chính sách (đề xuất 2 — copy chờ Legal Q7) -->
+      <sc-if value="{{ stepPhone }}" hint-placeholder-val="{{ true }}">
+        <section data-id="login-phone" data-ds="LoginForm" style="{{ lgCard }}">
+          <sc-if value="{{ lgDome }}" hint-placeholder-val="{{ true }}"><img src="{{ lgMascotMob }}" alt="" width="240" height="240" style="width:240px;height:240px;flex:none;object-fit:contain;display:block"></sc-if>
+          <div style="{{ lgInner }}">
+            <div style="display:flex;flex-direction:column;gap:4px">
+              <sc-if value="{{ lgShowTitle }}" hint-placeholder-val="{{ true }}"><h1 style="{{ lgS.h1 }}">Đăng nhập</h1></sc-if><!-- QC 2026-11-30 (đợt 13 #1): popup đã có tiêu đề "Đăng nhập" ở header sheet -->
+              <sc-if value="{{ popArt }}" hint-placeholder-val="{{ false }}"><img data-id="login-pop-art" src="{{ lgMascotMob }}" alt="" width="160" height="160" style="width:160px;height:160px;flex:none;object-fit:contain;display:block;align-self:center"></sc-if><!-- QC 2026-11-30 (đợt 15 #2): popup đăng nhập dùng illustration mascot của trang đăng nhập ở vị trí câu lời mời -->
+              <sc-if value="{{ whyInline }}" hint-placeholder-val="{{ false }}"><p data-id="login-why" style="{{ lgS.sub }}">{{ whyText }}</p></sc-if>
+              <sc-if value="{{ expired }}" hint-placeholder-val="{{ false }}"><p style="{{ lgS.sub }}">Đã quá 7 ngày từ lần xác thực cuối trên thiết bị này. Nhập mã một lần để được nhớ lại.</p></sc-if>
+            </div>
+            <div data-id="login-phone-field" data-ds="FormField" style="display:flex;flex-direction:column;gap:4px">
+              <div data-lg-field style="{{ phoneBox }}">
+                <span style="display:flex;flex:none;color:#667085"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconPhoneLine" size="20" hint-size="20px,20px"></x-import></span>
+                <input data-id="login-phone-input" type="tel" value="{{ phoneShown }}" onChange="{{ setPhone }}" onKeyDown="{{ phoneKey }}" inputmode="numeric" autocomplete="tel" placeholder="Nhập số điện thoại" aria-label="Số điện thoại" aria-invalid="{{ phoneErr }}" style="{{ lgS.input }}">
+                <sc-if value="{{ phoneHasVal }}" hint-placeholder-val="{{ false }}">
+                  <button type="button" data-id="login-phone-clear" onClick="{{ clearPhone }}" aria-label="Xoá số điện thoại" style="{{ lgS.clear }}"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" style="display:block"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg></button>
+                </sc-if>
+              </div>
+              <sc-if value="{{ phoneErr }}" hint-placeholder-val="{{ false }}">
+                <p data-id="login-phone-error" role="alert" style="{{ lgS.err }}"><span style="display:flex;flex:none;margin-top:2px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconAlertCircleLine" size="16" hint-size="16px,16px"></x-import></span><span>{{ phoneErrText }}</span></p>
+              </sc-if>
+              <!-- QC 2026-11-30 (đợt 15 #5): bỏ câu "Mã xác thực 6 số sẽ gửi qua SMS tới số này." (login-phone-hint) — dòng đồng ý chính sách đã nói gửi mã về SĐT -->
+            </div>
+            <button type="button" data-id="login-phone-submit" data-ds="Button" onClick="{{ sendOtp }}" style="{{ lgS.btnOn }}">Tiếp tục</button>
+            <p data-id="login-consent" style="{{ lgS.consent }}">Bằng việc bấm tiếp tục, bạn đồng ý với <a href="#/tai-khoan" onClick="{{ openPolicy }}" style="color:var(--zen-fg-accent);text-decoration:none">Chính sách xử lý dữ liệu cá nhân</a> {{ consentTail }}</p>
+            <!-- QC 2026-11-30 (đợt 15 #3): bỏ nút demo "SĐT có mã cũ còn hạn" (login-demo-alive) -->
+          </div>
+        </section>
+      </sc-if>
+
+      <!-- Bước 2 · Mã 6 số — tự xác nhận khi đủ số · sai thì ô tự xoá + "Còn N lần thử" · mã cũ còn hạn → vào thẳng đây (đề xuất 8, thay BR-LGN-18) -->
+      <sc-if value="{{ stepOtp }}" hint-placeholder-val="{{ false }}">
+        <section data-id="login-otp" data-ds="LoginForm" style="{{ lgCard }}">
+          <div style="{{ lgInner }}">
+            <div style="display:flex;flex-direction:column;gap:4px">
+              <sc-if value="{{ lgShowTitle }}" hint-placeholder-val="{{ true }}"><h1 style="{{ lgS.h1 }}">Nhập mã xác thực</h1></sc-if><!-- QC 2026-11-30 (đợt 16 #2): popup đưa "Nhập mã xác thực" lên tiêu đề header -->
+              <p style="{{ lgS.sub }}">Mã 6 số đã gửi qua <strong style="font-weight:600;color:#333333">SMS</strong> tới số <strong style="font-weight:600;color:#333333">{{ phoneTyped }}</strong> để hoàn tất đăng nhập<!-- QC 2026-11-30 (đợt 16 #3) --> <button type="button" data-id="login-otp-change" onClick="{{ usePhone }}" style="{{ lgS.link }};margin-left:4px">Đổi số</button></p>
+            </div>
+            <sc-if value="{{ hasSentAt }}" hint-placeholder-val="{{ false }}">
+              <p data-id="login-otp-alive" style="margin:0;display:flex;align-items:flex-start;gap:8px;padding:8px;border-radius:8px;background:var(--zen-bg-accent-subtle);font:400 14px/20px Inter,sans-serif;color:#333333"><span style="display:flex;flex:none;margin-top:2px;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconInfoCircleLine" size="16" hint-size="16px,16px"></x-import></span><span>{{ aliveText }}</span></p>
+            </sc-if>
+            <div data-id="login-otp-field" data-ds="OtpInput" style="display:flex;flex-direction:column;align-items:center;gap:8px">
+              <div style="position:relative;display:flex;gap:8px">
+                <sc-for list="{{ otpCells }}" as="c" hint-placeholder-count="6">
+                  <span data-id="{{ c.id }}" aria-hidden="true" style="{{ c.style }}">{{ c.ch }}</span>
+                </sc-for>
+                <input data-id="login-otp-input" type="text" value="{{ otp }}" onChange="{{ setOtp }}" onKeyDown="{{ otpKey }}" onFocus="{{ otpFocusOn }}" onBlur="{{ otpFocusOff }}" disabled="{{ otpLocked }}" inputmode="numeric" autocomplete="one-time-code" maxlength="6" aria-label="Mã xác thực gồm 6 chữ số" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;border:0;padding:0;cursor:pointer">
+              </div>
+              <sc-if value="{{ otpInvalid }}" hint-placeholder-val="{{ false }}">
+                <p data-id="login-otp-error" role="alert" style="{{ lgS.err }};text-align:center"><span style="display:flex;flex:none;margin-top:2px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconAlertCircleLine" size="16" hint-size="16px,16px"></x-import></span><span>{{ otpErrText }}</span></p>
+              </sc-if>
+            </div>
+            <!-- QC 2026-11-30 (đợt 15 #6): bỏ ô "Nhớ thiết bị này 7 ngày" (login-otp-remember) — state remember giữ mặc định true -->
+            <!-- QC 2026-11-30 (đợt 16 #4): bỏ nút Xác nhận (login-otp-submit) — đủ 6 số tự xác nhận -->
+            <sc-if value="{{ counting }}" hint-placeholder-val="{{ true }}">
+              <p data-id="login-otp-resend" data-ds="OtpResend" aria-live="polite" style="margin:0;display:flex;align-items:center;justify-content:center;gap:4px;font:400 14px/20px Inter,sans-serif;color:#667085"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconClockLine" size="16" hint-size="16px,16px"></x-import><span>{{ countText }}</span></p>
+            </sc-if>
+            <sc-if value="{{ canResend }}" hint-placeholder-val="{{ false }}">
+              <p data-id="login-otp-resend" data-ds="OtpResend" style="margin:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:4px;font:400 14px/20px Inter,sans-serif;color:#667085">Không nhận được mã?<button type="button" data-id="login-otp-resend-btn" onClick="{{ resend }}" style="{{ lgS.link }};min-height:44px">Gửi lại mã qua SMS</button></p>
+            </sc-if>
+            <!-- QC 2026-11-30 (đợt 15 #7): bỏ nút demo "điền mã 123456" (login-otp-demo) -->
+          </div>
+        </section>
+      </sc-if>
+
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ isProfile }}" hint-placeholder-val="{{ false }}">
+    <sc-if value="{{ showProfileHead }}" hint-placeholder-val="{{ true }}">
+    <!-- QC 2026-11-10 (đợt 2): header xanh (site header ẩn ở trang này) — avatar · tên + SĐT · địa chỉ đang chọn · chevron mở Thông tin cá nhân -->
+    <!-- QC 2026-11-12 (#20): header tách khối riêng, tràn mép trên, chỉ bo 2 góc dưới 24px · (#22) điểm QTV nằm ngay dưới dòng địa chỉ · (#21) icon phải đổi sang chevron nét (trước: IconChevronRight01Line = tam giác đặc) -->
+    <div data-id="account-page-header" style="background:var(--dmx-hdr-bg);color:var(--dmx-hdr-fg);border-radius:0 0 24px 24px;padding:16px 16px 20px">
+    <button type="button" data-id="profile-head" onClick="{{ goInfo }}" aria-label="Mở thông tin cá nhân" style="display:flex;align-items:center;gap:12px;width:100%;padding:0;border:0;background:transparent;color:var(--dmx-hdr-fg);text-align:left;cursor:pointer;font-family:Inter,sans-serif">
+      <span data-id="profile-avatar" aria-hidden="true" style="flex:none;width:48px;height:48px;border-radius:1000px;background:#FFFFFF;color:var(--zen-fg-accent);display:flex;align-items:center;justify-content:center;font:600 17px/20px Inter,sans-serif">MK</span>
+      <span data-id="profile-name" style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+        <span style="font-size:16px;line-height:22px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Minh Khang · 0912.345.678</span>
+        <span data-id="profile-address" style="display:flex;align-items:center;gap:4px;min-width:0;font-size:13px;line-height:18px;color:var(--dmx-hdr-fg-muted)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconMarkerPin01Line" size="14" hint-size="14px,14px" style="flex:none"></x-import><span style="min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ addrText }}</span></span>
+        <!-- QC 2026-11-12 (#22, PO "Điểm QTV sẽ nằm dưới thẻ này"): điểm Quà Tặng VIP chuyển từ ô menu (profile-menu-vip, đã ẩn) lên header. DỰNG — cùng số menu header -->
+        <span data-id="profile-qtv-points" style="display:flex;align-items:center;gap:4px;min-width:0;font-size:13px;line-height:18px;color:var(--dmx-hdr-fg-muted)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconCoinsStacked01Line" size="14" hint-size="14px,14px" style="flex:none"></x-import><span style="min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Điểm Quà Tặng VIP: <strong style="font-weight:600;color:#FFFFFF">{{ vipText }} điểm</strong></span></span>
+      </span>
+      <span data-id="profile-head-chevron" aria-hidden="true" style="flex:none;display:inline-flex"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRightLineMedium" size="20" hint-size="20px,20px"></x-import></span>
+    </button>
+    </div>
+    </sc-if>
+
+    <!-- QC 2026-11-12 (#20): body — lề 8px như trước, cách header 16px -->
+    <div data-id="account-page-body" style="display:flex;flex-direction:column;gap:16px;padding:16px 8px 0">
+    <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+    <!-- QC 2026-11-10: menu tài khoản dạng CỘT (trước: danh sách dọc) — Kho Voucher | Sổ bảo hành | Sổ địa chỉ | Điểm quà tặng VIP (đợt 2) (mở popup chọn địa chỉ như menu header). Điểm trả chậm (khi bật) xuống hàng sau -->
+    <!-- QC 2026-11-12 (#23, PO "Ẩn cái này đi"): bỏ ô Điểm VIP (profile-menu-vip) — điểm QTV lên header (#22) → lưới 3 cột (trước: 4) -->
+    <div data-id="profile-menu" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--zen-bg);border-radius:16px;box-shadow:var(--zen-shadow-basic);overflow:hidden">
+      <button data-id="profile-menu-voucher" onClick="{{ goVoucher }}" aria-label="Kho Voucher — mã giảm giá, phiếu mua hàng trên tài khoản" style="display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;min-width:0;min-height:88px;padding:12px 6px;border:0;background:transparent;cursor:pointer;text-align:center;color:var(--zen-fg);position:relative" style-hover="background:var(--zen-bg-pale)">
+        <span aria-hidden="true" style="width:40px;height:40px;border-radius:1000px;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);display:flex;align-items:center;justify-content:center"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconTicket01Line" size="20" hint-size="20px,20px"></x-import></span><span style="font-size:12px;line-height:16px;font-weight:600">Kho Voucher</span>
+        <sc-if value="{{ vCountShow }}" hint-placeholder-val="{{ true }}"><span aria-label="{{ vCountAria }}" style="position:absolute;top:8px;left:calc(50% + 10px);min-width:20px;height:20px;padding:0 6px;box-sizing:border-box;border-radius:1000px;background:var(--dmx-red);color:#FFFFFF;font-size:12px;line-height:20px;font-weight:600;text-align:center">{{ vCountText }}</span></sc-if>
+      </button>
+      <button data-id="profile-menu-warranty" onClick="{{ goWarranty }}" aria-label="Sổ bảo hành — {{ warrantySub }}" style="display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;min-width:0;min-height:88px;padding:12px 6px;border:0;background:transparent;cursor:pointer;text-align:center;color:var(--zen-fg);position:relative;box-shadow:inset 1px 0 0 var(--zen-border-pale)" style-hover="background:var(--zen-bg-pale)">
+        <span aria-hidden="true" style="width:40px;height:40px;border-radius:1000px;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);display:flex;align-items:center;justify-content:center"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconShieldTickLine" size="20" hint-size="20px,20px"></x-import></span><span style="font-size:12px;line-height:16px;font-weight:600">Sổ bảo hành</span>
+      </button>
+      <!-- QC 2026-11-12 (#25): Sổ địa chỉ mở trang con #/tai-khoan/so-dia-chi (trước: popup chọn khu vực) -->
+      <button data-id="profile-menu-address" onClick="{{ goAddress }}" style="display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;min-width:0;min-height:88px;padding:12px 6px;border:0;background:transparent;cursor:pointer;text-align:center;color:var(--zen-fg);position:relative;box-shadow:inset 1px 0 0 var(--zen-border-pale)" style-hover="background:var(--zen-bg-pale)">
+        <span aria-hidden="true" style="width:40px;height:40px;border-radius:1000px;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);display:flex;align-items:center;justify-content:center"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconMarkerPin01Line" size="20" hint-size="20px,20px"></x-import></span><span style="font-size:12px;line-height:16px;font-weight:600">Sổ địa chỉ</span>
+      </button>
+      <sc-if value="{{ showBnplMenu }}" hint-placeholder-val="{{ false }}">
+      <button data-id="profile-menu-bnpl" onClick="{{ goBnpl }}" aria-label="Điểm trả chậm — {{ bnplMenuSub }}" style="display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;min-width:0;min-height:88px;padding:12px 6px;border:0;background:transparent;cursor:pointer;text-align:center;color:var(--zen-fg);position:relative;box-shadow:inset 0 1px 0 var(--zen-border-pale)" style-hover="background:var(--zen-bg-pale)">
+        <span aria-hidden="true" style="width:40px;height:40px;border-radius:1000px;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);display:flex;align-items:center;justify-content:center"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconCreditCardLine" size="20" hint-size="20px,20px"></x-import></span><span style="font-size:13px;line-height:18px;font-weight:600">Điểm trả chậm</span>
+      </button>
+      </sc-if>
+    </div>
+
+    <div data-id="profile-orders" style="background:var(--zen-bg);border-radius:16px;padding:14px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:10px">
+      <div style="display:flex;align-items:center;gap:8px">
+        <span style="display:inline-flex;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconReceiptLine" size="20" hint-size="20px,20px"></x-import></span>
+        <div style="flex:1;font-size:16px;line-height:22px;font-weight:600">Đơn hàng của tôi</div>
+      </div>
+      <!-- QC 2026-11-10: bộ lọc trạng thái giao — Tất cả · Đang xử lý (chờ / đã xác nhận / soạn hàng) · Đang giao (xuất kho / đang giao) · Đã giao · Đã hủy -->
+      <div data-id="profile-orders-filter" role="tablist" aria-label="Lọc theo trạng thái đơn" class="dmx-noscroll" style="display:flex;gap:6px;overflow-x:auto;margin:0 -14px;padding:0 14px">
+        <sc-for list="{{ orderTabs }}" as="t" hint-placeholder-count="5"><button type="button" role="tab" data-id="{{ t.id }}" aria-selected="{{ t.on }}" onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</button></sc-for>
+      </div>
+      <sc-if value="{{ ordersEmpty }}" hint-placeholder-val="{{ false }}"><div data-id="profile-orders-empty" style="padding:16px 12px;border-radius:12px;background:var(--zen-bg-pale);font-size:13px;line-height:18px;color:#475467;text-align:center">Không có đơn nào ở trạng thái này</div></sc-if>
+      <sc-if value="{{ ordersLoading }}" hint-placeholder-val="{{ true }}">
+        <div style="height:64px;border-radius:12px;background:var(--zen-bg-subtle);animation:dmx-shimmer 1.4s ease infinite"></div>
+        <div style="height:64px;border-radius:12px;background:var(--zen-bg-subtle);animation:dmx-shimmer 1.4s ease infinite"></div>
+      </sc-if>
+      <sc-for list="{{ orderRows }}" as="o" hint-placeholder-count="3">
+        <button data-id="{{ o.id }}" onClick="{{ o.open }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;border:0;border-radius:12px;background:var(--zen-bg-pale);cursor:pointer;text-align:left;color:var(--zen-fg)" style-hover="background:var(--zen-bg-subtle)">
+          <img src="{{ o.img }}" alt="" width="56" height="56" style="width:56px;height:56px;flex:none;object-fit:contain;border-radius:8px;background:#FFFFFF;display:block">
+          <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px">
+          <div style="display:flex;align-items:center;gap:8px;width:100%">
+            <span style="flex:1;min-width:0;font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ o.code }} · {{ o.date }}</span>
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="{{ o.theme }}" background="subtle" size="xsmall" hint-size="auto,20px">{{ o.status }}</x-import>
+          </div>
+          <div style="font-size:13px;line-height:18px;font-weight:500;width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis">{{ o.title }}</div>
+          <div style="display:flex;align-items:center;justify-content:flex-end;gap:8px;width:100%">
+            <span style="font-size:14px;line-height:20px;font-weight:600;flex:none">{{ o.total }}</span>
+          </div>
+          </div>
+        </button>
+      </sc-for>
+    </div>
+    <!-- QC 2026-11-10 (đợt 2): Đăng xuất = text button có icon bên trái (trước: nút viền rộng hết khung) -->
+    <button type="button" data-id="profile-logout" onClick="{{ logout }}" style="align-self:center;display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:4px auto 0;padding:0 12px;border:0;background:transparent;font:500 15px/20px Inter,sans-serif;color:#D92D20;cursor:pointer" style-hover="text-decoration:underline"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconLogOut01Line" size="20" hint-size="20px,20px"></x-import>Đăng xuất</button>
+
+    </sc-if>
+
+    <sc-if value="{{ isWarrantyPage }}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;align-items:center;gap:4px;margin-left:-8px">
+      <button onClick="{{ goHome }}" aria-label="Về tài khoản" style="width:44px;height:44px;border:0;background:transparent;border-radius:1000px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)" style-hover="background:var(--zen-bg-pale)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronLeft01Line" size="24" hint-size="24px,24px"></x-import></button>
+      <div style="flex:1;min-width:0">
+        <h1 style="margin:0;font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.6px">Sổ bảo hành</h1>
+        <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ warrantySub }} · 0912 ••• 678</div>
+      </div>
+    </div>
+    <sc-for list="{{ warrantyRows }}" as="d" hint-placeholder-count="3">
+      <div data-id="{{ d.dataId }}" style="background:var(--zen-bg);border-radius:16px;padding:14px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;gap:12px">
+          <sc-if value="{{ d.img }}" hint-placeholder-val="{{ false }}"><img src="{{ d.img }}" alt="{{ d.name }}" style="width:56px;height:56px;object-fit:contain;border-radius:12px;background:#FFFFFF;flex:none"></sc-if>
+          <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px">
+            <div style="font-size:14px;line-height:20px;font-weight:500">{{ d.name }}</div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="{{ d.theme }}" background="subtle" size="small" hint-size="auto,24px">{{ d.stLabel }}</x-import><span style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">{{ d.remain }}</span></div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <span style="display:block;height:4px;border-radius:1000px;background:var(--zen-bg-pale);overflow:hidden"><span style="display:block;height:100%;width:{{ d.pctW }};background:{{ d.barColor }}"></span></span>
+          <span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Mua {{ d.buyF }} · {{ d.order }} · hạn đến {{ d.expF }}</span>
+        </div>
+        <sc-if value="{{ d.expired }}" hint-placeholder-val="{{ false }}">
+          <div style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">Hết hạn bảo hành. KTV vẫn tới được, phí kiểm tra 150.000đ.</div>
+        </sc-if>
+        <div style="display:flex;gap:8px">
+          <div style="flex:1"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="{{ d.mainLevel }}" size="medium" full-width="{{ true }}" on-click="{{ d.main }}" hint-size="100%,44px">{{ d.mainLabel }}</x-import></div>
+          <sc-if value="{{ d.soon }}" hint-placeholder-val="{{ false }}"><div style="flex:1"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ d.ext }}" hint-size="100%,44px">Gia hạn</x-import></div></sc-if>
+        </div>
+      </div>
+    </sc-for>
+    </sc-if>
+
+
+    <sc-if value="{{ isVoucherPage }}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;align-items:center;gap:4px;margin-left:-8px">
+      <button onClick="{{ goHome }}" aria-label="Về tài khoản" style="width:44px;height:44px;border:0;background:transparent;border-radius:1000px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)" style-hover="background:var(--zen-bg-pale)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronLeft01Line" size="24" hint-size="24px,24px"></x-import></button>
+      <h1 style="margin:0;font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.6px">Kho Voucher</h1>
+    </div>
+    <sc-if value="{{ vLoading }}" hint-placeholder-val="{{ false }}">
+      <div aria-busy="true" aria-label="Đang tải Kho Voucher" style="display:flex;flex-direction:column;gap:12px">
+        <div style="height:112px;border-radius:16px;background:var(--zen-bg-subtle);animation:dmx-shimmer 1.4s ease infinite"></div>
+        <div style="height:112px;border-radius:16px;background:var(--zen-bg-subtle);animation:dmx-shimmer 1.4s ease infinite"></div>
+      </div>
+    </sc-if>
+    <sc-if value="{{ vHasList }}" hint-placeholder-val="{{ true }}">
+      <div data-id="voucher-list" style="display:flex;flex-direction:column;gap:12px">
+        <sc-for list="{{ vRows }}" as="v" hint-placeholder-count="3">
+          <div data-id="{{ v.dataId }}" style="background:var(--zen-bg);border-radius:16px;box-shadow:var(--zen-shadow-basic);display:flex;overflow:hidden">
+            <div style="flex:none;width:72px;display:flex;align-items:center;justify-content:center;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);box-shadow:inset -1px 0 0 var(--zen-border-pale)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconTicket01Line" size="28" hint-size="28px,28px"></x-import></div>
+            <div style="flex:1;min-width:0;padding:12px 14px;display:flex;flex-direction:column;gap:4px">
+              <div style="font-size:15px;line-height:20px;font-weight:600;text-wrap:pretty">{{ v.title }}</div>
+              <sc-if value="{{ v.hasDesc }}" hint-placeholder-val="{{ true }}"><div style="font-size:13px;line-height:18px;color:var(--zen-fg-base);text-wrap:pretty">{{ v.desc }}</div></sc-if>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:4px">
+                <span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Hạn sử dụng: {{ v.exp }}</span>
+                <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="xsmall" on-click="{{ v.use }}" hint-size="88px,32px">Dùng ngay</x-import>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </sc-if>
+    <sc-if value="{{ vEmpty }}" hint-placeholder-val="{{ false }}">
+      <div data-id="voucher-empty" style="background:var(--zen-bg);border-radius:16px;box-shadow:var(--zen-shadow-basic);padding:32px 20px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+        <span style="display:inline-flex;color:var(--zen-fg-light)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconTicket01Line" size="40" hint-size="40px,40px"></x-import></span>
+        <div style="font-size:16px;line-height:22px;font-weight:600">Bạn chưa có Mã giảm nào</div>
+        <div style="font-size:13px;line-height:18px;color:var(--zen-fg-base);text-wrap:pretty">Hãy tham gia lấy mã từ các trò chơi và chương trình của chúng tôi nhé</div>
+      </div>
+    </sc-if>
+    <sc-if value="{{ vError }}" hint-placeholder-val="{{ false }}">
+      <div data-id="voucher-error" role="alert" style="background:var(--zen-bg);border-radius:16px;box-shadow:var(--zen-shadow-basic);padding:32px 20px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center">
+        <span style="display:inline-flex;color:var(--zen-negative)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconAlertTriangleLine" size="32" hint-size="32px,32px"></x-import></span>
+        <div style="font-size:14px;line-height:20px;font-weight:500">{{ vErrText }}</div>
+      </div>
+    </sc-if>
+    </sc-if>
+
+    <sc-if value="{{ isBnplPage }}" hint-placeholder-val="{{ false }}">
+    <div style="display:flex;align-items:center;gap:4px;margin-left:-8px">
+      <button onClick="{{ goHome }}" aria-label="Về tài khoản" style="width:44px;height:44px;border:0;background:transparent;border-radius:1000px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)" style-hover="background:var(--zen-bg-pale)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronLeft01Line" size="24" hint-size="24px,24px"></x-import></button>
+      <h1 style="margin:0;font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.6px">Điểm trả chậm</h1>
+    </div>
+    <div data-id="bnpl-card" style="background:var(--zen-bg);border-radius:16px;padding:16px;box-shadow:var(--zen-shadow-basic);display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;gap:8px">
+        <span style="display:inline-flex;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconCreditCardLine" size="20" hint-size="20px,20px"></x-import></span>
+        <div style="flex:1;font-size:16px;line-height:22px;font-weight:600">{{ bnplCardTitle }}</div>
+        <sc-if value="{{ bnplResult }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="positive" background="subtle" size="small" hint-size="auto,24px">Đã xác thực CCCD</x-import></sc-if>
+      </div>
+
+      <sc-if value="{{ bnplIntro }}" hint-placeholder-val="{{ true }}">
+        <div style="font-size:14px;line-height:20px;color:var(--zen-fg-base)">Biết trước tỷ lệ được duyệt trả chậm trước khi đặt hàng. Nhập CCCD một lần, điểm đi theo tài khoản và hiện ở mọi sản phẩm, giỏ hàng, thanh toán.</div>
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ startBnpl }}" hint-size="100%,52px">Kiểm tra điểm trả chậm</x-import>
+        <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Mất khoảng 1 phút · chỉ cần số CCCD</div>
+      </sc-if>
+
+      <sc-if value="{{ bnplConsent }}" hint-placeholder-val="{{ false }}">
+        <div style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg-base)">BƯỚC 1/2 · ĐỒNG Ý SỬ DỤNG DỮ LIỆU</div>
+        <sc-for list="{{ consentRows }}" as="c" hint-placeholder-count="3">
+          <div style="display:flex;align-items:flex-start;gap:8px;border-radius:12px;background:var(--zen-bg-pale);padding:10px 12px">
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Checkbox" checked="{{ c.on }}" on-change="{{ c.toggle }}" aria-label="{{ c.label }}" hint-size="24px,24px"></x-import>
+            <div onClick="{{ c.toggle }}" style="flex:1;min-width:0;cursor:pointer">
+              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;line-height:18px;font-weight:600">{{ c.label }}<span style="font-size:11px;line-height:16px;font-weight:500;color:{{ c.tagColor }}">{{ c.tag }}</span></div>
+              <div style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">{{ c.note }}</div>
+            </div>
+          </div>
+        </sc-for>
+        <div style="display:flex;gap:8px">
+          <div style="flex:1"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="large" full-width="{{ true }}" on-click="{{ cancelBnpl }}" hint-size="100%,52px">Huỷ</x-import></div>
+          <div style="flex:2"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ toCccd }}" disabled="{{ consentBlocked }}" hint-size="100%,52px">Tiếp tục</x-import></div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ bnplCccd }}" hint-placeholder-val="{{ false }}">
+        <div style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg-base)">BƯỚC 2/2 · SỐ CĂN CƯỚC CÔNG DÂN</div>
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" size="large" label="Số CCCD (12 số)" value="{{ cccd }}" on-change="{{ setCccd }}" placeholder="0xx xxx xxx xxx" inputmode="numeric" invalid="{{ cccdInvalid }}" help-text="{{ cccdHelp }}" help-theme="{{ cccdHelpTheme }}" hint-size="100%,72px"></x-import>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button data-id="bnpl-sample-high" onClick="{{ sampleHigh }}" style="min-height:32px;border:0;border-radius:1000px;background:var(--zen-bg-pale);padding:0 12px;font:500 12px Inter,sans-serif;color:var(--zen-fg-base);cursor:pointer">CCCD mẫu · duyệt cao</button>
+          <button data-id="bnpl-sample-low" onClick="{{ sampleLow }}" style="min-height:32px;border:0;border-radius:1000px;background:var(--zen-bg-pale);padding:0 12px;font:500 12px Inter,sans-serif;color:var(--zen-fg-base);cursor:pointer">CCCD mẫu · duyệt thấp</button>
+        </div>
+        <div style="display:flex;gap:8px">
+          <div style="flex:1"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="large" full-width="{{ true }}" on-click="{{ backConsent }}" hint-size="100%,52px">Quay lại</x-import></div>
+          <div style="flex:2"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="large" full-width="{{ true }}" on-click="{{ runScore }}" disabled="{{ cccdBlocked }}" hint-size="100%,52px">Xem điểm của tôi</x-import></div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ bnplScoring }}" hint-placeholder-val="{{ false }}">
+        <div style="display:flex;flex-direction:column;align-items:center;gap:12px;padding:24px 0">
+          <span style="width:32px;height:32px;border-radius:1000px;border:3px solid var(--zen-bg-accent-subtle);border-top-color:var(--zen-brand);animation:dmx-spin 800ms linear infinite"></span>
+          <div style="font-size:14px;line-height:20px;font-weight:500">Đang đối chiếu với 3 nhà tài chính…</div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ bnplResult }}" hint-placeholder-val="{{ false }}">
+        <div data-id="bnpl-score" style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+          <div style="flex:1;min-width:0">
+            <div style="font-size:12px;line-height:16px;color:var(--zen-fg-base);white-space:nowrap">Điểm trả chậm của bạn</div>
+            <div style="display:flex;align-items:baseline;gap:4px"><span style="font-size:52px;line-height:56px;font-weight:600;letter-spacing:-3px;color:{{ rateColor }}">{{ scoreText }}</span><span style="font-size:14px;line-height:20px;color:var(--zen-fg-light)">/850</span></div>
+            <div style="font-size:13px;line-height:18px;font-weight:600">Tỷ lệ duyệt ước tính {{ rateText }}</div>
+          </div>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="{{ tierTheme }}" background="subtle" size="medium" hint-size="auto,28px">{{ tierLabel }}</x-import>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px">
+            <sc-for list="{{ tierBar }}" as="t" hint-placeholder-count="4"><div style="height:8px;border-radius:1000px;background:{{ t.bg }}"></div></sc-for>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;font-size:11px;line-height:14px;color:var(--zen-fg-light)">
+            <sc-for list="{{ tierBar }}" as="t" hint-placeholder-count="4"><span>{{ t.label }}</span></sc-for>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px;border-radius:12px;background:var(--zen-bg-pale);padding:10px 12px">
+          <sc-for list="{{ scoreRows }}" as="r" hint-placeholder-count="4">
+            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:13px;line-height:20px"><span style="color:var(--zen-fg-base)">{{ r.label }}</span><span style="font-weight:600;text-align:right">{{ r.value }}</span></div>
+          </sc-for>
+        </div>
+        <div data-id="bnpl-history" style="display:flex;flex-direction:column;gap:8px">
+          <div style="font-size:14px;line-height:20px;font-weight:600">Lịch sử điểm 3 tháng</div>
+          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end">
+            <sc-for list="{{ historyRows }}" as="hr" hint-placeholder-count="3">
+              <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+                <span style="font-size:13px;line-height:18px;font-weight:600">{{ hr.score }}</span>
+                <div style="width:100%;height:64px;display:flex;align-items:flex-end;border-radius:8px;background:var(--zen-bg-pale);overflow:hidden"><div style="width:100%;height:{{ hr.height }};border-radius:8px;background:{{ hr.color }}"></div></div>
+                <span style="font-size:11px;line-height:14px;color:var(--zen-fg-light)">{{ hr.month }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="font-size:14px;line-height:20px;font-weight:600">Vì sao có điểm này</div>
+          <sc-for list="{{ factorRows }}" as="f" hint-placeholder-count="3">
+            <div style="display:flex;align-items:flex-start;gap:8px;font-size:13px;line-height:18px">
+              <span style="display:inline-flex;flex:none;color:{{ f.color }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ f.icon }}" size="18" hint-size="18px,18px"></x-import></span><span>{{ f.text }}</span>
+            </div>
+          </sc-for>
+        </div>
+        <sc-if value="{{ hasTip }}" hint-placeholder-val="{{ false }}">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.InlineMessage" theme="info" size="small" hint-size="100%,20px">{{ tipText }}</x-import>
+        </sc-if>
+        <div style="display:flex;gap:8px">
+          <div style="flex:1"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ refreshBnpl }}" hint-size="100%,44px">Làm mới điểm</x-import></div>
+          <div style="flex:1"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ clearBnpl }}" hint-size="100%,44px">Xoá CCCD và điểm</x-import></div>
+        </div>
+        <div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Điểm chỉ để tham khảo. Nhà tài chính quyết định cuối cùng khi bạn đặt hàng trả chậm.</div>
+      </sc-if>
+    </div>
+    </sc-if>
+
+    <!-- QC 2026-11-12 (#25, PO "Sổ địa chỉ tại chỗ này là 1 trang mới /tai-khoan/so-dia-chi"): trang con Sổ địa chỉ — cùng kiểu Kho Voucher (nút quay lại + tiêu đề).
+         Dữ liệu dùng lại cart-data.js (CUSTOMER + ADDRESSES — DỰNG, chung với Thanh toán); "Mặc định" = địa chỉ đang chọn ở Thanh toán (draft.addressId) -->
+    <sc-if value="{{ isAddressPage }}" hint-placeholder-val="{{ false }}">
+    <div data-id="address-book-header" style="display:flex;align-items:center;gap:4px;margin-left:-8px">
+      <button type="button" data-id="address-book-back" onClick="{{ goHome }}" aria-label="Về tài khoản" style="width:44px;height:44px;border:0;background:transparent;border-radius:1000px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#333333" style-hover="background:#F2F4F7"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronLeft01Line" size="24" hint-size="24px,24px"></x-import></button>
+      <h1 data-id="address-book-title" style="margin:0;font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.6px;color:#333333">Sổ địa chỉ</h1>
+    </div>
+    <div data-id="address-book-list" style="display:flex;flex-direction:column;gap:12px">
+      <sc-for list="{{ addrRows }}" as="ad" hint-placeholder-count="3">
+        <div data-id="{{ ad.dataId }}" style="{{ ad.style }}">
+          <div style="display:flex;align-items:center;gap:8px">
+            <span style="flex:none;display:inline-flex;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconMarkerPin01Line" size="18" hint-size="18px,18px"></x-import></span>
+            <span data-id="{{ ad.labelId }}" style="flex:1;min-width:0;font-size:15px;line-height:20px;font-weight:600;color:#333333">{{ ad.label }}</span>
+            <sc-if value="{{ ad.isDefault }}" hint-placeholder-val="{{ false }}"><span data-id="{{ ad.badgeId }}" style="flex:none;padding:2px 8px;border-radius:4px;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);font-size:12px;line-height:16px;font-weight:600">Mặc định</span></sc-if>
+          </div>
+          <div data-id="{{ ad.contactId }}" style="font-size:14px;line-height:20px;color:#333333">{{ ad.contact }}</div>
+          <div data-id="{{ ad.textId }}" style="font-size:13px;line-height:18px;color:#475467">{{ ad.text }}</div>
+        </div>
+      </sc-for>
+    </div>
+    <button type="button" data-id="address-book-add" onClick="{{ addAddress }}" style="display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:48px;padding:0 16px;border:0;border-radius:1000px;background:#FFFFFF;box-shadow:inset 0 0 0 1px var(--zen-brand);color:var(--zen-fg-accent);font:600 15px/20px Inter,sans-serif;cursor:pointer" style-hover="background:var(--zen-bg-accent-subtle)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconPlusLine" size="20" hint-size="20px,20px"></x-import>Thêm địa chỉ mới</button>
+    </sc-if>
+
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  // 2026-11-30: đăng nhập theo BRD Đăng nhập v0.1 to-be (PO chốt Q1) — luật chung với DS DMX-DS-new src/data/coreflow/auth.ts
+  LG = { LEN: 6 /* BR-LGN-10 THẬT */, RESEND: 60 /* BR-LGN-13 THẬT */, MAX_WRONG: 5 /* BR-LGN-17 TẠM — chờ PO Q3 */, CODE: '123456' /* DỰNG — không gửi OTP thật */ };
+  state = { step: null, phone: '', phoneErr: '', otp: '', wrong: 0, otpFocus: false, sentAt: '', remember: true, busy: false, left: 0,
+
+    bnplStep: null, consents: { credit: false, store: false, offer: false }, cccd: '',
+    others: [{ id: 'win', name: 'Chrome · Windows', note: 'Dùng lần cuối 12/09/2026 · TP. Hồ Chí Minh' }] };
+  componentWillUnmount() { clearTimeout(this.t); clearTimeout(this.vt); clearInterval(this.cd); }
+  // 2026-11-30: đổi bước đăng nhập → cuộn về đầu trang (mobile: bước mới ngắn hơn, không thì khách thấy nửa dưới thẻ)
+  componentDidUpdate(_, prev) { if (this.props.mode !== 'popup' && prev && prev.step !== this.state.step) try { window.scrollTo(0, 0); } catch (e) {}
+    if (this.props.mode === 'popup' && this._popStep !== this.state.step) { this._popStep = this.state.step; const f = this.props.app.auth.loginPopTitle; if (f) f(this.state.step === 'otp' ? 'Nhập mã xác thực' : 'Đăng nhập'); } } // QC 2026-11-30 (đợt 16 #2): tiêu đề popup theo bước (runtime chỉ truyền prevProps → tự nhớ bước cũ)
+  // Điểm trả chậm là trang con của Tài khoản; link cũ ?bnpl=1 (PDP, Trợ lý) cũng mở thẳng trang con
+  onBnpl() { const r = this.props.app.route || {}; return (r.params || [])[0] === 'tra-cham' || (r.query || {}).bnpl === '1'; }
+  onVoucher() { const r = this.props.app.route || {}; return (r.params || [])[0] === 'ma-giam-gia-cua-ban'; }
+  // QC 2026-11-12 (#25): trang con Sổ địa chỉ
+  onAddress() { const r = this.props.app.route || {}; return (r.params || [])[0] === 'so-dia-chi'; }
+  // Sổ địa chỉ — DỰNG: dùng lại cart-data.js (CUSTOMER + ADDRESSES, chung với Thanh toán). "Mặc định" = địa chỉ đang chọn ở Thanh toán (draft.addressId, mặc định a1)
+  addrRows() {
+    const cart = this.props.app.cart, C = cart && cart.C; if (!C || !C.ADDRESSES) return [];
+    const cus = C.CUSTOMER || {}, def = (cart.draft && cart.draft.addressId) || 'a1';
+    return C.ADDRESSES.map((a) => { const isDefault = a.id === def, base = 'address-item-' + a.id;
+      return { dataId: base, labelId: base + '-label', badgeId: base + '-default', contactId: base + '-contact', textId: base + '-text',
+        label: a.label, text: a.text, contact: (cus.name || '') + ' · ' + (cus.phone || ''), isDefault,
+        style: 'background:#FFFFFF;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px;box-shadow:' + (isDefault ? 'inset 0 0 0 1px var(--zen-brand)' : 'inset 0 0 0 1px #EAECF0') }; })
+      .sort((x, y) => (y.isDefault ? 1 : 0) - (x.isDefault ? 1 : 0)); // địa chỉ mặc định lên đầu
+  }
+  // Kho Voucher (as-is BRD v0.1) — mô phỏng GET HomeV2/GetMyVoucher; thứ tự giữ nguyên như API trả, không nhóm theo trạng thái.
+  // Voucher cuối cố ý thiếu subTitle / expiredDate / webLink để thấy giá trị mặc định (AC-03.4).
+  VOUCHERS = [
+    // QC 2026-11-05 (DỰNG — PO yêu cầu): 3 phiếu theo mức đơn, trùng ví phiếu PDP / giỏ (promo-data.js › WALLET giam500k · giam1tr · giam3tr)
+    { subTitle: 'Giảm 500.000đ', mainTitle: 'Áp dụng cho đơn từ 5.000.000đ', expiredDate: '2026-12-31T23:59:00', webLink: '#/home' },
+    { subTitle: 'Giảm 1.000.000đ', mainTitle: 'Áp dụng cho đơn từ 10.000.000đ', expiredDate: '2026-12-31T23:59:00', webLink: '#/home' },
+    { subTitle: 'Giảm 3.000.000đ', mainTitle: 'Áp dụng cho đơn từ 15.000.000đ', expiredDate: '2026-12-31T23:59:00', webLink: '#/home' },
+    { subTitle: 'Giảm 500.000đ', mainTitle: 'Áp dụng cho máy lạnh từ 10.000.000đ, mua online', expiredDate: '2026-10-31T23:59:00', webLink: '#/explore/may-lanh' },
+    { subTitle: 'Giảm 5% tối đa 300.000đ', mainTitle: 'Áp dụng cho tivi, đơn từ 5.000.000đ', expiredDate: '2026-10-12T23:59:00', webLink: '#/explore/tivi' },
+    { subTitle: 'Phiếu mua hàng 200.000đ', mainTitle: 'Dùng cho mọi đơn online từ 2.000.000đ', expiredDate: '2026-11-15T23:59:00', webLink: '#/home' },
+    { subTitle: '', mainTitle: 'Ưu đãi từ chương trình Ngày hội voucher', expiredDate: '', webLink: '' },
+  ];
+  setVScn(v) { clearTimeout(this.vt); this.setState({ vScn: v, vLoading: true }); this.vt = setTimeout(() => this.setState({ vLoading: false }), 500); }
+  onWarranty() { const r = this.props.app.route || {}; return (r.params || [])[0] === 'bao-hanh'; }
+  // F44 Sổ bảo hành — dữ liệu giả lập, cùng bộ 3 thiết bị với dmx/F44 So bao hanh.dc.html; mốc "hôm nay" cố định 26/09/2026
+  warrantyRows() {
+    const app = this.props.app, T = new Date(2026, 8, 26).getTime(), D = 864e5;
+    const addM = (t, m) => { const d = new Date(t); d.setMonth(d.getMonth() + m); return d.getTime(); };
+    return [
+      { id: 'd1', name: 'Máy lạnh Daikin Inverter 1.5 HP ATKB35YVMV', img: 'https://cdn.tgdd.vn/2026/09/timerseo/322937.jpg', buy: new Date(2026, 2, 12).getTime(), months: 24, order: '#DMX26031158' },
+      { id: 'd2', name: 'Smart Tivi Neo QLED Samsung AI 4K 55 inch QA55QN80F', img: 'https://cdn.tgdd.vn/2026/09/timerseo/337187-600x600-2.jpg', buy: new Date(2025, 9, 20).getTime(), months: 12, order: '#DMX25102047' },
+      { id: 'd3', name: 'Máy lạnh Panasonic Inverter 1.5 HP CU/CS-PU12AKH-8', img: 'https://cdn.tgdd.vn/2026/09/timerseo/321383.jpg', buy: new Date(2024, 4, 8).getTime(), months: 12, order: '#DMX24050533' },
+    ].map((x) => {
+      const exp = addM(x.buy, x.months), days = Math.ceil((exp - T) / D), st = days < 0 ? 'exp' : days <= 30 ? 'soon' : 'ok';
+      const pct = Math.max(0, Math.min(100, Math.round((T - x.buy) / (exp - x.buy) * 100)));
+      return { ...x, dataId: 'warranty-' + x.id, expF: this.fmtDate(exp), buyF: this.fmtDate(x.buy), pctW: pct + '%',
+        remain: days < 0 ? 'hết hạn ' + Math.max(1, Math.round(-days / 30)) + ' tháng trước' : days <= 45 ? 'còn ' + days + ' ngày' : 'còn ' + Math.round(days / 30) + ' tháng',
+        theme: st === 'ok' ? 'positive' : st === 'soon' ? 'warning' : 'neutral', stLabel: st === 'ok' ? 'Còn hạn' : st === 'soon' ? 'Sắp hết hạn' : 'Hết hạn',
+        barColor: st === 'ok' ? 'var(--zen-positive)' : st === 'soon' ? 'var(--zen-warning)' : '#98A2B3',
+        soon: st === 'soon', expired: st === 'exp', mainLevel: st === 'exp' ? 'secondary' : 'primary', mainLabel: st === 'exp' ? 'Đặt sửa có phí' : 'Đặt lịch bảo hành',
+        main: () => { this.track('warranty_booking_open', { device: x.id, paid: st === 'exp' }); app.toast('Luồng đặt lịch KTV đang dựng ở F44 · Sổ bảo hành'); },
+        ext: () => { this.track('warranty_extend_open', { device: x.id }); app.toast('Gói gia hạn +12 tháng · 590.000đ (mô phỏng)'); } };
+    });
+  }
+  // QC 2026-11-10: nhóm trạng thái cho bộ lọc đơn hàng
+  ORDER_GROUPS = { all: null, processing: ['pending', 'confirmed', 'packing'], shipping: ['shipped', 'delivering'], delivered: ['delivered'], cancelled: ['cancelled'] };
+  orderTabs() {
+    const M = this.state.OM, all = M ? M.loadOrders() : [], cur = this.state.ordTab || 'all';
+    return [['all', 'Tất cả'], ['processing', 'Đang xử lý'], ['shipping', 'Đang giao'], ['delivered', 'Đã giao'], ['cancelled', 'Đã hủy']].map(([k, label]) => {
+      const G = this.ORDER_GROUPS[k], n = all.filter((o) => !G || G.includes(o.status)).length, on = k === cur;
+      return { id: 'profile-orders-filter-' + k, label: label + ' (' + n + ')', on: on ? 'true' : 'false', pick: () => this.setState({ ordTab: k }),
+        style: 'flex:none;height:32px;padding:0 12px;border:0;border-radius:1000px;font:500 13px/18px Inter,sans-serif;white-space:nowrap;cursor:pointer;'
+          + (on ? 'background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);box-shadow:inset 0 0 0 1px var(--zen-brand)' : 'background:#FFFFFF;color:#344054;box-shadow:inset 0 0 0 1px #D0D5DD') }; });
+  }
+  orderRows() {
+    const M = this.state.OM, app = this.props.app; if (!M) return [];
+    const now = Date.now(), opt = { limit: 1, lockHours: 4 };
+    const G = this.ORDER_GROUPS[this.state.ordTab || 'all'];
+    return M.loadOrders().filter((o) => !G || G.includes(o.status)).map((o) => { const st = M.STATUS[o.status], e = M.eligibility(o, now, opt);
+      const hint = e.can ? 'Sửa được đến ' + M.hm(e.deadline) + ' ' + M.dd(e.deadline) : ({ shipped: 'Đã xuất kho · chỉ xem', delivering: 'Đang giao · chỉ xem', delivered: 'Đã giao · có trong Sổ bảo hành', limit: 'Đã dùng lượt sửa', time: 'Sắp giao · hết hạn sửa', cancelled: 'Đơn đã hủy' }[e.kind] || '');
+      return { id: 'profile-order-' + o.code, code: o.code, date: M.dd(o.placedAt), status: st.label, theme: st.theme, total: M.fmt(M.total(o)), img: o.items[0].img || '',
+        title: o.items[0].name + (o.items.length > 1 ? ' + ' + (o.items.length - 1) + ' sản phẩm' : ''), hint,
+        hintIcon: e.can ? 'IconEdit02Line' : 'IconLock01Line', hintColor: e.can ? 'var(--zen-fg-accent)' : 'var(--zen-fg-light)', open: () => app.go('#/don-hang/' + o.code) }; });
+  }
+  startCount() { clearInterval(this.cd); this.setState({ left: this.LG.RESEND }); this.cd = setInterval(() => { const l = this.state.left - 1; this.setState({ left: Math.max(0, l) }); if (l <= 0) clearInterval(this.cd); }, 1000); }
+  track(event, p) { try { (window.dataLayer = window.dataLayer || []).push({ event, ...(p || {}) }); console.info('[GA4]', event, p || {}); } catch (e) {} }
+  digits(v) { return String(v || '').replace(/\D/g, ''); }
+  fmtDate(ts) { const d = new Date(ts); return String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0') + '/' + d.getFullYear(); }
+
+  // Demo chấm điểm: CCCD kết thúc 000 → hồ sơ yếu; còn lại → tốt. Không gọi nhà tài chính thật.
+  score(cccd) {
+    const low = /000$/.test(cccd), sum = cccd.split('').reduce((a, b) => a + Number(b), 0);
+    const rate = low ? 41 : 78 + (sum % 12);
+    const score = 300 + Math.round(rate / 100 * 550);
+    const tier = score >= 740 ? 3 : score >= 670 ? 2 : score >= 580 ? 1 : 0;
+    return {
+      rate, tier, limit: [5e6, 12e6, 25e6, 40e6][tier], minDown: [40, 20, 0, 0][tier],
+      providers: [['Home Credit', Math.min(97, rate + 5)], ['FE Credit', rate], ['HD Saison', Math.max(10, rate - 12)]],
+      factors: low
+        ? [[-1, 'Có khoản vay đang quá hạn tại tổ chức khác'], [-1, 'CCCD mới xác thực, chưa có lịch sử mua tại ' + window.dmxBrand.short], [1, 'Số điện thoại chính chủ']]
+        : [[1, '3 đơn đã mua tại ' + window.dmxBrand.short + ', thanh toán đủ'], [1, 'Số điện thoại chính chủ, dùng trên 2 năm'], [-1, 'Chưa có khoản trả chậm nào đã tất toán']],
+      tip: low ? 'Trả trước từ 40% hoặc chọn Home Credit để tăng khả năng được duyệt.' : '',
+      cccdMask: '••• ••• ••• ' + cccd.slice(-3), at: Date.now(), low, score,
+    };
+  }
+
+  componentDidMount() {
+    const app = this.props.app;
+    import(new URL('./order-edit-data.js', location.href).href).then((OM) => this.setState({ OM })).catch((e) => console.error('order-edit-data', e));
+    if (app.route.query.bnpl === '1' && app.auth.on && !app.auth.bnpl) this.setState({ bnplStep: 'consent' });
+    if (app.route.query.lg) this.demoInit(app.route.query.lg);
+  }
+
+  // BR-LGN-02/03 — to-be: câu lỗi nói đúng chỗ sai (BRD mục 7, vấn đề [1]). '' = hợp lệ
+  phoneErrOf(d) {
+    if (!d) return 'Vui lòng nhập số điện thoại';
+    if (d[0] !== '0') return 'Số điện thoại phải bắt đầu bằng số 0';
+    if (d.length < 10) return 'Số điện thoại cần đủ 10 số (đang có ' + d.length + ')';
+    if (!/^0[2-9]\d{8}$/.test(d)) return 'Đầu số không đúng, vui lòng kiểm tra lại';
+    return '';
+  }
+  // Style DS (DMX-DS-new › LoginForm / FormField / Button lg scaled) quy ra inline — prototype không nạp Tailwind DS
+  lgStyles() {
+    const btn = 'align-self:stretch;height:48px;border:0;border-radius:12px;display:flex;align-items:center;justify-content:center;font:600 14px/20px Inter,sans-serif;';
+    return { h1: 'margin:0;text-align:center;font:600 20px/28px Inter,sans-serif;color:#1D2939', sub: 'margin:0;text-align:center;font:400 14px/20px Inter,sans-serif;color:#344054',
+      label: 'font:500 14px/20px Inter,sans-serif;color:#333333', hint: 'margin:0;font:400 12px/18px Inter,sans-serif;color:#667085',
+      err: 'margin:0;display:flex;align-items:flex-start;gap:4px;font:400 14px/20px Inter,sans-serif;color:#D92D20',
+      input: 'flex:1;min-width:0;height:100%;border:0;outline:none;background:transparent;padding:0;font:400 16px/24px Inter,sans-serif;color:#333333',
+      clear: 'width:32px;height:32px;flex:none;border:0;border-radius:1000px;background:transparent;padding:0;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#667085',
+      btnOn: btn + 'background:var(--zen-brand);color:#FFFFFF;cursor:pointer', btnOff: btn + 'background:#FFFFFF;color:#667085;font-weight:400;box-shadow:inset 0 0 0 1px #EAECF0;cursor:default',
+      link: 'border:0;background:transparent;padding:0;font:600 14px/20px Inter,sans-serif;color:var(--zen-fg-accent);cursor:pointer',
+      consent: 'margin:0;text-align:center;font:400 12px/18px Inter,sans-serif;color:#667085',
+      demo: 'align-self:center;flex:none;white-space:nowrap;border:0;border-radius:1000px;background:#F2F4F7;padding:4px 12px;font:500 12px/18px Inter,sans-serif;color:#667085;cursor:pointer' };
+  }
+  lgBox(err) { return 'display:flex;align-items:center;gap:8px;height:48px;box-sizing:border-box;padding:0 4px 0 12px;border-radius:8px;background:#FFFFFF;box-shadow:inset 0 0 0 1px ' + (err ? '#FDA29B' : '#98A2B3'); }
+  hm(t) { const d = new Date(t); return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
+  // alive = mã cũ của SĐT còn hạn ở phiên khác (BR-LGN-18) → to-be mở thẳng ô nhập mã, không gửi mã mới (đề xuất 8)
+  sendOtpNow(expired, alive) {
+    const err = this.phoneErrOf(this.digits(this.state.phone));
+    if (err) return this.setState({ phoneErr: err });
+    this.track('login_otp_request', { expired_device: expired, alive: !!alive });
+    if (alive) { clearInterval(this.cd); return this.setState({ step: 'otp', otp: '', wrong: 0, left: 0, sentAt: this.hm(Date.now() - 2 * 6e4) }); }
+    this.setState({ step: 'otp', otp: '', wrong: 0, sentAt: '' }); this.startCount();
+  }
+  // Đích khi không có callback: vào từ #/dang-nhap → Trang chủ (BR-LGN-30); từ #/tai-khoan → ở lại Tài khoản (finishLogin mặc định)
+  loginTo() { const app = this.props.app; return app.route.name === 'dang-nhap' ? '#/home' : undefined; }
+  verifyNow(otp) {
+    const a = this.props.app.auth, s = this.state, L = this.LG;
+    if (otp.length !== L.LEN || s.busy || s.wrong >= L.MAX_WRONG) return;
+    if (otp !== L.CODE) { this.track('login_otp_fail', { wrong: s.wrong + 1 }); return this.setState({ wrong: s.wrong + 1, otp: '' }); } // ô tự xoá
+    this.setState({ busy: true }); this.track('login_otp_success', { remember: s.remember });
+    this.t = setTimeout(() => { clearInterval(this.cd);
+      this.setState({ busy: false, step: null }); a.finishLogin({ via: 'otp', remember: s.remember, to: this.loginTo() }); }, 600);
+  }
+  // Mở thẳng 1 trạng thái cho Flow viewer: #/dang-nhap?lg=phone|phone-why|phone-error|otp|otp-alive|otp-error|otp-locked|otp-resend — DỰNG
+  demoInit(lg) {
+    const P = '0912345678';
+    const S = { phone: { step: 'phone' }, 'phone-why': { step: 'phone' }, 'phone-error': { step: 'phone', phone: '091234', phoneErr: this.phoneErrOf('091234') },
+      otp: { step: 'otp', phone: P, otp: '12', _count: 1 }, 'otp-alive': { step: 'otp', phone: P, sentAt: this.hm(Date.now() - 2 * 6e4) },
+      'otp-error': { step: 'otp', phone: P, wrong: 1, _count: 1 }, 'otp-locked': { step: 'otp', phone: P, wrong: this.LG.MAX_WRONG },
+      'otp-resend': { step: 'otp', phone: P } }[lg];
+    if (!S) return; const { _count, ...st } = S; this.setState(st); if (_count) this.startCount();
+  }
+  renderVals() {
+    const app = this.props.app, a = app.auth, s = this.state, D = app.D, now = Date.now();
+    const q = app.route.query || {}, isLogin = this.props.mode !== 'profile', inPop = this.props.mode === 'popup' /* QC 2026-11-30 (đợt 13 #1): thẻ đăng nhập nhúng trong popup Core Flow */, lgD = isLogin && !!app.isDesktop && !inPop;
+    const dev = a.device, valid = !!(dev && dev.trusted && dev.until > now), expired = !!(dev && dev.trusted && dev.until <= now);
+    const step = s.step || (valid ? 'onetap' : 'phone');
+    const ph = this.digits(s.phone), otp = this.digits(s.otp), LG = this.LG, isTgdd = !!(window.dmxBrand && window.dmxBrand.id === 'tgdd');
+    const whyMap = { voucher: 'Đăng nhập để dùng Phiếu mua hàng. Xong sẽ quay lại đúng trang bạn đang xem, giữ nguyên lựa chọn.', bnpl: 'Đăng nhập để kiểm tra điểm trả chậm của bạn.', install: 'Đăng nhập để lọc máy lắp được trong hôm nay tại địa chỉ của bạn. Xong sẽ quay lại danh sách với bộ lọc đã bật.' /* QC 2026-11-09 */,
+      /* 2026-11-30 (BRD Đăng nhập đề xuất 5 — lời mời gắn lợi ích theo điểm vào E3 · E4 · E5, DỰNG) */ vip: 'Đăng nhập để dùng 1.250 điểm Quà Tặng VIP cho đơn này.', fill: 'Đăng nhập để tự điền tên, địa chỉ đã dùng ở đơn trước.', orders: 'Đăng nhập để xem lịch sử mua hàng. Xong sẽ mở thẳng trang đơn hàng.' };
+    const whyKey = inPop ? this.props.why : q.why, why = whyKey ? whyMap[whyKey] || '' : '';
+    const b = a.bnpl, bStep = s.bnplStep || (b ? 'result' : 'intro');
+    const cc = this.digits(s.cccd), cccdOk = /^0\d{11}$/.test(cc);
+    const setC = (k) => () => this.setState({ consents: { ...s.consents, [k]: !s.consents[k] } });
+    const tierTheme = ['negative', 'warning', 'positive', 'positive'], tierColor = ['var(--zen-negative)', 'var(--zen-warning)', 'var(--zen-positive)', 'var(--zen-positive)'];
+    const tierNames = ['Thấp <580', 'TB 580+', 'Tốt 670+', 'Rất tốt 740+'], tierShort = ['Thấp', 'Trung bình', 'Tốt', 'Rất tốt'];
+    const fmt = (n) => D ? D.fmt(n) : n.toLocaleString('vi-VN') + 'đ';
+
+    return { B: window.dmxBrand, /* 2026-11-25: lớp thương hiệu (brand.js) — template đọc {{ B.name }}… */
+      // QC 2026-11-12 (#20): profile bỏ padding root (header xanh tràn mép · body tự có lề 8px) — đăng nhập giữ như cũ
+      rootStyle: inPop ? 'font-family:Inter,sans-serif;color:var(--zen-fg);display:flex;flex-direction:column' : 'max-width:' + (lgD ? 1200 : 640) + 'px;margin:0 auto;font-family:Inter,sans-serif;color:var(--zen-fg);display:flex;flex-direction:column;' + (lgD ? 'padding:86px 0;gap:16px' /* QC 2026-11-30: live main py 20 + khung my 66 */ : isLogin ? 'padding:12px 8px 40px;gap:16px' : 'padding:0 0 40px;gap:0'),
+      // QC 2026-11-30: Đăng nhập desktop pixel theo dienmayxanh.com/dang-nhap (số đo THẬT 30/11 ở 1440)
+      // 2026-11-30: mascot theo site — THẬT, ảnh login_mascot trên CDN của 2 site (kiểm 200 ngày 30/11). Mobile ĐMX giữ ảnh kho cũ
+      lgDesk: lgD, lgMob: !lgD, lgDome: !lgD && !inPop, lgShowTitle: !inPop, popArt: inPop, /* QC 2026-11-30 (đợt 15 #2) */ lgMascot: isTgdd ? 'https://cdnv2-tmdt.tgdd.vn/webmwg/production-fe/tmdt-tgdd/public/static/images/login_mascot.png' : 'https://cdnv2-tmdt.tgdd.vn/webmwg/production-fe/tmdt-dmx/public/static/images/login_mascot.png',
+      lgMascotMob: isTgdd ? 'https://cdnv2-tmdt.tgdd.vn/webmwg/production-fe/tmdt-tgdd/public/static/images/login_mascot.png' : '/assets/8f559d1f9f3ff330-240.webp',
+      loginStyle: 'position:relative;display:flex;' + (lgD ? 'flex-direction:row;align-items:center;justify-content:center;gap:50px;padding-right:24px' /* live: lề trái 148 · phải 172 */ : 'flex-direction:column;gap:16px'),
+      // Thẻ = DS LoginForm (bo 12, đệm 12 mobile · 16/24 desktop) trong vỏ QC 2026-11-30 (desktop rộng 450, min-h 300, không bóng · mobile bóng nhẹ)
+      lgCard: inPop ? 'display:flex;flex-direction:column;gap:16px;align-items:center;padding:0 0 8px' : (lgD ? 'position:relative;flex:none;width:450px;min-height:300px;box-sizing:border-box;padding:16px 24px;background:#FFFFFF;border-radius:12px;justify-content:center' : 'position:relative;background:#FFFFFF;border-radius:12px;box-shadow:0px 0px 16px 0px rgba(0,0,0,0.11);padding:12px') + ';display:flex;flex-direction:column;gap:16px;align-items:center',
+      lgInner: 'align-self:stretch;display:flex;flex-direction:column;gap:16px',
+      lgS: this.lgStyles(),
+      title: isLogin ? 'Đăng nhập' : 'Tài khoản',
+      back: () => app.back(),
+      isLogin, isProfile: !isLogin, showProfileHead: !isLogin && !this.onVoucher() && !this.onAddress() /* QC 2026-11-12: Sổ địa chỉ như Kho Voucher — không header hồ sơ */, goOrders: () => app.go('#/don-hang'),
+      isHome: !isLogin && !this.onBnpl() && !this.onWarranty() && !this.onVoucher() && !this.onAddress(), isAddressPage: !isLogin && this.onAddress(), addrRows: this.addrRows(),
+      addAddress: () => app.toast && app.toast('Thêm địa chỉ mới (mô phỏng) — chưa có form riêng'), isVoucherPage: !isLogin && this.onVoucher(), showBnplMenu: false, // tạm ẩn để chụp wireframe
+      ...(() => { const scn = s.vScn || 'data', load = !!s.vLoading, list = scn === 'data' ? this.VOUCHERS : [];
+        // Số đếm header lấy từ API khác (GetCustomerGiftAvailable) — demo dùng cùng số voucher khả dụng; 0 thì ẩn, >9 hiện 9+
+        const cnt = this.VOUCHERS.length;
+        const chip = 'min-height:28px;padding:0 10px;border-radius:1000px;font:500 12px/16px Inter,sans-serif;cursor:pointer;border:0;';
+        return { goVoucher: () => app.go('#/tai-khoan/ma-giam-gia-cua-ban'), vCountShow: cnt > 0, vCountText: cnt > 9 ? '9+' : String(cnt), vCountAria: cnt + ' voucher khả dụng',
+          vLoading: load, vHasList: !load && list.length > 0, vEmpty: !load && scn === 'empty', vError: !load && (scn === 'err' || scn === 'net'),
+          vErrText: scn === 'net' ? 'Không thể kết nối đến máy chủ, vui lòng thử lại sau.' : 'Có lỗi xảy ra khi tải dữ liệu.',
+          vScnRows: [['data', 'Có voucher'], ['empty', 'Kho trống'], ['err', 'isSuccessful=false'], ['net', 'Lỗi kết nối']].map(([id, label]) => ({ label, on: scn === id, pick: () => this.setVScn(id),
+            style: chip + (scn === id ? 'background:var(--zen-bg-solid);color:#FFFFFF' : 'background:var(--zen-bg-pale);color:var(--zen-fg-base)') })),
+          vRows: list.map((v, i) => { const d = v.expiredDate ? new Date(v.expiredDate) : null;
+            return { dataId: 'voucher-item-' + (i + 1), title: v.subTitle || 'Giảm giá', desc: v.mainTitle || '', hasDesc: !!v.mainTitle,
+              exp: d && !isNaN(d) ? this.fmtDate(d.getTime()) : '--/--/----', use: () => app.go(v.webLink || '#/home') }; }) }; })(),
+ isBnplPage: !isLogin && this.onBnpl(), isWarrantyPage: !isLogin && this.onWarranty(),
+      goWarranty: () => { this.track('warranty_lookup', { source: 'account' }); app.go('#/tai-khoan/bao-hanh'); }, warrantySub: '3 thiết bị · 1 sắp hết hạn', warrantyRows: this.warrantyRows(),
+      goBnpl: () => app.go('#/tai-khoan/tra-cham'), goHome: () => app.go('#/tai-khoan'), ordersLoading: !s.OM, orderRows: this.orderRows(), orderTabs: this.orderTabs(), ordersEmpty: !!s.OM && this.orderRows().length === 0, goAddress: () => app.go('#/tai-khoan/so-dia-chi') /* QC 2026-11-12 (#25): trang Sổ địa chỉ (trước: popup chọn khu vực) */, addrText: 'Giao đến: ' + (app.region && app.region.label ? app.region.label : 'TP. Hồ Chí Minh'), vipText: '1.250', goVip: () => app.toast && app.toast('Bạn đang có 1.250 điểm Quà Tặng VIP (QTV)') /* DỰNG — cùng số menu header */, goInfo: () => app.toast && app.toast('Thông tin cá nhân (mô phỏng) — chưa có trang riêng'),
+      bnplCardTitle: b ? 'Kết quả của bạn' : 'Kiểm tra khả năng được duyệt', bnplMenuSub: b ? 'Tỷ lệ duyệt ước tính ' + b.rate + '%' : 'Biết trước khả năng được duyệt · chưa kiểm tra', hasWhy: !!why, whyInline: !!why && !inPop /* QC 2026-11-30 (đợt 15 #2): popup thay câu lời mời bằng illustration */, whyText: why,
+      stepOneTap: step === 'onetap', stepPhone: step === 'phone', stepOtp: step === 'otp', expired: expired && step === 'phone',
+      phoneMasked: '0912 ••• 678', untilText: dev ? this.fmtDate(dev.until) : '',
+      busy: s.busy, oneTapLabel: s.busy ? 'Đang đăng nhập…' : 'Tiếp tục',
+      oneTap: () => { this.setState({ busy: true }); this.track('login_one_tap', { source: q.why || 'profile' });
+        this.t = setTimeout(() => { this.setState({ busy: false }); a.finishLogin({ via: 'onetap', to: this.loginTo() }); }, 600); },
+      usePhone: () => { clearInterval(this.cd); this.setState({ step: 'phone', otp: '', wrong: 0, sentAt: '', left: 0 }); },
+      // Bước 1 — ô SĐT chỉ nhận số, tối đa 10 (sửa lệch BR-LGN-04), hiện nhóm 4-3-3; kiểm lỗi khi bấm Tiếp tục (BR-LGN-05)
+      phoneShown: ph.replace(/^(\d{4})(\d{1,3})?(\d{1,3})?$/, (m, x, y, z) => [x, y, z].filter(Boolean).join(' ')),
+      setPhone: (e) => this.setState({ phone: this.digits(e.target.value).slice(0, 10), phoneErr: '' }),
+      phoneErr: !!s.phoneErr, phoneErrText: s.phoneErr, phoneOkUi: !s.phoneErr, phoneHasVal: !!ph, clearPhone: () => this.setState({ phone: '', phoneErr: '' }),
+      phoneBox: this.lgBox(!!s.phoneErr),
+      phoneKey: (e) => { if (e.key === 'Enter') this.sendOtpNow(expired); },
+      sendOtp: () => this.sendOtpNow(expired), sendAlive: () => { if (!ph) this.setState({ phone: '0912345678' }); setTimeout(() => this.sendOtpNow(expired, true), 0); },
+      consentTail: 'của ' + window.dmxBrand.nameAlt + ' cho phép gửi mã xác thực về số điện thoại bạn cung cấp.' /* QC 2026-11-30 (đợt 15 #4): copy PO */, openPolicy: (e) => { e.preventDefault(); app.toast('Chính sách xử lý dữ liệu cá nhân (mô phỏng) — copy chờ Legal duyệt'); },
+      phoneTyped: ph.replace(/(\d{4})(\d{3})(\d{3})/, '$1 $2 $3'),
+      // Bước 2 — 6 ô hiển thị + 1 input ẩn (DS OtpInput); đủ 6 số tự xác nhận
+      otp: otp, setOtp: (e) => { const v = this.digits(e.target.value).slice(0, LG.LEN); this.setState({ otp: v }); if (v.length === LG.LEN) this.verifyNow(v); },
+      otpFocusOn: () => this.setState({ otpFocus: true }), otpFocusOff: () => this.setState({ otpFocus: false }),
+      otpCells: Array.from({ length: LG.LEN }, (_, i) => { const on = s.otpFocus && i === Math.min(otp.length, LG.LEN - 1) && s.wrong < LG.MAX_WRONG, err = s.wrong > 0 && !otp.length;
+        return { id: 'login-otp-cell-' + (i + 1), ch: otp[i] || '', style: 'width:44px;height:52px;box-sizing:border-box;border-radius:8px;display:flex;align-items:center;justify-content:center;font:600 20px/28px Inter,sans-serif;color:#333333;'
+          + 'background:' + (s.wrong >= LG.MAX_WRONG ? '#F2F4F7' : '#FFFFFF') + ';box-shadow:inset 0 0 0 ' + (err ? '1px #FDA29B' : on ? '2px var(--zen-brand)' : otp[i] ? '1px #667085' : '1px #98A2B3') }; }),
+      otpInvalid: s.wrong > 0, otpLocked: s.wrong >= LG.MAX_WRONG,
+      otpErrText: s.wrong >= LG.MAX_WRONG ? 'Bạn đã nhập sai ' + LG.MAX_WRONG + ' lần. Vui lòng gửi lại mã mới.' : 'Mã xác thực không chính xác. Còn ' + (LG.MAX_WRONG - s.wrong) + ' lần thử.',
+      otpKey: (e) => { if (e.key === 'Enter') this.verifyNow(otp); },
+      hasSentAt: !!s.sentAt, aliveText: 'Mã gửi lúc ' + s.sentAt + ' vẫn còn hiệu lực. Nhập mã trong tin nhắn SMS đã nhận, không cần chờ mã mới.',
+      counting: s.left > 0 && s.wrong < LG.MAX_WRONG, countText: 'Gửi lại mã sau ' + Math.floor(s.left / 60) + ':' + String(s.left % 60).padStart(2, '0'), canResend: s.left <= 0 || s.wrong >= LG.MAX_WRONG,
+      resend: () => { this.track('login_otp_request', { resend: true }); this.setState({ otp: '', wrong: 0, sentAt: '' }); this.startCount(); app.toast('Đã gửi lại mã xác thực qua SMS (mô phỏng)'); },
+      demoOtpLabel: 'Demo · điền mã ' + LG.CODE,
+      fillOtp: () => { if (s.wrong >= LG.MAX_WRONG) return; this.setState({ otp: LG.CODE }); this.verifyNow(LG.CODE); },
+      remember: s.remember, toggleRemember: () => this.setState({ remember: !s.remember }),
+      otpBlocked: otp.length !== LG.LEN || s.busy || s.wrong >= LG.MAX_WRONG, verifyLabel: s.busy ? 'Đang xác nhận…' : 'Xác nhận',
+      otpBtnStyle: (otp.length === LG.LEN && !s.busy && s.wrong < LG.MAX_WRONG) ? this.lgStyles().btnOn : this.lgStyles().btnOff,
+      verifyOtp: () => this.verifyNow(otp),
+
+      logout: () => { this.setState({ step: null }); a.logout(); },
+      bnplIntro: bStep === 'intro', bnplConsent: bStep === 'consent', bnplCccd: bStep === 'cccd', bnplScoring: bStep === 'scoring', bnplResult: bStep === 'result' && !!b,
+      startBnpl: () => { this.track('bnpl_score_start'); this.setState({ bnplStep: 'consent' }); },
+      cancelBnpl: () => this.setState({ bnplStep: null }),
+      consentRows: [
+        { k: 'credit', label: 'Thẩm định khả năng trả chậm', tag: 'Bắt buộc', note: 'Kết hợp lịch sử mua tại ' + window.dmxBrand.short + ' với dữ liệu của Home Credit, FE Credit, HD Saison để chấm điểm.' },
+        { k: 'store', label: 'Lưu CCCD vào tài khoản', tag: 'Bắt buộc', note: 'Để dùng lại khi đặt hàng trả chậm, không phải nhập lại. Xoá được bất cứ lúc nào.' },
+        { k: 'offer', label: 'Gợi ý gói trả chậm phù hợp', tag: 'Tuỳ chọn', note: 'Hiện gói có tỷ lệ duyệt cao nhất cho bạn ở trang sản phẩm.' },
+      ].map((c) => ({ ...c, on: !!s.consents[c.k], toggle: setC(c.k), tagColor: c.tag === 'Bắt buộc' ? 'var(--zen-negative)' : 'var(--zen-fg-light)' })),
+      consentBlocked: !(s.consents.credit && s.consents.store),
+      toCccd: () => this.setState({ bnplStep: 'cccd' }), backConsent: () => this.setState({ bnplStep: 'consent' }),
+      cccd: s.cccd, setCccd: (e) => this.setState({ cccd: e.target.value }),
+      cccdInvalid: cc.length >= 12 && !cccdOk, cccdHelp: cc.length >= 12 && !cccdOk ? 'CCCD gồm 12 số, bắt đầu bằng 0' : 'Demo không lưu CCCD thật, dùng số mẫu bên dưới.',
+      cccdHelpTheme: cc.length >= 12 && !cccdOk ? 'negative' : 'default', cccdBlocked: !cccdOk,
+      sampleHigh: () => this.setState({ cccd: '079203001234' }), sampleLow: () => this.setState({ cccd: '079203005000' }),
+      runScore: () => { this.setState({ bnplStep: 'scoring' });
+        this.t = setTimeout(() => { const r = this.score(cc), prev = (b && b.history) || [], mNow = new Date().getMonth() + 1;
+          const hist = prev.length ? prev.filter((x) => x.m !== mNow).concat([{ m: mNow, score: r.score }]).slice(-3)
+            : [{ m: (mNow + 9) % 12 + 1, score: r.score - (r.low ? 12 : 38) }, { m: (mNow + 10) % 12 + 1, score: r.score - (r.low ? 20 : 15) }, { m: mNow, score: r.score }];
+          a.setBnpl({ ...r, history: hist, consentOffer: !!s.consents.offer }); this.track('bnpl_score_result', { rate: r.rate, tier: r.tier });
+          this.setState({ bnplStep: null, cccd: '' }); app.toast('Đã có điểm trả chậm · hiện ở mọi sản phẩm', 'positive'); }, 1500); },
+      rateText: b ? b.rate + '%' : '', scoreText: b ? String(b.score || 300 + Math.round(b.rate * 5.5)) : '',
+      historyRows: b ? (b.history || (() => { const sc = b.score || 300 + Math.round(b.rate * 5.5), m = new Date().getMonth() + 1;
+        return [{ m: (m + 9) % 12 + 1, score: sc - 38 }, { m: (m + 10) % 12 + 1, score: sc - 15 }, { m, score: sc }]; })()).map((x) => ({ month: 'T' + x.m, score: x.score, height: Math.max(8, Math.round((x.score - 300) / 550 * 100)) + '%', color: x.score >= 670 ? 'var(--zen-positive)' : x.score >= 580 ? 'var(--zen-warning)' : 'var(--zen-negative)' })) : [], rateColor: b ? tierColor[b.tier] : 'var(--zen-fg)',
+      tierTheme: b ? tierTheme[b.tier] : 'neutral', tierLabel: b ? tierShort[b.tier] : '',
+      tierBar: tierNames.map((label, i) => ({ label, bg: b && i <= b.tier ? tierColor[b.tier] : 'var(--zen-bg-subtle)' })),
+      scoreRows: b ? [
+        { label: 'Trả trước tối thiểu gợi ý', value: b.minDown ? b.minDown + '%' : '0đ' },
+        { label: 'CCCD', value: b.cccdMask },
+        { label: 'Cập nhật', value: this.fmtDate(b.at) + ' · làm mới sau 30 ngày' },
+      ] : [],
+            factorRows: b ? b.factors.map(([sgn, text]) => ({ text, icon: sgn > 0 ? 'IconPlusCircleLine' : 'IconMinusCircleLine', color: sgn > 0 ? 'var(--zen-positive)' : 'var(--zen-negative)' })) : [],
+      hasTip: !!(b && b.tip), tipText: b ? b.tip : '',
+      refreshBnpl: () => { this.track('bnpl_score_refresh'); this.setState({ bnplStep: 'cccd', cccd: '' }); },
+      clearBnpl: () => { a.clearBnpl(); this.track('bnpl_score_clear'); this.setState({ bnplStep: null, consents: { credit: false, store: false, offer: false } }); app.toast('Đã xoá CCCD và điểm trả chậm'); },
+
+      thisTrusted: valid, thisUntrusted: !valid,
+      expireDevice: () => { a.expireDevice(); app.toast('Đã giả lập hết hạn · đăng xuất rồi đăng nhập lại để xem luồng OTP'); },
+      forgetDevice: () => { a.forgetDevice(); this.track('trusted_device_revoke', { device: 'this' }); app.toast('Đã thu hồi thiết bị này'); },
+      trustDevice: () => { a.trustDevice(); app.toast('Đã nhớ thiết bị này 30 ngày', 'positive'); },
+      otherDevices: s.others.map((d) => ({ ...d, revoke: () => { this.setState({ others: s.others.filter((x) => x.id !== d.id) }); this.track('trusted_device_revoke', { device: d.id }); app.toast('Đã thu hồi ' + d.name); } })),
+    };
+  }
+}
+</script>
+</body>
+</html>

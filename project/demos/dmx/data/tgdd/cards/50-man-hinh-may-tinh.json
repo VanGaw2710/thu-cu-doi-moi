@@ -1,0 +1,2885 @@
+{
+ "slug": "man-hinh-may-tinh",
+ "name": "Màn hình máy tính",
+ "cate_id": "46",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/man-hinh-may-tinh",
+ "total_on_site": 145,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "3641273000504",
+   "model_id": "194402",
+   "cms_id": "363460",
+   "name": "Asus Gaming TUF 27 inch QHD VG27AQE5A",
+   "model_name": "Màn hình Gaming Asus TUF VG27AQE5A (27 inch, QHD, IPS, 165Hz, 0.3ms)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/asus-gaming-tuf-27-inch-qhd-vg27aqe5a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000504-thumb530-20261116-11d616ac.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3690000,
+   "original": 4290000,
+   "discount_pct": 13,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "165 Hz",
+    "0.3 ms",
+    "Có loa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3690000,
+     "original": 4290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1359,
+   "sold": "Đã bán 1,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "3641273000422",
+   "model_id": "194353",
+   "cms_id": "335749",
+   "name": "Samsung S3 S30GD 23.8 inch Full HD LS24D300GAEXXV",
+   "model_name": "Màn hình Samsung S3 S30GD LS24D300GAEXXV 23.8 inch FHD/IPS/100Hz/1ms",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/samsung-ls24d300gaexxv-23-8-inch-fhd-ips-100hz-1ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000422-thumb530-20261116-92f5d029.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2090000,
+   "original": 2490000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "100 Hz",
+    "1 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2090000,
+     "original": 2490000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3562,
+   "sold": "Đã bán 3,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "3641273000399",
+   "model_id": "194347",
+   "cms_id": "334003",
+   "name": "MSI PRO 24.5 inch Full HD MP252L",
+   "model_name": "Màn hình MSI PRO MP252L 24.5 inch FHD/IPS/100Hz/1ms",
+   "variant": null,
+   "brand": "Msi",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/msi-pro-mp252l-24-5-inch-fhd-ips-100hz-1ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000399-thumb530-20261116-0bc2bc1d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1990000,
+   "original": 2190000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "100 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1990000,
+     "original": 2190000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6337,
+   "sold": "Đã bán 6,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "3641273000548",
+   "model_id": "194444",
+   "cms_id": "365874",
+   "name": "Xiaomi 27 inch Full HD A27i 2026",
+   "model_name": "Màn hình Xiaomi A27i 2026 (27 inch Full HD, IPS, 144Hz, 6ms)",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-xiaomi-a27i-2026-27-inch-full-hd-ips-144hz-6ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000548-thumb530-20261116-75a5aa0e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2590000,
+   "original": 3090000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "144 Hz",
+    "6 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2590000,
+     "original": 3090000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 2490000,
+     "original": 3090000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1101,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "3641273000480",
+   "model_id": "194382",
+   "cms_id": "358205",
+   "name": "SingPC 24.5 inch Full HD Q25F100-IPS",
+   "model_name": "Màn hình SingPC Q25F100-IPS (24.5 inch Full HD, IPS, 100Hz, 1ms)",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/singpc-24-5-inch-full-hd-q25f100-ips",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000480-thumb530-20261116-70375f56.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1650000,
+   "original": 2150000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "100 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1650000,
+     "original": 2150000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1968,
+   "sold": "Đã bán 2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "3641273000400",
+   "model_id": "194348",
+   "cms_id": "334381",
+   "name": "Acer Gaming Nitro 23.8 inch Full HD KG240Y X1",
+   "model_name": "Màn hình Gaming Acer Nitro KG240Y X1 23.8 inch FHD/IPS/200Hz/4ms",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/acer-nitro-kg240y-x1-23-8-inch-fhd-ips-200hz-4ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000400-thumb530-20261116-8508a846.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2590000,
+   "original": 2990000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "200 Hz",
+    "4 ms (GTG)",
+    "Có loa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2590000,
+     "original": 2990000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 2490000,
+     "original": 2990000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 465,
+   "sold": "Đã bán 464",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "3641273000485",
+   "model_id": "194384",
+   "cms_id": "358519",
+   "name": "Asus ProArt 24.1 inch Full HD PA248QFV",
+   "model_name": "Màn hình Asus ProArt PA248QFV (24.1 inch, Full HD, IPS, 100Hz, 5ms)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/asus-proart-24-1-inch-full-hd-pa248qfv",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000485-thumb530-20261116-51979bb2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4890000,
+   "original": 5490000,
+   "discount_pct": 10,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "100 Hz",
+    "5 ms (GTG)",
+    "Có loa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4890000,
+     "original": 5490000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 4690000,
+     "original": 5490000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 116,
+   "sold": "Đã bán 116",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "3641273000538",
+   "model_id": "194434",
+   "cms_id": "365786",
+   "name": "Viewsonic 24 inch Full HD VA2432-H-2",
+   "model_name": "Màn hình Viewsonic VA2432-H-2 (24 inch Full HD, IPS, 100Hz, 1ms)",
+   "variant": null,
+   "brand": "Viewsonic",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/viewsonic-24-inch-full-hd-va2432-h-2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000538-thumb530-20261116-ed92c282.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1940000,
+   "original": 2190000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "100 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1940000,
+     "original": 2190000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 787,
+   "sold": "Đã bán 787",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "3641273000496",
+   "model_id": "194394",
+   "cms_id": "361204",
+   "name": "Philips Gaming Evnia 27 inch QHD 27M2N2500NF",
+   "model_name": "Màn hình Gaming Philips Evnia 27M2N2500NF (27 inch QHD, Fast IPS, 144Hz, 0.5ms)",
+   "variant": null,
+   "brand": "Philips",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/philips-gaming-evnia-27-inch-qhd-27m2n2500nf",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000496-thumb530-20261116-f9aa0bfc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3290000,
+   "original": 3890000,
+   "discount_pct": 15,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Fast IPS",
+    "144 Hz",
+    "0.5 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3290000,
+     "original": 3890000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 3190000,
+     "original": 3890000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 470,
+   "sold": "Đã bán 468",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "3641273000505",
+   "model_id": "194403",
+   "cms_id": "363462",
+   "name": "GIGABYTE Gaming 23.8 inch Full HD GS24F14A",
+   "model_name": "Màn hình Gaming GIGABYTE GS24F14A (23.8 inch, Full HD, IPS, 175Hz, 1ms)",
+   "variant": null,
+   "brand": "Gigabyte",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/gigabyte-gaming-23-8-inch-full-hd-gs24f14a",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/5697/363462/gigabyte-gaming-23-8-inch-full-hd-gs24f14a-thumb-639088433079795316-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000,
+   "original": 2590000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "175 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2290000,
+     "original": 2590000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 2090000,
+     "original": 2590000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 510,
+   "sold": "Đã bán 509",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "3641273000561",
+   "model_id": "209049",
+   "cms_id": "368644",
+   "name": "Lenovo Gaming LOQ 23.8 inch Full HD 24-10 68F1GACBVN",
+   "model_name": "Màn hình Gaming Lenovo LOQ 24-10 68F1GACBVN (23.8 inch Full HD, IPS, 200Hz, 0.5ms)",
+   "variant": null,
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/lenovo-gaming-loq-23-8-inch-full-hd-24-10-68f1gacbvn",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000561-thumb530-20261116-123fd5c3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 2990000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "200 Hz",
+    "0.5 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 2990000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 96,
+   "sold": "Đã bán 96",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "3641273000614",
+   "model_id": "234644",
+   "cms_id": "371791",
+   "name": "AOC 27 inch Full HD 27B36XE/71",
+   "model_name": "Màn hình máy tính AOC 27B36XE/71 (27 inch Full HD, IPS, 144Hz, 0.5ms)",
+   "variant": null,
+   "brand": "Aoc",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-may-tinh-aoc-27b36xe-71-27fhd",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000614-thumb530-20261116-b31fc519.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 2990000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "144 Hz",
+    "0.5 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 2990000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 50,
+   "sold": "Đã bán 50",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "3641273000583",
+   "model_id": "232586",
+   "cms_id": "370884",
+   "name": "Dell Pro 27 inch Full HD P2726H",
+   "model_name": "Màn hình máy tính Dell Pro P2726H 27\"FHD/IPS/120Hz/5ms/300cd2/HDMI/DP/Cáp DP/Cáp USB/Đen",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-dell-pro-27-inch-full-hd-ips-120hz-5ms-p2726h",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000583-thumb530-20261116-9f27c270.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5990000,
+   "original": 6990000,
+   "discount_pct": 14,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "120 Hz",
+    "5 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5990000,
+     "original": 6990000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 5790000,
+     "original": 6990000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 23,
+   "sold": "Đã bán 23",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "3641273000609",
+   "model_id": "234363",
+   "cms_id": "371143",
+   "name": "GIGABYTE Gaming 34 inch WQHD G34WQC2",
+   "model_name": "Màn hình Gaming GIGABYTE G34WQC2 (34 inch WQHD, VA, 200Hz, 1ms)",
+   "variant": null,
+   "brand": "Gigabyte",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/gigabyte-gaming-34-inch-wqhd-g34wqc2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000609-thumb530-20261116-1c739068.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7990000,
+   "original": 8990000,
+   "discount_pct": 11,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "VA",
+    "200 Hz",
+    "1ms (GTG)",
+    "Có loa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7990000,
+     "original": 8990000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 7390000,
+     "original": 8990000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10,
+   "sold": "Đã bán 10",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "3641273000574",
+   "model_id": "224805",
+   "cms_id": "370876",
+   "name": "Asus Gaming TUF 27 inch Full HD VG279QM5F",
+   "model_name": "Màn hình Gaming Asus TUF VG279QM5F 27 inch Full HD/IPS/260Hz/0.3ms",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-asus-27fhd-ips-260hz-0-3ms-vg279qm5f",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000574-thumb530-20261116-5b0d0646.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3990000,
+   "original": 4090000,
+   "discount_pct": 2,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Fast IPS",
+    "260 Hz",
+    "0.3 ms",
+    "Có loa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3990000,
+     "original": 4090000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 3790000,
+     "original": 4090000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 18,
+   "sold": "Đã bán 18",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "3641273000466",
+   "model_id": "194370",
+   "cms_id": "342212",
+   "name": "Samsung Gaming Odyssey G3 27 inch Full HD LS27DG302EEXXV",
+   "model_name": "Màn hình Gaming Samsung Odyssey G3 LS27DG302EEXXV 27 inch Full HD/VA/180Hz/1ms",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/samsung-odyssey-ls27dg302eexxv-27-inch-full-hd",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000466-thumb530-20261116-8d77ac4e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": 3490000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "VA",
+    "180 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": 3490000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1098,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "3641273000524",
+   "model_id": "194421",
+   "cms_id": "364381",
+   "name": "SingPC Gaming 27 inch Full HD Q27CF120-VAG",
+   "model_name": "Màn hình Gaming SingPC Q27CF120-VAG (27 inch, Full HD, VA, 120Hz, 2ms)",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/singpc-gaming-27-inch-full-hd-q27cf120-vag",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000524-thumb530-20261116-52c7563f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2090000,
+   "original": 2790000,
+   "discount_pct": 25,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "VA",
+    "120 Hz",
+    "2 ms"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2090000,
+     "original": 2790000,
+     "discount_pct": 25,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 788,
+   "sold": "Đã bán 788",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "3641273000544",
+   "model_id": "194440",
+   "cms_id": "365862",
+   "name": "VSP Gaming 27 inch Full HD IP2709SG",
+   "model_name": "Màn hình Gaming VSP IP2709SG (27 inch Full HD, IPS, 144Hz, 1ms)",
+   "variant": null,
+   "brand": "VSP",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-gaming-vsp-ip2709sg-27-inch-full-hd-ips-144hz-1ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000544-thumb530-20261116-b51fbd62.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2190000,
+   "original": 2490000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "144 Hz",
+    "1 ms"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2190000,
+     "original": 2490000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 756,
+   "sold": "Đã bán 753",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "3641273000569",
+   "model_id": "223268",
+   "cms_id": "370021",
+   "name": "Asus Gaming 23.8 inch Full HD VY249HG2",
+   "model_name": "Màn hình Gaming Asus VY249HG2 (23.8 inch Full HD, IPS, 144Hz, 1ms)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/asus-gaming-vy249hg2-23-8-inch-full-hd",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000569-thumb530-20261116-32ed9f9e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000,
+   "original": 2390000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "144 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2290000,
+     "original": 2390000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 2190000,
+     "original": 2390000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 145,
+   "sold": "Đã bán 145",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "3641273000495",
+   "model_id": "194393",
+   "cms_id": "361203",
+   "name": "Philips Gaming Evnia 23.8 inch QHD 24M2N2500NF",
+   "model_name": "Màn hình Gaming Philips Evnia 24M2N2500NF (23.8 inch QHD, Fast IPS, 144Hz, 0.5ms)",
+   "variant": null,
+   "brand": "Philips",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/philips-gaming-evnia-23-8-inch-qhd-24m2n2500nf",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000495-thumb530-20261116-a21533cb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": 3290000,
+   "discount_pct": 9,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Fast IPS",
+    "144 Hz",
+    "0.5 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": 3290000,
+     "discount_pct": 9,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 391,
+   "sold": "Đã bán 391",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "3641273000502",
+   "model_id": "194400",
+   "cms_id": "362656",
+   "name": "Xiaomi 27 inch QHD A27Qi 2026",
+   "model_name": "Màn hình Xiaomi A27Qi 2026 (27 inch, QHD, IPS, 120Hz, 6ms)",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/xiaomi-27-inch-qhd-a27qi-2026",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000502-thumb530-20261116-b6574ba3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3790000,
+   "original": 4490000,
+   "discount_pct": 15,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "120 Hz",
+    "6 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3790000,
+     "original": 4490000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 3690000,
+     "original": 4490000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 196,
+   "sold": "Đã bán 196",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "3641273000417",
+   "model_id": "194351",
+   "cms_id": "335630",
+   "name": "GIGABYTE Gaming 27 inch Full HD GS27FA",
+   "model_name": "Màn hình Gaming GIGABYTE GS27FA 27 inch FHD/IPS/180Hz/1ms",
+   "variant": null,
+   "brand": "Gigabyte",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/gigabyte-gs27fa-27fhd-ips-180hz-1ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000417-thumb530-20261116-bb1a1503.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": 3490000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "180 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": 3490000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 2890000,
+     "original": 3490000,
+     "discount_pct": 17,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 498,
+   "sold": "Đã bán 498",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "3641273000349",
+   "model_id": "194342",
+   "cms_id": "331654",
+   "name": "Dell 23.8 inch Full HD P2425H",
+   "model_name": "Màn hình Dell P2425H 23.8 inch FHD/IPS/100Hz/5ms",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/dell-p2425h-23-8-inch-fhd-ips-100hz-5ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000349-thumb530-20261116-acaa4fa8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4690000,
+   "original": 5490000,
+   "discount_pct": 14,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "100 Hz",
+    "5 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4690000,
+     "original": 5490000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 691,
+   "sold": "Đã bán 691",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "3641273000432",
+   "model_id": "194355",
+   "cms_id": "337072",
+   "name": "Viewsonic Gaming 27 inch 2K VX2758A-2K-PRO-4",
+   "model_name": "Màn hình Gaming Viewsonic VX2758A-2K-PRO-4 27 inch 2K/IPS/180Hz/1ms",
+   "variant": null,
+   "brand": "Viewsonic",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/viewsonic-vx2758a-2k-pro-4-272k-ips-180hz-1ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000432-thumb530-20261116-4193f414.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4490000,
+   "original": 5190000,
+   "discount_pct": 13,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "180 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4490000,
+     "original": 5190000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 79,
+   "sold": "Đã bán 78",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "3641273000401",
+   "model_id": "194349",
+   "cms_id": "334382",
+   "name": "Acer Gaming Nitro 27 inch Full HD KG270 X1",
+   "model_name": "Màn hình Gaming Acer Nitro KG270 X1 27 inch FHD/IPS/200Hz/4ms",
+   "variant": null,
+   "brand": "Acer",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/acer-nitro-kg270-x1-27-inch-fhd-ips-200hz-4ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000401-thumb530-20261116-24a025dc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3190000,
+   "original": 3690000,
+   "discount_pct": 13,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "200 Hz",
+    "4 ms (GTG)",
+    "Có loa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3190000,
+     "original": 3690000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 3090000,
+     "original": 3690000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 340,
+   "sold": "Đã bán 340",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "3641273000613",
+   "model_id": "234645",
+   "cms_id": "371790",
+   "name": "AOC 23.8 inch Full HD 24B36XE/71",
+   "model_name": "Màn hình AOC 24B36XE/71 (23.8 inch Full HD, IPS, 144Hz, 0.5ms)",
+   "variant": null,
+   "brand": "Aoc",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-aoc-24b36xe-71-23-8fhd-ips-144hz-0-5ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000613-thumb530-20261116-dbceedf7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2090000,
+   "original": 2390000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "144 Hz",
+    "0.5 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2090000,
+     "original": 2390000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 25,
+   "sold": "Đã bán 25",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "3641273000607",
+   "model_id": "234302",
+   "cms_id": "371140",
+   "name": "GIGABYTE Gaming 27 inch Full HD GS27FC2",
+   "model_name": "Màn hình Gaming GIGABYTE GS27FC2 (27 inch Full HD, VA, 240Hz, 1ms)",
+   "variant": null,
+   "brand": "Gigabyte",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/gigabyte-gaming-27-inch-full-hd-gs27fc2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000607-thumb530-20261116-397e65d7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3590000,
+   "original": 3990000,
+   "discount_pct": 10,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "VA",
+    "240 Hz",
+    "1ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3590000,
+     "original": 3990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "3641273000581",
+   "model_id": "232577",
+   "cms_id": "370861",
+   "name": "Lenovo 16 inch Full HD L16 68F4UAC1WW",
+   "model_name": "Màn hình di động Lenovo L16 68F4UAC1WW 16\"FHD/IPS/60Hz/6ms/300cd2/TypeC/Cáp TypeC/Túi/Xám",
+   "variant": null,
+   "brand": "Lenovo",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-di-dong-lenovo-l16-68f4uac1ww-16-inch-full-hd-ips-60hz-6ms",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/5697/370861/man-hinh-di-dong-lenovo-l16-68f4uac1ww-16-inch-full-hd-ips-60hz-6ms-290826-094107-210-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3490000,
+   "original": 3690000,
+   "discount_pct": 5,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "60 Hz",
+    "6 ms"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3490000,
+     "original": 3690000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 14,
+   "sold": "Đã bán 14",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "3641273000445",
+   "model_id": "194362",
+   "cms_id": "339092",
+   "name": "SingPC 21.5 inch Full HD P22F100-IPS",
+   "model_name": "Màn hình SingPC P22F100-IPS 21.5 inch FHD/IPS/100Hz/5ms",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/singpc-p22f100-ips-21-5-inch-fhd-ips-100hz-5ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000445-thumb530-20261116-dfeda260.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1450000,
+   "original": 1590000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "100 Hz",
+    "5 ms"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1450000,
+     "original": 1590000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2897,
+   "sold": "Đã bán 2,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "3641273000456",
+   "model_id": "194366",
+   "cms_id": "339897",
+   "name": "Samsung S3 S30GD 27 inch Full HD LS27D300GAEXXV",
+   "model_name": "Màn hình Samsung S3 S30GD LS27D300GAEXXV 27 inch FHD/IPS/100Hz/5ms",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/samsung-s3-s30gd-ls27d300gaexxv-27-inch-fhd-ips-100hz-5ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000456-thumb530-20261116-f6da64f5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2590000,
+   "original": 2990000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "100 Hz",
+    "5 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2590000,
+     "original": 2990000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 2490000,
+     "original": 2990000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1975,
+   "sold": "Đã bán 2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "3641273000489",
+   "model_id": "194388",
+   "cms_id": "358835",
+   "name": "MSI PRO 27 inch Full HD MP273L-E14",
+   "model_name": "Màn hình MSI PRO MP273L-E14 27 inch Full HD/IPS/144Hz/4ms",
+   "variant": null,
+   "brand": "Msi",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/msi-gaming-pro-27-inch-full-hd-mp273l-e14",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000489-thumb530-20261116-8cd68652.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2590000,
+   "original": 2890000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "144 Hz",
+    "4 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2590000,
+     "original": 2890000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 2490000,
+     "original": 2890000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 656,
+   "sold": "Đã bán 655",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "3641273000365",
+   "model_id": "194344",
+   "cms_id": "331920",
+   "name": "Asus 23.8 inch Full HD VY249HGR",
+   "model_name": "Màn hình Asus VY249HGR 23.8 inch FHD/IPS/120Hz/1ms",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/asus-vy249hgr-23-8-inch-fhd-ips-120hz-1ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000365-thumb530-20261116-b722c537.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2190000,
+   "original": 2490000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "120 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2190000,
+     "original": 2490000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 2090000,
+     "original": 2490000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1658,
+   "sold": "Đã bán 1,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "3641273000545",
+   "model_id": "194441",
+   "cms_id": "365863",
+   "name": "VSP 15.6 inch Full HD VP1560FS1",
+   "model_name": "Màn hình di động VSP VP1560FS1 (15.6 inch Full HD, IPS, 60Hz, 5ms)",
+   "variant": null,
+   "brand": "VSP",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-di-dong-vsp-vp1560fs1-15-6-inch-full-hd-ips-60hz-5ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000545-thumb530-20261116-59ddc9e0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1690000,
+   "original": 2090000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "60 Hz",
+    "5 ms",
+    "Có loa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1690000,
+     "original": 2090000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 272,
+   "sold": "Đã bán 272",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "3641273000501",
+   "model_id": "194399",
+   "cms_id": "362654",
+   "name": "Xiaomi 23.8 inch Full HD A24i 2026",
+   "model_name": "Màn hình Xiaomi A24i 2026 (23.8 inch, Full HD, IPS, 144Hz, 6ms)",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/xiaomi-23-8-inch-full-hd-a24i-2026",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000501-thumb530-20261116-132b60e0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000,
+   "original": 2690000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "144 Hz",
+    "6 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2290000,
+     "original": 2690000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 318,
+   "sold": "Đã bán 316",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "3641273000582",
+   "model_id": "232585",
+   "cms_id": "370883",
+   "name": "Dell Pro 23.8 inch Full HD P2426H",
+   "model_name": "Màn hình máy tính Dell Pro P2426H 23.8\"FHD/IPS/120Hz/5ms/300cd2/HDMI/DP/Cáp DP/Cáp USB/Đen",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-dell-pro-23-8-inch-full-hd-p2426h",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000582-thumb530-20261116-8c87bc64.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4990000,
+   "original": 5890000,
+   "discount_pct": 15,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "120 Hz",
+    "5 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4990000,
+     "original": 5890000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 4790000,
+     "original": 5890000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 28,
+   "sold": "Đã bán 28",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "3641273000619",
+   "model_id": "234639",
+   "cms_id": "371796",
+   "name": "AOC Gaming 24 inch Full HD 24G50Z/71",
+   "model_name": "Màn hình Gaming AOC 24G50Z/71 (24 inch Full HD, IPS, 260Hz, 0.3ms)",
+   "variant": null,
+   "brand": "Aoc",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-aoc-24g50z-71-24-inch-full-hd-ips-260hz-0-3ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000619-thumb530-20261116-7c74a1b6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2790000,
+   "original": 3290000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Fast IPS",
+    "260 Hz",
+    "1 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2790000,
+     "original": 3290000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 13,
+   "sold": "Đã bán 13",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "3641273000606",
+   "model_id": "234301",
+   "cms_id": "371138",
+   "name": "Màn hình Gaming GIGABYTE GS25F14 (24.5 inch Full HD, IPS, 144Hz, 1ms)",
+   "model_name": "Màn hình Gaming GIGABYTE GS25F14 (24.5 inch Full HD, IPS, 144Hz, 1ms)",
+   "variant": null,
+   "brand": "Gigabyte",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/gigabyte-gaming-24-5-inch-full-hd-gs25f14",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000606-thumb530-20261116-ac899675.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2290000,
+   "original": 2490000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "144 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2290000,
+     "original": 2490000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 15,
+   "sold": "Đã bán 15",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "3641273000416",
+   "model_id": "194350",
+   "cms_id": "335629",
+   "name": "GIGABYTE Gaming 24.5 inch Full HD GS25F2",
+   "model_name": "Màn hình Gaming GIGABYTE GS25F2 24.5 inch FHD/IPS/200Hz/1ms",
+   "variant": null,
+   "brand": "Gigabyte",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/gigabyte-gs25f2-24-5-inch-fhd-ips-200hz-1ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000416-thumb530-20261116-bb1a1503.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2690000,
+   "original": 3190000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "200 Hz",
+    "1 ms (GTG)",
+    "Có loa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2690000,
+     "original": 3190000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 2490000,
+     "original": 3190000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 283,
+   "sold": "Đã bán 283",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "3641273000537",
+   "model_id": "194433",
+   "cms_id": "365785",
+   "name": "Viewsonic 16 inch Full HD VA1650",
+   "model_name": "Màn hình di động Viewsonic VA1650 (16 inch Full HD, IPS, 60Hz, 7ms)",
+   "variant": null,
+   "brand": "Viewsonic",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/viewsonic-16-inch-full-hd-va1650",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000537-thumb530-20261116-e4f0c24a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2690000,
+   "original": 2990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "60 Hz",
+    "7 ms (GTG)",
+    "Có loa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2690000,
+     "original": 2990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 2490000,
+     "original": 2990000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 39,
+   "sold": "Đã bán 39",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "3641273000623",
+   "model_id": "234636",
+   "cms_id": "371812",
+   "name": "Samsung 24 inch Full HD LS24HG310EEXXV",
+   "model_name": "Màn hình Samsung LS24HG310EEXXV (24 inch Full HD, IPS, 144Hz, 1ms, 250cd2)",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-samsung-ls24hg310eexxv-24-inch-full-hd-ips-144hz-1ms-250cd2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000623-thumb530-20261116-4be66f67.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 2690000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "144 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 2690000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 459,
+     "scenario": 4,
+     "price": 2390000,
+     "original": 2690000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 108,
+   "sold": "Đã bán 108",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "3641273000570",
+   "model_id": "223269",
+   "cms_id": "370022",
+   "name": "Asus Gaming 27 inch Full HD VY279HG2",
+   "model_name": "Màn hình Gaming Asus VY279HG2 (27 inch Full HD, IPS, 144Hz, 1ms)",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/asus-vy279hg2-27-inch-full-hd",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000570-thumb530-20261116-540dcd5b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2690000,
+   "original": 2790000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "144 Hz",
+    "1 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2690000,
+     "original": 2790000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 169,
+   "sold": "Đã bán 168",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "3641273000488",
+   "model_id": "194387",
+   "cms_id": "358834",
+   "name": "MSI PRO 15.6 inch Full HD MP165 E6",
+   "model_name": "Màn hình di động MSI PRO MP165 E6 15.6 inch Full HD/IPS/60Hz/4ms",
+   "variant": null,
+   "brand": "Msi",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/msi-pro-15-6-inch-full-hd-mp165-e6",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000488-thumb530-20261116-7d8709a0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2490000,
+   "original": 2790000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "60 Hz",
+    "4 ms (GTG)",
+    "Có loa"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2490000,
+     "original": 2790000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 324,
+   "sold": "Đã bán 323",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "3641273000562",
+   "model_id": "221850",
+   "cms_id": "369752",
+   "name": "VSP AiVision Gaming 27 inch QHD AG2717QS1",
+   "model_name": "Màn hình Gaming VSP AiVision AG2717QS1 (27 inch QHD, IPS, 170Hz, 1ms)",
+   "variant": null,
+   "brand": "VSP",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/vsp-gaming-27-inch-qhd-ag2717qs1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000562-thumb530-20261116-7f8e0eea.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2790000,
+   "original": 3290000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "1 ms (MBR)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2790000,
+     "original": 3290000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 93,
+   "sold": "Đã bán 93",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "3641273000471",
+   "model_id": "194374",
+   "cms_id": "344716",
+   "name": "SingPC 23.8 inch Full HD P24F100-IPS",
+   "model_name": "Màn hình SingPC P24F100-IPS (23.8 inch Full HD, IPS, 100Hz, 6.5ms)",
+   "variant": null,
+   "brand": "Singpc",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/singpc-23-8-inch-full-hd-p24f100-ips",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000471-thumb530-20261116-1820cbe5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1590000,
+   "original": 1790000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "100 Hz",
+    "6.5 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1590000,
+     "original": 1790000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 906,
+   "sold": "Đã bán 903",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "3641273000443",
+   "model_id": "194361",
+   "cms_id": "338144",
+   "name": "Xiaomi 27 inch 4K A27Ui",
+   "model_name": "Màn hình Xiaomi A27Ui 27 inch 4K/IPS/60Hz/6ms",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/xiaomi-a27ui-27-inch-4k-ips-60hz-6ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000443-thumb530-20261116-e9a3a5b5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 6760000,
+   "original": 7390000,
+   "discount_pct": 8,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "60 Hz",
+    "6 ms (GTG)",
+    "Sạc laptop Type-C 90W"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 6760000,
+     "original": 7390000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 177,
+   "sold": "Đã bán 177",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "3641273000620",
+   "model_id": "234568",
+   "cms_id": "371798",
+   "name": "AOC Gaming 27 inch Full HD 27G50F/71",
+   "model_name": "Màn hình Gaming AOC 27G50F/71 (27 inch Full HD, IPS, 180Hz, 0.5ms)",
+   "variant": null,
+   "brand": "Aoc",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/man-hinh-may-tinh-aoc-27g50f-71-27-inch-full-hd-ips-180hz-0-5ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000620-thumb530-20261116-276de268.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2690000,
+   "original": 2990000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "180 Hz",
+    "0.5 ms (MPRT)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2690000,
+     "original": 2990000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 28,
+   "sold": "Đã bán 28",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "3641273000350",
+   "model_id": "194343",
+   "cms_id": "331656",
+   "name": "Dell 27 inch Full HD P2725H",
+   "model_name": "Màn hình Dell P2725H 27 inch FHD/IPS/100Hz/5ms",
+   "variant": null,
+   "brand": "Dell",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/dell-p2725h-27-inch-fhd-ips-100hz-5ms",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000350-thumb530-20261116-acaa4fa8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5590000,
+   "original": 6690000,
+   "discount_pct": 16,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "100 Hz",
+    "5 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5590000,
+     "original": 6690000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 573,
+   "sold": "Đã bán 573",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "3641273000566",
+   "model_id": "234700",
+   "cms_id": "370030",
+   "name": "GIGABYTE Gaming 27 inch 2K G27Q20T",
+   "model_name": "Màn hình Gaming GIGABYTE G27Q20T (27 inch 2K IPS, 210Hz, 1ms)",
+   "variant": null,
+   "brand": "Gigabyte",
+   "url": "https://www.thegioididong.com/man-hinh-may-tinh/gigabyte-g27q20t-27-inch-2k",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/3641273000566-thumb530-20261116-8caea631.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 4190000,
+   "original": 4690000,
+   "discount_pct": 10,
+   "labels": [
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "IPS",
+    "210 Hz",
+    "0.5 ms (GTG)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 4190000,
+     "original": 4690000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-04T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

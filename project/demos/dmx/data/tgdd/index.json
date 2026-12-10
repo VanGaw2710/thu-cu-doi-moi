@@ -1,0 +1,549 @@
+{
+ "source": "www.thegioididong.com",
+ "province": "TP.HCM (1027)",
+ "updated": "2026-11-25 16:16",
+ "per_cate": 48,
+ "cates": [
+  {
+   "no": 1,
+   "slug": "dtdd",
+   "name": "Điện thoại",
+   "cate_id": "13",
+   "total_on_site": 170,
+   "cards": 48,
+   "file": "01-dtdd.json",
+   "details": 40
+  },
+  {
+   "no": 2,
+   "slug": "laptop",
+   "name": "Laptop",
+   "cate_id": "17",
+   "total_on_site": 453,
+   "cards": 48,
+   "file": "02-laptop.json",
+   "details": 48
+  },
+  {
+   "no": 3,
+   "slug": "may-tinh-bang",
+   "name": "Máy tính bảng",
+   "cate_id": "18",
+   "total_on_site": 59,
+   "cards": 48,
+   "file": "03-may-tinh-bang.json",
+   "details": 47
+  },
+  {
+   "no": 4,
+   "slug": "may-doc-sach",
+   "name": "Máy đọc sách",
+   "cate_id": "19",
+   "total_on_site": 19,
+   "cards": 19,
+   "file": "04-may-doc-sach.json",
+   "details": 19
+  },
+  {
+   "no": 5,
+   "slug": "dong-ho-thong-minh",
+   "name": "Đồng hồ thông minh",
+   "cate_id": "55",
+   "total_on_site": 172,
+   "cards": 48,
+   "file": "05-dong-ho-thong-minh.json",
+   "details": 48
+  },
+  {
+   "no": 6,
+   "slug": "dong-ho-deo-tay",
+   "name": "Đồng hồ thời trang",
+   "cate_id": "56",
+   "total_on_site": 3282,
+   "cards": 48,
+   "file": "06-dong-ho-deo-tay.json",
+   "details": 48
+  },
+  {
+   "no": 7,
+   "slug": "sac-dtdd",
+   "name": "Sạc dự phòng",
+   "cate_id": "24",
+   "total_on_site": 162,
+   "cards": 48,
+   "file": "07-sac-dtdd.json",
+   "details": 48
+  },
+  {
+   "no": 8,
+   "slug": "adapter-sac",
+   "name": "Adapter sạc",
+   "cate_id": "87",
+   "total_on_site": 198,
+   "cards": 48,
+   "file": "08-adapter-sac.json",
+   "details": 48
+  },
+  {
+   "no": 9,
+   "slug": "cap-dien-thoai",
+   "name": "Cáp sạc",
+   "cate_id": "86",
+   "total_on_site": 205,
+   "cards": 48,
+   "file": "09-cap-dien-thoai.json",
+   "details": 48
+  },
+  {
+   "no": 10,
+   "slug": "op-lung-flipcover",
+   "name": "Ốp lưng đ.thoại",
+   "cate_id": "75",
+   "total_on_site": 777,
+   "cards": 48,
+   "file": "10-op-lung-flipcover.json",
+   "details": 48
+  },
+  {
+   "no": 11,
+   "slug": "mieng-dan-man-hinh",
+   "name": "Miếng dán",
+   "cate_id": "76",
+   "total_on_site": 515,
+   "cards": 48,
+   "file": "11-mieng-dan-man-hinh.json",
+   "details": 48
+  },
+  {
+   "no": 12,
+   "slug": "do-choi-dien-thoai",
+   "name": "Phụ kiện điện thoại khác",
+   "cate_id": "36",
+   "total_on_site": 54,
+   "cards": 48,
+   "file": "12-do-choi-dien-thoai.json",
+   "details": 48
+  },
+  {
+   "no": 13,
+   "slug": "ong-kinh-tele",
+   "name": "Ống kính tele",
+   "cate_id": "44",
+   "total_on_site": 5,
+   "cards": 5,
+   "file": "13-ong-kinh-tele.json",
+   "details": 5
+  },
+  {
+   "no": 14,
+   "slug": "quat-mini",
+   "name": "Quạt mini",
+   "cate_id": "38",
+   "total_on_site": 16,
+   "cards": 16,
+   "file": "14-quat-mini.json",
+   "details": 16
+  },
+  {
+   "no": 15,
+   "slug": "hub-chuyen-doi",
+   "name": "Hub, cáp kết nối",
+   "cate_id": "88",
+   "total_on_site": 80,
+   "cards": 48,
+   "file": "15-hub-chuyen-doi.json",
+   "details": 48
+  },
+  {
+   "no": 16,
+   "slug": "chuot-may-tinh",
+   "name": "Chuột máy tính",
+   "cate_id": "65",
+   "total_on_site": 298,
+   "cards": 48,
+   "file": "16-chuot-may-tinh.json",
+   "details": 48
+  },
+  {
+   "no": 17,
+   "slug": "ban-phim",
+   "name": "Bàn phím",
+   "cate_id": "66",
+   "total_on_site": 173,
+   "cards": 48,
+   "file": "17-ban-phim.json",
+   "details": 48
+  },
+  {
+   "no": 18,
+   "slug": "thiet-bi-mang",
+   "name": "Thiết bị mạng",
+   "cate_id": "35",
+   "total_on_site": 109,
+   "cards": 48,
+   "file": "18-thiet-bi-mang.json",
+   "details": 48
+  },
+  {
+   "no": 19,
+   "slug": "tui-chong-soc",
+   "name": "Balo, túi chống sốc",
+   "cate_id": "39",
+   "total_on_site": 259,
+   "cards": 48,
+   "file": "19-tui-chong-soc.json",
+   "details": 48
+  },
+  {
+   "no": 20,
+   "slug": "phan-mem",
+   "name": "Phần mềm",
+   "cate_id": "29",
+   "total_on_site": 186,
+   "cards": 48,
+   "file": "20-phan-mem.json",
+   "details": 42
+  },
+  {
+   "no": 21,
+   "slug": "gia-treo-man-hinh",
+   "name": "Giá treo màn hình",
+   "cate_id": "52",
+   "total_on_site": 17,
+   "cards": 17,
+   "file": "21-gia-treo-man-hinh.json",
+   "details": 17
+  },
+  {
+   "no": 22,
+   "slug": "camera-giam-sat-logitech",
+   "name": "Camera giám sát",
+   "cate_id": "61",
+   "total_on_site": 3,
+   "cards": 3,
+   "file": "22-camera-giam-sat-logitech.json",
+   "details": 3
+  },
+  {
+   "no": 23,
+   "slug": "den-thong-minh",
+   "name": "Đèn thông minh",
+   "cate_id": "59",
+   "total_on_site": 14,
+   "cards": 14,
+   "file": "23-den-thong-minh.json",
+   "details": 14
+  },
+  {
+   "no": 24,
+   "slug": "tai-nghe",
+   "name": "Tai nghe",
+   "cate_id": "68",
+   "total_on_site": 383,
+   "cards": 48,
+   "file": "24-tai-nghe.json",
+   "details": 45
+  },
+  {
+   "no": 25,
+   "slug": "loa-laptop",
+   "name": "Loa",
+   "cate_id": "69",
+   "total_on_site": 291,
+   "cards": 48,
+   "file": "25-loa-laptop.json",
+   "details": 48
+  },
+  {
+   "no": 26,
+   "slug": "micro-cac-loai",
+   "name": "Micro",
+   "cate_id": "42",
+   "total_on_site": 38,
+   "cards": 38,
+   "file": "26-micro-cac-loai.json",
+   "details": 38
+  },
+  {
+   "no": 27,
+   "slug": "may-chieu",
+   "name": "Máy chiếu",
+   "cate_id": "89",
+   "total_on_site": 17,
+   "cards": 17,
+   "file": "27-may-chieu.json",
+   "details": 17
+  },
+  {
+   "no": 28,
+   "slug": "mat-kinh",
+   "name": "Mắt kính",
+   "cate_id": "37",
+   "total_on_site": 25,
+   "cards": 25,
+   "file": "28-mat-kinh.json",
+   "details": 25
+  },
+  {
+   "no": 29,
+   "slug": "camera-giam-sat",
+   "name": "Camera giám sát",
+   "cate_id": "61",
+   "total_on_site": 107,
+   "cards": 48,
+   "file": "29-camera-giam-sat.json",
+   "details": 48
+  },
+  {
+   "no": 30,
+   "slug": "chuong-cua-camera",
+   "name": "Chuông cửa camera",
+   "cate_id": "64",
+   "total_on_site": 3,
+   "cards": 3,
+   "file": "30-chuong-cua-camera.json",
+   "details": 3
+  },
+  {
+   "no": 31,
+   "slug": "den-nang-luong-mat-troi",
+   "name": "Đèn năng lượng mặt trời",
+   "cate_id": "58",
+   "total_on_site": 98,
+   "cards": 48,
+   "file": "31-den-nang-luong-mat-troi.json",
+   "details": 48
+  },
+  {
+   "no": 32,
+   "slug": "may-anh",
+   "name": "Máy ảnh",
+   "cate_id": "70",
+   "total_on_site": 33,
+   "cards": 33,
+   "file": "32-may-anh.json",
+   "details": 33
+  },
+  {
+   "no": 33,
+   "slug": "camera-hanh-trinh-hanh-dong",
+   "name": "Camera hành trình / hành động",
+   "cate_id": "63",
+   "total_on_site": 60,
+   "cards": 48,
+   "file": "33-camera-hanh-trinh-hanh-dong.json",
+   "details": 48
+  },
+  {
+   "no": 34,
+   "slug": "flycam",
+   "name": "Flycam",
+   "cate_id": "62",
+   "total_on_site": 25,
+   "cards": 25,
+   "file": "34-flycam.json",
+   "details": 25
+  },
+  {
+   "no": 35,
+   "slug": "chuot-may-tinh-chuot-gaming",
+   "name": "Chuột máy tính",
+   "cate_id": "65",
+   "total_on_site": 108,
+   "cards": 48,
+   "file": "35-chuot-may-tinh-chuot-gaming.json",
+   "details": 48
+  },
+  {
+   "no": 36,
+   "slug": "tai-nghe-gaming",
+   "name": "Tai nghe",
+   "cate_id": "68",
+   "total_on_site": 40,
+   "cards": 40,
+   "file": "36-tai-nghe-gaming.json",
+   "details": 40
+  },
+  {
+   "no": 37,
+   "slug": "may-choi-game-cam-tay-tay-cam-choi-game",
+   "name": "Máy chơi game",
+   "cate_id": "51",
+   "total_on_site": 17,
+   "cards": 17,
+   "file": "37-may-choi-game-cam-tay-tay-cam-choi-game.json",
+   "details": 17
+  },
+  {
+   "no": 38,
+   "slug": "bang-treo-do-pegboard",
+   "name": "Bảng treo đồ Pegboard",
+   "cate_id": "141",
+   "total_on_site": 4,
+   "cards": 4,
+   "file": "38-bang-treo-do-pegboard.json",
+   "details": 4
+  },
+  {
+   "no": 39,
+   "slug": "phu-kien-choi-game",
+   "name": "Phụ kiện chơi game",
+   "cate_id": "140",
+   "total_on_site": 14,
+   "cards": 14,
+   "file": "39-phu-kien-choi-game.json",
+   "details": 14
+  },
+  {
+   "no": 40,
+   "slug": "ghe-gaming-ghe-cong-thai-hoc",
+   "name": "Ghế gaming, ghế công thái học",
+   "cate_id": "149",
+   "total_on_site": 19,
+   "cards": 19,
+   "file": "40-ghe-gaming-ghe-cong-thai-hoc.json",
+   "details": 19
+  },
+  {
+   "no": 41,
+   "slug": "may-choi-game-cam-tay",
+   "name": "Máy chơi game",
+   "cate_id": "51",
+   "total_on_site": 20,
+   "cards": 20,
+   "file": "41-may-choi-game-cam-tay.json",
+   "details": 20
+  },
+  {
+   "no": 42,
+   "slug": "robot-thong-minh",
+   "name": "Robot thông minh",
+   "cate_id": "146",
+   "total_on_site": 1,
+   "cards": 1,
+   "file": "42-robot-thong-minh.json",
+   "details": 1
+  },
+  {
+   "no": 43,
+   "slug": "airtag-thiet-bi-dinh-vi",
+   "name": "Thiết bị định vị, phụ kiện",
+   "cate_id": "82",
+   "total_on_site": 7,
+   "cards": 7,
+   "file": "43-airtag-thiet-bi-dinh-vi.json",
+   "details": 7
+  },
+  {
+   "no": 44,
+   "slug": "phu-kien-oto",
+   "name": "Phụ kiện ô tô",
+   "cate_id": "41",
+   "total_on_site": 32,
+   "cards": 32,
+   "file": "44-phu-kien-oto.json",
+   "details": 32
+  },
+  {
+   "no": 45,
+   "slug": "bang-ve-dien-tu",
+   "name": "Bảng vẽ điện tử",
+   "cate_id": "54",
+   "total_on_site": 16,
+   "cards": 16,
+   "file": "45-bang-ve-dien-tu.json",
+   "details": 16
+  },
+  {
+   "no": 46,
+   "slug": "pin",
+   "name": "Pin tiểu",
+   "cate_id": "83",
+   "total_on_site": 37,
+   "cards": 37,
+   "file": "46-pin.json",
+   "details": 37
+  },
+  {
+   "no": 47,
+   "slug": "day-dong-ho",
+   "name": "Dây đồng hồ",
+   "cate_id": "40",
+   "total_on_site": 26,
+   "cards": 26,
+   "file": "47-day-dong-ho.json",
+   "details": 26
+  },
+  {
+   "no": 48,
+   "slug": "quat-suoi",
+   "name": "Quạt sưởi",
+   "cate_id": "96",
+   "total_on_site": 18,
+   "cards": 18,
+   "file": "48-quat-suoi.json",
+   "details": 18
+  },
+  {
+   "no": 49,
+   "slug": "may-tinh-de-ban",
+   "name": "Máy tính để bàn",
+   "cate_id": "47",
+   "total_on_site": 51,
+   "cards": 48,
+   "file": "49-may-tinh-de-ban.json",
+   "details": 48
+  },
+  {
+   "no": 50,
+   "slug": "man-hinh-may-tinh",
+   "name": "Màn hình máy tính",
+   "cate_id": "46",
+   "total_on_site": 145,
+   "cards": 48,
+   "file": "50-man-hinh-may-tinh.json",
+   "details": 48
+  },
+  {
+   "no": 51,
+   "slug": "bo-luu-dien",
+   "name": "Bộ lưu điện",
+   "cate_id": "53",
+   "total_on_site": 9,
+   "cards": 9,
+   "file": "51-bo-luu-dien.json",
+   "details": 9
+  },
+  {
+   "no": 52,
+   "slug": "thiet-bi-ma-vach",
+   "name": "Thiết bị mã vạch",
+   "cate_id": "45",
+   "total_on_site": 2,
+   "cards": 2,
+   "file": "52-thiet-bi-ma-vach.json",
+   "details": 2
+  },
+  {
+   "no": 53,
+   "slug": "may-in",
+   "name": "Máy in",
+   "cate_id": "48",
+   "total_on_site": 42,
+   "cards": 42,
+   "file": "53-may-in.json",
+   "details": 42
+  },
+  {
+   "no": 54,
+   "slug": "muc-in",
+   "name": "Mực in",
+   "cate_id": "50",
+   "total_on_site": 33,
+   "cards": 33,
+   "file": "54-muc-in.json",
+   "details": 33
+  }
+ ],
+ "skipped": []
+}

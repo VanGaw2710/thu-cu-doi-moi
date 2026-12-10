@@ -1,0 +1,2702 @@
+{
+ "slug": "camera-hanh-trinh-hanh-dong",
+ "name": "Camera hành trình / hành động",
+ "cate_id": "63",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong",
+ "total_on_site": 60,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0164128100185",
+   "model_id": "293289",
+   "cms_id": "372219",
+   "name": "Camera kỹ thuật số DJI Osmo Pocket 4P Standard Combo PP-041STDW",
+   "model_name": "Camera kỹ thuật số DJI Osmo Pocket 4P Standard Combo PP-041STDW",
+   "variant": "Trắng",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-pocket-4p-standard-combo-pp-041stdw",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128100185-thumb530-20261116-438b63ca.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16090000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "Dùng 210 phút",
+    "Bộ nhớ 103GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16090000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0164128000181",
+   "model_id": "233298",
+   "cms_id": "371367",
+   "name": "Camera hành trình Insta360 GO Ultra Hello Kitty",
+   "model_name": "Camera hành trình Insta360 GO Ultra Hello Kitty",
+   "variant": "Hồng",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-go-ultra-hello-kitty",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000181-thumb530-20261116-fd82448a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Màn lật 2.5 inch",
+    "8192×6144 pixel",
+    "Dùng 200 phút",
+    "Chống nước 10.1m",
+    "MicroSD ≤2TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12,
+   "sold": "Đã bán 11",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0164128000122",
+   "model_id": "209939",
+   "cms_id": "368171",
+   "name": "Camera kỹ thuật số DJI Osmo Pocket 4P Vlog Combo_PP-041VLC",
+   "model_name": "Camera kỹ thuật số DJI Osmo Pocket 4P Vlog Combo_PP-041VLC",
+   "variant": "Đen",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-pocket-4p-vlog-combo-pp-041vlc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000122-thumb530-20261116-9863ec97.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 18290000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "6144×6144 pixel",
+    "Dùng 210 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 18290000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 778,
+   "sold": "Đã bán 778",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0164128000121",
+   "model_id": "209933",
+   "cms_id": "368170",
+   "name": "Camera kỹ thuật số DJI Osmo Pocket 4P Standard Combo_PP-041STD",
+   "model_name": "Camera kỹ thuật số DJI Osmo Pocket 4P Standard Combo_PP-041STD",
+   "variant": "Đen",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-pocket-4p-standard-combo-pp-041std",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000121-thumb530-20261116-9863ec97.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16090000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "6144×6144 pixel",
+    "Dùng 210 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16090000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 402,
+   "sold": "Đã bán 402",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0164128000125",
+   "model_id": "209942",
+   "cms_id": "368169",
+   "name": "Camera hành trình Insta360 Luna Ultra Creator Bundle",
+   "model_name": "Camera hành trình Insta360 Luna Ultra Creator Bundle",
+   "variant": "Đen",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-luna-ultra-creator-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000125-thumb530-20261116-b241b59f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 24990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "OLED 2 inch",
+    "20224×10112 pixel",
+    "Dùng 240 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 24990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 82,
+   "sold": "Đã bán 81",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0164128000123",
+   "model_id": "203017",
+   "cms_id": "368168",
+   "name": "Camera hành trình Insta360 Luna Ultra Standard Bundle",
+   "model_name": "Camera hành trình Insta360 Luna Ultra Standard Bundle",
+   "variant": "Đen",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-luna-ultra-standard-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000123-thumb530-20261116-080fa773.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "OLED 2 inch",
+    "20224×10112 pixel",
+    "Dùng 240 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 180,
+   "sold": "Đã bán 180",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0164128000160",
+   "model_id": "223243",
+   "cms_id": "369977",
+   "name": "Camera hành trình Insta360 X6 Essentials Bundle",
+   "model_name": "Camera hành trình Insta360 X6 Essentials Bundle",
+   "variant": "Đen",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-x6-essentials-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000160-thumb530-20261116-d64155bf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 20490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "OLED 2.32 inch",
+    "15520×7760 pixel",
+    "Dùng 140 phút",
+    "Bộ nhớ 64GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 20490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 161,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0164128000162",
+   "model_id": "223132",
+   "cms_id": "369978",
+   "name": "Camera hành trình Insta360 X6 Standard Bundle",
+   "model_name": "Camera hành trình Insta360 X6 Standard Bundle",
+   "variant": "Đen",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-x6-standard-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000162-thumb530-20261116-d64155bf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 18490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "OLED 2.32 inch",
+    "15520×7760 pixel",
+    "Dùng 140 phút",
+    "Bộ nhớ 64GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 18490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0164128000101",
+   "model_id": "192959",
+   "cms_id": "366917",
+   "name": "Camera hành trình Insta360 X5 Essentials Bundle",
+   "model_name": "Camera hành trình Insta360 X5 Essentials Bundle",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-x5-essentials-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000101-thumb530-20261116-3f132961.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16800000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Màn hình 2.5 inch",
+    "11904×5952 pixel",
+    "Dùng 210 phút",
+    "Chống nước 15m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16800000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 110,
+   "sold": "Đã bán 110",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0164128000176",
+   "model_id": "223792",
+   "cms_id": "370827",
+   "name": "Camera kỹ thuật số DJI Osmo 360 thế hệ 2 Standard Combo",
+   "model_name": "Camera kỹ thuật số DJI Osmo 360 thế hệ 2",
+   "variant": "Standard",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-360-the-he-2-standard-combo",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000176-thumb530-20261116-fea8122d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13860000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "15520×7760 pixel",
+    "Dùng 100 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13860000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 518,
+     "scenario": 4,
+     "price": 12470000,
+     "original": 13860000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 35,
+   "sold": "Đã bán 35",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0164128000177",
+   "model_id": "223792",
+   "cms_id": "370828",
+   "name": "Camera kỹ thuật số DJI Osmo 360 thế hệ 2 Adventure Combo",
+   "model_name": "Camera kỹ thuật số DJI Osmo 360 thế hệ 2",
+   "variant": "Adventure",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-360-the-he-2-adventure-combo",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000177-thumb530-20261116-fea8122d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16650000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "15520×7760 pixel",
+    "Dùng 100 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16650000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 35,
+   "sold": "Đã bán 35",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0164128000178",
+   "model_id": "223792",
+   "cms_id": "370829",
+   "name": "Camera kỹ thuật số DJI Osmo 360 thế hệ 2 Limitless Riding Combo",
+   "model_name": "Camera kỹ thuật số DJI Osmo 360 thế hệ 2",
+   "variant": "Limitless Riding",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-360-the-he-2-limitless-riding-combo",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000178-thumb530-20261116-fea8122d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14650000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "15520×7760 pixel",
+    "Dùng 100 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14650000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 35,
+   "sold": "Đã bán 35",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0164128000110",
+   "model_id": "192962",
+   "cms_id": "365890",
+   "name": "Camera kỹ thuật số DJI Osmo Pocket 4 Creator Combo_OP-041&DMT03",
+   "model_name": "Camera kỹ thuật số DJI Osmo Pocket 4 Creator Combo_OP-041&DMT03",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-pocket-4-creator-combo-op-041-dmt03",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000110-thumb530-20261116-9999207f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14740000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "6144×6144 pixel",
+    "Dùng 240 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14740000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1347,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0164128000109",
+   "model_id": "192961",
+   "cms_id": "365943",
+   "name": "Camera kỹ thuật số DJI Osmo Pocket 4 Standard Combo_OP-041STD",
+   "model_name": "Camera kỹ thuật số DJI Osmo Pocket 4 Standard Combo_OP-041STD",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-pocket-4-standard-combo-op-041std",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000109-thumb530-20261116-0aa9ec32.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11635000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "6144×6144 pixel",
+    "Dùng 240 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11635000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 586,
+   "sold": "Đã bán 586",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0164128000081",
+   "model_id": "192956",
+   "cms_id": "355727",
+   "name": "Camera kỹ thuật số DJI Osmo Nano (64GB) ON001&OD001",
+   "model_name": "Camera kỹ thuật số DJI Osmo Nano (64GB) ON001&OD001",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-nano-64gb-on001-od001",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000081-thumb530-20261116-62659a15.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7360000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn hình 1.96 inch",
+    "6880×5160 pixel",
+    "Dùng 90 phút",
+    "Chống nước 10m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7360000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 261,
+   "sold": "Đã bán 261",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0164128000080",
+   "model_id": "192955",
+   "cms_id": "355728",
+   "name": "Camera kỹ thuật số DJI Osmo Nano (128GB) ON001&OD001",
+   "model_name": "Camera kỹ thuật số DJI Osmo Nano (128GB) ON001&OD001",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-nano-128gb-on001-od001",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000080-thumb530-20261116-a3d4fd50.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8460000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn hình 1.96 inch",
+    "6880×5160 pixel",
+    "Dùng 90 phút",
+    "Chống nước 10m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8460000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 645,
+   "sold": "Đã bán 645",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0164128000086",
+   "model_id": "192957",
+   "cms_id": "359342",
+   "name": "Camera kỹ thuật số DJI Osmo Action 6 Adventure Combo_AC006",
+   "model_name": "Camera kỹ thuật số DJI Osmo Action 6 Adventure Combo_AC006",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-action-6-adventure-combo-ac006",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000086-thumb530-20261116-26936a34.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 13770000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Màn kép 2.5 inch",
+    "7232×5424 pixel",
+    "Dùng 240 phút",
+    "Chống nước 20m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 13770000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 439,
+   "sold": "Đã bán 439",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0164128000087",
+   "model_id": "192958",
+   "cms_id": "359341",
+   "name": "Camera kỹ thuật số DJI Osmo Action 6 Standard Combo_AC006",
+   "model_name": "Camera kỹ thuật số DJI Osmo Action 6 Standard Combo_AC006",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-action-6-standard-combo-ac006",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000087-thumb530-20261116-26936a34.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11165000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn kép 2.5 inch",
+    "7232×5424 pixel",
+    "Dùng 240 phút",
+    "Chống nước 20m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11165000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 135,
+   "sold": "Đã bán 135",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0164128000104",
+   "model_id": "192960",
+   "cms_id": "366925",
+   "name": "Camera hành trình Insta360 Ace Pro 2 Dual Battery Standard Bundle",
+   "model_name": "Camera hành trình Insta360 Ace Pro 2 Dual Battery Standard Bundle",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-ace-pro-2-dual-battery-standard-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000104-thumb530-20261116-c8804821.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn hình 2.5 inch",
+    "8192×6144 pixel",
+    "Dùng 180 phút",
+    "Chống nước 11.9m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 72,
+   "sold": "Đã bán 72",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0164128000135",
+   "model_id": "215202",
+   "cms_id": "369536",
+   "name": "Camera hành trình Insta360 Ace Pro 2 Flash Print Bundle",
+   "model_name": "Camera hành trình Insta360 Ace Pro 2 Flash Print Bundle",
+   "variant": "Đen",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-ace-pro-2-flash-print-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000135-thumb530-20261116-103e138e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16650000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Màn lật 2.5 inch",
+    "8192×6144 pixel",
+    "Dùng 180 phút",
+    "Chống nước 12m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16650000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 13,
+   "sold": "Đã bán 13",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0164128000170",
+   "model_id": "200128",
+   "cms_id": "366927",
+   "name": "Camera hành trình Insta360 GO Ultra Creator Bundle",
+   "model_name": "Camera hành trình Insta360 GO Ultra Creator Bundle",
+   "variant": "Đen",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-go-ultra-creator-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000170-thumb530-20261116-d76c1536.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12000000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn lật 2.5 inch",
+    "8192×6144 pixel",
+    "Dùng 200 phút",
+    "Chống nước 10.1m",
+    "MicroSD ≤2TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12000000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 46,
+   "sold": "Đã bán 46",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0164128000062",
+   "model_id": "192950",
+   "cms_id": "332514",
+   "name": "Camera kỹ thuật số DJI Osmo Action 5 Pro Standard Combo_AC004STD",
+   "model_name": "Camera kỹ thuật số DJI Osmo Action 5 Pro Standard Combo_AC004STD",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-action-5-pro-standard-combo-ac004std",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000062-thumb530-20261116-b2d51bad.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8360000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn kép 2.5 inch",
+    "7296×5472 pixel",
+    "Dùng 240 phút",
+    "Chống nước 20m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8360000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 524,
+   "sold": "Đã bán 524",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0164128000063",
+   "model_id": "192964",
+   "cms_id": "332516",
+   "name": "Camera kỹ thuật số DJI Osmo Action 5 Pro Adventure Combo_AC004ADV",
+   "model_name": "Camera kỹ thuật số DJI Osmo Action 5 Pro Adventure Combo_AC004ADV",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-ky-thuat-so-dji-osmo-action-5-pro-adventure-combo-ac004adv",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000063-thumb530-20261116-b2d51bad.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10870000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn kép 2.5 inch",
+    "7296×5472 pixel",
+    "Dùng 240 phút",
+    "Chống nước 20m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10870000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 568,
+   "sold": "Đã bán 568",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0164128000060",
+   "model_id": "209845",
+   "cms_id": "332508",
+   "name": "Camera hành trình DJI Osmo Action 4 Standard Combo_AC003",
+   "model_name": "Camera hành trình DJI Osmo Action 4 Standard Combo_AC003",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-dji-osmo-action-4-standard-combo-ac003",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000060-thumb530-20261116-941867e6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5670000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn kép 2.25 inch",
+    "3648×2736 pixel",
+    "Dùng 160 phút",
+    "Chống nước 18m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5670000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 901,
+   "sold": "Đã bán 897",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0164128000061",
+   "model_id": "192963",
+   "cms_id": "332510",
+   "name": "Camera hành trình DJI Osmo Action 4 Adventure Combo_AC003",
+   "model_name": "Camera hành trình DJI Osmo Action 4 Adventure Combo_AC003",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-dji-osmo-action-4-adventure-combo-ac003",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000061-thumb530-20261116-bf585885.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8150000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn kép 2.25 inch",
+    "3648×2736 pixel",
+    "Dùng 160 phút",
+    "Chống nước 18m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8150000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 345,
+   "sold": "Đã bán 344",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0164128000064",
+   "model_id": "192951",
+   "cms_id": "332518",
+   "name": "Camera cầm tay DJI Pocket 3_PP-101",
+   "model_name": "Camera cầm tay DJI Pocket 3_PP-101",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-cam-tay-dji-pocket-3-pp-101",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000064-thumb530-20261116-3c297c1b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9200000,
+   "original": 10450000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "3072×3072 pixel",
+    "Dùng 166 phút",
+    "MicroSD ≤512GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9200000,
+     "original": 10450000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 375,
+   "sold": "Đã bán 375",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0164128000065",
+   "model_id": "192952",
+   "cms_id": "332519",
+   "name": "Camera cầm tay DJI Pocket 3 Creator Combo_PP-101",
+   "model_name": "Camera cầm tay DJI Pocket 3 Creator Combo_PP-101",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-cam-tay-dji-pocket-3-creator-combo-pp-101",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000065-thumb530-20261116-8d5e5e61.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11280000,
+   "original": 12800000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "3072×3072 pixel",
+    "Dùng 166 phút",
+    "MicroSD ≤512GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11280000,
+     "original": 12800000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2865,
+   "sold": "Đã bán 2,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0164128000106",
+   "model_id": "200127",
+   "cms_id": "366926",
+   "name": "Camera hành trình Insta360 GO Ultra Standard Bundle",
+   "model_name": "Camera hành trình Insta360 GO Ultra Standard Bundle",
+   "variant": "Đen",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-go-ultra-standard-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000106-thumb530-20261116-73b9cf07.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10700000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn lật 2.5 inch",
+    "8192×6144 pixel",
+    "Dùng 200 phút",
+    "Chống nước 10.1m",
+    "MicroSD ≤2TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10700000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 17,
+   "sold": "Đã bán 17",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0164128000133",
+   "model_id": "210099",
+   "cms_id": "369534",
+   "name": "Camera hành trình Insta360 GO 3S Standard Edition_Arctic White_128GB",
+   "model_name": "Camera hành trình Insta360 GO 3S Standard Edition_Arctic White_128GB",
+   "variant": "Trắng",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-go-3s-standard-edition-arctic-white-128gb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000133-thumb530-20261116-fa605877.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9270000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "4000×3000 pixel",
+    "Dùng 140 phút",
+    "Chống nước 10m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9270000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0164128000171",
+   "model_id": "233492",
+   "cms_id": "371314",
+   "name": "Camera hành trình Insta360 X5 Standard Bundle",
+   "model_name": "Camera hành trình Insta360 X5 Standard Bundle",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-x5-standard-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000171-thumb530-20261116-7081c1d8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14000000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Màn hình 2.5 inch",
+    "11904×5952 pixel",
+    "Dùng 210 phút",
+    "Chống nước 15m",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14000000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0164128000124",
+   "model_id": "203017",
+   "cms_id": "368168",
+   "name": "Camera hành trình Insta360 Luna Ultra Standard Bundle",
+   "model_name": "Camera hành trình Insta360 Luna Ultra Standard Bundle",
+   "variant": "Trắng",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-luna-ultra-standard-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000124-thumb530-20261116-13a413bf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "OLED 2 inch",
+    "20224×10112 pixel",
+    "Dùng 240 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 180,
+   "sold": "Đã bán 180",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0160011000018",
+   "model_id": "222499",
+   "cms_id": "369882",
+   "name": "Camera hành trình xe hơi Full HD Vietmap TS-C1",
+   "model_name": "Camera hành trình xe hơi Full HD Vietmap TS-C1",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-full-hd-vietmap-ts-c1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000018-thumb530-20261116-1e0997eb.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1150000,
+   "original": 1890000,
+   "discount_pct": 39,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước",
+    "Full HD",
+    "Góc rộng 150°"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1150000,
+     "original": 1890000,
+     "discount_pct": 39,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 41,
+   "sold": "Đã bán 41",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "0164128000076",
+   "model_id": "192953",
+   "cms_id": "341644",
+   "name": "Camera kỹ thuật số DJI Osmo 360 Standard Combo_OQ001STD",
+   "model_name": "Camera kỹ thuật số DJI Osmo 360 Standard Combo_OQ001STD",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/dji-osmo-360-standard-combo",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000076-thumb530-20261116-5406564b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10770000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "15520×7760 pixel",
+    "Dùng 100 phút",
+    "Chống nước IP68",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10770000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 518,
+     "scenario": 4,
+     "price": 9690000,
+     "original": 10770000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 73,
+   "sold": "Đã bán 73",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0160011000019",
+   "model_id": "222500",
+   "cms_id": "369883",
+   "name": "Camera hành trình xe hơi 2K GPS Vietmap TS-C9P",
+   "model_name": "Camera hành trình xe hơi 2K GPS Vietmap TS-C9P",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-2k-gps-vietmap-ts-c9p",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000019-thumb530-20261116-3f68c616.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1750000,
+   "original": 1990000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước",
+    "2K",
+    "Góc rộng 150°"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1750000,
+     "original": 1990000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 27,
+   "sold": "Đã bán 27",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0160011000025",
+   "model_id": "221903",
+   "cms_id": "369891",
+   "name": "Camera hành trình xe hơi ghi hình trước sau Full HD Cảnh Báo Giọng Nói ADAS 4G GPS Vietmap V740",
+   "model_name": "Camera hành trình xe hơi ghi hình trước sau Full HD  Cảnh Báo Giọng Nói ADAS 4G GPS Vietmap V740",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-ghi-hinh-truoc-sau-adas-4g-gps-vietmap-v740",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000025-thumb530-20261116-0588d065.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7490000,
+   "original": 8990000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "Full HD",
+    "Góc rộng 150°",
+    "Màn hình cảm ứng",
+    "Giám sát 4G"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7490000,
+     "original": 8990000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0160011000021",
+   "model_id": "221902",
+   "cms_id": "369892",
+   "name": "Camera hành trình xe hơi ghi hình trước sau 4K Cảnh Báo Giọng Nói GPS Vietmap R440",
+   "model_name": "Camera hành trình xe hơi ghi hình trước sau 4K Cảnh Báo Giọng Nói GPS Vietmap R440",
+   "variant": "Đen",
+   "brand": "Vietmap",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-xe-hoi-ghi-hinh-truoc-sau-4k-vietmap-r440",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160011000021-thumb530-20261116-2a694a79.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 3490000,
+   "original": 4290000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ghi hình trước sau",
+    "4K",
+    "Góc rộng 150°",
+    "Cảnh báo giọng nói",
+    "Màn hình cảm ứng"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 3490000,
+     "original": 4290000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-12T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0164128000107",
+   "model_id": "200128",
+   "cms_id": "366927",
+   "name": "Camera hành trình Insta360 GO Ultra Creator Bundle",
+   "model_name": "Camera hành trình Insta360 GO Ultra Creator Bundle",
+   "variant": "Trắng",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-go-ultra-creator-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000107-thumb530-20261116-5078ed8b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 12000000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn lật 2.5 inch",
+    "8192×6144 pixel",
+    "Dùng 200 phút",
+    "Chống nước 10.1m",
+    "MicroSD ≤2TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 12000000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 46,
+   "sold": "Đã bán 46",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0164128100188",
+   "model_id": "293922",
+   "cms_id": "372413",
+   "name": "Camera hành trình Insta360 X6 Travel Bundle",
+   "model_name": "Camera hành trình Insta360 X6 Travel Bundle",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-x6-travel-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128100188-thumb530-20261116-4aa78b9c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19990000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "OLED 2.32 inch",
+    "15520×7760 pixel",
+    "Dùng 140 phút",
+    "Chống nước 20m",
+    "Bộ nhớ 64GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19990000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0164128100187",
+   "model_id": "293867",
+   "cms_id": "372397",
+   "name": "Camera hành trình Insta360 Luna Ultra Fill Light Bundle",
+   "model_name": "Camera hành trình Insta360 Luna Ultra Fill Light Bundle",
+   "variant": "Trắng",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-luna-ultra-fill-light-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128100187-thumb530-20261116-86297909.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22100000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "3072×3072 pixel",
+    "Dùng 160 phút",
+    "Chống nước IP68",
+    "MicroSD ≤512GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22100000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "0164128100186",
+   "model_id": "293867",
+   "cms_id": "372397",
+   "name": "Camera hành trình Insta360 Luna Ultra Fill Light Bundle",
+   "model_name": "Camera hành trình Insta360 Luna Ultra Fill Light Bundle",
+   "variant": "Đen",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-luna-ultra-fill-light-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128100186-thumb530-20261116-fb0715f5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 22100000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Màn hình 2 inch",
+    "3072×3072 pixel",
+    "Dùng 160 phút",
+    "Chống nước IP68",
+    "MicroSD ≤512GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 22100000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "0164128100190",
+   "model_id": "293864",
+   "cms_id": "372396",
+   "name": "Camera hành trình Insta360 Luna Pro Fill Light Bundle",
+   "model_name": "Camera hành trình Insta360 Luna Pro Fill Light Bundle",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-luna-pro-fill-light-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128100190-thumb530-20261116-bea964bd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16390000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "OLED 2 inch",
+    "20224×10112 pixel",
+    "Dùng 240 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16390000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 518,
+     "scenario": 4,
+     "price": 15600000,
+     "original": 16390000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "0164128100189",
+   "model_id": "293862",
+   "cms_id": "372393",
+   "name": "Camera hành trình Insta360 Luna Pro Creator Bundle",
+   "model_name": "Camera hành trình Insta360 Luna Pro Creator Bundle",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-luna-pro-creator-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128100189-thumb530-20261116-bea964bd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 17790000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "OLED 2 inch",
+    "20224×10112 pixel",
+    "Dùng 240 phút",
+    "MicroSD ≤1TB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 17790000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 518,
+     "scenario": 4,
+     "price": 16990000,
+     "original": 17790000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0164128000184",
+   "model_id": "258944",
+   "cms_id": "371989",
+   "name": "Camera hành trình Insta360 X6 Motorcycle Bundle",
+   "model_name": "Camera hành trình Insta360 X6 Motorcycle Bundle",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-x6-motorcycle-bundle",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000184-thumb530-20261116-cb20bee4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 23090000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "OLED 2.32 inch",
+    "15520×7760 pixel",
+    "Dùng 140 phút",
+    "Bộ nhớ 64GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 23090000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "0164128000175",
+   "model_id": "233809",
+   "cms_id": "371339",
+   "name": "Giấy in ảnh Photo Paper Cartridge for Insta360 Ace Pro 2",
+   "model_name": "Giấy in ảnh Photo Paper Cartridge for Insta360 Ace Pro 2",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/giay-in-anh-photo-paper-cartridge-for-insta360-ace-pro-2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000175-thumb530-20261116-d1081917.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 310000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 310000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "0164128000167",
+   "model_id": "233438",
+   "cms_id": "371312",
+   "name": "Camera hành trình Insta360 GO 3S Retro Bundle (Special Edition) 128G",
+   "model_name": "Camera hành trình Insta360 GO 3S Retro Bundle (Special Edition) 128G",
+   "variant": null,
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-go-3s-retro-bundle-special-edition-128g",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000167-thumb530-20261116-3103b568.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 8490000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Màn lật 2.5 inch",
+    "4000×3000 pixel",
+    "Dùng 140 phút",
+    "Chống nước 10m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 8490000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "0164128000169",
+   "model_id": "233384",
+   "cms_id": "371313",
+   "name": "Camera hành trình Insta360 GO 3S Standard Edition 128GB",
+   "model_name": "Camera hành trình Insta360 GO 3S Standard Edition 128GB",
+   "variant": "Đen",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-go-3s-standard-edition-128gb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000169-thumb530-20261116-dd5362c0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9270000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "4000×3000 pixel",
+    "Dùng 140 phút",
+    "Chống nước 10m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9270000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "0164128000168",
+   "model_id": "233384",
+   "cms_id": "371313",
+   "name": "Camera hành trình Insta360 GO 3S Standard Edition 128GB",
+   "model_name": "Camera hành trình Insta360 GO 3S Standard Edition 128GB",
+   "variant": "Trắng",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-go-3s-standard-edition-128gb",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000168-thumb530-20261116-12c415d7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9270000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "4000×3000 pixel",
+    "Dùng 140 phút",
+    "Chống nước 10m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9270000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0164128000182",
+   "model_id": "233299",
+   "cms_id": "371368",
+   "name": "Camera hành trình Insta360 X5 Satin",
+   "model_name": "Camera hành trình Insta360 X5 Satin",
+   "variant": "Trắng",
+   "brand": "Insta360",
+   "url": "https://www.thegioididong.com/camera-hanh-trinh-hanh-dong/camera-hanh-trinh-insta360-x5-satin",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000182-thumb530-20261116-b77d9cc3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 14000000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 14000000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

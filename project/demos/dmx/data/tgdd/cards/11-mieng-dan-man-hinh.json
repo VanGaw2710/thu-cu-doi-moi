@@ -1,0 +1,2436 @@
+{
+ "slug": "mieng-dan-man-hinh",
+ "name": "Miếng dán",
+ "cate_id": "76",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/mieng-dan-man-hinh",
+ "total_on_site": 515,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "1844199000394",
+   "model_id": "232763",
+   "cms_id": "370773",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max Premium AVA+ JC",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max Premium AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-18-pro-max-premium-ava-jc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000394-thumb530-20261116-a713113b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 261000,
+   "original": 290000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cường lực",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 261000,
+     "original": 290000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 35558,
+   "sold": "Đã bán 35,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "1844199000396",
+   "model_id": "232765",
+   "cms_id": "370775",
+   "name": "Miếng dán kính cường lực 3D 0.25mm iPhone 18 Pro Max AVA+ JC",
+   "model_name": "Miếng dán kính cường lực 3D 0.25mm iPhone 18 Pro Max AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-3d-0-25mm-iphone-18-pro-max-ava-jc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000396-thumb530-20261116-82a18498.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 378000,
+   "original": 420000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Viền 3D",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 378000,
+     "original": 420000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2748,
+   "sold": "Đã bán 2,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "1844199000398",
+   "model_id": "232767",
+   "cms_id": "370777",
+   "name": "Miếng dán kính cường lực AR iPhone 18 Pro Max AVA+ JC",
+   "model_name": "Miếng dán kính cường lực AR iPhone 18 Pro Max AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-phan-quang-ar-iphone-18-pro-max-ava-jc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000398-thumb530-20261116-79399c9b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 351000,
+   "original": 390000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống phản quang",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 351000,
+     "original": 390000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3068,
+   "sold": "Đã bán 3,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "1844199000400",
+   "model_id": "232769",
+   "cms_id": "370779",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max AVA+ JC",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-nhin-trom-iphone-18-pro-max-ava-jc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000400-thumb530-20261116-5a14abc5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 351000,
+   "original": 390000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nhìn trộm",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 351000,
+     "original": 390000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8183,
+   "sold": "Đã bán 8,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "1844199000402",
+   "model_id": "232771",
+   "cms_id": "370781",
+   "name": "Miếng dán kính cường lực 3D 0.25mm iPhone 18 Pro Max AVA+ JC",
+   "model_name": "Miếng dán kính cường lực 3D 0.25mm iPhone 18 Pro Max AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-nhin-trom-iphone-18-pro-max-ava-jc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000402-thumb530-20261116-42b3734a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 405000,
+   "original": 450000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nhìn trộm",
+    "Viền 3D",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 405000,
+     "original": 450000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 625,
+   "sold": "Đã bán 625",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "1844199000450",
+   "model_id": "232773",
+   "cms_id": "371161",
+   "name": "Miếng dán kính cường lực không viền iPhone 18 Pro Max Mipow IRONBULL BJ802-CR",
+   "model_name": "Miếng dán kính cường lực không viền iPhone 18 Pro Max Mipow IRONBULL BJ802-CR",
+   "variant": null,
+   "brand": "Mipow",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-khong-vien-iphone-18-pro-max-mipow-ironbull-bj802-cr",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000450-thumb530-20261116-9a2f0b09.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 430000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Không viền",
+    "Mipow"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 430000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 686,
+   "sold": "Đã bán 686",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "1844199000453",
+   "model_id": "232775",
+   "cms_id": "371163",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max Mipow IRONBULL BJ805-BK",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max Mipow IRONBULL BJ805-BK",
+   "variant": null,
+   "brand": "Mipow",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-18-pro-max-mipow-ironbull-bj805-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000453-thumb530-20261116-3395dc02.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cường lực",
+    "Mipow"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2915,
+   "sold": "Đã bán 2,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "1844199000456",
+   "model_id": "232777",
+   "cms_id": "371165",
+   "name": "Miếng dán kính cường lực 3D iPhone 18 Pro Max Mipow IRONBULL BJ808-BK",
+   "model_name": "Miếng dán kính cường lực 3D iPhone 18 Pro Max Mipow IRONBULL BJ808-BK",
+   "variant": null,
+   "brand": "Mipow",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-3d-iphone-18-pro-max-mipow-ironbull-bj808-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000456-thumb530-20261116-1077fef4.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 500000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Viền 3D",
+    "Mipow"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 500000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 953,
+   "sold": "Đã bán 953",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "1844199000459",
+   "model_id": "232779",
+   "cms_id": "371167",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max Mipow IRONBULL BJ811-BK",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max Mipow IRONBULL BJ811-BK",
+   "variant": null,
+   "brand": "Mipow",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-nhin-trom-iphone-18-pro-max-mipow-ironbull-bj811-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000459-thumb530-20261116-44e6f770.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 500000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nhìn trộm",
+    "Mipow"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 500000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4484,
+   "sold": "Đã bán 4,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "1844199000462",
+   "model_id": "232781",
+   "cms_id": "371169",
+   "name": "Miếng dán kính cường lực AR iPhone 18 Pro Max Mipow IRONBULL BJ814-BK",
+   "model_name": "Miếng dán kính cường lực AR iPhone 18 Pro Max Mipow IRONBULL BJ814-BK",
+   "variant": null,
+   "brand": "Mipow",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-phan-quang-ar-iphone-18-pro-max-mipow-ironbull-bj814-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000462-thumb530-20261116-1f204251.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 500000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống phản quang",
+    "Mipow"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 500000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1097,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "1844199000464",
+   "model_id": "232782",
+   "cms_id": "371170",
+   "name": "Miếng dán kính cường lực Sapphire iPhone 18 Pro Max Mipow IRONBULL BJ817-BK",
+   "model_name": "Miếng dán kính cường lực Sapphire iPhone 18 Pro Max Mipow IRONBULL BJ817-BK",
+   "variant": null,
+   "brand": "Mipow",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-sapphire-iphone-18-pro-max-mipow-ironbull-bj817-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000464-thumb530-20261116-830bf910.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2500000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Mipow"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2500000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "1844199000465",
+   "model_id": "232792",
+   "cms_id": "371155",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max JCPAL",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max JCPAL",
+   "variant": null,
+   "brand": "Jcpal",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-nhin-trom-iphone-18-pro-max-jcpal",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000465-thumb530-20261116-0953541d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nhìn trộm",
+    "Jcpal"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 490000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 222,
+   "sold": "Đã bán 222",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "1844199000467",
+   "model_id": "232794",
+   "cms_id": "371157",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max JCPAL",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max JCPAL",
+   "variant": null,
+   "brand": "Jcpal",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-anh-sang-xanh-iphone-18-pro-max-jcpal",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000467-thumb530-20261116-8b4d4022.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống ánh sáng xanh",
+    "Jcpal"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 490000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 633,
+   "sold": "Đã bán 633",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "1844199000469",
+   "model_id": "232795",
+   "cms_id": "371159",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max JCPAL",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max JCPAL",
+   "variant": null,
+   "brand": "Jcpal",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-18-pro-max-jcpal",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000469-thumb530-20261116-6ea0d276.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 430000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cường lực",
+    "Jcpal"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 430000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1309,
+   "sold": "Đã bán 1,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "1844199000471",
+   "model_id": "232784",
+   "cms_id": "371146",
+   "name": "Miếng dán kính cường lực không viền iPhone 18 Pro Max UNIQ",
+   "model_name": "Miếng dán kính cường lực không viền iPhone 18 Pro Max UNIQ",
+   "variant": null,
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-khong-vien-iphone-18-pro-max-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000471-thumb530-20261116-feae1a4f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 330000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Không viền",
+    "Uniq"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 330000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 764,
+   "sold": "Đã bán 764",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "1844199000473",
+   "model_id": "232786",
+   "cms_id": "371148",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max UNIQ",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max UNIQ",
+   "variant": null,
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-nhin-trom-iphone-18-pro-max-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000473-thumb530-20261116-78f7037e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nhìn trộm",
+    "Uniq"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 490000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 394,
+   "sold": "Đã bán 394",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "1844199000475",
+   "model_id": "232788",
+   "cms_id": "371151",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max UNIQ",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max UNIQ",
+   "variant": null,
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-18-pro-max-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000475-thumb530-20261116-b4c69fcf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Uniq"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 383,
+   "sold": "Đã bán 383",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "1844199000476",
+   "model_id": "232789",
+   "cms_id": "371152",
+   "name": "Miếng dán kính cường lực AR iPhone 18 Pro Max UNIQ",
+   "model_name": "Miếng dán kính cường lực AR iPhone 18 Pro Max UNIQ",
+   "variant": null,
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-phan-quang-ar-iphone-18-pro-max-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000476-thumb530-20261116-b4c69fcf.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 590000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống phản quang",
+    "Uniq"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 590000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 30,
+   "sold": "Đã bán 30",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "1844199000477",
+   "model_id": "232790",
+   "cms_id": "371153",
+   "name": "Miếng dán kính cường lực NANOCERAM iPhone 18 Pro Max UNIQ",
+   "model_name": "Miếng dán kính cường lực NANOCERAM iPhone 18 Pro Max UNIQ",
+   "variant": null,
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-nanoceram-iphone-18-pro-max-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000477-thumb530-20261116-d523d920.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1090000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Uniq"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1090000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "1844199000478",
+   "model_id": "232791",
+   "cms_id": "371154",
+   "name": "Miếng dán kính cường lực NANOCERAM iPhone 18 Pro Max UNIQ",
+   "model_name": "Miếng dán kính cường lực NANOCERAM iPhone 18 Pro Max UNIQ",
+   "variant": null,
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-nhin-trom-nanoceram-iphone-18-pro-max-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000478-thumb530-20261116-8b27ff07.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nhìn trộm",
+    "Uniq"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 3,
+   "sold": "Đã bán 3",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "1844199000486",
+   "model_id": "232797",
+   "cms_id": "371220",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max ZAGG InvisibleShield XTR",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max ZAGG InvisibleShield XTR",
+   "variant": null,
+   "brand": "Zagg",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-iphone-18-pro-max-cuong-luc-khong-vien-chong-nhin-trom-zagg-invisibleshield-xtr",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000486-thumb530-20261116-622af682.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1650000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nhìn trộm",
+    "Không viền",
+    "Zagg"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1650000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "1844199000488",
+   "model_id": "232799",
+   "cms_id": "371267",
+   "name": "Miếng dán kính cường lực iPhone 18 Pro Max ZAGG InvisibleShield XTR6",
+   "model_name": "Miếng dán kính cường lực iPhone 18 Pro Max ZAGG InvisibleShield XTR6",
+   "variant": null,
+   "brand": "Zagg",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-iphone-18-pro-max-cuong-luc-khong-vien-zagg",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000488-thumb530-20261116-ca8dc95e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1650000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Không viền",
+    "Zagg"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1650000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 34,
+   "sold": "Đã bán 34",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "1844199000454",
+   "model_id": "293361",
+   "cms_id": "372231",
+   "name": "Miếng dán kính cường lực iPhone Duo Mipow IRONBULL BJ806-BK",
+   "model_name": "Miếng dán kính cường lực iPhone Duo Mipow IRONBULL BJ806-BK",
+   "variant": null,
+   "brand": "Mipow",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-duo-mipow-ironbull-bj806-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000454-thumb530-20261116-b7d0f348.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 450000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Mipow"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 450000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 31,
+   "sold": "Đã bán 31",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "1844199000460",
+   "model_id": "293363",
+   "cms_id": "372232",
+   "name": "Miếng dán kính cường lực iPhone Duo Mipow IRONBULL BJ812-BK",
+   "model_name": "Miếng dán kính cường lực iPhone Duo Mipow IRONBULL BJ812-BK",
+   "variant": null,
+   "brand": "Mipow",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-duo-mipow-ironbull-bj812-bk",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000460-thumb530-20261116-26f4c382.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 500000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nhìn trộm",
+    "Mipow"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 500000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 21,
+   "sold": "Đã bán 21",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "1844199000479",
+   "model_id": "259050",
+   "cms_id": "372109",
+   "name": "Miếng dán kính cường lực iPhone Duo JC AVA+",
+   "model_name": "Miếng dán kính cường lực iPhone Duo JC AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-duo-jc-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000479-thumb530-20261116-db07e911.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 288000,
+   "original": 320000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 288000,
+     "original": 320000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 521,
+   "sold": "Đã bán 521",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "1844199000480",
+   "model_id": "292933",
+   "cms_id": "372184",
+   "name": "Miếng dán kính cường lực iPhone Duo JC AVA+",
+   "model_name": "Miếng dán kính cường lực iPhone Duo JC AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-chong-nhin-trom-3d-iphone-duo-jc-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000480-thumb530-20261116-4dbf2d37.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 378000,
+   "original": 420000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nhìn trộm 3D",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 378000,
+     "original": 420000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 103,
+   "sold": "Đã bán 103",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "1844199000495",
+   "model_id": "291072",
+   "cms_id": "372110",
+   "name": "Miếng dán kính cường lực iPhone Duo JC AVA+ kèm khung dán",
+   "model_name": "Miếng dán kính cường lực iPhone Duo JC AVA+ kèm khung dán",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-duo-jc-ava-kem-khung-dan",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000495-thumb530-20261116-c54c3acc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 315000,
+   "original": 350000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Khuôn tự dán",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 315000,
+     "original": 350000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 44,
+   "sold": "Đã bán 44",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "1844199000499",
+   "model_id": "259022",
+   "cms_id": "372092",
+   "name": "Miếng dán kính cường lực iPhone Duo ZAGG InvisibleShield XTR6",
+   "model_name": "Miếng dán kính cường lực iPhone Duo ZAGG InvisibleShield XTR6",
+   "variant": null,
+   "brand": "Zagg",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-duo-zagg-invisibleshield-xtr6",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000499-thumb530-20261116-638874df.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1650000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Zagg"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1650000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 14,
+   "sold": "Đã bán 14",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "1844199000500",
+   "model_id": "259023",
+   "cms_id": "372093",
+   "name": "Miếng dán kính cường lực iPhone Duo ZAGG InvisibleShield XTR",
+   "model_name": "Miếng dán kính cường lực iPhone Duo ZAGG InvisibleShield XTR",
+   "variant": null,
+   "brand": "Zagg",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-duo-zagg-invisibleshield-xtr",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000500-thumb530-20261116-f2d7dc03.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1650000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Zagg"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1650000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8,
+   "sold": "Đã bán 8",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "1844199000512",
+   "model_id": "293365",
+   "cms_id": "372233",
+   "name": "Miếng dán kính cường lực iPhone Duo JCPAL",
+   "model_name": "Miếng dán kính cường lực iPhone Duo JCPAL",
+   "variant": null,
+   "brand": "Jcpal",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-iphone-duo-jcpal",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000512-thumb530-20261116-f3718386.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 430000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Jcpal"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 430000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 60,
+   "sold": "Đã bán 60",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "1840058000019",
+   "model_id": "194786",
+   "cms_id": "363828",
+   "name": "Miếng dán máy cắt TPU 4 lớp BESTCUT TGD10",
+   "model_name": "Miếng dán máy cắt TPU 4 lớp BESTCUT TGD10",
+   "variant": null,
+   "brand": "BESTCUT",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-may-cat-tpu-4-lop-bestcut-tgd10",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/1363/363828/mieng-dan-may-cat-tpu-4-lop-bestcut-tgd10-thumb-639088429671988561-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 70000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "BESTCUT"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 70000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 439869,
+   "sold": "Đã bán 439,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "1844199000152",
+   "model_id": "194943",
+   "cms_id": "362758",
+   "name": "Miếng dán kính cường lực Samsung Galaxy A57 AVA+ JC",
+   "model_name": "Miếng dán kính cường lực Samsung Galaxy A57 AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-samsung-galaxy-a57-ava-jc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000152-thumb530-20261116-9f5f5c92.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 80000,
+   "original": 100000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cường lực",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 80000,
+     "original": 100000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 94661,
+   "sold": "Đã bán 94,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "1844199000391",
+   "model_id": "223671",
+   "cms_id": "369520",
+   "name": "Miếng dán kính cường lực Samsung Galaxy A18 AVA+ JC",
+   "model_name": "Miếng dán kính cường lực Samsung Galaxy A18 AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-samsung-galaxy-a18-cuong-luc-ava-jc",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202608/mieng-dan-kinh-samsung-galaxy-a18-cuong-luc-ava-jc-5140619.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 100000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 100000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8578,
+   "sold": "Đã bán 8,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "1844199000114",
+   "model_id": "194906",
+   "cms_id": "360057",
+   "name": "Miếng dán kính cường lực Samsung Galaxy A07 AVA+",
+   "model_name": "Miếng dán kính cường lực Samsung Galaxy A07 AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-samsung-galaxy-a07-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000114-thumb530-20261116-a9cd9e86.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 100000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cường lực",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 100000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 180814,
+   "sold": "Đã bán 180,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "2104122675600",
+   "model_id": "195132",
+   "cms_id": "317054",
+   "name": "Miếng dán màn hình 6 inch GOS",
+   "model_name": "Miếng dán màn hình 6 inch GOS",
+   "variant": null,
+   "brand": "Hãng Khác",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-man-hinh-6-inch-gos",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2104122675600-thumb530-20261116-87c9d1e7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 50000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 50000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 202081,
+   "sold": "Đã bán 202,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": true,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "1844199000371",
+   "model_id": "195126",
+   "cms_id": "366053",
+   "name": "Miếng dán kính cường lực iPhone 17 Pro Max kèm khung JC AVA+",
+   "model_name": "Miếng dán kính cường lực iPhone 17 Pro Max kèm khung JC AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-iphone-17-pro-max-cuong-luc-kem-khung-jc-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000371-thumb530-20261116-95653a75.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 220000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Khuôn tự dán",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 220000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 17035,
+   "sold": "Đã bán 17k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "1844199000150",
+   "model_id": "233286",
+   "cms_id": "371366",
+   "name": "Miếng dán kính cường lực Samsung Galaxy A27 JC AVA+",
+   "model_name": "Miếng dán kính cường lực Samsung Galaxy A27 JC AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-samsung-galaxy-a27-jc-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000150-thumb530-20261116-f6288737.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 100000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 100000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 31439,
+   "sold": "Đã bán 31,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "1844199000390",
+   "model_id": "223670",
+   "cms_id": "369518",
+   "name": "Miếng dán kính cường lực Samsung Galaxy A08 AVA+ JC",
+   "model_name": "Miếng dán kính cường lực Samsung Galaxy A08 AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-samsung-galaxy-a08-cuong-luc-ava-jc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000390-thumb530-20261116-8796ecab.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 100000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 100000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9685,
+   "sold": "Đã bán 9,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "1844199000116",
+   "model_id": "194908",
+   "cms_id": "360059",
+   "name": "Miếng dán kính cường lực Samsung Galaxy A17 AVA+",
+   "model_name": "Miếng dán kính cường lực Samsung Galaxy A17 AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-samsung-galaxy-a17-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000116-thumb530-20261116-57af3d3f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 100000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cường lực",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 100000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 179244,
+   "sold": "Đã bán 179,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "2301122063200",
+   "model_id": "195138",
+   "cms_id": "317846",
+   "name": "Miếng dán Laptop 17 inch - TA",
+   "model_name": "Miếng dán Laptop 17 inch - TA",
+   "variant": null,
+   "brand": "Hãng Khác",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-laptop-17-inch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2301122063200-thumb530-20261116-f5e7e72c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 96000,
+   "original": 120000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 96000,
+     "original": 120000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 329688,
+   "sold": "Đã bán 329,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": true,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "1844199000372",
+   "model_id": "195127",
+   "cms_id": "366054",
+   "name": "Miếng dán kính cường lực iPhone 17 Pro Max kèm khung JC AVA+",
+   "model_name": "Miếng dán kính cường lực iPhone 17 Pro Max kèm khung JC AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-iphone-17-pro-max-cuong-luc-chong-nhin-trom-kem-khung-jc-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000372-thumb530-20261116-f1478358.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 232000,
+   "original": 290000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Chống nhìn trộm",
+    "Khuôn tự dán",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 232000,
+     "original": 290000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 13697,
+   "sold": "Đã bán 13,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "1844199000151",
+   "model_id": "194942",
+   "cms_id": "362757",
+   "name": "Miếng dán kính cường lực Samsung Galaxy A37 AVA+ JC",
+   "model_name": "Miếng dán kính cường lực Samsung Galaxy A37 AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-samsung-galaxy-a37-ava-jc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000151-thumb530-20261116-6ea2fdf2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 80000,
+   "original": 100000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cường lực",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 80000,
+     "original": 100000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 47224,
+   "sold": "Đã bán 47,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0160058000079",
+   "model_id": "194669",
+   "cms_id": "315619",
+   "name": "Miếng dán máy cắt TPU 4 lớp O-TECH HD10",
+   "model_name": "Miếng dán máy cắt TPU 4 lớp O-TECH HD10",
+   "variant": null,
+   "brand": "O-Tech",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-may-cat-tpu-4-lop-o-tech-hd10",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160058000079-thumb530-20261116-2603fb72.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 70000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "O-Tech"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 70000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3640800,
+   "sold": "Đã bán 1000k+",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": true,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "1844199000142",
+   "model_id": "194934",
+   "cms_id": "362004",
+   "name": "Miếng dán kính cường lực Samsung Galaxy S25 FE AVA+",
+   "model_name": "Miếng dán kính cường lực Samsung Galaxy S25 FE AVA+",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-cuong-luc-samsung-galaxy-s25-fe-ava",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000142-thumb530-20261116-e1d40a72.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 220000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Cường lực",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 220000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 31797,
+   "sold": "Đã bán 31,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "1844199000392",
+   "model_id": "223715",
+   "cms_id": "369521",
+   "name": "Miếng dán kính cường lực Samsung Galaxy A18 5G AVA+ JC",
+   "model_name": "Miếng dán kính cường lực Samsung Galaxy A18 5G AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-samsung-galaxy-a18-5g-cuong-luc-ava-jc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000392-thumb530-20261116-c2227820.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 100000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 100000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2655,
+   "sold": "Đã bán 2,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "2301122027500",
+   "model_id": "195133",
+   "cms_id": "317875",
+   "name": "Miếng dán film trong Laptop",
+   "model_name": "Miếng dán film trong Laptop",
+   "variant": null,
+   "brand": "Hãng Khác",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-film-trong-laptop",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2301122027500-thumb530-20261116-4ab85da8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 96000,
+   "original": 120000,
+   "discount_pct": 20,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 96000,
+     "original": 120000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 108888,
+   "sold": "Đã bán 108,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": true,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "2301122058500",
+   "model_id": "195135",
+   "cms_id": "317855",
+   "name": "Miếng dán màn hình Tablet 10 inch - TA",
+   "model_name": "Miếng dán màn hình Tablet 10 inch - TA",
+   "variant": null,
+   "brand": "Hãng Khác",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-man-hinh-tablet-10-inch",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/2301122058500-thumb530-20261116-390dc64f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 90000,
+   "original": 100000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 90000,
+     "original": 100000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 107484,
+   "sold": "Đã bán 107,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": true,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "1844199000377",
+   "model_id": "208878",
+   "cms_id": "367880",
+   "name": "Miếng dán kính cường lực iPhone 17 kèm khung AVA+ JC",
+   "model_name": "Miếng dán kính cường lực iPhone 17 kèm khung AVA+ JC",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/mieng-dan-man-hinh/mieng-dan-kinh-iphone-17-cuong-luc-kem-khung-ava-jc",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1844199000377-thumb530-20261116-d9187f46.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 187000,
+   "original": 220000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Khuôn tự dán",
+    "Ava+"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 187000,
+     "original": 220000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-11T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 11208,
+   "sold": "Đã bán 11,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

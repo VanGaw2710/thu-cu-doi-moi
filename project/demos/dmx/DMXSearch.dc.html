@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/typography.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/base.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+</helmet>
+<div data-screen-label="Search" data-id="search-page" style="max-width:960px;margin:0 auto;padding:8px 16px 0;display:flex;flex-direction:column;gap:16px;font-family:Inter,sans-serif;color:var(--zen-fg)">
+  <form onSubmit="{{ submit }}" style="display:flex;gap:8px;align-items:center">
+    <div style="flex:1;position:relative;display:flex;align-items:center">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconSearchMdLine" size="20" hint-size="20px,20px" style="position:absolute;left:14px;color:var(--zen-fg-light)"></x-import>
+      <input id="search-input" value="{{ text }}" onChange="{{ typing }}" placeholder="{{ placeholder }}" autoFocus="{{ true }}" autoComplete="off" aria-label="Tìm kiếm" style="width:100%;height:48px;border:0;border-radius:1000px;background:var(--zen-bg);padding:0 48px 0 42px;font:15px Inter,sans-serif;color:var(--zen-fg);outline:none;box-shadow:inset 0 0 0 1px var(--zen-border)" style-focus="box-shadow:var(--zen-focus-ring)">
+      <sc-if value="{{ hasText }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ clear }}" aria-label="Xoá" style="position:absolute;right:2px;width:44px;height:44px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg-light)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none;display:block"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></button></sc-if>
+    </div>
+    <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.IconButton" icon="{{ icons.camera }}" level="{{ vsBtnLevel }}" size="medium" type="button" aria-label="Tìm bằng hình ảnh" aria-expanded="{{ vsOpen }}" on-click="{{ vsToggle }}" hint-size="48px,48px"></x-import>
+    <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.IconButton" icon="{{ icons.mic }}" level="secondary" size="medium" type="button" aria-label="Tìm bằng giọng nói" on-click="{{ voice }}" hint-size="48px,48px"></x-import>
+  </form>
+  <input type="file" accept="image/*" capture="environment" ref="{{ setCamRef }}" onChange="{{ vsOnCamera }}" style="display:none">
+  <input type="file" accept="image/*" ref="{{ setLibRef }}" onChange="{{ vsOnLibrary }}" style="display:none">
+
+  <sc-if value="{{ vsOpen }}" hint-placeholder-val="{{ false }}">
+    <section data-id="vsearch-panel" aria-label="Tìm bằng hình ảnh" style="background:var(--zen-bg);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:12px;box-shadow:inset 0 0 0 1px var(--zen-border-pale);animation:dmx-fade 160ms ease">
+      <div style="display:flex;align-items:center;gap:8px">
+        <span style="display:inline-flex;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconCameraLine" size="18" hint-size="18px,18px"></x-import></span>
+        <span style="flex:1;font-size:15px;line-height:22px;font-weight:600">Tìm bằng hình ảnh</span>
+        <button type="button" onClick="{{ vsClose }}" aria-label="Đóng tìm bằng hình ảnh" style="width:36px;height:36px;border:0;border-radius:1000px;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg-light)" style-hover="background:var(--zen-bg-pale)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="flex:none;display:block"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></button>
+      </div>
+
+      <sc-if value="{{ vsPick }}" hint-placeholder-val="{{ true }}">
+        <div style="display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:12px;background:var(--zen-bg-accent-subtle);font-size:13px;line-height:19px;color:var(--zen-fg)">
+          <span style="display:inline-flex;flex:none;margin-top:1px;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconTagLine" size="16" hint-size="16px,16px"></x-import></span>
+          <span>{{ vsTip }}. Tem thường dán ở cạnh phải dàn lạnh hoặc mặt sau tivi.</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" full-width="{{ true }}" leading-icon="{{ icons.cameraSm }}" on-click="{{ vsCamera }}" hint-size="100%,48px">Chụp ảnh</x-import>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" leading-icon="{{ icons.image }}" on-click="{{ vsLibrary }}" hint-size="100%,48px">Chọn ảnh có sẵn</x-import>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;font-size:12px;line-height:16px;color:var(--zen-fg-base)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconLock01Line" size="14" hint-size="14px,14px"></x-import><span style="flex:1;min-width:0">{{ vsPrivacy }}</span></div>
+        <div style="display:flex;flex-direction:column;gap:8px;padding-top:4px;box-shadow:inset 0 1px 0 var(--zen-border-pale)">
+          <div style="padding-top:10px;font-size:12px;line-height:16px;font-weight:600;text-transform:uppercase;color:var(--zen-fg-base)">Ảnh mẫu để demo</div>
+          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
+            <sc-for list="{{ vsSamples }}" as="sm" hint-placeholder-count="6">
+              <button type="button" onClick="{{ sm.pick }}" aria-label="{{ sm.aria }}" style="display:flex;flex-direction:column;gap:6px;padding:6px;border:0;border-radius:14px;background:var(--zen-bg-pale);text-align:left;cursor:pointer;min-width:0" style-hover="background:var(--zen-bg-subtle)">
+                <span style="display:block;aspect-ratio:1/1;border-radius:10px;overflow:hidden;background:#FFFFFF"><img src="{{ sm.img }}" alt="" style="{{ sm.imgStyle }}"></span>
+                <span style="display:flex;flex-direction:column;gap:1px;padding:0 2px 2px;min-width:0">
+                  <span style="font-size:12px;line-height:16px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ sm.title }}</span>
+                  <span style="font-size:11px;line-height:14px;color:var(--zen-fg-light)">{{ sm.sub }}</span>
+                </span>
+              </button>
+            </sc-for>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ vsBusy }}" hint-placeholder-val="{{ false }}">
+        <div style="display:flex;align-items:center;gap:12px">
+          <span style="position:relative;flex:none;width:72px;height:72px;border-radius:12px;overflow:hidden;background:var(--zen-bg-pale)"><img src="{{ vsImg }}" alt="Ảnh bạn vừa chọn" style="{{ vsImgBusyStyle }}"></span>
+          <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:6px">
+            <div role="status" aria-live="polite" style="font-size:14px;line-height:20px;font-weight:600">{{ vsStage }}</div>
+            <div style="height:6px;border-radius:1000px;background:var(--zen-bg-subtle);overflow:hidden"><div style="{{ vsBarStyle }}"></div></div>
+          </div>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="small" on-click="{{ vsCancel }}" hint-size="auto,40px">Huỷ</x-import>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ vsDone }}" hint-placeholder-val="{{ false }}">
+        <div style="display:flex;align-items:center;gap:10px">
+          <span style="flex:none;width:44px;height:44px;border-radius:10px;overflow:hidden;background:var(--zen-bg-pale)"><img src="{{ vsImg }}" alt="Ảnh của bạn" style="{{ vsImgThumbStyle }}"></span>
+          <span style="flex:1;min-width:0;font-size:13px;line-height:18px;color:var(--zen-fg-base)">Ảnh của bạn</span>
+          <button type="button" onClick="{{ vsReset }}" style="min-height:40px;padding:0 4px;border:0;background:transparent;font-size:13px;font-weight:600;color:var(--zen-fg-accent);cursor:pointer">Chụp ảnh khác</button>
+        </div>
+
+        <sc-if value="{{ vsIsExact }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="positive" background="subtle" size="small" hint-size="auto,24px">Đúng model</x-import>
+              <span style="font-size:13px;font-weight:600;font-family:var(--zen-font-dev,monospace)">{{ vsCode }}</span>
+            </div>
+            <div style="font-size:13px;line-height:19px;color:var(--zen-fg-base)">Đọc từ tem nhãn trong ảnh, khớp đúng một sản phẩm đang bán.</div>
+          </div>
+        </sc-if>
+        <sc-if value="{{ vsIsDisc }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;align-items:flex-start;gap:10px;padding:12px;border-radius:12px;background:var(--zen-bg-pale)">
+            <span style="display:inline-flex;flex:none;margin-top:1px;color:var(--zen-fg-base)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconInfoCircleLine" size="18" hint-size="18px,18px"></x-import></span>
+            <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+              <div style="font-size:14px;line-height:20px;font-weight:600">{{ B.short }} không còn bán <span style="font-family:var(--zen-font-dev,monospace)">{{ vsCode }}</span></div>
+              <div style="font-size:13px;line-height:19px;color:var(--zen-fg-base)">Đây là máy {{ vsSpecLabel }} đang bán, cùng cỡ để lắp vừa chỗ cũ.</div>
+            </div>
+          </div>
+        </sc-if>
+        <sc-if value="{{ vsIsSimilar }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <div style="font-size:15px;line-height:22px;font-weight:600">Máy giống trong ảnh</div>
+            <div style="font-size:13px;line-height:19px;color:var(--zen-fg-base)">Có đúng máy bạn thấy không? Bấm vào máy đúng để xem chi tiết.</div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ vsHasItems }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <sc-for list="{{ vsItems }}" as="it" hint-placeholder-count="3">
+              <button type="button" onClick="{{ it.go }}" style="display:flex;align-items:center;gap:12px;padding:8px;border:0;border-radius:14px;background:var(--zen-bg);text-align:left;cursor:pointer;box-shadow:inset 0 0 0 1px var(--zen-border-pale)" style-hover="background:var(--zen-bg-pale)">
+                <span style="flex:none;width:64px;height:64px;border-radius:10px;overflow:hidden;background:#FFFFFF"><img src="{{ it.img }}" alt="" style="width:100%;height:100%;object-fit:contain"></span>
+                <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+                  <span style="font-size:13px;line-height:18px;font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">{{ it.name }}</span>
+                  <span style="font-size:15px;line-height:20px;font-weight:600;color:var(--zen-negative)">{{ it.price }}</span>
+                </span>
+                <span style="flex:none;display:inline-flex;color:var(--zen-fg-light)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRight01Line" size="18" hint-size="18px,18px"></x-import></span>
+              </button>
+            </sc-for>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ vsIsExact }}" hint-placeholder-val="{{ false }}">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px">
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" full-width="{{ true }}" on-click="{{ vsOpenExact }}" hint-size="100%,48px">Xem sản phẩm</x-import>
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ vsAddon }}" hint-size="100%,48px">Tìm phụ kiện vừa máy này</x-import>
+          </div>
+        </sc-if>
+        <sc-if value="{{ vsIsDisc }}" hint-placeholder-val="{{ false }}">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" full-width="{{ true }}" trailing-icon="{{ icons.right }}" on-click="{{ vsOpenList }}" hint-size="100%,48px">{{ vsListCta }}</x-import>
+        </sc-if>
+        <sc-if value="{{ vsIsSimilar }}" hint-placeholder-val="{{ false }}">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ vsReject }}" hint-size="100%,48px">Không đúng máy nào</x-import>
+        </sc-if>
+
+        <sc-if value="{{ vsIsBad }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;align-items:flex-start;gap:10px;padding:12px;border-radius:12px;box-shadow:inset 0 0 0 1px var(--zen-warning)">
+            <span style="display:inline-flex;flex:none;margin-top:1px;color:var(--zen-warning)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconAlertTriangleLine" size="18" hint-size="18px,18px"></x-import></span>
+            <span style="flex:1;font-size:14px;line-height:20px;font-weight:500">{{ vsBadText }}</span>
+          </div>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" full-width="{{ true }}" leading-icon="{{ icons.cameraSm }}" on-click="{{ vsReset }}" hint-size="100%,48px">Chụp lại</x-import>
+        </sc-if>
+
+        <sc-if value="{{ vsIsUnknown }}" hint-placeholder-val="{{ false }}">
+          <div style="font-size:14px;line-height:20px">Đọc được mã <span style="font-weight:600;font-family:var(--zen-font-dev,monospace)">{{ vsCode }}</span> nhưng chưa khớp máy nào đang bán.</div>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" full-width="{{ true }}" on-click="{{ vsSearchCode }}" hint-size="100%,48px">Tìm theo mã này</x-import>
+        </sc-if>
+
+        <sc-if value="{{ vsIsNone }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 0 4px;text-align:center">
+            <span style="width:48px;height:48px;border-radius:1000px;background:var(--zen-bg-pale);display:flex;align-items:center;justify-content:center;color:var(--zen-fg-base)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconImageLine" size="24" hint-size="24px,24px"></x-import></span>
+            <div style="margin-top:6px;font-size:15px;line-height:22px;font-weight:600">Chưa nhận ra máy trong ảnh</div>
+            <div style="max-width:340px;font-size:13px;line-height:19px;color:var(--zen-fg-base);text-wrap:pretty">Demo đang nhận máy lạnh và tivi. Mình thử một trong các cách dưới, hoặc chụp tem nhãn trên máy.</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ vsType }}" hint-size="100%,48px">Gõ tên máy</x-import>
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ vsAsk }}" hint-size="100%,48px">{{ B.say.ask }}</x-import>
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ vsCall }}" hint-size="100%,48px">{{ B.say.callAdvise }}</x-import>
+          </div>
+        </sc-if>
+      </sc-if>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{ nlqOpen }}" hint-placeholder-val="{{ false }}">
+    <section data-id="search-nlq-resolve" style="background:var(--zen-bg);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:10px;box-shadow:inset 0 0 0 1px var(--zen-border-pale)">
+      <div style="display:flex;align-items:center;gap:8px">
+        <img loading="lazy" src="{{ B.mascot }}" alt="" aria-hidden="true" width="24" height="24" style="display:block;width:24px;height:24px;flex:none">
+        <span style="font-size:14px;font-weight:600">Đang lọc theo</span>
+        <span style="margin-left:auto;font-size:12px;color:var(--zen-fg-light)">{{ nlqCateLabel }}</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">
+        <sc-for list="{{ nlqSource }}" as="s" hint-placeholder-count="1">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Tag" size="medium" hint-size="auto,32px">{{ s.label }}</x-import>
+        </sc-for>
+        <sc-if value="{{ hasDerived }}" hint-placeholder-val="{{ false }}">
+          <span style="display:inline-flex;color:var(--zen-fg-light)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconArrowRightLine" size="16" hint-size="16px,16px"></x-import></span>
+          <sc-for list="{{ nlqDerived }}" as="d" hint-placeholder-count="1">
+            <span style="display:inline-flex;align-items:center;gap:6px">
+              <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Tag" size="medium" dc-props="{{ derivedTagProps }}" hint-size="auto,32px">{{ d.label }}</x-import>
+              <span style="font-size:11px;line-height:14px;color:var(--zen-fg-light);font-family:var(--zen-font-dev,monospace)">{{ mockNote }}</span>
+            </span>
+          </sc-for>
+        </sc-if>
+        <sc-for list="{{ nlqCaptured }}" as="c" hint-placeholder-count="0">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Tag" size="medium" hint-size="auto,32px">{{ c.label }}</x-import>
+        </sc-for>
+      </div>
+      <div style="font-size:12px;line-height:18px;color:var(--zen-fg-base)">{{ nlqNote }}</div>
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" full-width="{{ true }}" trailing-icon="{{ icons.right }}" on-click="{{ nlqGo }}" hint-size="100%,48px">{{ nlqCta }}</x-import>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{ clarifyOpen }}" hint-placeholder-val="{{ false }}">
+    <section data-id="search-clarify" style="background:var(--zen-bg);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:10px;box-shadow:inset 0 0 0 1px var(--zen-border-pale)">
+      <div style="font-size:15px;line-height:22px;font-weight:600">{{ clarifyQuestion }}</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <sc-for list="{{ clarifyOptions }}" as="o" hint-placeholder-count="4">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" size="medium" theme="primary" on-click="{{ o.pick }}" hint-size="auto,40px">{{ o.label }}</x-import>
+        </sc-for>
+      </div>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{ oorOpen }}" hint-placeholder-val="{{ false }}">
+    <section data-id="search-out-of-range" style="background:var(--zen-bg);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:10px;box-shadow:inset 0 0 0 1px var(--zen-warning)">
+      <div style="display:flex;align-items:center;gap:8px">
+        <span style="display:inline-flex;color:var(--zen-warning)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconAlertTriangleLine" size="18" hint-size="18px,18px"></x-import></span>
+        <span style="font-size:15px;line-height:22px;font-weight:600">{{ oorTitle }}</span>
+      </div>
+      <div style="font-size:13px;line-height:20px;color:var(--zen-fg-base)">{{ oorText }}</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" on-click="{{ oorAsk }}" hint-size="auto,48px">Hỏi tư vấn viên</x-import>
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" on-click="{{ oorAll }}" hint-size="auto,48px">{{ oorAllLabel }}</x-import>
+      </div>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{ isEmptyState }}" hint-placeholder-val="{{ true }}">
+    <!-- QC 2026-10-20: ẩn khối gợi ý "Gõ như bạn nói" -->
+    <section data-id="search-nlq-seeds" hidden style="display:none">
+      <h2 style="margin:0 0 8px;font-size:12px;font-weight:600;text-transform:uppercase;color:var(--zen-fg-base);display:flex;align-items:center;gap:6px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconMessageChatSquareLine" size="14" hint-size="14px,14px"></x-import>Gõ như bạn nói</h2>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <sc-for list="{{ seedQueries }}" as="s" hint-placeholder-count="5">
+          <button onClick="{{ s.run }}" style="display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border:0;border-radius:14px;background:var(--zen-bg);text-align:left;font-size:14px;color:var(--zen-fg);cursor:pointer;box-shadow:inset 0 0 0 1px var(--zen-border-pale)" style-hover="background:var(--zen-bg-pale)">
+            <span style="flex:1;min-width:0">{{ s.label }}</span>
+            <span style="flex:none;font-size:11px;color:var(--zen-fg-light);font-family:var(--zen-font-dev,monospace)">{{ s.hint }}</span>
+          </button>
+        </sc-for>
+      </div>
+    </section>
+    <sc-if value="{{ hasHistory }}" hint-placeholder-val="{{ true }}">
+      <section data-id="search-history">
+        <div style="display:flex;align-items:center;justify-content:space-between"><h2 style="margin:0;font-size:12px;font-weight:600;letter-spacing:0;text-transform:uppercase;color:var(--zen-fg-base);display:flex;align-items:center;gap:6px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconClockRewindLine" size="14" hint-size="14px,14px"></x-import>Lịch sử tìm kiếm</h2><button onClick="{{ clearHistory }}" style="height:44px;padding:0 8px;border:0;background:transparent;font-size:13px;color:var(--zen-fg-accent);cursor:pointer">Xoá tất cả</button></div>
+        <div style="display:flex;flex-direction:column">
+          <sc-for list="{{ history }}" as="h" hint-placeholder-count="3"><div style="display:flex;align-items:center"><button onClick="{{ h.run }}" style="flex:1;min-height:44px;padding:0;border:0;background:transparent;text-align:left;font-size:15px;color:var(--zen-fg);cursor:pointer;overflow:hidden;white-space:nowrap;text-overflow:ellipsis">{{ h.label }}</button><button onClick="{{ h.remove }}" aria-label="{{ h.removeLabel }}" style="width:44px;height:44px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg-light)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex:none;display:block"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></button></div></sc-for>
+        </div>
+      </section>
+    </sc-if>
+    <section data-id="trending-list">
+      <h2 style="margin:0 0 4px;font-size:12px;font-weight:600;letter-spacing:0;text-transform:uppercase;color:var(--zen-fg-base);display:flex;align-items:center;gap:6px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconTrendUp01Line" size="14" hint-size="14px,14px"></x-import>Tìm kiếm phổ biến hôm nay</h2>
+      <div style="display:flex;flex-direction:column"><sc-for list="{{ trending }}" as="t" hint-placeholder-count="5"><button onClick="{{ t.run }}" style="display:flex;align-items:center;gap:12px;min-height:44px;padding:0;border:0;background:transparent;text-align:left;font-size:15px;color:var(--zen-fg);cursor:pointer"><span style="{{ t.rankStyle }}">{{ t.rank }}</span><span style="flex:1">{{ t.label }}</span><sc-if value="{{ t.hot }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="negative" background="subtle" size="xsmall" hint-size="auto,20px">HOT</x-import></sc-if></button></sc-for></div>
+    </section>
+    <sc-if value="{{ showQuiz }}" hint-placeholder-val="{{ true }}"><dc-import name="DMXQuiz" app="{{ app }}" title="Không biết mua gì?" hint-size="100%,140px"></dc-import></sc-if>
+  </sc-if>
+
+  <sc-if value="{{ isTyping }}" hint-placeholder-val="{{ false }}">
+    <sc-if value="{{ hasSuggest }}" hint-placeholder-val="{{ true }}">
+      <section data-id="search-suggestions"><h2 style="margin:0 0 4px;font-size:12px;font-weight:600;text-transform:uppercase;color:var(--zen-fg-base)">Gợi ý</h2>
+        <div style="display:flex;flex-direction:column"><sc-for list="{{ suggest }}" as="s" hint-placeholder-count="3"><button onClick="{{ s.run }}" style="display:flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:transparent;text-align:left;font-size:15px;color:var(--zen-fg);cursor:pointer"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconSearchMdLine" size="16" hint-size="16px,16px" style="color:var(--zen-fg-light)"></x-import><span style="flex:1">{{ s.label }}</span><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconArrowUpLeftLine" size="16" hint-size="16px,16px" style="color:var(--zen-fg-light)"></x-import></button></sc-for></div>
+      </section>
+    </sc-if>
+    <sc-if value="{{ hasPreview }}" hint-placeholder-val="{{ true }}">
+      <section data-id="search-product-previews"><h2 style="margin:0 0 4px;font-size:12px;font-weight:600;text-transform:uppercase;color:var(--zen-fg-base)">{{ previewTitle }}</h2>
+        <div style="display:flex;flex-direction:column;background:var(--zen-bg);border-radius:16px;padding:0 12px"><sc-for list="{{ preview }}" as="p" hint-placeholder-count="3"><dc-import name="DMXProductCard" product="{{ p }}" app="{{ app }}" variant="mini" hint-size="100%,72px"></dc-import></sc-for></div>
+        <div style="margin-top:8px"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" trailing-icon="{{ icons.right }}" on-click="{{ submit }}" hint-size="100%,48px">{{ seeAllLabel }}</x-import></div>
+      </section>
+    </sc-if>
+    <section data-id="search-related-categories"><h2 style="margin:0 0 8px;font-size:12px;font-weight:600;text-transform:uppercase;color:var(--zen-fg-base)">Danh mục liên quan</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{ relatedCates }}" as="c" hint-placeholder-count="3"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" size="medium" theme="secondary" on-click="{{ c.go }}" hint-size="auto,40px">{{ c.label }}</x-import></sc-for></div>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{ isResults }}" hint-placeholder-val="{{ false }}">
+    <div data-id="search-results-header" style="position:sticky;top:var(--dmx-hdr-h,56px);z-index:20;background:var(--zen-bg-alt);padding:4px 0;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+      <span aria-live="polite" style="font-size:14px"><b>{{ resultCount }}</b> kết quả cho “<b>{{ query }}</b>”</span>
+      <div class="dmx-noscroll" style="display:flex;gap:4px;overflow-x:auto"><sc-for list="{{ sorts }}" as="s" hint-placeholder-count="4"><button onClick="{{ s.pick }}" aria-pressed="{{ s.active }}" style="{{ s.style }}">{{ s.label }}</button></sc-for></div>
+    </div>
+    <div data-id="search-results-products" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px"><sc-for list="{{ resultsShown }}" as="p" hint-placeholder-count="4"><dc-import name="DMXProductCard" product="{{ p }}" app="{{ app }}" hint-size="100%,360px"></dc-import></sc-for></div>
+    <sc-if value="{{ resultsMore }}" hint-placeholder-val="{{ false }}"><div style="display:flex;justify-content:center;padding:16px 0"><button data-id="search-load-more" onClick="{{ loadMore }}" style="height:44px;padding:0 24px;border:0;border-radius:1000px;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border-pale);font:600 14px/20px Inter,sans-serif;color:var(--zen-fg);cursor:pointer" style-hover="background:var(--zen-bg-pale)">{{ moreText }}</button></div></sc-if>
+  </sc-if>
+
+  <sc-if value="{{ isNoResult }}" hint-placeholder-val="{{ false }}">
+    <div data-id="search-no-result" style="display:flex;flex-direction:column;gap:16px;padding-top:24px">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.EmptyState" icon="{{ icons.search }}" title="Không tìm thấy kết quả" description="{{ noResultSub }}" size="medium" hint-size="100%,200px"></x-import>
+      <section><div style="font-size:13px;color:var(--zen-fg-base);margin-bottom:6px">Có thể bạn đang tìm:</div><div style="display:flex;flex-direction:column"><sc-for list="{{ alternatives }}" as="a" hint-placeholder-count="3"><button onClick="{{ a.run }}" style="display:flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:transparent;text-align:left;font-size:15px;font-weight:500;color:var(--zen-fg-accent);cursor:pointer"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconSearchMdLine" size="16" hint-size="16px,16px"></x-import>{{ a.label }}</button></sc-for></div></section>
+      <sc-if value="{{ showQuiz }}" hint-placeholder-val="{{ true }}"><dc-import name="DMXQuiz" app="{{ app }}" title="Thử Quiz tư vấn TV" hint-size="100%,140px"></dc-import></sc-if>
+      <div data-id="search-no-result-chat" style="display:flex;align-items:center;gap:12px;padding:16px;border-radius:16px;background:var(--zen-bg)"><span style="width:44px;height:44px;border-radius:50%;background:var(--zen-bg-accent-subtle);display:flex;align-items:center;justify-content:center;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconMessageCircleLine" size="22" hint-size="22px,22px"></x-import></span><div style="flex:1"><div style="font-size:14px;font-weight:600">Hỏi tư vấn viên</div><div style="font-size:12px;color:var(--zen-fg-base)">Zalo OA · Phản hồi dưới 5 phút</div></div><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="small" on-click="{{ chat }}" hint-size="auto,40px">Chat ngay</x-import></div>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;app&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;App&quot;}}">
+class Component extends DCLogic {
+  state = { text: null, debounced: '', history: null, sort: 'relevance', limit: 20, limitKey: '' };
+  loadHistory() { try { return JSON.parse(localStorage.getItem('dmx-search-history-v1')) || ((window.dmxBrand || {}).id === 'tgdd' ? ['iPhone 17 Pro Max', 'Tai nghe chống ồn', 'Camera wifi 360'] /* 2026-11-25 TGDĐ — DỰNG */ : ['Tivi TCL 65 inch', 'Máy lạnh Inverter 1 HP', 'Tủ lạnh 300 lít']); } catch (e) { return []; } }
+  saveHistory(h) { this.setState({ history: h }); try { localStorage.setItem('dmx-search-history-v1', JSON.stringify(h)); } catch (e) {} }
+  componentDidMount() {
+    import(new URL('./vsearch-data.js', location.href).href).then((VS) => this.setState({ VS })).catch((e) => console.error('vsearch-data', e));
+    if ((this.props.app.route.query || {}).vs === '1') this.setState({ vs: { step: 'pick' } });
+    else setTimeout(() => { const el = document.getElementById('search-input'); if (el) el.focus(); }, 50);
+  }
+  componentWillUnmount() { clearTimeout(this.t); this.vsClear(); }
+  // F05B — Chụp hình tìm SP (BRD-F05B). Nhận diện giả lập; ảnh chỉ nằm trong bộ nhớ trình duyệt (BR-V-010).
+  vsClear() { (this.vt || []).forEach(clearTimeout); this.vt = []; if (this.vsUrl) { URL.revokeObjectURL(this.vsUrl); this.vsUrl = null; } }
+  vsStart(sample, img, input) {
+    const { VS } = this.state, D = this.props.app.D; if (!VS || !D) return;
+    this.vsClear(); VS.track('vsearch_start', { source: 'search', input });
+    this.setState({ vs: { step: 'busy', img, sample, stage: 0 } });
+    const bad = sample && sample.result.mode === 'bad';
+    const done = () => {
+      const res = VS.recognize(sample, D);
+      if (res.kind === 'bad') VS.track('vsearch_image_rejected', { reason: res.reason });
+      else if (res.kind === 'none') VS.track('vsearch_no_match', { exit: 'none' });
+      else VS.track('vsearch_result', { mode: res.kind === 'similar' ? 'shape' : 'label', status: res.kind === 'exact' ? 'selling' : res.kind === 'discontinued' ? 'discontinued' : res.kind === 'similar' ? 'selling' : 'unknown', count: (res.ids || [res.pid]).filter(Boolean).length });
+      this.setState({ vs: { step: 'done', img, sample, res } });
+    };
+    if (bad) { this.vt.push(setTimeout(done, 700)); return; }
+    this.vt.push(setTimeout(() => this.setState((s) => ({ vs: s.vs && s.vs.step === 'busy' ? { ...s.vs, stage: 1 } : s.vs })), 1000));
+    this.vt.push(setTimeout(done, 2000));
+  }
+  vsFile(e, input) {
+    const f = e.target.files && e.target.files[0]; e.target.value = ''; if (!f) return;
+    const url = URL.createObjectURL(f); this.vsStart(null, url, input); this.vsUrl = url;
+  }
+  run(q) { const { app } = this.props; q = q.trim(); if (!q) return; const h = [q, ...(this.state.history || this.loadHistory()).filter((x) => x !== q)].slice(0, 5); this.saveHistory(h); this.setState({ text: q, debounced: q }); app.go('#/search?q=' + encodeURIComponent(q)); }
+  // F05 — mọi lối vào tìm kiếm đi qua đây: phân giải trước, rồi mới quyết định mở listing hay hỏi lại.
+  submitQuery(q) {
+    const { app } = this.props, N = app.NLQ; q = (q || '').trim(); if (!q) return;
+    if (!N) return this.run(q);
+    const r = N.parseQuery(q);
+    N.logEvent('search_nlq_submit', N.submitParams(q, r));
+    N.logEvent('search_nlq_parse', N.parseParams(r));
+    if (r.status === 'full') { this.run(q); return app.go(N.buildListingHash(r)); }
+    if (r.status === 'partial') N.logEvent('search_clarify_shown', { missing_field: r.missing.field });
+    if (r.status === 'out_of_range') N.logEvent('search_out_of_range', { field: r.outOfRange.field, value_band: 'ngoai_dai' });
+    this.setState({ skip: null });
+    return this.run(q);
+  }
+  renderVals() {
+    const { app } = this.props; if (!app || !app.D) return {};
+    const D = app.D, urlQ = app.route.query.q ? decodeURIComponent(app.route.query.q) : '';
+    if (this.state.lastQ !== urlQ) { setTimeout(() => this.setState({ lastQ: urlQ, text: urlQ, debounced: '' }), 0); }
+    const text = this.state.text == null || this.state.lastQ !== urlQ ? urlQ : this.state.text, history = this.state.history || this.loadHistory();
+    const typing = text.trim() && text.trim() !== urlQ; const deb = this.state.debounced;
+    const results = urlQ ? D.sortProducts(D.searchProducts(urlQ), this.state.sort) : [];
+    const previewAll = typing && deb ? D.searchProducts(deb) : [];
+    const suggest = typing && deb ? D.suggestKeywords(deb) : [];
+    const runF = (q) => () => this.submitQuery(q);
+    // Phân giải câu đang gõ (live) hoặc câu đã submit trên URL — tất định, cùng câu cho cùng kết quả.
+    const N = app.NLQ, qParse = typing ? (deb || text) : urlQ;
+    const r = N && qParse.trim() ? N.parseQuery(qParse) : null;
+    const rCate = r && r.cate ? D.CATE_MAP[r.cate] : null;
+    const nlqCount = r && rCate && r.status === 'full' ? D.applyFilters(rCate.products, r.filters).length : 0;
+    const clarifyOpen = !!r && r.status === 'partial' && this.state.skip !== qParse;
+    const oorOpen = !!r && r.status === 'out_of_range';
+    const oor = oorOpen ? r.outOfRange : null;
+    const sortBase = 'flex:none;height:36px;padding:0 12px;border:0;border-radius:1000px;font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap;';
+    const relatedSlugs = [...new Set(previewAll.map((p) => p.cate))].slice(0, 3);
+    const VS = this.state.VS, vs = this.state.vs, res = vs && vs.res, rk = res ? res.kind : '';
+    const vsGoPdp = (id, rank, confirm) => () => { if (confirm && VS) VS.track('vsearch_confirm', { sku: id, rank }); this.setState({ vs: null }); app.go('#/pdp/' + id); };
+    const vsIds = !res ? [] : rk === 'exact' ? [res.pid] : res.ids || [];
+    const imgFit = 'width:100%;height:100%;object-fit:cover;display:block';
+    return { B: window.dmxBrand, /* 2026-11-25: lớp thương hiệu (brand.js) — template đọc {{ B.name }}… */
+      vsOpen: !!vs, vsBtnLevel: vs ? 'primary' : 'secondary', vsPick: !!vs && vs.step === 'pick', vsBusy: !!vs && vs.step === 'busy', vsDone: !!vs && vs.step === 'done',
+      vsToggle: () => { app.toast('Demo - bật camera'); if (!vs) this.setState({ vs: { step: 'pick' } }); },
+      vsClose: () => { this.vsClear(); this.setState({ vs: null }); },
+      vsTip: VS ? VS.LABEL_TIP : '', vsPrivacy: VS ? VS.PRIVACY : '',
+      setCamRef: (el) => { this.camEl = el; }, setLibRef: (el) => { this.libEl = el; },
+      vsCamera: () => app.toast('Demo - bật camera'), vsLibrary: () => this.libEl && this.libEl.click(),
+      vsOnCamera: (e) => this.vsFile(e, 'camera'), vsOnLibrary: (e) => this.vsFile(e, 'library'),
+      vsSamples: VS ? VS.SAMPLES.map((sm) => ({ title: sm.title, sub: sm.sub, aria: 'Dùng ảnh mẫu: ' + sm.title, img: VS.sampleImg(sm, D),
+        imgStyle: sm.img ? imgFit : 'width:100%;height:100%;object-fit:contain;display:block' + (sm.blur ? ';filter:blur(3px)' : ''), pick: () => this.vsStart(sm, VS.sampleImg(sm, D), 'sample') })) : [],
+      vsImg: vs ? vs.img || '' : '',
+      vsImgBusyStyle: imgFit + ';opacity:.45' + (vs && vs.sample && vs.sample.blur ? ';filter:blur(3px)' : '') + (vs && vs.sample && !vs.sample.img ? ';object-fit:contain;background:#FFFFFF' : ''),
+      vsImgThumbStyle: imgFit + (vs && vs.sample && vs.sample.blur ? ';filter:blur(2px)' : '') + (vs && vs.sample && !vs.sample.img ? ';object-fit:contain;background:#FFFFFF' : ''),
+      vsStage: vs && VS ? VS.STAGES[vs.stage || 0] : '', vsBarStyle: 'height:100%;border-radius:1000px;background:var(--zen-brand);transition:width 900ms ease;width:' + (vs && vs.stage ? '85%' : '40%'),
+      vsCancel: () => { this.vsClear(); this.setState({ vs: { step: 'pick' } }); },
+      vsReset: () => { this.vsClear(); this.setState({ vs: { step: 'pick' } }); },
+      vsIsExact: rk === 'exact', vsIsDisc: rk === 'discontinued', vsIsSimilar: rk === 'similar', vsIsBad: rk === 'bad', vsIsNone: rk === 'none', vsIsUnknown: rk === 'unknownCode',
+      vsCode: res && res.code ? res.code : '', vsSpecLabel: res && res.specLabel ? res.specLabel : '', vsBadText: rk === 'bad' ? res.text : '',
+      vsHasItems: vsIds.length > 0,
+      vsItems: vsIds.map((id, i) => { const p = D.findProduct(id); return p ? { img: p.image, name: p.name, price: app.fmt(p.price), go: vsGoPdp(id, i + 1, rk === 'similar') } : null; }).filter(Boolean),
+      vsOpenExact: () => { if (res) vsGoPdp(res.pid)(); },
+      vsAddon: () => { if (!res) return; this.setState({ vs: null }); app.go('#/pdp/' + res.pid); app.toast('Khối "Mua kèm cho máy này" nằm ngay dưới giá'); },
+      vsListCta: rk === 'discontinued' ? 'Xem ' + res.total + ' máy thay thế' : '',
+      vsOpenList: () => { if (!res) return; if (VS) VS.track('vsearch_replace_open', { old_model: res.code, filter: res.specLabel }); this.setState({ vs: null }); app.go(res.hash); },
+      vsReject: () => { if (!res) return; if (VS) VS.track('vsearch_reject', { category: res.cate }); this.setState({ vs: null }); app.go(res.hash); app.toast('Chụp tem nhãn ở cạnh hoặc mặt sau máy để ra đúng model'); },
+      vsSearchCode: () => { if (!res) return; this.setState({ vs: null }); this.submitQuery(res.code); },
+      vsType: () => { if (VS) VS.track('vsearch_no_match', { exit: 'type' }); this.vsClear(); this.setState({ vs: null }); setTimeout(() => { const el = document.getElementById('search-input'); if (el) el.focus(); }, 50); },
+      vsAsk: () => { if (VS) VS.track('vsearch_no_match', { exit: 'assistant' }); this.vsClear(); this.setState({ vs: null }); if (app.openAssistant) app.openAssistant(); else if (app.openAI) app.openAI(); },
+      vsCall: () => { if (VS) VS.track('vsearch_no_match', { exit: 'call' }); app.toast('Đang gọi ' + window.dmxBrand.hotline.sale + ' (mô phỏng)'); },
+      app, text, hasText: text.length > 0, placeholder: (window.dmxBrand || {}).id === 'tgdd' ? 'Gõ như bạn nói: điện thoại pin trâu dưới 10 triệu' : 'Gõ như bạn nói: máy lạnh phòng 20m2', showQuiz: app.showQuiz, icons: { mic: app.ic('IconMicrophoneLine', 22), camera: app.ic('IconCameraLine', 22), cameraSm: app.ic('IconCameraLine', 18), image: app.ic('IconImageLine', 18), right: app.ic('IconChevronRight01Line', 18), search: app.ic('IconSearchMdLine', 32) },
+      typing: (e) => { const v = e.target.value; this.setState({ text: v }); clearTimeout(this.t); if (!v.trim()) { this.setState({ debounced: '' }); if (urlQ) app.replaceHash('#/search'); return; } this.t = setTimeout(() => this.setState({ debounced: v }), 200); },
+      clear: () => { this.setState({ text: '', debounced: '' }); app.replaceHash('#/search'); const el = document.getElementById('search-input'); if (el) el.focus(); },
+      submit: (e) => { if (e && e.preventDefault) e.preventDefault(); this.submitQuery(text); }, voice: () => app.toast('Tìm bằng giọng nói: bề mặt đã có, engine nhận giọng nằm ngoài phạm vi'),
+      isEmptyState: !text.trim(), hasHistory: history.length > 0, history: history.map((h) => ({ label: h, run: runF(h), remove: () => this.saveHistory(history.filter((x) => x !== h)), removeLabel: 'Xoá "' + h + '"' })), clearHistory: () => this.saveHistory([]),
+      trending: D.TRENDING.map((t, i) => ({ label: t, rank: i + 1, hot: i < 3, run: runF(t), rankStyle: 'width:24px;text-align:center;font-weight:600;' + (i < 3 ? 'color:var(--zen-negative);font-size:16px' : 'color:var(--zen-fg-light);font-size:14px') })),
+      isTyping: !!typing, hasSuggest: suggest.length > 0, suggest: suggest.map((s) => ({ label: s, run: runF(s) })), hasPreview: previewAll.length > 0, previewTitle: 'Sản phẩm (' + previewAll.length + ')', preview: previewAll.slice(0, 3), seeAllLabel: 'Xem tất cả ' + previewAll.length + ' kết quả',
+      relatedCates: (relatedSlugs.length ? relatedSlugs : ['tivi', 'may-lanh', 'tu-lanh']).map((s) => ({ label: D.CATE_MAP[s].label, go: () => app.go('#/listing/' + s) })),
+      nlqOpen: !!r && r.status === 'full', nlqCateLabel: rCate ? rCate.label : '', nlqCta: 'Xem ' + nlqCount + ' ' + (rCate ? rCate.lower : 'sản phẩm') + ' phù hợp',
+      nlqSource: r ? r.source.map((s) => ({ label: s.label })) : [], hasDerived: !!r && r.derived.length > 0, nlqDerived: r ? r.derived.map((d) => ({ label: d.label })) : [],
+      nlqCaptured: r ? r.captured.map((c) => ({ label: c.label })) : [], mockNote: N ? N.MOCK_NOTE : '', derivedTagProps: N ? N.DERIVED_TAG_PROPS : {},
+      nlqNote: r && r.derived.length ? 'Tra bảng quy đổi: ' + r.derived[0].from + ' → ' + r.derived[0].label + ' (dải ' + r.derived[0].rangeLabel + '). ' + (N ? N.TABLE_OWNER : '') : 'Lọc theo đúng điều kiện bạn gõ — không suy luận thêm.',
+      nlqGo: () => { if (r) { this.run(qParse); app.go(N.buildListingHash(r)); } },
+      clarifyOpen, clarifyQuestion: clarifyOpen ? r.missing.question : '',
+      clarifyOptions: clarifyOpen ? r.missing.options.map((o) => ({ label: o.label, pick: () => { N.logEvent('search_clarify_answer', { answered: true, field: r.missing.field }); this.submitQuery(qParse + r.missing.append(o.value)); } })) : [],
+      clarifySkip: () => { if (r) N.logEvent('search_clarify_answer', { answered: false, field: r.missing.field }); this.setState({ skip: qParse }); },
+      oorOpen, oorTitle: oor ? 'Bảng quy đổi hiện chỉ có ' + oor.limitLabel : '',
+      oorText: oor ? 'Bạn nhập ' + N.viNum(oor.value) + (oor.inputUnit === 'inch' ? ' inch' : oor.inputUnit) + ' — ngoài dải bảng. Demo không ngoại suy công thức, nên không đưa ra ' + (oor.table === 'area_to_hp' ? 'công suất' : 'kích thước') + ' gợi ý cho trường hợp này.' : '',
+      oorAsk: () => app.toast('Đã chuyển yêu cầu tư vấn cho nhân viên (mô phỏng)', 'positive'),
+      oorAllLabel: rCate ? 'Xem tất cả ' + rCate.lower : 'Xem tất cả', oorAll: () => { if (rCate) app.go('#/listing/' + rCate.slug); },
+      seedQueries: N ? N.SAMPLE_QUERIES.filter((s) => s.seed).map((s) => ({ label: s.q, hint: s.expect, run: () => this.submitQuery(s.q) })) : [],
+      isResults: !typing && !!urlQ && results.length > 0, ...(() => { const lk = urlQ + '|' + this.state.sort, lim = this.state.limitKey === lk ? this.state.limit : 20, more = results.length - lim;
+        return { resultsShown: results.slice(0, lim), resultsMore: more > 0, moreText: 'Xem thêm ' + Math.min(20, more) + ' sản phẩm · còn ' + more, loadMore: () => this.setState({ limitKey: lk, limit: lim + 20 }) }; })(), isNoResult: !typing && !!urlQ && results.length === 0 && !oorOpen, resultCount: results.length, query: urlQ, results,
+      sorts: D.SORTS.filter((s) => s.key !== 'discount').map((s) => ({ label: s.label, active: s.key === this.state.sort, pick: () => this.setState({ sort: s.key }), style: sortBase + (s.key === this.state.sort ? 'background:var(--zen-fg);color:#fff' : 'background:var(--zen-bg);color:var(--zen-fg)') })),
+      noResultSub: 'cho “' + urlQ + '”', alternatives: urlQ ? D.alternativeQueries(urlQ).map((a) => ({ label: a, run: runF(a) })) : [], chat: () => app.toast('Đã mở Zalo OA (mô phỏng)', 'positive'),
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,2948 @@
+{
+ "slug": "cap-dien-thoai",
+ "name": "Cáp sạc",
+ "cate_id": "86",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/cap-dien-thoai",
+ "total_on_site": 205,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0163345000954",
+   "model_id": "193005",
+   "cms_id": "354309",
+   "name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 100W 1m Xmobile DS1706C",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 100W 1m Xmobile DS1706C",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-100w-xmobile-ds1706c",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000954-thumb530-20261116-148a6a6b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 170000,
+   "original": 220000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "480 Mbps",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 170000,
+     "original": 220000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 32609,
+   "sold": "Đã bán 32,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0163345000856",
+   "model_id": "192975",
+   "cms_id": "320163",
+   "name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 60W 1m Xmobile DR-T09",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 60W 1m Xmobile DR-T09",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-xmobile-dr-t09",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000856-thumb530-20261116-11083217.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 110000,
+   "original": 220000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 60W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 110000,
+     "original": 220000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 222350,
+   "sold": "Đã bán 222,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0163345000904",
+   "model_id": "192997",
+   "cms_id": "332242",
+   "name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 100W 1m Ugreen US557 15267",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 100W 1m Ugreen US557 15267",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-ugreen-us557-15267",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000904-thumb530-20261116-a8b51043.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 170000,
+   "original": 190000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 170000,
+     "original": 190000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10397,
+   "sold": "Đã bán 10,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0163345000935",
+   "model_id": "200166",
+   "cms_id": "337952",
+   "name": "Cáp sạc nhanh Type-C - Type-C 100W 1m Baseus Display 2 CB000156",
+   "model_name": "Cáp sạc nhanh Type-C - Type-C 100W 1m Baseus Display 2 CB000156",
+   "variant": "Đen",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-baseus-display-2-cb000156",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000935-thumb530-20261116-c1dcc40b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 220000,
+   "original": 250000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 220000,
+     "original": 250000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10632,
+   "sold": "Đã bán 10,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-baseus-display-2-cb000156",
+       "color": "#000000",
+       "codes": [
+        "0163345000935"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-baseus-display-2-cb000156",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163345000936"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "code": "0163345000976",
+   "model_id": "201235",
+   "cms_id": "350007",
+   "name": "Cáp sạc nhanh Type-C - Type-C 100W 2m Xmobile CS96",
+   "model_name": "Cáp sạc nhanh Type C - Type C 100W 1m Xmobile LED CS96",
+   "variant": "2 m",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-2m-100w-xmobile-led-cs96",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000976-thumb530-20261116-4bb3603f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 180000,
+   "original": 220000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 180000,
+     "original": 220000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 40085,
+   "sold": "Đã bán 40,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Phiên bản master",
+     "values": [
+      {
+       "name": "2 m",
+       "url": "cap-dien-thoai/cap-type-c-type-c-2m-100w-xmobile-led-cs96",
+       "codes": [
+        "0163345000976"
+       ]
+      },
+      {
+       "name": "1 m",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-xmobile-led-cs96",
+       "codes": [
+        "0163345000968"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "code": "0163345001109",
+   "model_id": "208883",
+   "cms_id": "367903",
+   "name": "Cáp sạc nhanh lò xo đa năng 4 in 1 1.5m Xmobile CS320",
+   "model_name": "Cáp sạc nhanh lò xo đa năng 4 in 1 Lightning Type C 60W 1.5m Xmobile CS320",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-sac-nhanh-lo-xo-da-nang-4-in-1-lightning-type-c-60w-1-5m-xmobile-cs320",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001109-thumb530-20261116-f91145e9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "2 đầu vào, 2 đầu ra",
+    "Tối đa 60W",
+    "Dài 1.5m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 662,
+   "sold": "Đã bán 662",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0163345000825",
+   "model_id": "200144",
+   "cms_id": "310603",
+   "name": "Cáp sạc và truyền dữ liệu 3 đầu USB-A - Type-C Lightning Micro USB 17.5W 1.2m Baseus StarSpeed CB000030",
+   "model_name": "Cáp sạc và truyền dữ liệu 3 đầu USB-A - Type-C Lightning Micro USB 17.5W 1.2m Baseus StarSpeed CB000030",
+   "variant": "Đen",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-3-dau-lightning-type-c-micro-1-2m-baseus-starspeed-cb000030",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000825-thumb530-20261116-7a998056.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": 290000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - 3 đầu",
+    "Tối đa 17.5W",
+    "Dài 1.2m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": 290000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 14354,
+   "sold": "Đã bán 14,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-3-dau-lightning-type-c-micro-1-2m-baseus-starspeed-cb000030",
+       "color": "#000000",
+       "codes": [
+        "0163345000825"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "cap-dien-thoai/cap-3-dau-lightning-type-c-micro-1-2m-baseus-starspeed-cb000030",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163345000826"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "code": "0163345000907",
+   "model_id": "200157",
+   "cms_id": "331976",
+   "name": "Cáp sạc nhanh Type-C - Type-C 240W 0.9m Anker 543 Nylon Bio-braided A80E5",
+   "model_name": "Cáp sạc nhanh Type-C - Type-C 240W 0.9m Anker 543 Nylon Bio-braided A80E5",
+   "variant": "Đen",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-0-9m-anker-543-nylon-bio-braided-a80e5",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000907-thumb530-20261116-483f8956.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": 220000,
+   "discount_pct": 31,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 240W",
+    "Dài 0.9m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": 220000,
+     "discount_pct": 31,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1495,
+   "sold": "Đã bán 1,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0163345000858",
+   "model_id": "192977",
+   "cms_id": "320905",
+   "name": "Cáp sạc nhanh Type-C - Type-C 60W 1m AVA+ DS106",
+   "model_name": "Cáp sạc nhanh Type-C - Type-C 60W 1m AVA+ DS106",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-ava-ds106",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000858-thumb530-20261116-05f05e55.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 90000,
+   "original": 170000,
+   "discount_pct": 47,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 60W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 90000,
+     "original": 170000,
+     "discount_pct": 47,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 53311,
+   "sold": "Đã bán 53,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0163345000958",
+   "model_id": "200170",
+   "cms_id": "358826",
+   "name": "Cáp sạc nhanh Type-C - Lightning 27W 1m Xmobile DR-T15",
+   "model_name": "Cáp sạc nhanh Type-C - Lightning 27W 1m Xmobile DR-T15",
+   "variant": "Đen",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-lightning-1m-xmobile-dr-t15",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000958-thumb530-20261116-1cf23edc.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Lightning",
+    "Tối đa 27W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 146808,
+   "sold": "Đã bán 146,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-type-c-lightning-1m-xmobile-dr-t15",
+       "color": "#000000",
+       "codes": [
+        "0163345000958"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "cap-dien-thoai/cap-type-c-lightning-1m-xmobile-dr-t15",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163345000959"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "code": "0163345000949",
+   "model_id": "200167",
+   "cms_id": "341846",
+   "name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 240W 1.8m Anker Zolo A8060",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 240W 1.8m Anker Zolo A8060",
+   "variant": "Đen",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1-8m-anker-zolo-a8060",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000949-thumb530-20261116-2a7c0603.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 210000,
+   "original": 250000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 240W",
+    "480 Mbps",
+    "Dài 1.8m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 210000,
+     "original": 250000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 18044,
+   "sold": "Đã bán 18k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1-8m-anker-zolo-a8060",
+       "color": "#000000",
+       "codes": [
+        "0163345000949"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1-8m-anker-zolo-a8060",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163345000950"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "code": "0163345001138",
+   "model_id": "208887",
+   "cms_id": "367911",
+   "name": "Cáp sạc nhanh 1m Xmobile Flat RH-1211",
+   "model_name": "Cáp sạc nhanh Type C - Type C 100W 1m Xmobile Flat RH-1211",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-sac-nhanh-type-c-type-c-100w-1m-xmobile-flat-rh-1211",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001138-thumb530-20261116-981eee05.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 170000,
+   "original": 220000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 170000,
+     "original": 220000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1002,
+   "sold": "Đã bán 1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0163345001140",
+   "model_id": "209019",
+   "cms_id": "368585",
+   "name": "Cáp sạc nhanh 2m Ugreen L701 95619",
+   "model_name": "Cáp sạc nhanh Type C - Type C 240W 2m Ugreen L701 95619",
+   "variant": null,
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-sac-nhanh-type-c-type-c-240w-2m-ugreen-l701-95619",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001140-thumb530-20261116-e00eaf79.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 390000,
+   "original": 490000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 240W",
+    "10 Gbps",
+    "Dài 2m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 390000,
+     "original": 490000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 77,
+   "sold": "Đã bán 77",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0163345000891",
+   "model_id": "200156",
+   "cms_id": "331871",
+   "name": "Cáp sạc nhanh Type-C - Type-C 240W 1m Baseus PicoGo CB000153",
+   "model_name": "Cáp sạc nhanh Type-C - Type-C 240W 1m Baseus PicoGo CB000153",
+   "variant": "Đen",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-magnetic-baseus-picogo-cb000153",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000891-thumb530-20261116-4f861be1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 230000,
+   "original": 350000,
+   "discount_pct": 34,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 240W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 230000,
+     "original": 350000,
+     "discount_pct": 34,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2086,
+   "sold": "Đã bán 2,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-magnetic-baseus-picogo-cb000153",
+       "color": "#000000",
+       "codes": [
+        "0163345000891"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-magnetic-baseus-picogo-cb000153",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163345000892"
+       ]
+      },
+      {
+       "name": "Xanh da trời",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-magnetic-baseus-picogo-cb000153",
+       "color": "#96DBF0",
+       "codes": [
+        "0163345000893"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-magnetic-baseus-picogo-cb000153",
+       "color": "#FFE3E3",
+       "codes": [
+        "0163345000894"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "code": "0163345000886",
+   "model_id": "192991",
+   "cms_id": "329591",
+   "name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Lightning 27W 1m Xmobile LCL-04",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Lightning 27W 1m Xmobile LCL-04",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-lightning-1m-xmobile-lcl-04",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000886-thumb530-20261116-34e1ddc7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": 220000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Lightning",
+    "Tối đa 27W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": 220000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 266854,
+   "sold": "Đã bán 266,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0163345000941",
+   "model_id": "200160",
+   "cms_id": "336359",
+   "name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 240W 1m Anker Zolo A8060",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 240W 1m Anker Zolo A8060",
+   "variant": "Đen",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-240w-1m-anker-zolo-a8060",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000941-thumb530-20261116-379729f2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 160000,
+   "original": 180000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 240W",
+    "480 Mbps",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 160000,
+     "original": 180000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 39848,
+   "sold": "Đã bán 39,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-type-c-type-c-240w-1m-anker-zolo-a8060",
+       "color": "#000000",
+       "codes": [
+        "0163345000941"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "cap-dien-thoai/cap-type-c-type-c-240w-1m-anker-zolo-a8060",
+       "color": "#FFE3E3",
+       "codes": [
+        "0163345001131"
+       ]
+      },
+      {
+       "name": "Xanh da trời",
+       "url": "cap-dien-thoai/cap-type-c-type-c-240w-1m-anker-zolo-a8060",
+       "color": "#007FFF",
+       "codes": [
+        "0163345000978"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "cap-dien-thoai/cap-type-c-type-c-240w-1m-anker-zolo-a8060",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163345000937"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "code": "0163345000969",
+   "model_id": "193015",
+   "cms_id": "350000",
+   "name": "Cáp sạc nhanh Type-C - Lightning 30W 1m AVA+ CS267",
+   "model_name": "Cáp sạc nhanh Type-C - Lightning 30W 1m AVA+ CS267",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-lightning-1m-ava-cs267",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000969-thumb530-20261116-41526754.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 140000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Lightning",
+    "Tối đa 30W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 140000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 48463,
+   "sold": "Đã bán 48,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0163345000869",
+   "model_id": "192983",
+   "cms_id": "328416",
+   "name": "Cáp sạc và truyền dữ liệu USB-A - Type-C 15W 1m Xmobile DR-T10",
+   "model_name": "Cáp sạc và truyền dữ liệu USB-A - Type-C 15W 1m Xmobile DR-T10",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-1m-xmobile-dr-t10",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000869-thumb530-20261116-007afaff.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": 190000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Type-C",
+    "Tối đa 15W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": 190000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 199435,
+   "sold": "Đã bán 199,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0163345000975",
+   "model_id": "193021",
+   "cms_id": "350006",
+   "name": "Cáp sạc nhanh Type-C - Lightning 30W 1m Xmobile LED CS366",
+   "model_name": "Cáp sạc nhanh Type-C - Lightning 30W 1m Xmobile LED CS366",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-lightning-1m-xmobile-led-cs366",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000975-thumb530-20261116-659a6b95.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Lightning",
+    "Tối đa 30W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 68527,
+   "sold": "Đã bán 68,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0163345000630",
+   "model_id": "193131",
+   "cms_id": "254319",
+   "name": "Cáp sạc và truyền dữ liệu USB-A - Micro USB 12W 1m Xmobile DR-M02",
+   "model_name": "Cáp sạc và truyền dữ liệu USB-A - Micro USB 12W 1m Xmobile DR-M02",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-micro-1m-xmobile-dr-m02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000630-thumb530-20261116-e1ecbd03.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 100000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Micro USB",
+    "Tối đa 12W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 100000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 296530,
+   "sold": "Đã bán 296,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0163345000929",
+   "model_id": "192999",
+   "cms_id": "337947",
+   "name": "Cáp sạc nhanh Type-C - Lightning 20W 1m Baseus Titanium Alloy CB000135",
+   "model_name": "Cáp sạc nhanh Type-C - Lightning 20W 1m Baseus Titanium Alloy CB000135",
+   "variant": null,
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-lightning-1m-baseus-titanium-alloy-cb000135",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000929-thumb530-20261116-5c50d5c3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 220000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Lightning",
+    "Tối đa 20W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 220000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 118473,
+   "sold": "Đã bán 118,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0163345000965",
+   "model_id": "193012",
+   "cms_id": "358831",
+   "name": "Cáp sạc nhanh Type-C - Type-C 100W 1m Xmobile DR-T17",
+   "model_name": "Cáp sạc nhanh Type-C - Type-C 100W 1m Xmobile DR-T17",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-xmobile-dr-t17",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000965-thumb530-20261116-e495c2ea.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 170000,
+   "original": 190000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 170000,
+     "original": 190000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 44952,
+   "sold": "Đã bán 45k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0163345000961",
+   "model_id": "193010",
+   "cms_id": "358828",
+   "name": "Cáp sạc USB-A - Lightning 12W 1m Xmobile DR-L07",
+   "model_name": "Cáp sạc USB-A - Lightning 12W 1m Xmobile DR-L07",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-lightning-1m-xmobile-dr-l07",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000961-thumb530-20261116-a9eee3e2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Lightning",
+    "Tối đa 12W",
+    "Dài 1m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 53585,
+   "sold": "Đã bán 53,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0162831000354",
+   "model_id": "200148",
+   "cms_id": "315202",
+   "name": "Cáp sạc nhanh và truyền dữ liệu 1m Apple",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 60W 1m Apple MQKJ3",
+   "variant": "Trắng",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-apple-mqkj3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162831000354-thumb530-20261116-2bc5995f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 540000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 60W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 540000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 86428,
+   "sold": "Đã bán 86,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0163345000896",
+   "model_id": "200158",
+   "cms_id": "331978",
+   "name": "Cáp sạc USB-A - Type-C 15W 1m Baseus Cafule CATKLF-B1",
+   "model_name": "Cáp sạc USB-A - Type-C 15W 1m Baseus Cafule CATKLF-B1",
+   "variant": "Đen - Đỏ",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-1m-baseus-cafule-catklf-bg1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000896-thumb530-20261116-5194d429.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 80000,
+   "original": 110000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Type-C",
+    "Tối đa 15W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 80000,
+     "original": 110000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 96722,
+   "sold": "Đã bán 96,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen - Đỏ",
+       "url": "cap-dien-thoai/cap-type-c-1m-baseus-cafule-catklf-bg1",
+       "color": "#800000",
+       "codes": [
+        "0163345000896"
+       ]
+      },
+      {
+       "name": "Đen - Xám",
+       "url": "cap-dien-thoai/cap-type-c-1m-baseus-cafule-catklf-bg1",
+       "color": "#4D4D4F",
+       "codes": [
+        "0163345000897"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "code": "0163345000957",
+   "model_id": "193008",
+   "cms_id": "349998",
+   "name": "Cáp sạc nhanh Type-C - Type-C 100W 1m Xmobile L2515",
+   "model_name": "Cáp sạc nhanh Type-C - Type-C 100W 1m Xmobile L2515",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-xmobile-l2515",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000957-thumb530-20261116-ab9f3e08.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 170000,
+   "original": 220000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 170000,
+     "original": 220000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 46965,
+   "sold": "Đã bán 47k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0163345000956",
+   "model_id": "193007",
+   "cms_id": "349996",
+   "name": "Cáp sạc USB-A - Type-C 15W 1m Xmobile L2505",
+   "model_name": "Cáp sạc USB-A - Type-C 15W 1m Xmobile L2505",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-1m-xmobile-l2505",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000956-thumb530-20261116-2283da8d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Type-C",
+    "Tối đa 15W",
+    "Dài 1m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 44953,
+   "sold": "Đã bán 45k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0162831000318",
+   "model_id": "200140",
+   "cms_id": "259283",
+   "name": "Cáp sạc nhanh và truyền dữ liệu 1m Apple",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Lightning 87W 1m Apple MM0A3",
+   "variant": "Trắng",
+   "brand": "Apple",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-lightning-1m-apple-mm0a3-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162831000318-thumb530-20261116-f7b360f2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 540000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Lightning",
+    "Tối đa 87W",
+    "400 Mbps",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 540000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 198042,
+   "sold": "Đã bán 197,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0163345000594",
+   "model_id": "192969",
+   "cms_id": "236574",
+   "name": "Cáp sạc nhanh và truyền dữ liệu USB-A - Type-C 80W 1m OPPO DL129",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu USB-A - Type-C 80W 1m OPPO DL129",
+   "variant": null,
+   "brand": "OPPO",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-supervooc-oppo-dl129",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000594-thumb530-20261116-049169c6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 205000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Type-C",
+    "Tối đa 80W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 205000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 71626,
+   "sold": "Đã bán 71,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0163345000962",
+   "model_id": "200171",
+   "cms_id": "358829",
+   "name": "Cáp sạc USB-A - Type-C 15W 1m AVA+ DR-T13",
+   "model_name": "Cáp sạc USB-A - Type-C 15W 1m AVA+ DR-T13",
+   "variant": "Trắng",
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-1m-ava-drt13",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000962-thumb530-20261116-2954c423.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 120000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Type-C",
+    "Tối đa 15W",
+    "Dài 1m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 120000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 30789,
+   "sold": "Đã bán 30,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "cap-dien-thoai/cap-type-c-1m-ava-drt13",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163345000962"
+       ]
+      },
+      {
+       "name": "Xanh da trời",
+       "url": "cap-dien-thoai/cap-type-c-1m-ava-drt13",
+       "color": "#007FFF",
+       "codes": [
+        "0163345000963"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "code": "0163345001032",
+   "model_id": "200179",
+   "cms_id": "361959",
+   "name": "Cáp sạc nhanh Type C - Lightning MFI 20W 1.8m Anker 322 A81B6",
+   "model_name": "Cáp sạc nhanh Type C - Lightning MFI 20W 1.8m Anker 322 A81B6",
+   "variant": "Trắng",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-sac-nhanh-type-c-lightning-mfi-20w-1-8m-anker-322-a81b6",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345001032-thumb530-20261116-5c972a78.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 350000,
+   "original": 450000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Lightning",
+    "Tối đa 20W",
+    "Dài 1.8m",
+    "Chuẩn MFi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 350000,
+     "original": 450000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4516,
+   "sold": "Đã bán 4,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "cap-dien-thoai/cap-sac-nhanh-type-c-lightning-mfi-20w-1-8m-anker-322-a81b6",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163345001032"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-sac-nhanh-type-c-lightning-mfi-20w-1-8m-anker-322-a81b6",
+       "color": "#000000",
+       "codes": [
+        "0163345001031"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "code": "0163345000953",
+   "model_id": "193004",
+   "cms_id": "354308",
+   "name": "Cáp sạc và truyền dữ liệu USB-A - Type-C 15W 1m Xmobile DS1706A",
+   "model_name": "Cáp sạc và truyền dữ liệu USB-A - Type-C 15W 1m Xmobile DS1706A",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-1m-xmobile-ds1706a",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000953-thumb530-20261116-f650b483.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": 170000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Type-C",
+    "Tối đa 15W",
+    "480 Mbps",
+    "Dài 1m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": 170000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 32580,
+   "sold": "Đã bán 32,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "0163345000895",
+   "model_id": "192993",
+   "cms_id": "331977",
+   "name": "Cáp sạc USB-A - Lightning 12W 1m Baseus Cafule CALKLF-BG1",
+   "model_name": "Cáp sạc USB-A - Lightning 12W 1m Baseus Cafule CALKLF-BG1",
+   "variant": null,
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-lightning-1m-baseus-cafule-calklf-bg1",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000895-thumb530-20261116-28b13ffd.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 90000,
+   "original": 110000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Lightning",
+    "Tối đa 12W",
+    "Dài 1m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 90000,
+     "original": 110000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 30594,
+   "sold": "Đã bán 30,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0163345000974",
+   "model_id": "193020",
+   "cms_id": "350005",
+   "name": "Cáp sạc USB-A - Micro USB 12W 1m Xmobile CS187",
+   "model_name": "Cáp sạc USB-A - Micro USB 12W 1m Xmobile CS187",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-micro-1m-xmobile-cs187",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000974-thumb530-20261116-b7e46ad9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 80000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Micro USB",
+    "Tối đa 12W",
+    "Dài 1m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 80000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 28339,
+   "sold": "Đã bán 28,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0163345000964",
+   "model_id": "193011",
+   "cms_id": "358830",
+   "name": "Cáp sạc nhanh Type-C - Type-C 100W 1m AVA+ DR-T14",
+   "model_name": "Cáp sạc nhanh Type-C - Type-C 100W 1m AVA+ DR-T14",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-ava-dr-t14",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000964-thumb530-20261116-e478d6ff.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 140000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 140000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 19161,
+   "sold": "Đã bán 19,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0163345000849",
+   "model_id": "200146",
+   "cms_id": "312263",
+   "name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Lightning 20W 0.9m Anker 322 A81B5",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Lightning 20W 0.9m Anker 322 A81B5",
+   "variant": "Đen",
+   "brand": "Anker",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-lightning-mfi-0-9m-anker-322-a81b5",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000849-thumb530-20261116-4d87efad.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 320000,
+   "original": 450000,
+   "discount_pct": 28,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Lightning",
+    "Tối đa 20W",
+    "Dài 0.9m",
+    "Chuẩn MFi"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 320000,
+     "original": 450000,
+     "discount_pct": 28,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 41678,
+   "sold": "Đã bán 41,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-type-c-lightning-mfi-0-9m-anker-322-a81b5",
+       "color": "#000000",
+       "codes": [
+        "0163345000849"
+       ]
+      },
+      {
+       "name": "Trắng",
+       "url": "cap-dien-thoai/cap-type-c-lightning-mfi-0-9m-anker-322-a81b5",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163345000842"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "code": "0163345000866",
+   "model_id": "192980",
+   "cms_id": "327855",
+   "name": "Cáp sạc nhanh và truyền dữ liệu 3 đầu Type-C - Lightning Type-C Micro USB 60W 1.2m Xmobile LTTO-12",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu 3 đầu Type-C - Lightning Type-C Micro USB 60W 1.2m Xmobile LTTO-12",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-3-dau-type-c-type-c-lightning-micro-1-2m-xmobile-ltto-12",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000866-thumb530-20261116-3157d9f6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - 3 đầu",
+    "Tối đa 60W",
+    "Dài 1.2m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 42067,
+   "sold": "Đã bán 42,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0163345000857",
+   "model_id": "192976",
+   "cms_id": "320581",
+   "name": "Cáp sạc USB-A - Lightning 12W 1m  AVA+ JXL-08",
+   "model_name": "Cáp sạc USB-A - Lightning 12W 1m AVA+ JXL-08",
+   "variant": null,
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-lightning-1m-ava-jxl-08",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000857-thumb530-20261116-a8d92154.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 130000,
+   "original": 150000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Lightning",
+    "Tối đa 12W",
+    "Dài 1m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 130000,
+     "original": 150000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 108840,
+   "sold": "Đã bán 108,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0163345000610",
+   "model_id": "200136",
+   "cms_id": "240626",
+   "name": "Cáp sạc và truyền dữ liệu USB-A - Lightning 12W 1m AVA+ DR-L04",
+   "model_name": "Cáp sạc và truyền dữ liệu USB-A - Lightning 12W 1m AVA+ DR-L04",
+   "variant": "Trắng",
+   "brand": "Ava+",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-lightning-ava-dr-l04",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000610-thumb530-20261116-3fd69e19.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 90000,
+   "original": 150000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Lightning",
+    "Tối đa 12W",
+    "Dài 1m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 90000,
+     "original": 150000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 139460,
+   "sold": "Đã bán 139,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Trắng",
+       "url": "cap-dien-thoai/cap-lightning-ava-dr-l04",
+       "color": "#FBF7F4",
+       "codes": [
+        "0163345000610"
+       ]
+      },
+      {
+       "name": "Xanh Navy",
+       "url": "cap-dien-thoai/cap-lightning-ava-dr-l04",
+       "color": "#060042",
+       "codes": [
+        "0163345000602"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "code": "0163345000834",
+   "model_id": "200145",
+   "cms_id": "311308",
+   "name": "Cáp sạc và truyền dữ liệu USB-A - Lightning 12W 1m Xmobile L2205",
+   "model_name": "Cáp sạc và truyền dữ liệu USB-A - Lightning 12W 1m Xmobile L2205",
+   "variant": "Xám",
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-lightning-1m-xmobile-l2205",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000834-thumb530-20261116-d66bf12c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 95000,
+   "original": 190000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Lightning",
+    "Tối đa 12W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 95000,
+     "original": 190000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 341640,
+   "sold": "Đã bán 341,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xám",
+       "url": "cap-dien-thoai/cap-lightning-1m-xmobile-l2205",
+       "color": "#7B7B7B",
+       "codes": [
+        "0163345000834"
+       ]
+      },
+      {
+       "name": "Xanh Navy",
+       "url": "cap-dien-thoai/cap-lightning-1m-xmobile-l2205",
+       "color": "#060042",
+       "codes": [
+        "0163345000836"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "code": "0163345000977",
+   "model_id": "193022",
+   "cms_id": "359336",
+   "name": "Cáp 3 đầu Lightning Type C Micro 1m Xmobile DR002 Xanh Navy",
+   "model_name": "Cáp 3 đầu Lightning Type C Micro 1m Xmobile DR002 Xanh Navy",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-3-dau-lightning-type-c-micro-1m-xmobile-dr002-xanh-navy",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000977-thumb530-20261116-fe6a6789.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 180000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Tối đa 15W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 180000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 15521,
+   "sold": "Đã bán 15,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "0163345000966",
+   "model_id": "193013",
+   "cms_id": "358832",
+   "name": "Cáp sạc nhanh Type-C - Type-C 100W 2m Xmobile DR-T18",
+   "model_name": "Cáp sạc nhanh Type-C - Type-C 100W 2m Xmobile DR-T18",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-2m-xmobile-dr-t18",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000966-thumb530-20261116-c37a37d0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 180000,
+   "original": 200000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "Dài 2m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 180000,
+     "original": 200000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5267,
+   "sold": "Đã bán 5,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0163345000979",
+   "model_id": "200169",
+   "cms_id": "358666",
+   "name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 100W 1m Ugreen L502",
+   "model_name": "Cáp sạc nhanh và truyền dữ liệu Type-C - Type-C 100W 1m Ugreen L502",
+   "variant": "Đen",
+   "brand": "Ugreen",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-ugreen-l502",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000979-thumb530-20261116-8fbbdbae.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 115000,
+   "original": 125000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "Dài 1m",
+    "Sạc nhanh"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 115000,
+     "original": 125000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12645,
+   "sold": "Đã bán 12,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-ugreen-l502",
+       "color": "#000000",
+       "codes": [
+        "0163345000979"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-ugreen-l502",
+       "color": "#FFA500",
+       "codes": [
+        "0163345001047"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-ugreen-l502",
+       "color": "#7B7B7B",
+       "codes": [
+        "0163345000980"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "code": "0163345000925",
+   "model_id": "200164",
+   "cms_id": "337924",
+   "name": "Cáp sạc USB-A - Lightning 12W 1m Baseus Discolor CB000104",
+   "model_name": "Cáp sạc USB-A - Lightning 12W 1m Baseus Discolor CB000104",
+   "variant": "Đen",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-lightning-1m-baseus-discolor-cb000104",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000925-thumb530-20261116-2dcfa377.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 130000,
+   "original": 160000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Lightning",
+    "Tối đa 12W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 130000,
+     "original": 160000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 31400,
+   "sold": "Đã bán 31,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-lightning-1m-baseus-discolor-cb000104",
+       "color": "#000000",
+       "codes": [
+        "0163345000925"
+       ]
+      },
+      {
+       "name": "Xanh da trời nhạt",
+       "url": "cap-dien-thoai/cap-lightning-1m-baseus-discolor-cb000104",
+       "color": "#9CA6BA",
+       "codes": [
+        "0163345000926"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "code": "0163345000545",
+   "model_id": "193128",
+   "cms_id": "227658",
+   "name": "Cáp sạc và truyền dữ liệu 3 đầu USB-A - Lightning Type-C Micro USB 15W 1m Xmobile DR002",
+   "model_name": "Cáp sạc và truyền dữ liệu 3 đầu USB-A - Lightning Type-C Micro USB 15W 1m Xmobile DR002",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-3-dau-lightning-type-c-micro-1m-xmobile-dr002",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000545-thumb530-20261116-11850dd5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": 220000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - 3 đầu",
+    "Tối đa 15W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": 220000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 126604,
+   "sold": "Đã bán 126,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "0163345000967",
+   "model_id": "193014",
+   "cms_id": "358833",
+   "name": "Cáp sạc USB-A - Type-C 15W 2m Xmobile DR-T12",
+   "model_name": "Cáp sạc USB-A - Type-C 15W 2m Xmobile DR-T12",
+   "variant": null,
+   "brand": "Xmobile",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-2m-xmobile-dr-t12",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000967-thumb530-20261116-c8a6eff1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Type-C",
+    "Tối đa 15W",
+    "Dài 2m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6057,
+   "sold": "Đã bán 6,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "0163345000932",
+   "model_id": "200165",
+   "cms_id": "337950",
+   "name": "Cáp sạc nhanh Type-C - Type-C 100W 1m Baseus Discolor CB000103",
+   "model_name": "Cáp sạc nhanh Type-C - Type-C 100W 1m Baseus Discolor CB000103",
+   "variant": "Đen",
+   "brand": "Baseus",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-type-c-1m-baseus-discolor-cb000103",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163345000932-thumb530-20261116-434266fa.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Type-C - Type-C",
+    "Tối đa 100W",
+    "Dài 1m",
+    "Dây bọc dù"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 25765,
+   "sold": "Đã bán 25,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-baseus-discolor-cb000103",
+       "color": "#000000",
+       "codes": [
+        "0163345000932"
+       ]
+      },
+      {
+       "name": "Xanh da trời nhạt",
+       "url": "cap-dien-thoai/cap-type-c-type-c-1m-baseus-discolor-cb000103",
+       "color": "#9CA6BA",
+       "codes": [
+        "0163345000934"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 48,
+   "code": "0164095000125",
+   "model_id": "193109",
+   "cms_id": "329876",
+   "name": "Cáp sạc USB-A - Type-C 15W 1m Hydrus CV-12",
+   "model_name": "Cáp sạc USB-A - Type-C 15W 1m Hydrus CV-12",
+   "variant": null,
+   "brand": "Hydrus",
+   "url": "https://www.thegioididong.com/cap-dien-thoai/cap-type-c-1m-hydrus-cv-12",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164095000125-thumb530-20261116-946ed95b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 50000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "USB-A - Type-C",
+    "Tối đa 15W",
+    "Dài 1m"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 50000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 39087,
+   "sold": "Đã bán 39,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

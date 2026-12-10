@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <style>html,body{margin:0;background:#F2F4F7;font-family:Inter,system-ui,sans-serif;color:#333333}*{box-sizing:border-box}a{color:var(--zen-fg-link)}a:hover { color:var(--zen-brand-light); }</style>
+<link rel="stylesheet" href="./dmx-theme.css">
+</helmet>
+<div data-screen-label="Mobile 375" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:16px;padding:24px 16px 40px">
+  <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center">
+    <div style="font-size:15px;font-weight:600;letter-spacing:-0.3px">DMX Core Flow v-pre-AI</div>
+    <div style="font-size:13px;color:#475467">375 × {{ height }}</div>
+    <a href="#/home" style="height:36px;padding:0 14px;border:1px solid #98A2B3;border-radius:1000px;background:#FFFFFF;font:500 13px Inter,sans-serif;color:#333333;display:flex;align-items:center;text-decoration:none">Về trang chủ</a>
+  </div>
+  <div style="width:391px;padding:8px;border-radius:44px;background:#0D0D0D;box-shadow:0 12px 40px rgba(0,0,0,.18)">
+    <div data-phone-screen="1" style="--dmx-vh:{{ vhUnit }};--dmx-vw:3.75px;position:relative;width:375px;height:{{ heightPx }};border-radius:36px;overflow:hidden;background:#F2F4F7;transform:translateZ(0);contain:layout paint">
+      <div data-phone-scroll="1" style="width:100%;height:100%;overflow-x:hidden;overflow-y:auto;scrollbar-width:none">
+        <dc-import name="DMX Core Flow v-pre-AI" force-width="{{ w }}" hint-size="375px,812px"></dc-import>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;height&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[667,812,844],&quot;default&quot;:812,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Hiển thị&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const h = this.props.height ?? 812;
+    return { w: 375, height: h, heightPx: h + 'px', vhUnit: (h / 100) + 'px' };
+  }
+}
+</script>
+</body>
+</html>

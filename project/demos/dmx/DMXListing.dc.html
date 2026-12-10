@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fig-tokens.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/scales.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/typography.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/semantic.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/base.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+  <script src="./image-slot.js"></script>
+<style>
+  /* QC 2026-10-18: chip bộ lọc + nút đổi kiểu xem bo 12px (DS mặc định pill) — đè inline style của component DS */
+  [data-id="listing-filter-sidebar"] button[aria-pressed], [data-id="filter-sheet"] button[aria-pressed] { border-radius:12px !important; }
+  /* QC 2026-11-30 (đợt 21): chip cha ▾ (ô icon 16px chứa mũi tên 12px) thừa khoảng phải → padding phải 12 → 8px (mép phải nhìn ~10px, cân với trái) */
+  [data-id="listing-filter-sidebar"] button[aria-pressed]:has(> span:last-child > svg), [data-id="filter-sheet"] button[aria-pressed]:has(> span:last-child > svg) { padding-right:8px !important; }
+  /* QC 2026-12-02 (#2 #3): chip thương hiệu bo 8px như các chip lọc khác (chip DS đã về 8px qua dmx-theme.css) · chip giá / thuộc tính viền nhạt #EAECF0 như chip thương hiệu */
+  [data-id="listing-filter-group-brand"] button[aria-pressed] { border-radius:8px !important; }
+  [data-id="listing-filter-sidebar"], [data-id="filter-sheet"] { --chip-primary-border-default: var(--zen-border-pale); }
+  [data-id="listing-filter-bar"] [role="tablist"] { border-radius:12px !important; }
+  [data-id="listing-filter-bar"] [role="tablist"] > * { border-radius:10px !important; }
+  /* QC 2026-10-21: dòng chính sách dưới hero — tự cuộn như home-benefits */
+  .dmx-marquee { animation:dmx-marquee 40s linear infinite; }
+  .dmx-marquee:hover, .dmx-marquee:focus-within { animation-play-state:paused; }
+  @keyframes dmx-marquee { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @media (prefers-reduced-motion:reduce) { .dmx-marquee { animation:none; } }
+  /* QC 2026-11-30 (đợt 21): khung xổ cấp 2 bộ lọc TRƯỢT XUỐNG (0fr → 1fr) thay vì bật tức thì · bỏ dòng gợi ý "Bấm 1 lựa chọn…" */
+  .dmx-fx-down { display:grid; grid-template-rows:1fr; margin-top:8px; animation:dmx-fx-down 220ms cubic-bezier(.2,.8,.2,1); }
+  @keyframes dmx-fx-down { from { grid-template-rows:0fr; margin-top:0; opacity:0; } to { grid-template-rows:1fr; margin-top:8px; opacity:1; } }
+  @media (prefers-reduced-motion:reduce) { .dmx-fx-down { animation:none; } }
+  /* QC 2026-12-01: thanh giá = 1 thanh kéo 2 đầu (2 input range chồng lên nhau, chỉ núm bắt chuột) — trước: 2 thanh riêng */
+  .dmx-range2 { position:relative; height:32px; }
+  .dmx-range2::before, .dmx-range2::after { content:''; position:absolute; top:50%; height:4px; margin-top:-2px; border-radius:2px; }
+  .dmx-range2::before { left:10px; right:10px; background:var(--zen-border-pale, #EAECF0); }
+  .dmx-range2::after { left:calc(10px + (100% - 20px) * var(--lo, 0)); right:calc(10px + (100% - 20px) * (1 - var(--hi, 1))); background:var(--zen-brand); }
+  .dmx-range2 input { position:absolute; inset:0; z-index:1; width:100%; height:100%; margin:0; background:none; -webkit-appearance:none; appearance:none; pointer-events:none; }
+  .dmx-range2 input::-webkit-slider-runnable-track { height:4px; background:none; }
+  .dmx-range2 input::-moz-range-track { background:none; }
+  .dmx-range2 input::-webkit-slider-thumb { -webkit-appearance:none; pointer-events:auto; width:20px; height:20px; margin-top:-8px; border-radius:50%; background:#FFFFFF; box-shadow:0 0 0 2px var(--zen-brand), 0 1px 3px rgba(16,24,40,.2); cursor:grab; }
+  .dmx-range2 input::-moz-range-thumb { pointer-events:auto; width:20px; height:20px; border:0; border-radius:50%; background:#FFFFFF; box-shadow:0 0 0 2px var(--zen-brand), 0 1px 3px rgba(16,24,40,.2); cursor:grab; }
+  .dmx-range2 input:focus-visible::-webkit-slider-thumb { box-shadow:0 0 0 2px var(--zen-brand), 0 0 0 6px rgba(42,131,233,.25); }
+  /* QC 2026-12-01: chip lọc (DS Chip) viền nhạt như chip hãng (--zen-border-pale) — trước: viền DS đậm hơn */
+  [data-id="filter-sheet"], [data-id="listing-filter-sidebar"] { --chip-primary-border-default: var(--zen-border-pale, #EAECF0); }
+  @keyframes dmx-sort-pop { from { opacity:0; transform:translateY(-4px); } to { opacity:1; transform:none; } }
+</style>
+</helmet>
+<div data-screen-label="Listing" data-id="catalog-listing" style="max-width:1280px;margin:0 auto;padding:{{ rootPad }};display:flex;flex-direction:column;gap:{{ rootGap }};font-family:Inter,sans-serif;color:var(--zen-fg)">
+  <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Breadcrumbs" items="{{ crumbs }}" hint-size="100%,24px"></x-import>
+
+
+  <!-- QC 2026-10-16: banner đầu trang listing giống trang chủ (home-hero) — cột 1 banner lớn · cột 2 hai banner nhỏ xếp dọc (mobile: lớn trên, 2 nhỏ cạnh nhau).
+       Dùng lại 3 ảnh banner trang chủ (chưa có banner riêng theo ngành) — chỉ trình bày, không bấm -->
+  <!-- QC 2026-10-19: mobile — 3 banner thành slider (vuốt ngang, tự chuyển 4s, chấm chỉ vị trí). Desktop giữ lưới 2/3 + 1/3 -->
+  <!-- QC 2026-11-02: cấu hình demo "Listing: Sản phẩm nổi bật" (menu tài khoản › Cấu hình) — thay banner hero bằng khối 10 SP:
+       desktop lưới 5 cột × 2 hàng · mobile dải cuộn ngang 2,1 thẻ. DỰNG: 10 SP bán chạy nhất ngành (catalog THẬT) -->
+  <sc-if value="{{ featuredOn }}" hint-placeholder-val="{{ false }}">
+  <!-- QC 2026-11-02 (đợt 2): dùng layout khối Flash Sale trang chủ (tab folder xanh cạnh cong + khối xanh nền flashsale-bg) — biến thể mới 2 HÀNG sản phẩm:
+       desktop 5 cột × 2 hàng (đủ 10 SP, không cuộn) · mobile 2 hàng cuộn ngang 2,1 thẻ -->
+  <section data-id="listing-featured" data-ds="ListingFeatured" aria-labelledby="listing-featured-title">
+    <svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs><linearGradient id="listing-featured-fold" x1="0" y1="1" x2="0" y2="0"><stop offset="0" style="stop-color:var(--color-cf-flash-deep)"></stop><stop offset="0.7" style="stop-color:var(--color-cf-flash-panel)"></stop></linearGradient></defs></svg>
+    <div data-id="listing-featured-tabs" style="{{ featTabBarStyle }}">
+      <div style="{{ featTabStyle }}">
+        <span aria-hidden="true" style="position:absolute;inset:0;z-index:-1;pointer-events:none">
+          <svg viewBox="0 0 36 56" preserveAspectRatio="none" style="{{ featWingL }}"><path fill="url(#listing-featured-fold)" d="M0 56C10 56 13 51 15 42L21 14C23 5 27 0 36 0V56Z"></path></svg>
+          <span style="{{ featTabBody }}"></span>
+          <svg viewBox="0 0 36 56" preserveAspectRatio="none" style="{{ featWingR }}"><path fill="url(#listing-featured-fold)" d="M0 56C10 56 13 51 15 42L21 14C23 5 27 0 36 0V56Z"></path></svg>
+        </span>
+        <h2 id="listing-featured-title" style="{{ featTitleStyle }}">Sản phẩm nổi bật</h2>
+      </div>
+    </div>
+    <div data-id="listing-featured-panel" style="{{ featPanelStyle }};position:relative">
+      <!-- QC 2026-11-06: 2 chevron trái / phải như dải Flash Sale trang chủ — chỉ hiện ở desktop và khi còn chỗ để cuộn -->
+      <sc-if value="{{ featPrevOn }}" hint-placeholder-val="{{ false }}"><button type="button" data-id="listing-featured-prev" aria-label="Sản phẩm trước" onClick="{{ featPrev }}" style="{{ featChevL }}" style-hover="color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronLeftLineMedium" size="20" hint-size="20px,20px"></x-import></button></sc-if>
+      <sc-if value="{{ featNextOn }}" hint-placeholder-val="{{ true }}"><button type="button" data-id="listing-featured-next" aria-label="Sản phẩm tiếp" onClick="{{ featNext }}" style="{{ featChevR }}" style-hover="color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRightLineMedium" size="20" hint-size="20px,20px"></x-import></button></sc-if>
+      <div data-id="listing-featured-grid" class="dmx-noscroll" ref="{{ featRef }}" onScroll="{{ featSync }}" onMouseEnter="{{ featHoldOn }}" onMouseLeave="{{ featHoldOff }}" onTouchStart="{{ featTouch }}" style="{{ featuredGridStyle }}">
+        <sc-for list="{{ featured }}" as="p" hint-placeholder-count="10"><div style="min-width:0;scroll-snap-align:start"><dc-import name="DMXProductCard" product="{{ p }}" app="{{ app }}" show-compare="{{ false }}" hint-size="100%,340px"></dc-import></div></sc-for>
+      </div>
+    </div>
+  </section>
+  </sc-if>
+  <sc-if value="{{ heroOn }}" hint-placeholder-val="{{ true }}">
+  <div data-id="listing-hero-wrap" data-ds="ListingHero" style="position:relative">
+  <section data-id="listing-hero" class="dmx-noscroll" ref="{{ heroRef }}" onScroll="{{ heroScroll }}" onTouchStart="{{ heroHold }}" onPointerDown="{{ heroHold }}" style="{{ heroGridStyle }}">
+    <div data-id="listing-hero-banner" role="img" aria-label="{{ heroAria1 }}" style="{{ heroMainStyle }}">
+      <img src="{{ heroImg1 }}" alt="" aria-hidden="true" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"><!-- QC 2026-11-25 (đợt 5): ảnh theo brand (TGDĐ = banner THẬT thegioididong.com) — src template nên lazy -->
+    </div>
+    <div data-id="listing-hero-side" style="{{ heroSideStyle }}">
+      <div data-id="listing-hero-small-1" role="img" aria-label="{{ heroAria2 }}" style="{{ heroSmallStyle }};background:var(--zen-brand-deep)">
+        <img src="{{ heroImg2 }}" alt="" aria-hidden="true" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover">
+      </div>
+      <div data-id="listing-hero-small-2" role="img" aria-label="{{ heroAria3 }}" style="{{ heroSmallStyle }};background:var(--zen-brand)">
+        <img src="{{ heroImg3 }}" alt="" aria-hidden="true" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"><!-- QC 2026-11-16 (#4): ảnh 1240×402 (3,08:1) để contain hở viền xanh trong khung 3:1 → cover như 2 banner kia -->
+      </div>
+    </div>
+  </section>
+    <!-- QC 2026-11-09: desktop — 2 chevron trái / phải (nút tròn như dải Flash Sale trang chủ), BỎ chấm chỉ vị trí ở giữa. Mobile giữ chấm (vuốt) -->
+    <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+      <button type="button" data-id="listing-hero-prev" aria-label="Banner trước" onClick="{{ heroPrev }}" style="position:absolute;top:50%;left:12px;transform:translateY(-50%);z-index:2;width:40px;height:40px;display:flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:1000px;background:var(--zen-bg);color:var(--zen-fg);box-shadow:var(--shadow-cf-chevron);cursor:pointer" style-hover="color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronLeftLineMedium" size="20" hint-size="20px,20px"></x-import></button>
+      <button type="button" data-id="listing-hero-next" aria-label="Banner tiếp" onClick="{{ heroNext }}" style="position:absolute;top:50%;right:12px;transform:translateY(-50%);z-index:2;width:40px;height:40px;display:flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:1000px;background:var(--zen-bg);color:var(--zen-fg);box-shadow:var(--shadow-cf-chevron);cursor:pointer" style-hover="color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRightLineMedium" size="20" hint-size="20px,20px"></x-import></button>
+    </sc-if>
+    <!-- QC 2026-11-06: chấm chỉ vị trí — số chấm = số trang. QC 2026-11-09: chỉ còn ở mobile (3 trang) -->
+    <sc-if value="{{ heroDotsOn }}" hint-placeholder-val="{{ false }}">
+    <div data-id="listing-hero-dots" ref="{{ heroDotsRef }}" aria-hidden="true" style="position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:4px;pointer-events:none"><sc-for list="{{ heroDots }}" as="d" hint-placeholder-count="2"><span style="display:block;width:6px;height:6px;border-radius:1000px;background:var(--color-cf-hero-dot);transition:width 200ms ease"></span></sc-for></div>
+    </sc-if>
+  </div>
+  </sc-if>
+
+  <!-- QC 2026-11-02: mobile — dải cao 16px (icon 16 · chữ 12/16), desktop giữ 20px -->
+  <!-- QC 2026-10-21: dòng chính sách ngay dưới hero banner — cùng nội dung + UI hàng Quyền lợi trang chủ (home-benefits) -->
+  <!-- Họp SEO 2026-11-10: KSP dải chính sách — hover / chạm 1 mục hiện định nghĩa ngắn (benefit-tip.js đọc data-tip); bấm dải mở popup xem chi tiết (cùng mẫu pdp-policy) -->
+  <section data-id="listing-policy" data-ds="PolicyStrip" aria-label="Chính sách mua hàng" style="position:relative">
+    <div data-id="listing-policy-toggle" role="button" tabindex="0" aria-expanded="{{ policyOpen }}" aria-controls="listing-policy-pop" aria-label="Xem chi tiết chính sách mua hàng" onClick="{{ togglePolicy }}" onKeyDown="{{ policyKey }}" class="dmx-noscroll" style="overflow-x:auto;cursor:pointer">
+    <ul data-id="listing-policy-list" class="dmx-marquee" style="margin:0;padding:0;list-style:none;display:flex;align-items:center;width:max-content">
+      <sc-for list="{{ policies }}" as="b" hint-placeholder-count="7">
+        <li data-id="{{ b.id }}" data-tip="{{ b.tip }}" style="display:flex;align-items:center;gap:6px;flex:none;white-space:nowrap;margin-right:32px">
+          <svg aria-hidden="true" viewBox="0 0 24 24" style="{{ polIconStyle }}"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="{{ b.path }}"></path></svg>
+          <span style="{{ polTitleStyle }}">{{ b.title }}</span>
+          <span style="{{ polNoteStyle }}">{{ b.note }}</span>
+        </li>
+      </sc-for>
+      <!-- bản lặp cho vòng chạy liền mạch — ẩn với trình đọc màn hình, không data-id -->
+      <sc-for list="{{ policies }}" as="b" hint-placeholder-count="7">
+        <li aria-hidden="true" data-tip="{{ b.tip }}" style="display:flex;align-items:center;gap:6px;flex:none;white-space:nowrap;margin-right:32px">
+          <svg aria-hidden="true" viewBox="0 0 24 24" style="{{ polIconStyle }}"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="{{ b.path }}"></path></svg>
+          <span style="{{ polTitleStyle }}">{{ b.title }}</span>
+          <span style="{{ polNoteStyle }}">{{ b.note }}</span>
+        </li>
+      </sc-for>
+    </ul>
+    </div>
+    <sc-if value="{{ policyOpen }}" hint-placeholder-val="{{ false }}">
+      <!-- QC 2026-11-10: popup to giữa màn hình + lớp nền đen như popup thường (desktop) · bottom sheet (mobile). Trước: hộp nhỏ thả dưới dải chính sách -->
+      <div data-id="listing-policy-backdrop" data-dmx-sheet="" onClick="{{ closePolicy }}" style="{{ policyOverlayStyle }}">
+      <div id="listing-policy-pop" data-id="listing-policy-pop" role="dialog" aria-modal="true" aria-label="Chính sách khi mua tại {{ B.name }}" tabIndex="-1" ref="{{ policyDlgRef }}" onClick="{{ policyStop }}" onKeyDown="{{ policyKey }}" style="{{ policyPopStyle }}">
+        <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}"><!-- QC 2026-12-01 (đợt 4): thanh nắm mọi bottom sheet cao 8px --><div data-dmx-grab="" aria-hidden="true" style="display:flex;justify-content:center;align-items:center;height:8px;margin:-4px -16px 8px"><span style="display:block;width:40px;height:4px;border-radius:2px;background:var(--zen-border)"></span></div></sc-if>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--zen-border-pale)">
+          <span style="font-size:18px;line-height:24px;font-weight:600;color:var(--zen-fg)">Chính sách khi mua tại {{ B.name }}</span>
+          <button type="button" data-id="listing-policy-pop-close" onClick="{{ closePolicy }}" aria-label="Đóng" style="flex:none;width:32px;height:32px;margin:-6px -6px -6px 0;padding:0;border:0;border-radius:1000px;background:transparent;color:var(--zen-fg-light);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex:none;display:block"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></button>
+        </div>
+        <ul data-id="listing-policy-pop-list" style="margin:12px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px">
+          <sc-for list="{{ policies }}" as="b" hint-placeholder-count="4">
+            <li data-id="{{ b.popId }}" style="display:flex;gap:10px;align-items:flex-start">
+              <!-- QC 2026-11-12: icon 18 → 24 · tiêu đề 13/18 → 14/20 --><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" style="flex:none;display:block;margin-top:-2px;color:var(--zen-fg-accent)"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="{{ b.path }}"></path></svg>
+              <span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+                <span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">{{ b.title }} <span style="font-weight:400;color:var(--zen-fg-light)">{{ b.note }}</span></span>
+                <span style="font-size:12px;line-height:16px;color:var(--zen-fg-base)">{{ b.tip }}</span>
+              </span>
+            </li>
+          </sc-for>
+        </ul>
+      </div>
+      </div>
+    </sc-if>
+  </section>
+
+  <div style="display:flex;gap:16px;align-items:flex-start">
+    <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ false }}">
+      <!-- QC 2026-10-16: thanh cuộn bộ lọc dạng overlay — ẩn mặc định, chỉ hiện khi đang cuộn (thumb vẽ tay, không chiếm bề ngang) -->
+      <div data-id="listing-filter-sidebar-wrap" data-ds="ListingFilterPanel" style="width:280px;flex:none;position:sticky;top:calc(var(--dmx-hdr-h,60px) + 12px)"><!-- 2026-10-22: theo cao header (v2 = 100) -->
+      <aside data-id="listing-filter-sidebar" data-ds="ListingFilterPanel" class="dmx-noscroll" ref="{{ sbRef }}" onScroll="{{ sbScroll }}" style="max-height:calc(calc(var(--dmx-vh, 1vh) * 100) - var(--dmx-hdr-h,60px) - 24px);overflow-y:auto;scrollbar-width:none;background:var(--zen-bg);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:16px">
+        <div style="display:flex;align-items:center;justify-content:space-between;min-height:24px"><!-- QC 2026-10-18: bỏ khoảng đệm 44px của hàng tiêu đề --><h2 style="margin:0;font-size:16px;line-height:24px;font-weight:600;letter-spacing:-0.32px">Bộ lọc</h2><sc-if value="{{ hasFilters }}" hint-placeholder-val="{{ false }}"><button onClick="{{ clearAll }}" style="height:24px;padding:0 0 0 8px;border:0;background:transparent;font-size:13px;color:var(--zen-fg-accent);cursor:pointer">{{ clearLabel }}</button></sc-if></div>
+        <sc-for list="{{ groups }}" as="g" hint-placeholder-count="8">
+          <div data-id="listing-filter-group-{{ g.key }}" style="border-radius:12px;transition:background-color .6s ease">
+            <!-- Họp SEO 2026-11-10: icon "i" xanh ĐMX cạnh tên tiêu chí — hover / chạm hiện giải thích thuật ngữ (benefit-tip.js đọc data-tip) --><div style="font-size:13px;font-weight:600;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center"><span style="display:inline-flex;align-items:center;gap:2px"><span>{{ g.label }}</span><sc-if value="{{ g.tipHead }}" hint-placeholder-val="{{ false }}"><button type="button" data-id="{{ g.tipId }}" data-tip="{{ g.tip }}" aria-label="{{ g.tipAria }}" title="{{ g.tip }}" style="flex:none;width:24px;height:24px;margin:-2px 0;padding:0;border:0;border-radius:1000px;background:transparent;color:var(--zen-fg-accent);display:inline-flex;align-items:center;justify-content:center;cursor:help"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconInfoCircleLine" size="16" hint-size="16px,16px"></x-import></button></sc-if></span><span style="color:var(--zen-fg-light);font-weight:400">{{ g.countText }}</span></div>
+            <div style="{{ g.optsStyle }}"><!-- QC 2026-12-07 (đợt 2): cột lọc desktop — nhóm Thương hiệu xếp lưới 2 cột, nhóm khác giữ chip chảy hàng -->
+              <sc-if value="{{ g.isChips }}" hint-placeholder-val="{{ true }}"><sc-for list="{{ g.options }}" as="o" hint-placeholder-count="3"><span data-tip="{{ o.tip }}" style="display:inline-flex"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" size="xsmall" theme="primary" leading-icon="{{ o.icon }}" selected="{{ o.selected }}" trailing-icon="{{ o.trail }}" on-click="{{ o.toggle }}" title="{{ o.title }}" hint-size="auto,28px">{{ o.label }}</x-import></span></sc-for></sc-if><sc-if value="{{ g.isBrand }}" hint-placeholder-val="{{ false }}"><sc-for list="{{ g.options }}" as="o" hint-placeholder-count="6"><button type="button" aria-pressed="{{ o.pressed }}" aria-label="{{ o.label }}" onClick="{{ o.toggle }}" style="{{ o.brandStyle }}" style-hover="box-shadow:inset 0 0 0 1px var(--zen-brand)"><sc-if value="{{ o.hasLogo }}" hint-placeholder-val="{{ true }}"><img src="{{ o.logo }}" alt="" aria-hidden="true" loading="lazy" onError="{{ o.logoErr }}" style="display:block;height:18px;width:auto;max-width:72px;object-fit:contain"></sc-if><sc-if value="{{ o.noLogo }}" hint-placeholder-val="{{ false }}">{{ o.label }}</sc-if></button></sc-for></sc-if>
+            </div>
+            <!-- QC 2026-12-01: thanh kéo giá 2 đầu nằm trong nhóm Khoảng giá, dưới các chip mức giá (thứ tự SEO-Filter: Thương hiệu → Khoảng giá → …) -->
+            <sc-if value="{{ g.isRange }}" hint-placeholder-val="{{ false }}">
+              <div data-id="listing-filter-price-range" style="display:flex;flex-direction:column;gap:2px;margin-top:{{ g.rangeGap }}">
+                <sc-if value="{{ g.rangeNote }}" hint-placeholder-val="{{ false }}"><div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ g.rangeNote }}</div></sc-if>
+                <div class="dmx-range2" style="{{ g.rangeVars }}">
+                  <input type="range" aria-label="Giá tối thiểu" min="{{ g.min }}" max="{{ g.max }}" step="{{ g.step }}" value="{{ g.lo }}" onChange="{{ g.setLo }}">
+                  <input type="range" aria-label="Giá tối đa" min="{{ g.min }}" max="{{ g.max }}" step="{{ g.step }}" value="{{ g.hi }}" onChange="{{ g.setHi }}">
+                </div>
+                <div style="display:flex;justify-content:space-between;font-size:13px;line-height:18px;font-weight:500"><span>{{ g.minText }}</span><span>{{ g.maxText }}</span></div>
+              </div>
+            </sc-if>
+            <!-- QC 2026-11-30: khung xổ cấp 2 của chip cha ▾ (theo SEO-Filter: nền xanh nhạt, viền trái đậm) — mỗi nhóm tối đa 1 khung -->
+            <sc-if value="{{ g.hasPanel }}" hint-placeholder-val="{{ false }}"><div class="dmx-fx-down"><div style="min-height:0;overflow:hidden"><div data-id="{{ g.panelId }}" style="padding:10px 12px;border-radius:12px;background:var(--zen-bg-accent-subtle);box-shadow:inset 3px 0 0 var(--zen-brand)"><div data-id="{{ g.panelId }}-head" style="display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin-bottom:8px;font-size:12px;line-height:16px;color:var(--zen-fg-light)"><b style="font-size:13px;line-height:18px;font-weight:600;color:var(--zen-fg)">{{ g.panelTitle }}</b></div><div style="display:flex;flex-wrap:wrap;gap:6px"><sc-for list="{{ g.panelKids }}" as="k" hint-placeholder-count="3"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" size="xsmall" theme="primary" selected="{{ k.selected }}" on-click="{{ k.toggle }}" hint-size="auto,28px">{{ k.label }}</x-import></sc-for></div></div></div></div></sc-if>
+          </div>
+        </sc-for>
+      </aside>
+      <div data-id="listing-filter-sidebar-thumb" ref="{{ sbThumbRef }}" aria-hidden="true" style="position:absolute;top:0;right:3px;width:6px;height:0;border-radius:1000px;background:var(--color-cf-scroll-thumb);opacity:0;transition:opacity 250ms ease;pointer-events:none"></div>
+      </div>
+    </sc-if>
+
+    <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px"><!-- QC 2026-10-21: khoảng cách thẻ nhu cầu · thanh lọc · Tư vấn nhanh 12 → 4px (tiêu đề "Tivi mới" giữ 12px trên/dưới bằng padding) -->
+      <!-- QC 2026-10-16: thẻ nhu cầu nằm chung cột với danh sách sản phẩm (trước: hàng riêng full ngang trên bộ lọc) -->
+  <sc-if value="{{ hasNeeds }}" hint-placeholder-val="{{ true }}">
+  <div data-id="listing-need-tabs" data-ds="ListingNeedTabs" class="dmx-noscroll" style="display:flex;gap:{{ needGap }};overflow-x:auto;padding:4px;margin:-4px"><!-- QC 2026-10-21 (đợt 6): mobile khoảng cách thẻ 12 → 8px --><!-- QC 2026-10-21: chừa 4px quanh thẻ (bù margin âm) — khung cuộn không cắt viền / vòng focus của thẻ -->
+    <sc-for list="{{ needs }}" as="n" hint-placeholder-count="4">
+      <button onClick="{{ n.go }}" aria-pressed="{{ n.active }}" style="{{ n.style }}">
+        <div style="width:100%;height:112px;flex:none">
+          <sc-if value="{{ n.imageSrc }}" hint-placeholder-val="{{ true }}"><img data-id="{{ n.slotId }}" src="{{ n.imageSrc }}" alt="{{ n.imageAlt }}" width="434" height="224" decoding="async" style="{{ n.imgStyle }}"></sc-if>
+          <sc-if value="{{ !n.imageSrc }}" hint-placeholder-val="{{ false }}"><image-slot id="{{ n.slotId }}" shape="rounded" radius="12" placeholder="{{ n.placeholder }}" style="width:100%;height:112px"></image-slot></sc-if>
+        </div>
+        <span style="display:block;padding:0 4px 2px;font-size:14px;line-height:20px;font-weight:500;letter-spacing:-0.28px;text-align:left;white-space:normal;text-wrap:pretty">{{ n.title }}</span>
+      </button>
+    </sc-for>
+  </div>
+  </sc-if>
+      <!-- QC 2026-10-21: bấm thẻ nhu cầu → đoạn mô tả tiêu chí ngay dưới khối Nhu cầu (nội dung DỰNG) -->
+      <!-- QC 2026-12-10 (đợt 1 #8): khung giải thích TRƯỢT xuống khi chọn, trượt lên khi bỏ chọn (grid-rows 0fr ↔ 1fr, giữ nội dung cũ lúc đang đóng) — không giật trang -->
+      <div data-id="listing-need-desc-wrap" aria-hidden="{{ needDescHidden }}" style="{{ needDescWrapStyle }}"><div style="min-height:0;overflow:hidden">
+      <sc-for list="{{ needDescShown }}" as="nd" hint-placeholder-count="0">
+        <section data-id="{{ nd.id }}" data-ds="ListingNeedDesc" aria-label="{{ nd.title }}" style="margin-top:8px;padding:12px 16px;border-radius:16px;background:linear-gradient(110deg,rgba(42,131,233,.10),rgba(236,72,153,.08))">
+          <div style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">{{ nd.title }}</div>
+          <ul style="margin:6px 0 0;padding:0 0 0 18px;display:flex;flex-direction:column;gap:4px;font-size:13px;line-height:19px;color:var(--zen-fg)"><sc-for list="{{ nd.points }}" as="pt" hint-placeholder-count="4"><li>{{ pt }}</li></sc-for></ul>
+        </section>
+      </sc-for>
+      </div></div>
+      <sc-if value="{{ showPowerTool }}" hint-placeholder-val="{{ false }}">
+        <section data-id="listing-power-tool" style="background:var(--zen-bg);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:14px">
+          <div>
+            <div style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg-accent);text-transform:uppercase">Chưa biết chọn công suất?</div>
+            <h2 style="margin:4px 0 0;font-size:18px;line-height:24px;font-weight:600;letter-spacing:-0.45px">Chọn công suất theo phòng, biết trước tiền điện</h2>
+          </div>
+          <div>
+            <div style="font-size:13px;line-height:18px;font-weight:600;margin-bottom:8px">Phòng rộng bao nhiêu?</div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px">
+              <sc-for list="{{ ptAreas }}" as="a" hint-placeholder-count="5"><button onClick="{{ a.pick }}" aria-pressed="{{ a.on }}" style="{{ a.style }}">{{ a.label }}</button></sc-for>
+            </div>
+          </div>
+          <div>
+            <div style="font-size:13px;line-height:18px;font-weight:600;margin-bottom:8px">Bật mỗi ngày khoảng</div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px">
+              <sc-for list="{{ ptHours }}" as="h" hint-placeholder-count="3"><button onClick="{{ h.pick }}" aria-pressed="{{ h.on }}" style="{{ h.style }}">{{ h.label }}</button></sc-for>
+            </div>
+          </div>
+          <sc-if value="{{ ptHasResult }}" hint-placeholder-val="{{ false }}">
+            <div data-id="listing-power-result" style="padding:12px 14px;border-radius:16px;background:var(--zen-bg-accent-subtle);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+              <div style="min-width:0">
+                <div style="font-size:16px;line-height:22px;font-weight:600;letter-spacing:-0.32px">{{ ptResult }}</div>
+                <div style="font-size:13px;line-height:19px;color:var(--zen-fg-base)">{{ ptEnergy }}</div>
+              </div>
+              <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="{{ ptCtaLevel }}" size="small" on-click="{{ ptApply }}" hint-size="auto,40px">{{ ptCta }}</x-import>
+            </div>
+          </sc-if>
+          <sc-if value="{{ ptOut }}" hint-placeholder-val="{{ false }}"><div style="font-size:13px;line-height:19px;color:var(--zen-fg-base)">{{ ptOutText }}</div></sc-if>
+          <div style="font-size:11px;line-height:16px;color:var(--zen-fg-light)">Trần 2,8m, hướng nắng chưa rõ · bảng quy đổi m² → HP và giá điện bậc thang [Mock]</div>
+        </section>
+      </sc-if>
+
+      <sc-if value="{{ showQuiz }}" hint-placeholder-val="{{ false }}"><dc-import name="DMXQuiz" app="{{ app }}" on-close="{{ hideQuiz }}" hint-size="100%,140px"></dc-import></sc-if>
+
+      <!-- QC 2026-10-18: tiêu đề + số SP nằm dưới "Tư vấn nhanh" -->
+      <!-- QC 2026-10-22: tiêu đề ↔ hàng sắp xếp hở ~26px → ~14px (bỏ padding đáy tiêu đề + padding đầu thanh lúc chưa dính) -->
+      <div data-id="listing-toolbar" data-ds="ListingToolbar" style="scroll-margin-top:calc(var(--dmx-hdr-h,60px) + 8px);display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:8px 0 0">
+        <h1 style="margin:0;font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.6px">{{ title }}</h1>
+        <span aria-live="polite" style="font-size:13px;color:var(--zen-fg-base)">{{ countText }}</span>
+      </div>
+      <!-- QC 2026-10-21: thanh sắp xếp (listing-filter-bar) dời xuống dưới "Tiêu đề | x sản phẩm phù hợp" -->
+      <sc-if value="{{ hasSeries }}" hint-placeholder-val="{{ false }}">
+        <div data-id="listing-series" data-ds="ListingSeries" role="group" aria-label="Dòng sản phẩm của hãng" class="dmx-noscroll" style="display:flex;gap:8px;overflow-x:auto;padding:8px 2px 0;margin:0 -2px">
+          <sc-for list="{{ seriesChips }}" as="sc" hint-placeholder-count="4"><button type="button" data-id="{{ sc.id }}" aria-pressed="{{ sc.on }}" onClick="{{ sc.toggle }}" style="{{ sc.style }}">{{ sc.label }}<span style="color:var(--zen-fg-light);font-weight:400">{{ sc.count }}</span></button></sc-for>
+        </div>
+      </sc-if>
+      <div data-id="listing-filter-bar" data-ds="ListingSortBar" ref="{{ barRef }}" style="{{ barStyle }}"><!-- QC 2026-10-19: lúc dính (sticky) padding trên dưới còn 8px -->
+        <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;gap:8px;align-items:center">
+            <button data-id="listing-filter-btn" onClick="{{ openSheet }}" style="{{ filterBtnStyle }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconFilterLinesLine" size="16" hint-size="16px,16px"></x-import>Lọc<sc-if value="{{ hasFilters }}" hint-placeholder-val="{{ false }}"><span style="min-width:20px;height:20px;padding:0 6px;border-radius:1000px;background:var(--zen-brand);color:var(--zen-fg-inverse);font-size:12px;font-weight:600;display:inline-flex;align-items:center;justify-content:center">{{ filterCount }}</span></sc-if></button>
+            <!-- QC 2026-11-10 (đợt 2): CHƯA chọn bộ lọc → chip "lọc theo xu hướng"; đã chọn → các bộ lọc ĐÃ CHỌN (bấm chip = bỏ lọc đó), ẩn chip xu hướng -->
+            <sc-if value="{{ noFilters }}" hint-placeholder-val="{{ true }}">
+            <div data-id="listing-trend-chips" class="dmx-noscroll" role="group" aria-label="Gợi ý lọc theo xu hướng" style="flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto">
+              <sc-for list="{{ trendChips }}" as="tc" hint-placeholder-count="4"><button type="button" data-id="{{ tc.id }}" aria-pressed="{{ tc.on }}" aria-label="{{ tc.aria }}" onClick="{{ tc.toggle }}" style="{{ tc.style }}"><sc-if value="{{ tc.hasLogo }}" hint-placeholder-val="{{ false }}"><img src="{{ tc.logo }}" alt="" aria-hidden="true" loading="lazy" onError="{{ tc.logoErr }}" style="display:block;height:18px;width:auto;max-width:72px;object-fit:contain"></sc-if><sc-if value="{{ tc.noLogo }}" hint-placeholder-val="{{ true }}">{{ tc.label }}</sc-if></button></sc-for>
+            </div>
+            </sc-if>
+            <sc-if value="{{ hasFilters }}" hint-placeholder-val="{{ false }}">
+            <div data-id="listing-active-chips" data-ds="ListingActiveChips" class="dmx-noscroll" role="group" aria-label="Bộ lọc đã chọn" style="flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto">
+              <sc-for list="{{ activeChips }}" as="ac" hint-placeholder-count="0"><button type="button" data-id="{{ ac.id }}" aria-label="{{ ac.aria }}" onClick="{{ ac.remove }}" style="flex:none;display:flex;align-items:center;gap:4px;height:32px;padding:0 8px 0 10px;border:0;border-radius:8px;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);box-shadow:inset 0 0 0 1px var(--zen-brand);font:500 13px/18px Inter,sans-serif;white-space:nowrap;cursor:pointer">{{ ac.label }}<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" style="flex:none;display:block"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></button></sc-for>
+            </div>
+            </sc-if>
+          </div>
+        </sc-if>
+        <div style="display:flex;gap:8px;align-items:center;justify-content:space-between">
+          <div data-id="listing-sort-row" class="dmx-noscroll" style="display:flex;gap:4px;overflow-x:auto;flex:0 1 auto;min-width:0">
+            <sc-for list="{{ sorts }}" as="s" hint-placeholder-count="5"><button onClick="{{ s.pick }}" aria-pressed="{{ s.active }}" style="{{ s.style }}">{{ s.label }}</button></sc-for>
+            <!-- QC 2026-10-21: "Giá ⌄" nằm CHUNG khung cuộn với Bán chạy / Nổi bật… — menu dùng position:fixed (toạ độ đo từ nút) nên không bị khung cuộn cắt.
+                 QC 2026-10-18: sắp theo giá gộp 1 nút "Giá ⌄" — bấm mở menu thấp → cao / cao → thấp (ngoài hàng cuộn để menu không bị cắt).
+                 QC 2026-10-19: nằm sát ngay sau "Mới nhất" (hàng sort co theo nội dung, spacer đẩy phần còn lại sang phải) -->
+            <div data-id="listing-sort-price" style="position:relative;flex:none">
+              <button type="button" data-id="listing-sort-price-btn" onClick="{{ priceToggle }}" aria-haspopup="menu" aria-expanded="{{ priceOpen }}" aria-label="{{ priceAria }}" style="{{ priceBtnStyle }}">Giá<span aria-hidden="true" style="{{ priceChevStyle }}">{{ priceChev }}</span></button>
+              <sc-if value="{{ priceOpen }}" hint-placeholder-val="{{ false }}">
+                <div data-id="listing-sort-price-backdrop" onClick="{{ priceClose }}" onWheel="{{ priceClose }}" onTouchMove="{{ priceClose }}" style="position:fixed;inset:0;z-index:29"></div>
+                <div data-id="listing-sort-price-menu" role="menu" aria-label="Sắp xếp theo giá" style="{{ priceMenuPos }};min-width:168px;padding:4px;border-radius:12px;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border-pale),0 8px 24px -6px rgba(16,24,40,.18);display:flex;flex-direction:column;animation:dmx-sort-pop 160ms cubic-bezier(.2,.8,.2,1)">
+                  <sc-for list="{{ priceOpts }}" as="o" hint-placeholder-count="2"><button type="button" role="menuitemradio" data-id="{{ o.id }}" aria-checked="{{ o.on }}" onClick="{{ o.pick }}" style="{{ o.style }}" style-hover="background:var(--zen-bg-subtle)">{{ o.label }}<sc-if value="{{ o.on }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="display:inline-flex;color:var(--zen-fg-accent)">{{ o.check }}</span></sc-if></button></sc-for>
+                </div>
+              </sc-if>
+            </div>
+          </div>
+          <div aria-hidden="true" style="flex:1"></div>
+          <!-- QC 2026-10-21 (đợt 2): nút "Tư vấn nhanh" LUÔN có ở cuối hàng sắp xếp (thay toggle lưới/danh sách) — bấm: hiện khối tư vấn + cuộn tới -->
+          <!-- QC 2026-11-03: TẠM ẨN nút "Tư vấn nhanh" (giữ code, đổi sc-if quizBtn → false) — thay bằng công tắc "Tính năng nổi bật":
+               bật → mỗi ô SP lưới listing hiện 3 thông số nổi bật (DMXProductCard show-feats, data THẬT p.specs). Nhớ lựa chọn qua localStorage -->
+          <!-- QC 2026-11-30 (đợt 21): ẩn công tắc "Xem điểm nổi bật" ở Laptop + Điện thoại (featHide) — ngành khác giữ nguyên · QC 2026-12-07 (đợt 20): Laptop mở lại, chỉ Điện thoại ẩn -->
+          <sc-if value="{{ featShow }}" hint-placeholder-val="{{ true }}"><button type="button" role="switch" data-id="listing-feat-toggle" aria-checked="{{ featOnAttr }}" onClick="{{ toggleFeat }}" style="flex:none;display:flex;align-items:center;gap:8px;height:32px;padding:0 4px 0 0;border:0;background:transparent;font-family:Inter,sans-serif;font-size:13px;line-height:18px;font-weight:600;color:var(--zen-fg);cursor:pointer;white-space:nowrap" aria-label="Xem điểm nổi bật"><sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">Xem điểm nổi bật</sc-if><!-- QC 2026-11-06: 375 chỉ còn công tắc, chữ nằm ở aria-label --><span data-id="listing-feat-toggle-switch" aria-hidden="true" style="{{ featTrack }}"><span style="{{ featKnob }}"></span></span></button></sc-if>
+          <sc-if value="{{ false }}" hint-placeholder-val="{{ false }}">
+            <button data-id="listing-quiz-show" onClick="{{ showQuizBack }}" aria-label="Mở tư vấn nhanh" style="flex:none;display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:0;border-radius:1000px;background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);font-family:Inter,sans-serif;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconHelpCircleLine" size="16" hint-size="16px,16px"></x-import>Tư vấn nhanh</button>
+          </sc-if>
+          <!-- QC 2026-10-21: ẩn toggle lưới / danh sách — chỗ này chỉ còn nút "Tư vấn nhanh" (hiện khi khối tư vấn đã đóng); listing luôn là lưới -->
+          <sc-if value="{{ false }}" hint-placeholder-val="{{ false }}">
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Segmented" items="{{ viewItems }}" value="{{ view }}" on-change="{{ setView }}" size="small" hint-size="96px,32px"></x-import>
+          </sc-if>
+        </div>
+      </div>
+
+      <sc-if value="{{ isEmpty }}" hint-placeholder-val="{{ false }}">
+        <div data-id="listing-empty-state" data-ds="ListingEmptyState" style="background:var(--zen-bg);border-radius:20px;padding:16px">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.EmptyState" icon="{{ icons.filter }}" title="{{ emptyTitle }}" description="{{ emptyDesc }}" actions="{{ emptyActions }}" size="medium" hint-size="100%,240px"></x-import>
+          <sc-if value="{{ hasEmptyReason }}" hint-placeholder-val="{{ false }}">
+            <div data-id="listing-empty-reason" style="margin-top:4px;padding:10px 12px;border-radius:12px;background:var(--zen-bg-pale);font-size:13px;line-height:20px;color:var(--zen-fg);text-align:center">{{ emptyReason }}</div>
+          </sc-if>
+          <sc-if value="{{ hasRelax }}" hint-placeholder-val="{{ false }}">
+            <div style="margin-top:8px;font-size:13px;color:var(--zen-fg-base);text-align:center">Hoặc thử nới rộng:</div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px">
+              <sc-for list="{{ relax }}" as="r" hint-placeholder-count="2"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" size="medium" theme="secondary" on-click="{{ r.go }}" hint-size="auto,40px">{{ r.label }}</x-import></sc-for>
+            </div>
+          </sc-if>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isGrid }}" hint-placeholder-val="{{ true }}">
+        <div data-id="listing-products-grid" data-ds="ListingProductGrid" style="{{ productsGridStyle }}"><!-- QC 2026-10-21: khoảng cách lưới 12 → 4px; chỉnh 4–10px ở menu tài khoản (Cấu hình demo) -->
+          <sc-for list="{{ shown }}" as="p" hint-placeholder-count="6"><dc-import name="DMXProductCard" product="{{ p }}" app="{{ app }}" show-edge="{{ true }}" section="listing-grid" flash-ids="{{ flashDemoIds }}" video="{{ vidOn }}" autoplay-id="{{ vidFirstId }}" show-feats="{{ featOn }}" feats-exit="{{ featExit }}" hint-size="100%,360px"></dc-import></sc-for>
+        </div>
+      </sc-if>
+      <sc-if value="{{ isList }}" hint-placeholder-val="{{ false }}">
+        <div data-id="listing-products-list" style="display:flex;flex-direction:column;gap:8px">
+          <sc-for list="{{ rows }}" as="r" hint-placeholder-count="4">
+            <div data-id="product-card-h" style="display:flex;gap:16px;padding:12px;background:var(--zen-bg);border-radius:16px;box-shadow:inset 0 0 0 1px var(--zen-border-pale)">
+              <div onClick="{{ r.open }}" style="width:140px;height:140px;border-radius:12px;background:var(--zen-bg-pale);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:20px;color:var(--zen-fg-light);cursor:pointer;flex:none;position:relative"><span>{{ r.brand }}</span><span style="position:absolute;left:6px;top:6px;background:var(--zen-negative);color:var(--zen-fg-inverse);font-size:12px;font-weight:600;line-height:16px;padding:2px 8px;border-radius:1000px">{{ r.discount }}</span></div>
+              <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px">
+                <div onClick="{{ r.open }}" style="cursor:pointer;font-size:15px;line-height:20px;font-weight:500;letter-spacing:-0.3px">{{ r.name }}</div>
+                <ul style="margin:0;padding:0 0 0 16px;font-size:12px;line-height:18px;color:var(--zen-fg-base)"><sc-for list="{{ r.bullets }}" as="b" hint-placeholder-count="3"><li>{{ b }}</li></sc-for></ul>
+                <div style="display:flex;align-items:center;gap:6px;font-size:12px;color:var(--zen-fg-base)"><span style="display:inline-flex;flex:none;color:var(--zen-warning)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconStar01Solid" size="14" hint-size="14px,14px"></x-import></span><span style="font-weight:500;color:var(--zen-fg)">{{ r.rating }}</span>·<span>{{ r.sold }}</span></div>
+              </div>
+              <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none">
+                <div style="font-size:20px;font-weight:600;letter-spacing:-0.5px">{{ r.price }}</div><div style="font-size:12px;color:var(--zen-fg-light);text-decoration:line-through">{{ r.original }}</div>
+                <sc-if value="{{ r.installment }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="brand" background="subtle" size="small" hint-size="auto,24px">Trả chậm 0%</x-import></sc-if>
+                <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="{{ r.cmpLevel }}" size="small" on-click="{{ r.compare }}" aria-pressed="{{ r.compared }}" hint-size="auto,40px">{{ r.cmpLabel }}</x-import>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+      <sc-if value="{{ hasMore }}" hint-placeholder-val="{{ false }}"><div ref="{{ moreRef }}" style="display:flex;justify-content:center;padding:16px 0"><button data-id="listing-load-more" data-ds="ListingProductGrid" onClick="{{ loadMore }}" style="height:44px;padding:0 24px;border:0;border-radius:1000px;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border-pale);font:600 14px/20px Inter,sans-serif;color:var(--zen-fg);cursor:pointer" style-hover="background:var(--zen-bg-pale)">{{ moreText }}</button></div></sc-if>
+      <sc-if value="{{ isEnd }}" hint-placeholder-val="{{ true }}"><div data-id="listing-products-end" data-ds="ListingProductGrid" style="text-align:center;font-size:13px;color:var(--zen-fg-light);padding:16px 0">{{ endText }}</div></sc-if>
+    </div>
+  </div>
+
+  <sc-if value="{{ sheetOpen }}" hint-placeholder-val="{{ false }}">
+    <!-- 2026-11-30 (PRD bộ lọc Laptop REQ-005 / 007): Laptop mobile — sheet full màn · tiêu đề "Tất cả bộ lọc" · footer Bỏ chọn + Xem N kết quả · aria-modal khoá cuộn trang (dmx-sheet.js). Desktop giữ cột lọc trái (user 2026-11-30) -->
+    <div data-id="filter-sheet" data-ds="ListingFilterPanel" data-dmx-sheet="" onClick="{{ closeSheet }}" style="{{ sheetOverlayStyle }}">
+      <div onClick="{{ stop }}" role="dialog" aria-modal="true" aria-label="{{ sheetTitle }}" style="{{ sheetDialogStyle }}">
+        <div style="{{ sheetHeadStyle }}"><sc-if value="{{ sheetGrab }}" hint-placeholder-val="{{ true }}"><!-- QC 2026-11-10: thanh nắm kéo được (dmx-sheet.js data-dmx-grab) · QC 2026-12-01: vùng nắm 24 → 8px --><div data-dmx-grab="" aria-hidden="true" style="display:flex;justify-content:center;align-items:center;height:8px;margin:-4px -16px 8px"><span style="display:block;width:40px;height:4px;border-radius:2px;background:var(--zen-border)"></span></div></sc-if>
+          <div style="display:flex;align-items:center;justify-content:space-between"><h2 data-id="filter-sheet-title" style="margin:0;font-size:20px;line-height:28px;font-weight:600;letter-spacing:-0.6px">{{ sheetTitle }}</h2><div style="display:flex;align-items:center"><sc-if value="{{ sheetClear }}" hint-placeholder-val="{{ false }}"><button onClick="{{ clearAll }}" style="height:44px;padding:0 8px;border:0;background:transparent;font-size:13px;color:var(--zen-fg-accent);cursor:pointer">{{ clearLabel }}</button></sc-if><button onClick="{{ closeSheet }}" aria-label="Đóng bộ lọc" style="width:44px;height:44px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" style="flex:none;display:block"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></button></div></div>
+          <!-- QC 2026-12-01: hàng nhóm lọc thành tabbar — tab đang chọn chữ xanh đậm + vạch 2px dưới, viền đáy 1px (trước: pill xám) --><div data-id="filter-sheet-tabs" role="tablist" aria-label="Nhóm bộ lọc" class="dmx-noscroll" style="display:flex;gap:4px;overflow-x:auto;margin:4px -16px 0;padding:0 16px;box-shadow:inset 0 -1px 0 #EAECF0"><sc-for list="{{ groupTabs }}" as="t" hint-placeholder-count="8"><button type="button" role="tab" data-id="{{ t.id }}" aria-selected="{{ t.on }}" onClick="{{ t.jump }}" style="{{ t.style }}">{{ t.label }}</button></sc-for></div>
+        </div>
+        <div id="filter-sheet-scroll" style="flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:8px 16px 16px;display:flex;flex-direction:column;gap:20px;position:relative">
+          <sc-for list="{{ groups }}" as="g" hint-placeholder-count="8">
+            <div id="{{ g.anchor }}">
+              <sc-if value="{{ g.sectionTitle }}" hint-placeholder-val="{{ false }}">
+                <div style="margin-bottom:10px">
+                  <div style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg-accent);text-transform:uppercase">{{ g.sectionTitle }}</div>
+                  <div style="font-size:12px;line-height:17px;color:var(--zen-fg-base)">{{ g.sectionDesc }}</div>
+                </div>
+              </sc-if>
+              <!-- Họp SEO 2026-11-10: icon "i" xanh ĐMX cạnh tên tiêu chí — hover / chạm hiện giải thích thuật ngữ (benefit-tip.js đọc data-tip) --><div style="font-size:14px;font-weight:600;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center"><span style="display:inline-flex;align-items:center;gap:2px"><span>{{ g.label }}</span><sc-if value="{{ g.tipHead }}" hint-placeholder-val="{{ false }}"><button type="button" data-id="{{ g.tipId }}" data-tip="{{ g.tip }}" aria-label="{{ g.tipAria }}" title="{{ g.tip }}" style="flex:none;width:24px;height:24px;margin:-2px 0;padding:0;border:0;border-radius:1000px;background:transparent;color:var(--zen-fg-accent);display:inline-flex;align-items:center;justify-content:center;cursor:help"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconInfoCircleLine" size="16" hint-size="16px,16px"></x-import></button></sc-if></span><span style="color:var(--zen-fg-light);font-weight:400">{{ g.countText }}</span></div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px">
+                <sc-if value="{{ g.isChips }}" hint-placeholder-val="{{ true }}"><sc-for list="{{ g.options }}" as="o" hint-placeholder-count="3"><span data-tip="{{ o.tip }}" style="display:inline-flex"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" size="small" theme="primary" leading-icon="{{ o.icon }}" selected="{{ o.selected }}" trailing-icon="{{ o.trail }}" on-click="{{ o.toggle }}" title="{{ o.title }}" hint-size="auto,32px">{{ o.label }}</x-import></span></sc-for></sc-if><sc-if value="{{ g.isBrand }}" hint-placeholder-val="{{ false }}"><sc-for list="{{ g.options }}" as="o" hint-placeholder-count="6"><button type="button" aria-pressed="{{ o.pressed }}" aria-label="{{ o.label }}" onClick="{{ o.toggle }}" style="{{ o.brandStyle }}" style-hover="box-shadow:inset 0 0 0 1px var(--zen-brand)"><sc-if value="{{ o.hasLogo }}" hint-placeholder-val="{{ true }}"><img src="{{ o.logo }}" alt="" aria-hidden="true" loading="lazy" onError="{{ o.logoErr }}" style="display:block;height:18px;width:auto;max-width:72px;object-fit:contain"></sc-if><sc-if value="{{ o.noLogo }}" hint-placeholder-val="{{ false }}">{{ o.label }}</sc-if></button></sc-for></sc-if>
+              </div>
+              <!-- QC 2026-12-01: thanh kéo giá 2 đầu nằm trong nhóm Khoảng giá, dưới các chip mức giá (thứ tự SEO-Filter: Thương hiệu → Khoảng giá → …) -->
+              <sc-if value="{{ g.isRange }}" hint-placeholder-val="{{ false }}">
+                <div data-id="listing-filter-price-range" style="display:flex;flex-direction:column;gap:2px;margin-top:{{ g.rangeGap }}">
+                  <sc-if value="{{ g.rangeNote }}" hint-placeholder-val="{{ false }}"><div style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ g.rangeNote }}</div></sc-if>
+                  <div class="dmx-range2" style="{{ g.rangeVars }}">
+                    <input type="range" aria-label="Giá tối thiểu" min="{{ g.min }}" max="{{ g.max }}" step="{{ g.step }}" value="{{ g.lo }}" onChange="{{ g.setLo }}">
+                    <input type="range" aria-label="Giá tối đa" min="{{ g.min }}" max="{{ g.max }}" step="{{ g.step }}" value="{{ g.hi }}" onChange="{{ g.setHi }}">
+                  </div>
+                  <div style="display:flex;justify-content:space-between;font-size:13px;line-height:18px;font-weight:500"><span>{{ g.minText }}</span><span>{{ g.maxText }}</span></div>
+                </div>
+              </sc-if>
+              <!-- QC 2026-11-30: khung xổ cấp 2 của chip cha ▾ (theo SEO-Filter: nền xanh nhạt, viền trái đậm) — mỗi nhóm tối đa 1 khung -->
+              <sc-if value="{{ g.hasPanel }}" hint-placeholder-val="{{ false }}"><div class="dmx-fx-down"><div style="min-height:0;overflow:hidden"><div data-id="{{ g.panelId }}" style="padding:10px 12px;border-radius:12px;background:var(--zen-bg-accent-subtle);box-shadow:inset 3px 0 0 var(--zen-brand)"><div data-id="{{ g.panelId }}-head" style="display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin-bottom:8px;font-size:12px;line-height:16px;color:var(--zen-fg-light)"><b style="font-size:13px;line-height:18px;font-weight:600;color:var(--zen-fg)">{{ g.panelTitle }}</b></div><div style="display:flex;flex-wrap:wrap;gap:6px"><sc-for list="{{ g.panelKids }}" as="k" hint-placeholder-count="3"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" size="small" theme="primary" selected="{{ k.selected }}" on-click="{{ k.toggle }}" hint-size="auto,32px">{{ k.label }}</x-import></sc-for></div></div></div></div></sc-if>
+              <sc-if value="{{ g.note }}" hint-placeholder-val="{{ false }}">
+                <div style="font-size:11px;line-height:16px;color:var(--zen-fg-light);margin-top:6px">{{ g.note }}</div>
+              </sc-if>
+              <sc-if value="{{ g.hasExplain }}" hint-placeholder-val="{{ false }}">
+                <div style="display:flex;flex-direction:column;gap:4px;margin-top:8px">
+                  <sc-for list="{{ g.explains }}" as="e" hint-placeholder-count="2">
+                    <div style="font-size:12px;line-height:17px;color:var(--zen-fg-base)"><b style="font-weight:600;color:var(--zen-fg)">{{ e.label }}</b> — {{ e.text }}</div>
+                  </sc-for>
+                </div>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+        <sc-if value="{{ sheetFoot1 }}" hint-placeholder-val="{{ true }}"><div style="padding:12px 16px 16px;box-shadow:inset 0 1px 0 var(--zen-border-pale)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" full-width="{{ true }}" on-click="{{ closeSheet }}" hint-size="100%,48px">{{ sheetCta }}</x-import></div></sc-if><sc-if value="{{ prd }}" hint-placeholder-val="{{ false }}"><div data-id="filter-sheet-footer" style="display:flex;gap:8px;padding:12px 16px 16px;box-shadow:inset 0 1px 0 var(--zen-border-pale)"><div data-id="filter-sheet-clear" style="flex:1 1 0;min-width:0"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="secondary" size="medium" full-width="{{ true }}" on-click="{{ fpClear }}" hint-size="100%,48px">Bỏ chọn</x-import></div><div data-id="filter-sheet-apply" style="flex:2 1 0;min-width:0"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Button" level="primary" size="medium" full-width="{{ true }}" on-click="{{ fpApply }}" hint-size="100%,48px">{{ fpCta }}</x-import></div></div></sc-if>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;app&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;App&quot;}}">
+class Component extends DCLogic {
+  state = { sheet: false, limit: 20, limitKey: '', quizHidden: (() => { try { return localStorage.getItem('dmx.listing.quizHidden') === '1'; } catch (e) { return false; } })(),
+    featOn: false }; // QC 2026-11-16 (rule U.2): mặc định TẮT khi chưa có bộ lọc — bỏ nhớ localStorage (trước QC 2026-11-03: nhớ lựa chọn qua các lần mở)
+  // QC 2026-10-16: thanh cuộn overlay của bộ lọc — cập nhật thẳng DOM (không setState) để cuộn không render lại cả listing
+  sbRef = React.createRef(); sbThumbRef = React.createRef();
+  sbScroll = () => { const el = this.sbRef.current, th = this.sbThumbRef.current; if (!el || !th) return;
+    const h = el.clientHeight, sh = el.scrollHeight; if (sh <= h + 1) { th.style.opacity = '0'; return; }
+    const pad = 6, track = h - pad * 2, tH = Math.max(32, track * h / sh), top = pad + (track - tH) * el.scrollTop / (sh - h);
+    th.style.height = tH + 'px'; th.style.transform = 'translateY(' + top + 'px)'; th.style.opacity = '1';
+    clearTimeout(this._sbT); this._sbT = setTimeout(() => { if (this.sbThumbRef.current) this.sbThumbRef.current.style.opacity = '0'; }, 800); };
+  // QC 2026-10-19: thanh lọc đang dính đỉnh → setState chỉ khi đổi trạng thái (không render lại mỗi nhịp cuộn)
+  barRef = React.createRef();
+  // QC 2026-10-19 (mobile): cuộn xuống → thanh lọc trượt ẩn · cuộn lên → hiện lại
+  // QC 2026-11-06: bản Mobile 375 cuộn trong khung [data-phone-scroll] chứ không cuộn window → window.scrollY luôn 0
+  // và window.innerWidth là bề ngang màn desktop, nên luật "cuộn xuống thì ẩn" không chạy. Đọc vị trí cuộn từ chính
+  // phần tử đang cuộn, và nhận diện mobile bằng app.isDesktop thay vì bề ngang cửa sổ.
+  scroller = (e) => { const t = e && e.target; if (t && t !== document && t !== window && typeof t.scrollTop === 'number') return t;
+    return document.querySelector('[data-phone-scroll]') || null; };
+  // QC 2026-11-09: bỏ qua sự kiện cuộn của vùng KHÔNG chứa thanh sort (dải hero / Sản phẩm nổi bật / dải ảnh card tự trượt ngang, sidebar lọc…).
+  // Trước đây mỗi lần các dải đó tự trượt, scroller() trả về chính dải đó (scrollTop 0) → barStuck tắt rồi bật lại → thanh sort + thẻ Livestream giật khi đứng yên
+  onBarScroll = (e) => { const el = this.barRef.current; if (!el) return;
+    const t = e && e.target; if (t && t !== document && t !== window && t.nodeType === 1 && !t.contains(el)) return;
+    const sc = this.scroller(e), y = sc ? sc.scrollTop : window.scrollY;
+    // `top` của sticky tính theo KHUNG CUỘN, còn getBoundingClientRect theo viewport → trong khung điện thoại phải trừ mép khung
+    const base = sc ? sc.getBoundingClientRect().top : 0;
+    const stuck = el.getBoundingClientRect().top - base <= parseFloat(getComputedStyle(el).top) + 0.5 && y > 0;
+    if (this._barY == null) this._barY = y; const d = y - this._barY; if (Math.abs(d) >= 4) this._barY = y;
+    const app = this.props.app, mobile = app ? !app.isDesktop : window.innerWidth < 1024;
+    // trạng thái ẩn/hiện giữ ở biến instance: các nhịp cuộn sát nhau đọc this.state lúc chưa render lại sẽ ra giá trị cũ
+    const prevHide = this._barHide != null ? this._barHide : !!this.state.barHidden;
+    const hide = mobile && stuck && (Math.abs(d) >= 4 ? d > 0 : prevHide); this._barHide = hide;
+    if (stuck !== !!this.state.barStuck || hide !== !!this.state.barHidden) this.setState({ barStuck: stuck, barHidden: hide });
+    // QC 2026-11-06: thanh dính chỉ hiện LÚC đang cuộn ngược lên — ngừng cuộn ~700ms thì trượt ẩn lại
+    // (trừ khi khách đang trỏ / focus vào thanh để dùng nó)
+    clearTimeout(this._barIdleT);
+    if (mobile && stuck && !hide) this._barIdleT = setTimeout(() => { const b = this.barRef.current;
+      if (!b || this._barHide || b.matches(':hover') || b.contains(document.activeElement)) return;
+      this._barHide = true; this.setState({ barHidden: true }); }, 700); };
+  // QC 2026-10-19: slider banner mobile — chấm cập nhật thẳng DOM; tự chuyển 4s, dừng 6s sau khi khách chạm
+  heroRef = React.createRef(); heroDotsRef = React.createRef();
+  // QC 2026-11-06: desktop = 2 cột, mỗi cột 1 banner, trượt qua 1 lượt 2 banner (trước: lưới 2/3 + 1/3 đứng yên).
+  // Chỉ số trang tính theo TỈ LỆ cuộn nên dùng chung cho cả 2 chế độ: mobile 3 trang (1 banner) · desktop 2 trang (2 banner).
+  heroDotCount = () => (this.props.app && this.props.app.isDesktop ? 2 : 3); // QC 2026-11-09: số trang tính thẳng (desktop không còn chấm để đếm) — desktop 2 · mobile 3
+  heroGo = (d) => { const el = this.heroRef.current, n = this.heroDotCount(); if (!el || n < 2) return; this._heroHold = Date.now();
+    const max = el.scrollWidth - el.clientWidth, next = (this.heroIdx() + d + n) % n; el.scrollTo({ left: (next / (n - 1)) * max, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+  heroPrev = () => this.heroGo(-1); heroNext = () => this.heroGo(1);
+  heroIdx = () => { const el = this.heroRef.current, n = this.heroDotCount(); if (!el || n < 2) return 0;
+    const max = el.scrollWidth - el.clientWidth; return max > 0 ? Math.round((el.scrollLeft / max) * (n - 1)) : 0; };
+  heroScroll = () => { const d = this.heroDotsRef.current; if (!d) return; const i = this.heroIdx(); [...d.children].forEach((c, k) => { c.style.width = k === i ? '16px' : '6px'; c.style.background = k === i ? 'var(--zen-bg)' : 'rgba(255,255,255,.6)'; }); };
+  heroHold = () => { this._heroHold = Date.now(); };
+  heroStep = () => { const el = this.heroRef.current, n = this.heroDotCount(); if (!el || n < 2 || el.scrollWidth <= el.clientWidth + 4 || Date.now() - (this._heroHold || 0) < 6000 || document.hidden || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const max = el.scrollWidth - el.clientWidth, next = (this.heroIdx() + 1) % n; el.scrollTo({ left: (next / (n - 1)) * max, behavior: 'smooth' }); };
+  // QC 2026-11-06: khối "Sản phẩm nổi bật" = 1 hàng cuộn ngang, tự chạy như dải Flash Sale trang chủ (DMXHome.flashStep)
+  // QC 2026-11-06: chevron dựa vào featR (bề rộng khung / bề rộng dải). Trước chỉ đo 1 lần sau 300ms → dải gắn muộn thì
+  // featR kẹt ở 1, không hiện chevron. Giờ ref callback + ResizeObserver: đo lại mỗi khi dải gắn vào hoặc đổi kích thước
+  featRef = { current: null };
+  setFeatRef = (el) => { this.featRef.current = el; if (this._featRO) { this._featRO.disconnect(); this._featRO = null; }
+    if (!el) return; this.featSync(); if (typeof ResizeObserver !== 'undefined') { this._featRO = new ResizeObserver(() => this.featSync()); this._featRO.observe(el); } };
+  featHoldOn = () => { this._featHold = true; }; featHoldOff = () => { this._featHold = false; };
+  featTouch = () => { this._featT = Date.now(); this._featUser = true; }; // QC 2026-11-09: khách đã chạm vào dải → DỪNG HẲN tự cuộn (trước: nghỉ 6s rồi chạy lại). Vào lại trang / đổi ngành mới chạy lại
+  featSync = () => { const el = this.featRef.current; if (!el) return;
+    const max = el.scrollWidth - el.clientWidth, p = max > 0 ? el.scrollLeft / max : 0, r = el.scrollWidth ? el.clientWidth / el.scrollWidth : 1;
+    if (Math.abs(p - (this.state.featP || 0)) > 0.01 || Math.abs(r - (this.state.featR == null ? 1 : this.state.featR)) > 0.01) this.setState({ featP: p, featR: r }); };
+  featMove = (d) => { const el = this.featRef.current; if (el) { this._featT = Date.now(); el.scrollBy({ left: d * el.clientWidth * 0.9, behavior: 'smooth' }); } };
+  featStep = () => { const el = this.featRef.current; if (!el || this._featUser || this._featHold || Date.now() - (this._featT || 0) < 6000 || document.hidden || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (el.scrollWidth <= el.clientWidth + 4) return;
+    const first = el.firstElementChild; if (!first) return;
+    if (el.scrollLeft + el.clientWidth >= el.scrollWidth - 4) el.scrollTo({ left: 0, behavior: 'smooth' });
+    else el.scrollBy({ left: first.offsetWidth + parseFloat(getComputedStyle(el).columnGap || '0'), behavior: 'smooth' }); };
+  // Sentinel tự nạp thêm (QC 2026-10-20): khối nút "Xem thêm" lọt vào màn hình (đệm 200px) → bấm hộ loadMore
+  moreRef = (el) => { if (this._moreIO) { this._moreIO.disconnect(); this._moreIO = null; } if (!el || typeof IntersectionObserver === 'undefined') return;
+    this._moreIO = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { const b = el.querySelector('button'); if (b) b.click(); } }, { rootMargin: '0px 0px 200px 0px' });
+    this._moreIO.observe(el); };
+  // QC 2026-11-09: vào trang ngành mà URL đã có bộ lọc (chip nhu cầu, hãng, f_*, giá…) → tự cuộn mượt xuống vùng danh sách SP
+  // (tiêu đề "Tivi · N sản phẩm" sát dưới header dính — scroll-margin-top ở listing-toolbar). Chỉ chạy lúc vào trang / đổi ngành, KHÔNG chạy khi khách bấm lọc tại chỗ
+  // QC 2026-11-30 (đợt 21): bấm lọc bị "giật" — lọc ra ít SP → trang co lại tức thì, trình duyệt kẹp scrollY (đo: 700 → 559) và cột lọc sticky nhảy ~188px dưới con trỏ.
+  //   Desktop: giữ chiều cao lưới cũ 700ms (trang không co) · đang cuộn quá đầu danh sách → cuộn mượt về "Tiêu đề | x sản phẩm" · lưới có min-height ≈ 1 màn (productsGridStyle) nên thả ra không bị kẹp
+  holdGrid = () => { const app = this.props.app, grid = document.querySelector('[data-id="listing-products-grid"]'), tb = document.querySelector('[data-id="listing-toolbar"]');
+    if (!app || !app.isDesktop || !grid || !tb) return;
+    grid.style.minHeight = grid.offsetHeight + 'px'; clearTimeout(this._holdT); this._holdT = setTimeout(() => { grid.style.minHeight = ''; }, 700);
+    if (tb.getBoundingClientRect().top < 0) tb.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+  autoScrollToList = (n) => { const app = this.props.app; n = n || 0;
+    if (!app || !app.D || !app.route || !document.querySelector('[data-id="listing-toolbar"]')) { if (n < 15) { clearTimeout(this._autoT); this._autoT = setTimeout(() => this.autoScrollToList(n + 1), 300); } return; } // data / lưới chưa dựng xong → thử lại
+    const cate = app.D.CATE_MAP[app.route.params[0]] || app.D.CATES[0], f = this.parseFilters(cate, app.route.query || {});
+    if (!Object.values(f).some((v) => v && v.length) && (app.route.query || {}).focus !== 'brand') return; // QC 2026-11-09: ?focus=brand cũng cuộn xuống để thấy khung lọc (desktop)
+    clearTimeout(this._autoT); this._autoT = setTimeout(() => { const el = document.querySelector('[data-id="listing-toolbar"]'); if (!el) return;
+      const go = (b) => el.scrollIntoView({ block: 'start', behavior: b }); go(matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+      // ảnh / khối phía trên tải xong làm xô layout → canh lại 1 lần sau khi cuộn xong
+      this._autoT = setTimeout(() => { const want = parseFloat(getComputedStyle(el).scrollMarginTop) || 0; if (Math.abs(el.getBoundingClientRect().top - want) > 8) go('smooth'); }, 1100); }, 450); };
+  // QC 2026-11-09: ?focus=brand (từ "Xem tất cả" khối Gia dụng trang chủ) — mở bộ lọc, focus nhóm Hãng.
+  // Desktop: sidebar luôn mở → cuộn sidebar tới nhóm Hãng + nháy nền xanh nhạt, focus ô hãng đầu. Mobile: mở sheet bộ lọc rồi nhảy tới nhóm Hãng
+  focusBrand = (n) => { const app = this.props.app; n = n || 0; if (!app || !app.route || (app.route.query || {}).focus !== 'brand') return;
+    const retry = () => { if (n < 15) { clearTimeout(this._focT); this._focT = setTimeout(() => this.focusBrand(n + 1), 300); } };
+    if (!app.isDesktop) { if (!this.state.sheet) { this.setState({ sheet: true }); return retry(); }
+      const el = document.getElementById('fg-brand'), c = document.getElementById('filter-sheet-scroll'); if (!el || !c) return retry(); c.scrollTo({ top: el.offsetTop - 8, behavior: 'smooth' }); return; }
+    const g = document.querySelector('[data-id="listing-filter-group-brand"]'), sb = this.sbRef.current; if (!g || !sb) return retry();
+    sb.scrollTo({ top: g.offsetTop - 16, behavior: 'smooth' });
+    g.style.backgroundColor = 'var(--zen-bg-accent-subtle)'; clearTimeout(this._focFlash); this._focFlash = setTimeout(() => { g.style.backgroundColor = ''; }, 1600);
+    const b = g.querySelector('button, input, [role="checkbox"]'); if (b) b.focus({ preventScroll: true }); };
+  componentDidUpdate(pp) { const a = pp.app && pp.app.route && pp.app.route.params[0], b = this.props.app && this.props.app.route && this.props.app.route.params[0]; if (a !== b) { this._featUser = false; if (this.state.fxOpen) this.setState({ fxOpen: null }); this.autoScrollToList(0); this.focusBrand(0); } }
+  // QC 2026-11-16 (rule U.2 + U.3): công tắc "Xem điểm nổi bật" — chưa có bộ lọc → TẮT · chọn bất kỳ bộ lọc nào → TỰ BẬT (khách đang so sánh).
+  //   Chỉ đổi khi số bộ lọc đi qua mốc 0 ↔ ≥ 1 (thêm / bớt bộ lọc khác không ghi đè lựa chọn tay của khách)
+  featSet(on) { clearTimeout(this._featExitT);
+    if (on) this.setState({ featOn: true, featExit: false });
+    else if (this.state.featOn) { this.setState({ featOn: false, featExit: true }); this._featExitT = setTimeout(() => this.setState({ featExit: false }), 320); } } // QC 2026-11-09: 320ms > 300ms animation thu gọn
+  featAuto(fc) { const has = fc > 0; if (this._featHas !== has) { const first = this._featHas === undefined; this._featHas = has;
+      if (!first || has) setTimeout(() => this.featSet(has), 0); } return {}; }
+  componentDidMount() { this.autoScrollToList(0); this.focusBrand(0); this._heroT = setInterval(this.heroStep, 10000) /* QC 2026-12-07 (đợt 9 #9): banner hero 10s mới cuộn 1 lần (trước 4s) */; /* QC 2026-12-07 (đợt 9 #10): dải Sản phẩm nổi bật KHÔNG tự cuộn — bỏ setInterval(featStep) (QC 2026-11-06 cũ), khách tự cuộn / bấm chevron */ setTimeout(this.featSync, 300); document.addEventListener('scroll', this.onBarScroll, true); }
+  componentWillUnmount() { clearTimeout(this._autoT); clearTimeout(this._holdT); clearTimeout(this._focT); clearTimeout(this._focFlash); if (this._moreIO) this._moreIO.disconnect(); clearInterval(this._heroT); clearInterval(this._featT2); clearTimeout(this._sbT); clearTimeout(this._barIdleT); if (this._featRO) this._featRO.disconnect(); document.removeEventListener('scroll', this.onBarScroll, true); }
+  setQuizHidden(on) { try { localStorage.setItem('dmx.listing.quizHidden', on ? '1' : '0'); } catch (e) {} this.setState({ quizHidden: on }); }
+  parseFilters(cate, q) {
+    const f = {};
+    for (const g of cate.facets) {
+      const raw = q['f_' + g.key];
+      if (g.type === 'range') { if (raw) { const [a, b] = raw.split('-').map(Number); f.price = [a, b]; } }
+      else if (raw) f[g.key] = raw.split('|');
+    }
+    if (q.f_series && f.brand && f.brand.length) f.series = q.f_series.split('|'); // QC 2026-11-10: lọc theo dòng SP — chỉ có nghĩa khi đã chọn hãng
+    if (q.f_install) f.install = q.f_install.split('|');
+    if (q.brand) f.brand = [...new Set([...(f.brand || []), q.brand])];
+    if (q.need) { const n = cate.needTabs.find((x) => x.slug === q.need); if (n) { if (n.filter.key === 'price') f.price = n.filter.value; else f[n.filter.key] = [...new Set([...(f[n.filter.key] || []), n.filter.value])]; } }
+    return f;
+  }
+  buildHash(cate, f, q) {
+    const p = new URLSearchParams();
+    for (const [k, v] of Object.entries(f)) { if (!v || (Array.isArray(v) && !v.length) || (k === 'series' && !(f.brand && f.brand.length))) continue; /* QC 2026-11-10: bỏ hãng → bỏ luôn dòng SP */ p.set('f_' + k, k === 'price' ? v.join('-') : v.join('|')); }
+    if (q.sort) p.set('sort', q.sort); if (q.view) p.set('view', q.view);
+    // F05 — điều kiện tự áp đi theo URL để chia sẻ lại được và để quay lại từ PDP giữ nguyên chip (AC-F05.08)
+    if (q.nlq) p.set('nlq', q.nlq); if (q.nlq_src) p.set('nlq_src', q.nlq_src); if (q.nlq_der) p.set('nlq_der', q.nlq_der);
+    const s = p.toString(); return '#/listing/' + cate.slug + (s ? '?' + s : '');
+  }
+  renderVals() {
+    const { app } = this.props; if (!app || !app.D) return {};
+    const D = app.D, q = app.route.query, cate = D.CATE_MAP[app.route.params[0]] || D.CATES[0];
+    const FL = app.flow && app.flow.byCate ? app.flow.byCate[cate.slug] || null : null;
+    // 2026-11-30 (PRD bộ lọc Laptop REQ-005 / 007): Laptop mobile = sheet "Tất cả bộ lọc" full màn. Desktop GIỮ cột lọc trái, lọc ngay như cũ (user 2026-11-30: chỉ áp luật PRD, không đổi layout).
+    //   Chọn trong bảng chỉ đổi lựa chọn NHÁP (state fpDraft) + số trên nút "Xem N kết quả" · bấm nút mới ghi lên URL (lưới đổi) · ✕ / bấm nền = huỷ nháp.
+    //   Chip ngoài bảng (lọc nhanh, chip đã chọn, sắp xếp) vẫn áp ngay
+    const prd = cate.slug === 'laptop' && !app.isDesktop && cate.facets.some((g) => g.tree), fpOn = prd && !!this.state.sheet;
+    const urlF = this.parseFilters(cate, q);
+    const filters = fpOn && this.state.fpDraft ? this.state.fpDraft : urlF, sort = q.sort || 'bestsell', view = 'grid'; // QC 2026-10-21: bỏ toggle lưới / danh sách → luôn lưới (bỏ qua ?view=list cũ)
+    const set = (nf, extra) => (fpOn ? this.setState({ fpDraft: nf }) : (this.holdGrid(), app.replaceHash(this.buildHash(cate, nf, { ...q, ...extra }))));
+    const toggle = (key, val) => { const cur = filters[key] || []; const n = cur.includes(val) ? cur.filter((x) => x !== val) : [...cur, val]; set({ ...filters, [key]: n }); };
+    const brandsInCate = [...new Set(cate.products.map((p) => p.brand))];
+    const featHide = ['dien-thoai'].includes(cate.slug); // QC 2026-12-07 (đợt 20): MỞ lại cho Laptop (user) — chỉ còn Điện thoại ẩn · QC 2026-11-30 (đợt 21): ẩn công tắc "Xem điểm nổi bật" + 3 thông số trên ô SP
+    // 2026-11-30 (PRD bộ lọc Laptop REQ-008): hãng theo mức đầu tư (D.BRAND_ORDER), hãng ngoài danh sách đứng cuối giữ thứ tự cũ
+    const bOrd = (D.BRAND_ORDER || {})[cate.slug]; if (bOrd) { const r = (b) => { const i = bOrd.indexOf(String(b).toLowerCase()); return i < 0 ? 99 : i; }; brandsInCate.sort((a, b) => r(a) - r(b)); }
+    // F27 (thu hẹp, PM 23/09) — không còn nhãn giờ trên thẻ, không còn khung giờ ở checkout: F27 chỉ còn đúng một chip lọc.
+    // Luật: phải đủ CẢ HAI — còn hàng ở siêu thị gần VÀ còn slot thợ của vùng. Quỹ slot tĩnh trong phiên [Mock].
+    const { install: instSel, ...coreFilters } = filters;
+    const installOn = (instSel || []).includes('today');
+    const INSTALL_CATES = ['tivi', 'may-lanh', 'tu-lanh', 'may-giat', 'may-loc-nuoc'];
+    const showInstallChip = !app.golive && INSTALL_CATES.indexOf(cate.slug) >= 0; /* 2026-12-07: Bản go-live 4/1 ẩn (tính năng hẹn sau) */
+    const hIdx = (s) => { let h = 0; for (let i = 0; i < String(s).length; i++) h = (h * 31 + String(s).charCodeAt(i)) >>> 0; return h; };
+    const nearStock = (p) => (hIdx(p.sku || p.id) % 5 === 0 ? 0 : (((p.stores || [])[0] || {}).stock || 0));
+    const slotLeft = (p) => hIdx('slot' + (p.sku || p.id)) % 10 < 7;
+    const installToday = (p) => nearStock(p) > 0 && slotLeft(p);
+    const afterCut = new Date().getHours() >= 17; // cutoff đặt lắp trong ngày của TP.HCM Quận 7
+    // QC 2026-12-01: chip đổi tên "Lắp trong hôm nay" → "Giao trong ngày" (sau 17h: "Giao ngày mai")
+    const installLabel = afterCut ? 'Giao ngày mai' : 'Giao trong ngày';
+    const emptyInstall = afterCut ? 'Không máy nào giao được ngày mai' : 'Không máy nào giao được trong ngày';
+    // QC 2026-11-09 (rule note AE): chip "Lắp trong hôm nay" cần biết địa chỉ / khu vực của khách → CHƯA đăng nhập: bấm mở đăng nhập (xác thực OTP),
+    // xong quay lại đúng listing này với bộ lọc ĐÃ BẬT. Đã đăng nhập → lọc ngay. Bỏ chọn không cần đăng nhập
+    const toggleInstall = () => { const nf = { ...filters, install: installOn ? [] : ['today'] };
+      if (!installOn && app.auth && !app.auth.on) { app.go('#/dang-nhap?back=' + encodeURIComponent(this.buildHash(cate, nf, q)) + '&why=install'); window.scrollTo(0, 0); return; }
+      set(nf); };
+    // QC 2026-11-30: bộ lọc 2 cấp theo giao diện SEO-Filter (Laptop — anh Thanh SEO, ~/SEO-Filter knowledge/filter-rules.md) — PO chốt chỉ Laptop + Điện thoại.
+    //   Mỗi nhóm tối đa 10 chip cấp 1. "Chọn theo dòng": hãng có ≥ 2 dòng → gom 1 chip cha ▾ (tên hãng) + khung xổ cấp 2 (luật B2);
+    //   hãng chỉ 1 dòng → hiện thẳng (D3). Còn > 10 chip → 9 chip đầu + 1 nút "{nhóm} khác" lọc cả phần còn lại, không xổ (D1).
+    //   Chip ▾: bấm lần 1 = lọc cả hãng + mở khung · chọn 1 dòng trong khung → chỉ lọc dòng đó (chip cha vẫn sáng, "iPhone (1)") ·
+    //   đang chọn → bấm = bỏ cả hãng + gập (QC 2026-11-30 đợt 21: cả lúc khung đang gập) · mỗi nhóm mở tối đa 1 khung. Token cha trong URL: "@Hãng"
+    //   2026-11-30 (PRD bộ lọc Laptop): Laptop KHÔNG tự gom nữa — cây lấy sẵn ở facet `tree` (catalog-data.js LAPTOP_PRD: AMD ▾ · Intel ▾ · Qualcomm ▾ · Card rời ▾ · Tiện ích khác ▾).
+    //   SP đã mang tag cha → chọn cha lọc thẳng, không đổi sang giá trị con (`tagged`)
+    const PARENT_NAME = { 'iPhone (Apple)': 'iPhone', Hp: 'HP', Msi: 'MSI', Macbook: 'MacBook', Singpc: 'SingPC' };
+    const trees = {};
+    cate.facets.forEach((g) => { if (g.tree && !g.hidden) { trees[g.key] = g.tree; trees[g.key].tagged = true; } });
+    // QC 2026-12-01: luật 2 cấp của Laptop / Điện thoại (tối đa 10 chip cấp 1, gom chip cha ▾ theo hãng) áp cho MỌI ngành
+    cate.facets.forEach((g) => {
+      if (g.type === 'range' || g.key === 'brand' || g.hidden || !(g.options || []).length) return;
+      let nodes = g.options.map((o) => ({ id: o, label: o }));
+      if (g.label === 'Chọn theo dòng') { const byB = new Map();
+        g.options.forEach((o) => { const b = (cate.products.find((p) => D.facetValues(p, g.key).includes(o)) || {}).brand || o; if (!byB.has(b)) byB.set(b, []); byB.get(b).push(o); });
+        nodes = [...byB.entries()].map(([b, list]) => (list.length > 1 ? { id: '@' + (PARENT_NAME[b] || b), label: PARENT_NAME[b] || b, children: list } : { id: list[0], label: list[0] })); }
+      if (nodes.length > 10) { const rest = nodes.slice(9); nodes = nodes.slice(0, 9).concat({ id: '@khac', label: g.label + ' khác', merged: true, children: rest.flatMap((n) => n.children || [n.id]) }); }
+      if (nodes.some((n) => n.children)) trees[g.key] = nodes;
+    });
+    const nodeOf = (k, id) => (trees[k] || []).find((n) => n.id === id);
+    // Lựa chọn sâu nhất (iPhone + iPhone 17 → iPhone 17) — dùng cho đếm + hàng "Đã chọn"
+    const deepOf = (k, ids) => { if (!trees[k]) return ids; const s = new Set(ids); return ids.filter((id) => { const n = nodeOf(k, id); return !(n && n.children && !n.merged && n.children.some((c) => s.has(c))); }); };
+    // Đổi token cha / nút gom sang giá trị lá trước khi lọc SP
+    const expandF = (f) => { const o = { ...f }; Object.keys(trees).forEach((k) => { if (o[k]) o[k] = deepOf(k, o[k]).flatMap((id) => { const n = nodeOf(k, id); return n && n.children && !trees[k].tagged ? n.children : [id]; }); }); return o; };
+    const appliedCore = fpOn ? (({ install, ...c }) => c)(urlF) : coreFilters; // PRD Laptop: lưới theo lựa chọn ĐÃ ÁP, không theo nháp
+    let products = D.sortProducts(D.applyFilters(cate.products, expandF(appliedCore)), sort);
+    // Kịch bản đã biết ngân sách: "Đáng tiền nhất" = đánh giá × độ phổ biến × mức giảm, chỉ trong tầm giá đã lọc
+    if (sort === 'value') products = products.map((p) => [p, (p.rating || 0) * Math.log10((p.sold || 0) + 10) * (1 + (p.discount || 0) / 100)]).sort((a, b) => b[1] - a[1]).map((x) => x[0]);
+    if (installOn && showInstallChip) products = products.filter(installToday);
+    // F05 (D-11) — không còn cụm chip riêng: điều kiện nào có thì bật thẳng chip trong nhóm lọc tương ứng
+    const N = app.NLQ, nlq = N ? N.decodeNlq(q) : null;
+    const derived = nlq ? nlq.derived.filter((d) => (filters[d.filterKey] || []).includes(d.value)) : [];
+    const derSet = {}; derived.forEach((d) => { derSet[d.filterKey + '|' + d.value] = true; });
+    const dropNlq = { nlq: '', nlq_src: '', nlq_der: '' };
+    const logRemove = (t) => { if (N) N.logEvent('search_filter_chip_remove', { chip_type: t }); };
+    // QC 2026-10-21: chip hãng = logo hãng (brandLogo THẬT, staging — như trang chủ); logo lỗi / chưa nạp → tên hãng
+    // QC 2026-11-02: bảng BRAND_LOGO trước (cùng CE_LOGO trang chủ DMXHome — link đã thay link chết, sửa 1 bên nhớ sửa bên kia), rồi mới tới brandLogo của SP
+    const BRAND_LOGO = {"Toshiba": "https://cdnv2.tgdd.vn/pim/cdn/images/202511/Toshiba2002-b_12092638.png", "Hisense": "https://cdn.tgdd.vn/Brand//2/HISENSE-200x80-1.png", "Sony": "https://cdnv2.tgdd.vn/mwg-static/common/Category/9c/fa/9cfabab46685f2f48704dc575feb1990.png", "TCL": "https://cdn.tgdd.vn/Brand//1/tcl-logo-lon-220x48.jpg", "Haier": "https://cdnv2.tgdd.vn/mwg-static/dmx/Category/1944/be/21/be21da4827a445a5dfa5e2f83589dbd4.png", "Samsung": "https://cdnv2.tgdd.vn/pim/cdn/images/202511/samsungnew-220x48-1111537.png", "LG": "https://cdnv2.tgdd.vn/pim/cdn/images/202511/lg-61x80-61x80-12092316.png", "Crystal": "https://cdn.tgdd.vn/Brand//2/Crystal-194x80-2-194x80-3.png", "Panasonic": "https://cdnv2.tgdd.vn/pim/cdn/images/202511/Panasonic2002-b092114.png", "Xiaomi": "https://cdn.tgdd.vn/Brand//1/logo-xiaomi-220x48-5.png", "Casper": "https://cdnv2.tgdd.vn/pim/cdn/images/202511/abc4d480770a281d683c37fcceec069c092536.png", "Sunhouse": "https://cdn.tgdd.vn/Brand//1/Sunhouse166-b_45.png", "Livotec": "https://cdnv2.tgdd.vn/mwg-static/dmx/Category/1922/e3/2c/e32c1f29cd52ebabd091952f79314fe3.png", "Aqua": "https://cdn.tgdd.vn/Brand//2/Aqua2002-b36-135x80.png", "Kangaroo": "https://cdn.tgdd.vn/Brand//2/Kangaroo166-b_3.png", "Daikin": "https://cdnv2.tgdd.vn/pim/cdn/images/202511/Daikin2002-b_34091839.png", "Comfee": "https://cdnv2.tgdd.vn/pim/cdn/images/202511/Comfee2002-b_19092428.png", "AQUA": "https://cdn.tgdd.vn/Brand//2/Aqua2002-b36-135x80.png", "Sharp": "https://cdnv2.tgdd.vn/pim/cdn/images/202511/Sharp2002-b_15092741.png", "Funiki": "https://cdnv2.tgdd.vn/pim/cdn/images/202511/aea0276298929579fe6a258c628c704c092919.png", "Nagakawa": "https://cdnv2.tgdd.vn/mwg-static/dmx/Category/1922/aa/64/aa642f274c5b7ce7383650de88f126c4.png", "Gree": "https://cdn.tgdd.vn/Brand//1/Gree1922-b_56.png", "Bosch": "https://cdn.tgdd.vn/Brand//1/Bosch1944-b_58.png", "Electrolux": "https://cdn.tgdd.vn/Brand//2/Electrolux-190x80-33.png", "Hitachi": "https://cdnv2.tgdd.vn/mwg-static/dmx/Category/1922/f1/94/f194b7349de9725a35ad369d35da4395.png", "LUMIAS": "https://cdnv2.tgdd.vn/mwg-static/dmx/Category/346/ef/75/ef759127c3a63acb74470f5198cab564.png"};
+    const logoOf = (b) => !b || (this.state.badLogo || {})[b] ? '' : BRAND_LOGO[b] || (cate.products.find((x) => x.brand === b && x.brandLogo) || D.CATES.flatMap((c2) => c2.products).find((x) => x.brand === b && x.brandLogo) || {}).brandLogo || ''; // ngành này thiếu logo hãng (LG, Samsung tivi) → lấy logo cùng hãng ở ngành khác
+    const logoErrOf = (b) => () => this.setState((st) => ({ badLogo: { ...(st.badLogo || {}), [b]: true } }));
+    const facetGroups = cate.facets.filter((g) => !g.hidden).map((g) => { // QC 2026-11-25 (mục 9): khoá cũ ẩn (hidden) vẫn lọc được qua URL / thẻ nhu cầu / NLQ
+      const opts = g.key === 'brand' ? brandsInCate : (g.options || []);
+      const sel = filters[g.key] || [];
+      if (g.type === 'range') { const lo = filters.price ? filters.price[0] : g.min, hi = filters.price ? filters.price[1] : g.max;
+        return { key: g.key, label: g.label, anchor: 'fg-' + g.key, isRange: true, options: [], min: g.min, max: g.max, step: g.step, lo, hi, minText: D.trieu(lo), maxText: D.trieu(hi), countText: filters.price ? '1' : '', rangeVars: '--lo:' + ((lo - g.min) / ((g.max - g.min) || 1)).toFixed(4) + ';--hi:' + ((hi - g.min) / ((g.max - g.min) || 1)).toFixed(4), rangeGap: '0px', rangeNote: '',
+          setLo: (e) => { const v = Math.min(Number(e.target.value), hi - g.step); set({ ...filters, price: [v, hi] }); }, setHi: (e) => { const v = Math.max(Number(e.target.value), lo + g.step); set({ ...filters, price: [lo, v] }); } }; }
+      if (trees[g.key]) { // QC 2026-11-30: nhóm 2 cấp (chip cha ▾ + khung xổ) — luật ở trên chỗ dựng `trees`
+        const k = g.key, nodes = trees[k], deep = deepOf(k, sel);
+        const st = (this.state.fxOpen || {})[k];
+        const openId = st !== undefined ? st : ((nodes.find((n) => n.children && !n.merged && (sel.includes(n.id) || n.children.some((c) => sel.includes(c)))) || {}).id || null);
+        const setOpen = (id) => this.setState((s) => ({ fxOpen: { ...(s.fxOpen || {}), [k]: id } }));
+        const chev = (open) => React.createElement('svg', { width: 12, height: 12, viewBox: '0 0 20 20', fill: 'none', 'aria-hidden': true, style: { display: 'block', transform: open ? 'rotate(180deg)' : 'none', transition: 'transform 200ms ease' } },
+          React.createElement('path', { d: 'M5 7.5l5 5 5-5', stroke: 'currentColor', strokeWidth: 1.8, strokeLinecap: 'round', strokeLinejoin: 'round' }));
+        const openNode = nodes.find((n) => n.id === openId && n.children && !n.merged);
+        return { key: k, tipKey: g.tipKey, label: g.label, anchor: 'fg-' + k, isRange: false, countText: deep.length ? String(deep.length) : '', isBrand: false, isChips: true,
+          deep: deep.map((id) => { const n = nodeOf(k, id); return { label: n ? n.label : id, remove: () => set({ ...filters, [k]: sel.filter((x) => x !== id && !(n && n.children && n.children.includes(x))) }) }; }),
+          options: nodes.map((n) => {
+            if (!n.children || n.merged) return { label: n.label, selected: sel.includes(n.id), toggle: () => toggle(k, n.id) };
+            const sub = n.children.filter((c) => sel.includes(c)).length, on = sel.includes(n.id) || sub > 0, open = openNode === n;
+            return { label: n.label + (sub ? ' (' + sub + ')' : ''), selected: on, trail: chev(open),
+              // QC 2026-11-30 (đợt 21): chip cha ĐANG CHỌN → bấm là TẮT (bỏ cả hãng / cụm + gập) dù khung đang mở hay đang gập — trước: khung gập thì bấm chỉ mở lại khung, chip vẫn sáng
+              toggle: () => { if (on) { set({ ...filters, [k]: sel.filter((x) => x !== n.id && !n.children.includes(x)) }); if (open) setOpen(null); return; }
+                if (!on) set({ ...filters, [k]: [...sel, n.id] }); setOpen(n.id); } }; }),
+          hasPanel: !!openNode, panelId: 'listing-filter-' + k + '-panel', panelTitle: openNode ? openNode.label : '', // QC 2026-11-30 (đợt 21): bỏ dòng "N lựa chọn chi tiết" + "Bấm 1 lựa chọn…" ở đầu khung xổ
+          panelKids: openNode ? openNode.children.map((c) => ({ label: c, selected: sel.includes(c),
+            toggle: () => set({ ...filters, [k]: sel.includes(c) ? sel.filter((x) => x !== c) : [...sel, ...(sel.includes(openNode.id) ? [] : [openNode.id]), c] }) })) : [] };
+      }
+      const isBrand = g.key === 'brand'; // QC 2026-11-02: nhóm Thương hiệu hiện logo hãng thay chữ
+      return { key: g.key, tipKey: g.tipKey, label: g.label, anchor: 'fg-' + g.key, isRange: false, countText: sel.length ? String(sel.length) : '', isBrand, isChips: !isBrand,
+        options: opts.map((o) => { const der = derived.find((x) => x.filterKey === g.key && x.value === o), logo = isBrand ? logoOf(o) : '';
+          return { label: N ? N.displayValue(g.key, o) : o, selected: sel.includes(o), logo, hasLogo: !!logo, noLogo: !logo, logoErr: isBrand ? logoErrOf(o) : null, pressed: sel.includes(o) ? 'true' : 'false',
+            brandStyle: 'display:flex;align-items:center;justify-content:center;min-width:72px;height:' + (app.isDesktop ? 32 : 40) + 'px;' /* QC 2026-12-01: chip hãng cao bằng chip lọc khác (đo: cột lọc 32 · sheet mobile 40) — trước 32 cả 2 */ + 'padding:0 10px;border:0;border-radius:8px;font:500 13px/18px Inter,sans-serif;white-space:nowrap;cursor:pointer;'
+              + (sel.includes(o) ? 'background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);box-shadow:inset 0 0 0 1px var(--zen-brand)' : 'background:var(--zen-bg);color:var(--zen-fg);box-shadow:inset 0 0 0 1px var(--zen-border-pale)'),
+            title: der ? 'Suy từ ' + (der.from || 'diện tích phòng bạn chọn') + ' · dải ' + (der.rangeLabel || '—') + ' · bảng quy đổi [Mock]' : '',
+            toggle: () => { if (sel.includes(o)) logRemove(g.key); toggle(g.key, o); } }; }) };
+    });
+    // QC 2026-12-01: thanh kéo giá ("Mức giá phù hợp", trước nằm cuối cột lọc) gộp vào nhóm "Khoảng giá" ngay dưới chip mức giá — đúng thứ tự SEO-Filter (Thương hiệu → Khoảng giá → …)
+    { const ri = facetGroups.findIndex((g) => g.isRange), band = facetGroups.find((g) => g.key === 'pband');
+      if (ri >= 0 && band) { const r = facetGroups[ri], n = (band.countText ? +band.countText : 0) + (filters.price ? 1 : 0);
+        Object.assign(band, { isRange: true, min: r.min, max: r.max, step: r.step, lo: r.lo, hi: r.hi, minText: r.minText, maxText: r.maxText, setLo: r.setLo, setHi: r.setHi, rangeVars: r.rangeVars,
+          rangeGap: '12px', rangeNote: 'Hoặc kéo chọn mức giá phù hợp', countText: n ? String(n) : '' });
+        facetGroups.splice(ri, 1); } }
+    // Nhóm "Diện tích phòng" — khách chọn theo m², hệ quy đổi sang thông số bằng bảng hằng số [Mock]
+    const areaTable = N && N.areaTableFor ? N.areaTableFor(cate.slug) : null;
+    let areaGroup = null;
+    if (areaTable && !app.golive && !(FL && FL.hideArea)) { /* 2026-12-07: Bản go-live 4/1 ẩn (tính năng hẹn sau) */
+      const key = areaTable.filterKey, sel = filters[key] || [];
+      const srcArea = nlq && nlq.source.find((s) => s.key === 'area');
+      const srcDist = nlq && nlq.source.find((s) => s.key === 'dist');
+      // Giá trị suy từ khoảng cách ngồi không được hiểu thành diện tích phòng khách chưa từng cho (BR-S-008)
+      const distVals = srcDist ? N.DIST_TABLE.bands.filter((b) => b === N.bandOf(N.DIST_TABLE, srcDist.value)).map((b) => b.value) : [];
+      const inArea = (v) => sel.includes(v) && distVals.indexOf(v) < 0;
+      const onBands = areaTable.bands.filter((b) => inArea(b.value));
+      const derOf = (v) => derived.filter((x) => x.filterKey !== key || x.value !== v);
+      areaGroup = { key: 'area', label: 'Phòng rộng bao nhiêu?', anchor: 'fg-area', isRange: false,
+        sectionTitle: 'Nhà bạn thế nào', sectionDesc: app.E ? app.E.LIFE_INTRO : '',
+        note: 'Ánh xạ: diện tích phòng → ' + (cate.slug === 'tivi' ? 'kích thước màn hình' : 'công suất làm lạnh') + ' · bảng quy đổi [Mock]',
+        countText: onBands.length ? String(onBands.length) : '',
+        options: areaTable.bands.map((b) => { const on = inArea(b.value);
+          return { label: (b.rangeLabel || '').replace('phòng ', ''), selected: on,
+            title: b.rangeLabel || '',
+            toggle: () => {
+              if (on) logRemove('area');
+              if (app.E) app.E.logEvent('life_filter_apply', { life_var: 'area', mapped_attr: key, value: b.value, on: !on });
+              const vals = on ? sel.filter((x) => x !== b.value) : [...sel, b.value];
+              const der = on ? derOf(b.value) : [...derOf(b.value), { filterKey: key, value: b.value }];
+              set({ ...filters, [key]: vals }, der.length ? { nlq_der: der.map((x) => x.filterKey + ':' + x.value).join('|') } : dropNlq);
+            } }; }) };
+    }
+    // ── F11 · Nhà bạn thế nào (US-F11 · BR-E-010 → BR-E-012) ──
+    // Biến đời sống còn lại: có bảng ánh xạ thì bật, chưa có bảng thì ẩn khỏi bộ lọc và nói rõ lý do.
+    const E = app.E, lifeExtra = [];
+    (E && !app.golive && !(FL && FL.hideLife) ? E.lifeVarsFor(cate.slug) : []).forEach((lv) => {
+      if (lv.id === 'area') return;
+      if (!lv.table) { lifeExtra.push({ key: 'life-' + lv.id, label: lv.label, anchor: 'fg-life-' + lv.id, isRange: false, options: [], countText: '', note: lv.missing }); return; }
+      const lk = lv.table.filterKey, lsel = filters[lk] || [];
+      lifeExtra.push({ key: 'life-' + lv.id, label: lv.label, anchor: 'fg-life-' + lv.id, isRange: false,
+        countText: '', note: 'Ánh xạ: ' + lv.label.replace('?', '').toLowerCase() + ' → ' + lv.tech.toLowerCase() + ' · bảng quy đổi [Mock]',
+        options: lv.table.bands.map((b) => { const active = lsel.includes(b.value);
+          return { label: (b.rangeLabel || '').replace('ngồi cách ', ''), selected: active,
+            title: b.rangeLabel || '',
+            toggle: () => { const vals = active ? lsel.filter((x) => x !== b.value) : [...lsel, b.value];
+              E.logEvent('life_filter_apply', { life_var: lv.id, mapped_attr: lk, value: b.value, on: !active });
+              set({ ...filters, [lk]: vals }); } }; }) });
+    });
+    // Giải thích "được gì" đúng 1 dòng; thuộc tính không có dòng trong nguồn nội dung thì để trần (BR-E-011)
+    const lineG = cate.facets.find((g) => g.label === 'Chọn theo dòng' && !g.hidden);
+    const withExplain = facetGroups.filter((g) => !(lineG && app.isDesktop && g.key === lineG.key)).map((g) => { /* QC 2026-12-01: desktop bỏ "Chọn theo dòng" khỏi cột lọc (dời xuống dưới tiêu đề sau khi chọn hãng) */ const ex = E ? E.explainFor(cate.slug, g.tipKey || g.key, (g.options || []).map((o) => o.label)) : [];
+      return { ...g, explains: ex, hasExplain: ex.length > 0 }; });
+    const explainCodes = withExplain.filter((g) => g.hasExplain).map((g) => g.key).join(',');
+    // Icon giao hàng đỏ cho chip "Lắp trong hôm nay" (PM 25/09)
+    // QC 2026-12-07 (#1): icon "i" 14px xanh ĐMX ở đuôi chip lọc có giải thích — rê / chạm chip hiện tooltip (benefit-tip.js đọc data-tip ở span bọc)
+    const infoIcon = React.createElement('svg', { width: 14, height: 14, viewBox: '0 0 24 24', fill: 'none', 'aria-hidden': true, style: { display: 'block', flex: 'none', color: '#667085' /* QC 2026-12-10 (đợt 1 #9): icon "i" trong chip về xám (trước xanh accent) */ } },
+      React.createElement('circle', { cx: 12, cy: 12, r: 9.25, stroke: 'currentColor', strokeWidth: 1.5 }),
+      React.createElement('path', { d: 'M12 11v5.5', stroke: 'currentColor', strokeWidth: 1.75, strokeLinecap: 'round' }),
+      React.createElement('circle', { cx: 12, cy: 7.75, r: 1.1, fill: 'currentColor' }));
+    const truckIcon = React.createElement('img', { src: '/assets/1b981b090c3b6160.svg', alt: '', 'aria-hidden': true, width: 16, height: 16, style: { flex: 'none', display: 'block', width: 16, height: 16 } });
+    // F27 — chip lặp lại trong panel bộ lọc đầy đủ, nằm ở nhóm "Tình trạng hàng"
+    const installGroup = showInstallChip ? { key: 'install', label: 'Tình trạng hàng', anchor: 'fg-install', isRange: false, countText: installOn ? '1' : '',
+      note: 'Còn hàng ở siêu thị gần bạn và còn slot thợ của vùng · quỹ slot [Mock] · cutoff 17h',
+      options: [{ label: installLabel, icon: truckIcon, selected: installOn, title: 'Cutoff đặt lắp trong ngày: 17h · TP.HCM Quận 7', toggle: toggleInstall }] } : null;
+    // QC 2026-10-19: mobile — gợi ý lọc theo xu hướng cạnh nút "Lọc". DỰNG: "xu hướng" = giá trị khớp nhiều SP nhất trong ngành
+    // (thương hiệu lấy 2, mỗi nhóm khác lấy 1), tối đa 8 chip; bấm = bật/tắt đúng giá trị đó trong nhóm lọc
+    const trendChips = app.isDesktop || app.golive ? [] : /* 2026-12-07: Bản go-live 4/1 ẩn (tính năng hẹn sau) */ (() => { const out = [];
+      cate.facets.forEach((g) => { if (g.type === 'range') return; const fg = facetGroups.find((x) => x.key === g.key); if (!fg) return;
+        const opts = g.key === 'brand' ? brandsInCate : (g.options || []);
+        const ranked = opts.map((o, i) => { let n = 0; try { n = D.applyFilters(cate.products, { [g.key]: [o] }).length; } catch (e) {} return { i, n }; }).filter((x) => x.n > 0).sort((a, b) => b.n - a.n).slice(0, g.key === 'brand' ? 2 : 1);
+        ranked.forEach((r) => { const raw = opts[r.i], op = trees[g.key] ? { label: raw, selected: (filters[g.key] || []).includes(raw), toggle: () => toggle(g.key, raw) } : fg.options[r.i]; /* QC 2026-11-30: nhóm 2 cấp — options là chip cấp 1, gợi ý xu hướng vẫn bật đúng giá trị lá */ if (op) out.push({ n: r.n, label: op.label, on: op.selected, toggle: op.toggle, brand: g.key === 'brand' ? opts[r.i] : null }); }); });
+      return out.sort((a, b) => b.n - a.n).slice(0, 8).map((c, k) => { const logo = logoOf(c.brand); return { id: 'listing-trend-chip-' + (k + 1), label: c.label, on: c.on, toggle: c.toggle,
+        logo, hasLogo: !!logo, noLogo: !logo, aria: logo ? c.label : undefined, logoErr: logoErrOf(c.brand),
+        style: 'flex:none;display:flex;align-items:center;height:32px;padding:0 10px;border:0;border-radius:8px;font:500 13px/18px Inter,sans-serif;white-space:nowrap;cursor:pointer;'
+          + (c.on ? 'background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);box-shadow:inset 0 0 0 1px var(--zen-brand)' : 'background:var(--zen-bg);color:var(--zen-fg);box-shadow:inset 0 0 0 1px var(--zen-border-pale)') }; }); })();
+    // QC 2026-11-10: chọn Hãng → cụm "Dòng sản phẩm" của hãng đó nằm TRÊN bộ sort (VD LG QNED · LG OLED). Bấm = lọc SP cùng dòng (chọn nhiều được). Chỉ hiện khi ≥ 2 dòng
+    // QC 2026-12-01: ngành có nhóm web "Chọn theo dòng" (Điện thoại…) → desktop bỏ nhóm này khỏi cột lọc; chọn hãng xong hàng dòng máy hiện dưới tiêu đề (lọc thẳng nhóm đó)
+    const seriesChips = (() => { const br = filters.brand || [];
+      if (lineG && app.isDesktop) { if (!br.length) return []; const k = lineG.key, sel = filters[k] || [], cnt = new Map();
+        cate.products.filter((p) => br.includes(p.brand)).forEach((p) => D.facetValues(p, k).forEach((v) => cnt.set(v, (cnt.get(v) || 0) + 1)));
+        return [...cnt.entries()].sort((a, b) => b[1] - a[1]).map(([v, n], kk) => { const on = sel.includes(v); return { id: 'listing-series-chip-' + (kk + 1), label: v, count: '(' + n + ')', on: on ? 'true' : 'false',
+          toggle: () => set({ ...filters, [k]: on ? sel.filter((x) => x !== v) : [...sel, v] }),
+          style: 'flex:none;display:flex;align-items:center;gap:4px;height:32px;padding:0 12px;border:0;border-radius:1000px;font:500 13px/18px Inter,sans-serif;white-space:nowrap;cursor:pointer;'
+            + (on ? 'background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);box-shadow:inset 0 0 0 1px var(--zen-brand)' : 'background:var(--zen-bg);color:var(--zen-fg);box-shadow:inset 0 0 0 1px var(--zen-border-pale)') }; }); }
+      if (!br.length || !D.seriesOf) return [];
+      const ofBrand = cate.products.filter((p) => br.includes(p.brand)), cnt = new Map(); ofBrand.forEach((p) => { const v = D.seriesOf(p); if (v) cnt.set(v, (cnt.get(v) || 0) + 1); });
+      // QC 2026-11-12: đồng bộ mọi ngành như tivi (dòng SP suy từ tên SP THẬT — catalog-data.js seriesOf). Ngành khác tivi có SP không thuộc dòng nào
+      // → 1 dòng vẫn hiện nếu lọc ra được tập con (VD Samsung máy lạnh → "Samsung Wind-Free" 7/11). Hãng không đoán được dòng → ẩn cụm
+      const covered = [...cnt.values()].reduce((a, b) => a + b, 0);
+      if (!cnt.size || (cnt.size < 2 && covered >= ofBrand.length)) return []; const sel = filters.series || [];
+      return [...cnt.entries()].sort((a, b) => b[1] - a[1]).map(([v, n], k) => { const on = sel.includes(v); return { id: 'listing-series-chip-' + (k + 1), label: v, count: '(' + n + ')', on: on ? 'true' : 'false',
+        toggle: () => set({ ...filters, series: on ? sel.filter((x) => x !== v) : [...sel, v] }),
+        style: 'flex:none;display:flex;align-items:center;gap:4px;height:32px;padding:0 12px;border:0;border-radius:1000px;font:500 13px/18px Inter,sans-serif;white-space:nowrap;cursor:pointer;'
+          + (on ? 'background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);box-shadow:inset 0 0 0 1px var(--zen-brand)' : 'background:var(--zen-bg);color:var(--zen-fg);box-shadow:inset 0 0 0 1px var(--zen-border)') }; }); })();
+    const groups = (areaGroup ? [areaGroup, ...lifeExtra] : lifeExtra).concat(installGroup ? [installGroup] : []).concat(withExplain).map((g) => ({ ...g, isChips: !g.isBrand, optsStyle: g.isBrand ? 'display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px' : 'display:flex;flex-wrap:wrap;gap:6px' /* QC 2026-12-07 (đợt 2): logo hãng 2 cột ở cột lọc desktop */, tip: E && E.filterTip && !g.isRange && !g.isBrand ? E.filterTip(cate.slug, g.tipKey || g.key, (g.options || []).map((o) => o.label)) : '', tipId: 'listing-filter-info-' + g.key, tipAria: 'Giải thích ' + String(g.label || '').toLowerCase(),
+      // QC 2026-11-16 (đợt 3 #3): rê chuột / chạm vào CHIP giá trị là hiện tooltip (benefit-tip.js đọc data-tip ở span bọc Chip) — không bắt khách tìm icon "i" của nhóm.
+      //   Nội dung: giải thích giá trị (eval-data ATTR_EXPLAIN) · không có thì định nghĩa nhóm. Không có cả 2 → không tooltip
+      options: !g.isBrand && E && E.filterTip && !g.isRange ? (g.options || []).map((o) => { const ex = E.explainFor(cate.slug, g.tipKey || g.key, [o.label])[0], def = E.filterTip(cate.slug, g.tipKey || g.key, []);
+        const term = !ex && E.termTip ? E.termTip(cate.slug, o.label) : ''; // webOS, Google TV… (TERM_EXTRA)
+        const tip = ex ? o.label + ': ' + ex.text : term || (def ? o.label + ' — ' + def : '');
+        return { ...o, tip, trail: o.trail || (tip ? infoIcon : undefined) }; }) : g.options,
+      // QC 2026-12-07 (#1): icon "i" vào TRONG chip giá trị có giải thích (đuôi chip), bỏ icon "i" cạnh tên nhóm (thay Họp SEO 2026-11-10 — tipId không render nữa)
+      tipHead: '' })); // Họp SEO 2026-11-10: tip = định nghĩa nhóm + giải thích giá trị (eval-data.js) // isChips: nhóm không phải Thương hiệu vẫn dùng Chip
+    let filterCount = 0;
+    for (const [k, v] of Object.entries(urlF)) filterCount += k === 'price' ? 1 : deepOf(k, v).length; // QC 2026-11-30: chip cha + dòng con chỉ tính 1 · 2026-11-30: đếm lựa chọn ĐÃ ÁP (nháp không tính)
+    const sortBase = 'flex:none;height:36px;padding:0 8px;background:transparent;border:0;border-radius:8px;font-size:13px;cursor:pointer;white-space:nowrap;'; // QC 2026-10-16: sắp xếp = text button (bỏ viền pill), đang chọn → xanh đậm
+    // QC 2026-10-18: mặc định "Bán chạy" (đứng đầu) · "Giảm giá" → "Khuyến mãi HOT" · chữ mảnh lại (chưa chọn 400 · đang chọn 600) · 2 mục giá gộp thành nút "Giá ⌄" cuối hàng.
+    // Thứ tự + nhãn riêng của listing — D.SORTS (catalog-data) giữ nguyên vì trang Tìm kiếm còn dùng
+    const SORT_HIDE = new Set(['relevance']); // QC 2026-11-09: TẠM ẨN tab "Nổi bật" (relevance) — bỏ key khỏi set này để hiện lại; ?sort=relevance cũ vẫn chạy
+    const SORT_ORDER = ['bestsell', 'relevance', 'discount', 'newest'].filter((k) => !SORT_HIDE.has(k)) /* QC 2026-10-21: bỏ "Đánh giá cao" */, SORT_LABEL = { discount: 'Khuyến mãi HOT' };
+    // QC 2026-10-19: sort đang chọn = xanh ĐMX #2A83E9 (trước: #004C97)
+    const sortWeight = (on) => (on ? 'color:var(--zen-fg-accent);font-weight:600' : 'color:var(--zen-fg-base);font-weight:400');
+    const sorts = (FL && FL.valueSort ? [{ key: 'value', label: 'Đáng tiền nhất' }] : []).concat(SORT_ORDER.map((k) => D.SORTS.find((x) => x.key === k)).filter(Boolean)).map((s) => ({ label: SORT_LABEL[s.key] || s.label, active: s.key === sort, pick: () => { this.setState({ priceOpen: false }); set(filters, { sort: s.key }); }, style: sortBase + sortWeight(s.key === sort) }));
+    const priceOn = sort === 'priceAsc' || sort === 'priceDesc', priceOpen = !!this.state.priceOpen;
+    const priceVals = { priceOpen, priceToggle: (e) => { const b = e && e.currentTarget && e.currentTarget.getBoundingClientRect(); this.setState({ priceOpen: !priceOpen, priceAt: b ? { top: b.bottom + 4, left: Math.min(b.left, window.innerWidth - 176) } : null }); },
+      priceMenuPos: 'position:fixed;z-index:30;top:' + ((this.state.priceAt || {}).top || 0) + 'px;left:' + ((this.state.priceAt || {}).left || 0) + 'px', priceClose: () => this.setState({ priceOpen: false }),
+      priceAria: 'Sắp xếp theo giá' + (sort === 'priceAsc' ? ': thấp → cao' : sort === 'priceDesc' ? ': cao → thấp' : ''),
+      barRef: this.barRef, barStyle: 'position:sticky;top:var(--dmx-hdr-h,60px);z-index:20;background:var(--zen-bg-alt);display:flex;flex-direction:column;gap:4px;padding:' + (this.state.barStuck ? '4px 0' : '0 0 4px') + '; /* QC 2026-10-21 (đợt 6): khoảng cách hàng Lọc ↔ sắp xếp 8 → 4px. QC 2026-10-21: giảm padding (thường 16/4 → 4/4 · dính 8 → 4), bỏ margin âm vì thanh đã dời xuống dưới tiêu đề */transition:transform 200ms ease' + (this.state.barHidden ? ';transform:translateY(calc(-100% - var(--dmx-hdr-h,60px)))' : ''),
+      priceBtnStyle: sortBase + 'display:inline-flex;align-items:center;gap:2px;font-family:inherit;' + sortWeight(priceOn),
+      priceChev: app.ic('IconChevronDownLine', 16), priceChevStyle: 'display:inline-flex;transition:transform 160ms ease;transform:rotate(' + (priceOpen ? 180 : 0) + 'deg)',
+      priceOpts: D.SORTS.filter((x) => x.key === 'priceAsc' || x.key === 'priceDesc').map((x) => ({ id: 'listing-sort-' + x.key, label: x.label, on: x.key === sort, check: app.ic('IconCheckLine', 16),
+        pick: () => { this.setState({ priceOpen: false }); set(filters, { sort: x.key }); },
+        style: 'display:flex;align-items:center;justify-content:space-between;gap:12px;height:40px;padding:0 12px;border:0;border-radius:8px;background:transparent;font:' + (x.key === sort ? '600' : '400') + ' 14px/20px Inter,sans-serif;color:' + (x.key === sort ? 'var(--zen-brand-pressed)' : 'var(--zen-fg)') + ';cursor:pointer;text-align:left;white-space:nowrap' })) };
+    const needBase = 'flex:none;min-height:44px;padding:0 14px;border:0;border-radius:1000px;font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap;';
+    // QC 2026-10-16: thẻ nhu cầu giãn đều lấp hết bề ngang cột (tối thiểu 168px, thiếu chỗ thì cuộn ngang như cũ)
+    // QC 2026-11-10: thẻ Bộ lọc nhanh rộng CỐ ĐỊNH (= khổ 4 thẻ) — thêm / bớt thẻ không giãn (trước: flex:1 giãn đầy hàng)
+    const cardBase = 'flex:0 0 ' + (app.isDesktop ? 'calc((100% - 36px) / 4)' : '168px') + ';min-width:168px;display:flex;flex-direction:column;gap:8px;padding:6px;border:0;border-radius:16px;cursor:pointer;color:var(--zen-fg);';
+    // QC 2026-10-18: ảnh AI minh hoạ 4 nhu cầu tivi, giữ khung 112px và hành vi lọc.
+    const tiviNeedImages = {
+      'bong-da': { src: '/assets/137c5777b421e350-868.webp', alt: 'Nhóm bạn vui vẻ cổ vũ bóng đá cùng nhau bên tivi' },
+      'phong-khach': { src: '/assets/059c1186f43e2207-868.webp', alt: 'Gia đình quây quần vui vẻ bên tivi trong phòng khách' },
+      'gia-re': { src: '/assets/05cabde77c937b58-868.webp', alt: 'Hai bạn trẻ thư giãn xem tivi trong phòng trọ nhỏ ấm cúng' },
+      oled: { src: '/assets/d78879cb62da2d01-868.webp', alt: 'Cặp đôi vui vẻ thưởng thức phim buổi tối bên tivi' },
+    };
+    // QC 2026-10-21: thẻ nhu cầu = BỘ LỌC — đang chọn khi điều kiện của thẻ có trong bộ lọc; bấm bật/tắt đúng điều kiện đó, giữ nguyên bộ lọc khác (trước: thay cả URL bằng ?need=)
+    const HTG = !!(window.dmxBrand && window.dmxBrand.id === 'tgdd'), HTGB = 'https://cdnv2.tgdd.vn/mwg-static/common/Banner/'; // QC 2026-11-25 (đợt 5): banner listing theo brand
+    const needDefs = FL && FL.hideNeeds ? [] : cate.needTabs.filter((n) => !(FL && FL.hideNeedKeys.indexOf(n.filter.key) >= 0)).slice(0, [0, 1, 2, 3, 4].includes(app.needCount) ? app.needCount : 0); /* QC 2026-11-25 (đợt 5): mặc định 0 = ẩn Bộ lọc nhanh, bật ở Cấu hình */ // QC 2026-11-10: số thẻ 1–4 theo Cấu hình (Content khai báo ảnh / tên / nội dung khi bấm) · Họp SEO 2026-11-10: tối đa 4 nhu cầu (chọn theo search volume — rule, chưa có dữ liệu); nhu cầu khác dùng bộ lọc
+    // 2026-11-05: 3 ngành mở rộng chưa có ảnh nhu cầu → ảnh SP THẬT bán chạy nhất khớp đúng bộ lọc của thẻ (mỗi thẻ 1 SP khác nhau), ảnh contain trên nền trắng
+    const needUsed = new Set(), needPick = (nf) => { if (cate.group !== 'ict') return null;
+      const hit = D.sortProducts(D.applyFilters(cate.products, nf.key === 'price' ? { price: nf.value } : { [nf.key]: [nf.value] }), 'bestsell').find((x) => x.image && !needUsed.has(x.id));
+      if (!hit) return null; needUsed.add(hit.id); return { src: hit.image, alt: hit.name, fit: true }; };
+    const needs = needDefs.map((n) => { const nf = n.filter, active = nf.key === 'price' ? !!(filters.price && String(filters.price) === String(nf.value)) : (filters[nf.key] || []).includes(nf.value), image = cate.slug === 'tivi' ? tiviNeedImages[n.slug] : needPick(nf); return { title: n.title || n.cta, imageSrc: image ? image.src : '', imageAlt: image ? image.alt : '',
+      imgStyle: 'display:block;width:100%;height:112px;border-radius:12px;' + (image && image.fit ? 'object-fit:contain;box-sizing:border-box;padding:6px;background:var(--zen-bg)' : 'object-fit:cover'), slotId: 'need-' + cate.slug + '-' + n.slug, placeholder: 'Ảnh ' + (n.title || n.cta).toLowerCase(), active, style: cardBase + (active ? 'background:var(--zen-bg-accent-subtle);box-shadow:inset 0 0 0 2px var(--zen-brand)' : 'background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border-pale)'), go: () => { const { need, ...rest } = q;
+        // QC 2026-11-03: nhu cầu CHỈ CHỌN 1 — chọn thẻ mới thì gỡ bộ lọc của mọi thẻ nhu cầu khác (bấm lại thẻ đang chọn = bỏ chọn)
+        const f = { ...filters };
+        for (const m of needDefs) { const mf = m.filter; if (mf.key === 'price') { if (f.price != null && String(f.price) === String(mf.value)) delete f.price; } else if (f[mf.key]) f[mf.key] = f[mf.key].filter((x) => x !== mf.value); }
+        if (!active) { if (nf.key === 'price') f.price = nf.value; else f[nf.key] = [...(f[nf.key] || []), nf.value]; }
+        app.replaceHash(this.buildHash(cate, f, rest)); } }; });
+    // DỰNG (QC 2026-10-21): tiêu chí cho từng nhu cầu — hiện dưới khối Nhu cầu khi thẻ đang chọn. Tivi viết riêng, ngành khác lấy câu gợi ý của thẻ
+    const NEED_DESC = { tivi: {
+      'bong-da': ['Tần số quét 120Hz trở lên — bóng lăn nhanh không nhoè, không bóng ma', 'Công nghệ xử lý chuyển động giữ cầu thủ sắc nét khi máy quay lia theo bóng', 'Màn 55 inch trở lên, góc nhìn rộng để cả nhà ngồi lệch vẫn thấy rõ', 'Âm thanh vòm, nghe rõ tiếng khán đài như ngồi trong sân', 'Độ trễ thấp, có HDMI 2.1 nếu muốn chơi game bóng đá'],
+      'phong-khach': ['Phòng 20m², ngồi cách 2,5–3m → màn 65 inch vừa mắt', '4K + HDR cho hình sáng rõ cả ban ngày', 'Tấm nền chống chói — phòng khách thường nhiều cửa sổ', 'Giao diện tiếng Việt, đủ YouTube, Netflix, FPT Play', 'Viền mỏng, treo tường gọn cho phòng khách'],
+      'gia-re': ['Màn 32–43 inch vừa phòng 10–15m²', 'Dưới 8 triệu vẫn đủ Smart TV, kết nối Wi-Fi', 'Tiết kiệm điện, công suất thấp cho phòng trọ', 'Chiếu màn hình điện thoại lên tivi chỉ một chạm', 'Chân đế gọn, dễ chuyển khi đổi phòng'],
+      'oled': ['Tấm nền OLED tự phát sáng — màu đen sâu khi xem phim trong phòng tối', 'Độ tương phản cao, hỗ trợ HDR / Dolby Vision', 'Góc nhìn rộng, ngồi lệch không bị bạc màu', 'Chế độ phim giữ đúng màu đạo diễn', 'Âm thanh vòm cho trải nghiệm như rạp'] } }[cate.slug] || {};
+    // QC 2026-10-21: chọn nhiều thẻ → GỘP tiêu chí thành 1 khối (tên các nhu cầu nối nhau, tiêu chí bỏ trùng)
+    const needOn = (FL && FL.hideNeeds ? [] : cate.needTabs).filter((n) => { const nf = n.filter; return nf.key === 'price' ? !!(filters.price && String(filters.price) === String(nf.value)) : (filters[nf.key] || []).includes(nf.value); });
+    const needLower = (n) => (n.title || n.cta).replace(/^./, (c) => c.toLowerCase());
+    const needDescs = needOn.length ? [{ id: 'listing-need-desc-' + needOn.map((n) => n.slug).join('-'), title: 'Tiêu chí cho ' + needOn.map(needLower).join(' + '),
+      // QC 2026-11-02: tối đa 5 tiêu chí, KHÔNG cộng dồn — lấy xen kẽ tiêu chí đầu của từng nhu cầu (mỗi nhu cầu ≥1 dòng), bỏ trùng
+      points: (() => { const lists = needOn.map((n) => NEED_DESC[n.slug] || [n.label]), out = [];
+        for (let i = 0; out.length < 5 && lists.some((l) => i < l.length); i++) for (const l of lists) if (l[i] && !out.includes(l[i]) && out.length < 5) out.push(l[i]);
+        return out; })() }] : [];
+    // QC 2026-12-10 (đợt 1 #8): giữ khối vừa đóng để trượt lên mượt (không biến mất tức thì)
+    if (needDescs.length) this._needDescLast = needDescs;
+    const needDescOpen = needDescs.length > 0, needDescShown = needDescOpen ? needDescs : (this._needDescLast || []);
+    const needDescWrapStyle = 'display:grid;grid-template-rows:' + (needDescOpen ? '1fr' : '0fr') + ';opacity:' + (needDescOpen ? '1' : '0') + ';transition:grid-template-rows .28s cubic-bezier(.2,0,0,1),opacity .2s ease' + (needDescOpen ? '' : ';pointer-events:none');
+    // Empty state thông minh: bỏ từng nhóm xem nhóm nào mở khoá kết quả
+    const labelOfKey = (k) => (k === 'install' ? installLabel : ((cate.facets.find((g) => g.key === k) || {}).label || k));
+    const countWith = (f) => { const { install: i2, ...c } = f; let l = D.applyFilters(cate.products, expandF(c)); if ((i2 || []).includes('today') && showInstallChip) l = l.filter(installToday); return l.length; };
+    const relax = []; if (!products.length) for (const k of Object.keys(filters)) { const n = { ...filters }; delete n[k]; const c = countWith(n); if (c > 0) relax.push({ label: 'Bỏ ' + labelOfKey(k) + ' (' + c + ' sản phẩm)', go: () => set(n) }); }
+    // AC-F05.05 — rỗng thì nêu đích danh điều kiện gây rỗng, không hiện màn trống trơn
+    let emptyReason = '';
+    if (!products.length) {
+      const cand = Object.keys(filters).map((k) => { const n = { ...filters }; delete n[k]; return { k, c: countWith(n) }; }).filter((x) => x.c > 0).sort((a, b) => b.c - a.c);
+      const der = derived[0], pick = (der && cand.find((x) => x.k === der.filterKey)) || cand[0];
+      if (pick) {
+        const isDer = !!der && pick.k === der.filterKey;
+        const name = isDer ? der.label + ' (suy từ ' + (der.from || 'dải diện tích bạn chọn') + ')' : labelOfKey(pick.k);
+        emptyReason = 'Điều kiện làm rỗng: ' + name + '. Bỏ riêng điều kiện này còn ' + pick.c + ' sản phẩm.';
+      } else emptyReason = 'Không có điều kiện nào bỏ riêng ra mà còn kết quả — cần nới ít nhất hai điều kiện cùng lúc.';
+      if (N && this._zero !== app.route.hash) { this._zero = app.route.hash; N.logEvent('search_zero_result', { blocking_condition: pick ? pick.k : 'multiple' }); }
+    }
+    // Lưới hiện 20 SP/lần, bấm Xem thêm nạp tiếp 20 — đổi ngành/bộ lọc thì về lại 20
+    const PAGE = 20, lk = app.route.hash, limit = this.state.limitKey === lk ? this.state.limit : PAGE;
+    if (this.state.limitKey !== lk) setTimeout(() => this.setState({ limitKey: lk, limit: PAGE }), 0);
+    const shown = products.slice(0, limit), more = products.length - shown.length;
+    const rows = shown.map((p) => { const compared = app.isCompared(p.id); const simple = cate.specGroups.flatMap((g) => g.specs).filter((s) => s.simple).slice(0, 3);
+      return { brand: p.brand, name: p.name, discount: '-' + p.discount + '%', price: D.fmt(p.price), original: D.fmt(p.originalPrice), rating: p.rating, sold: D.soldFmt(p.sold), installment: p.price >= 3000000,
+        bullets: simple.map((s) => s.label + ': ' + p.specs[s.key] + (s.unit ? ' ' + s.unit : '')), compared, cmpLabel: compared ? 'Đã chọn so sánh' : 'So sánh', cmpLevel: compared ? 'accent' : 'secondary', open: () => app.go('#/pdp/' + p.id), compare: () => app.toggleCompare(p) }; });
+    // AC2 — khối chọn công suất + tiền điện ngay trên Listing (khách chưa biết HP)
+    const house = app.house || {}, ptArea = house.area, ptH = house.hours || cate.defaultHours;
+    const ptM = FL && FL.powerTool && E && ptArea ? E.roomMatch(cate.slug, { area: ptArea, ceil: 2.8, sun: 'unknown' }) : null;
+    const ptOk = !!ptM && ptM.status === 'ok', band = ptOk ? ptM.band : null;
+    const inBand = band ? cate.products.filter((p) => p.specs.hp === band.value) : [];
+    const costs = band && E ? inBand.map((p) => parseInt(p.specs[cate.powerKey]) || 0).filter((w) => w > 0).map((w) => E.energyMonth(w, ptH, 'Inverter').cost).sort((a, b) => a - b) : [];
+    const ptApplied = !!band && (filters.hp || []).includes(band.value);
+    const pill = (on) => 'min-height:40px;padding:0 14px;border:0;border-radius:1000px;font-size:13px;font-weight:500;cursor:pointer;color:var(--zen-fg);' + (on ? 'background:var(--zen-bg-accent-subtle);box-shadow:inset 0 0 0 2px var(--zen-brand)' : 'background:var(--zen-bg-pale)');
+    // QC 2026-10-21: chính sách dưới hero — câu chữ + icon cùng hàng Quyền lợi trang chủ (home-benefits, QC 2026-10-14 đợt 5)
+    const PI = {
+      truck: 'M1 5a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v2h3.6a1 1 0 0 1 .8.4l3.4 4.5a1 1 0 0 1 .2.6V17a1 1 0 0 1-1 1h-1.3a3 3 0 0 1-5.4 0H9.7a3 3 0 0 1-5.4 0H2a1 1 0 0 1-1-1V5Zm6 13.3a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6Zm10 0a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6ZM15 9v3h4.6l-2.2-3H15Z',
+      card: 'M2 7a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V7Zm0 1.5V10h20V8.5H2ZM6 15a1 1 0 1 0 0 2h4a1 1 0 1 0 0-2H6Z',
+      shield: 'M12 2 4 5v6c0 5.1 3.4 9.4 8 11 4.6-1.6 8-5.9 8-11V5l-8-3Zm-1.2 13.4-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4-6 6Z',
+      wallet: 'M3 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1h1a1 1 0 0 1 1 1v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6Zm14 7.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z',
+      swap: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM7.5 9h7.1l-1.3-1.3 1.4-1.4L18.4 10l-3.7 3.7-1.4-1.4 1.3-1.3H7.5V9Zm9 6H9.4l1.3 1.3-1.4 1.4L5.6 14l3.7-3.7 1.4 1.4L9.4 13h7.1v2Z',
+      tag: 'M3 4a1 1 0 0 1 1-1h7.6a1 1 0 0 1 .7.3l8.4 8.4a1 1 0 0 1 0 1.4l-7.6 7.6a1 1 0 0 1-1.4 0l-8.4-8.4a1 1 0 0 1-.3-.7V4Zm5 5.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z',
+      verified: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 13.6-3.9-3.9 1.4-1.4 2.5 2.5 5.1-5.1 1.4 1.4-6.5 6.5Z' };
+    // Họp SEO 2026-11-10: mô tả KSP chính sách — chép nguyên BTIP trang chủ (DỰNG, QC 2026-11-03 — chờ ONLINE duyệt câu chữ)
+    const PTIP = {
+      freeship: 'Miễn phí giao hàng trong bán kính 20km từ siêu thị gần nhất. ' + (app.golive ? '' : 'Khu vực hỗ trợ có giao hỏa tốc trong ngày.') /* QC 2026-12-07 (đợt 12): go-live ẩn giao hỏa tốc */,
+      installment: 'Trả góp lãi suất 0% qua thẻ tín dụng hoặc công ty tài chính, trả trước từ 0đ. Áp dụng tuỳ sản phẩm và kỳ hạn.',
+      warranty: 'Bảo hành chính hãng tại trung tâm bảo hành của hãng hoặc nhận tại siêu thị ' + window.dmxBrand.nameAlt + ' trên toàn quốc.',
+      wallet: 'Mua trước trả sau bằng Ví MWG, hạn mức đến 60 triệu, đăng ký và duyệt online.',
+      exchange: 'Sản phẩm lỗi do nhà sản xuất được đổi mới cùng model trong vòng 30 ngày kể từ ngày nhận hàng.',
+      tradein: 'Thu máy cũ, định giá tại nhà hoặc siêu thị, trợ giá thêm khi lên đời sản phẩm mới.',
+      authentic: 'Cam kết 100% hàng chính hãng, có hoá đơn. Phát hiện hàng giả được hoàn tiền.',
+    };
+    const policies = [
+      ['freeship', 'Freeship 20km', app.golive ? 'Bán kính 20km quanh siêu thị' : 'Có giao hỏa tốc', 'truck'], ['installment', 'Trả góp 0%', 'Trả trước 0đ', 'card'],
+      ['warranty', 'Bảo hành chính hãng', 'Toàn quốc', 'shield'], ['wallet', 'Ví MWG', 'Hạn mức đến 60 triệu', 'wallet'],
+      ['exchange', '1 đổi 1', 'Trong vòng 30 ngày', 'swap'], ['tradein', 'Thu cũ giá ngon', 'Trợ giá lên đời', 'tag'],
+      ['authentic', 'Cam kết chính hãng', 'Hoàn tiền nếu hàng giả', 'verified'],
+    ].map(([k, title, note, ic]) => ({ id: 'listing-policy-' + k, popId: 'listing-policy-pop-' + k, title, note, tip: PTIP[k], path: PI[ic] }));
+    return { B: window.dmxBrand, /* 2026-11-25: lớp thương hiệu (brand.js) — template đọc {{ B.name }}… */
+      showPowerTool: !!(FL && FL.powerTool),
+      ptAreas: [12, 15, 18, 22, 30].map((a) => ({ label: a + 'm²', on: ptArea === a ? 'true' : 'false', style: pill(ptArea === a), pick: () => app.setHouse({ area: a }) })),
+      ptHours: [4, 8, 12].map((h) => ({ label: h + ' giờ', on: ptH === h ? 'true' : 'false', style: pill(ptH === h), pick: () => app.setHouse({ hours: h }) })),
+      ptHasResult: !!band, ptResult: band ? 'Phòng ' + ptArea + 'm² cần máy ' + band.display : '',
+      ptEnergy: costs.length && E ? '≈ ' + E.fmt(costs[0]) + (costs[costs.length - 1] > costs[0] ? ' – ' + E.fmt(costs[costs.length - 1]) : '') + ' tiền điện/tháng nếu bật ' + ptH + ' giờ/ngày' : '',
+      ptCta: ptApplied ? 'Đang xem máy ' + band.display : band ? 'Xem ' + inBand.length + ' máy ' + band.display : '', ptCtaLevel: ptApplied ? 'secondary' : 'primary',
+      ptApply: () => { if (band && !ptApplied) set({ ...filters, hp: [band.value] }, { nlq_src: 'area:' + ptArea, nlq_der: 'hp:' + band.value }); },
+      ptOut: !!ptM && ptM.status === 'out', ptOutText: ptM && ptM.status === 'out' ? 'Bảng quy đổi chỉ phủ ' + ptM.limitLabel + '. Phòng lớn hơn cần nhân viên tính giúp — gọi ' + window.dmxBrand.hotline.sale + '.' : '',
+      hasNeeds: needs.length > 0,
+      sbRef: this.sbRef, sbScroll: this.sbScroll,  sbThumbRef: this.sbThumbRef,
+      // QC 2026-11-06: desktop = 2 cột bằng nhau, mỗi cột 1 banner, trượt 1 lượt 2 banner (trước: lưới 2/3 + 1/3 đứng yên) · mobile giữ slider 1 banner
+      // Tỉ lệ khung = 3/1 đúng ảnh gốc (2172×724) — đặt khác là ảnh bị cắt / méo
+      policyOpen: !!this.state.policyOpen, togglePolicy: () => this.setState((st) => ({ policyOpen: !st.policyOpen })), closePolicy: () => this.setState({ policyOpen: false }),
+      policyKey: (e) => { if (e.key === 'Escape') this.setState({ policyOpen: false }); else if ((e.key === 'Enter' || e.key === ' ') && e.currentTarget.getAttribute('role') === 'button') { e.preventDefault(); this.setState((st) => ({ policyOpen: !st.policyOpen })); } },
+      policyStop: (e) => e.stopPropagation(), policyDlgRef: (el) => { if (el && el !== this._polEl) { this._polEl = el; try { el.focus({ preventScroll: true }); } catch (e) {} } if (!el) this._polEl = null; },
+      policyOverlayStyle: 'position:fixed;inset:0;z-index:200;background:var(--color-cf-scrim);display:flex;justify-content:center;animation:dmx-fade 160ms ease;' + (app.isDesktop ? 'align-items:center;padding:24px' : 'align-items:flex-end'),
+      policyPopStyle: 'width:100%;box-sizing:border-box;outline:none;overflow-y:auto;background:var(--zen-bg);' + (app.isDesktop ? 'max-width:560px;max-height:calc(var(--dmx-vh, 1vh) * 80);padding:20px 24px 24px;border-radius:24px;box-shadow:var(--shadow-cf-dialog)' : 'max-height:calc(var(--dmx-vh, 1vh) * 85);padding:8px 16px calc(20px + env(safe-area-inset-bottom));border-radius:28px 28px 0 0;animation:dmx-sheet-up 200ms cubic-bezier(.2,.8,.2,1)'),
+      policies, heroGridStyle: 'display:grid;grid-auto-flow:column;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;grid-auto-columns:' + (app.isDesktop ? 'calc((100% - 8px) / 2)' : '100%'),
+      heroMainStyle: 'display:block;aspect-ratio:3/1;width:100%;border-radius:' + (app.isDesktop ? '24px' : '12px') + ';overflow:hidden;background:var(--zen-brand-deep);scroll-snap-align:start',
+      heroSideStyle: 'display:contents', // 3 banner là con trực tiếp của dải trượt ở MỌI cỡ
+      heroSmallStyle: 'display:block;aspect-ratio:3/1;width:100%;border-radius:' + (app.isDesktop ? '24px' : '12px') + ';overflow:hidden;scroll-snap-align:start',
+      heroDots: [1, 2, 3], heroDotsOn: !app.isDesktop, // QC 2026-11-09: chấm chỉ ở mobile (3 trang) — desktop dùng chevron
+      // Khối tư vấn nhanh ẩn được bằng X; ẩn rồi thì nút "Tư vấn nhanh" cạnh toggle view để hiện lại (nhớ qua các lần mở)
+      showQuiz: app.showQuiz && cate.slug === 'tivi' && !this.state.quizHidden,
+      quizBtn: app.showQuiz && cate.slug === 'tivi', needDescs, needDescShown, needDescWrapStyle, needDescHidden: needDescOpen ? 'false' : 'true',
+      featShow: !featHide, featOn: this.state.featOn && !featHide, featOnAttr: this.state.featOn ? 'true' : 'false', // QC 2026-11-30 (đợt 21): Laptop + ĐT không có điểm nổi bật trên ô SP
+      // QC 2026-11-06: tắt cũng có animation — giữ khối thêm 300ms (featExit) cho nó trượt ngược lên rồi mới gỡ
+      toggleFeat: () => this.featSet(!this.state.featOn), // khách bật / tắt tay — giữ tới lần đổi bộ lọc kế tiếp (0 ↔ có bộ lọc)
+      ...this.featAuto(filterCount),
+      featExit: !!this.state.featExit,
+      featTrack: 'position:relative;flex:none;width:36px;height:20px;border-radius:1000px;transition:background-color .15s;background:' + (this.state.featOn ? 'var(--zen-brand)' : 'var(--zen-border)'),
+      featKnob: 'position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:1000px;background:var(--zen-bg);box-shadow:var(--shadow-cf-knob);transition:transform .15s;transform:' + (this.state.featOn ? 'translateX(16px)' : 'none'),
+      hideQuiz: () => this.setQuizHidden(true), showQuizBack: () => { this.setQuizHidden(false); setTimeout(() => { const el = document.querySelector('[data-id="quiz-block"]'); if (el) window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(el).getPropertyValue('--dmx-hdr-h')) || 60) - 16) /* 2026-10-22: theo cao header */, behavior: 'smooth' }); }, 60); },
+      app, isDesktop: app.isDesktop, isMobile: !app.isDesktop,
+      rootPad: app.isDesktop ? '8px 16px 0' : '8px 8px 0', rootGap: app.isDesktop ? '12px' : '8px', /* QC 2026-10-21: mobile lề trái/phải 16 → 8px, khoảng cách hàng 12 → 8px */
+      needGap: app.isDesktop ? '12px' : '8px', /* QC 2026-10-21 (đợt 6) */
+      trendChips, noFilters: filterCount === 0, seriesChips, hasSeries: seriesChips.length > 0,
+      // QC 2026-11-10 (mobile): ô cạnh nút Lọc hiện các BỘ LỌC ĐÃ CHỌN (bấm = bỏ), ẩn chip "lọc theo xu hướng"
+      activeChips: (() => { const out = []; groups.forEach((g) => { if (g.isRange) { if (filters.price) out.push({ label: g.minText + ' – ' + g.maxText, remove: () => { const { price, ...r } = filters; set(r); } }); if (!(g.options || []).length) return; } // QC 2026-12-01: nhóm Khoảng giá có cả chip lẫn thanh kéo
+          (g.deep || (g.options || []).filter((o) => o.selected)).forEach((o) => out.push({ label: o.label, remove: o.remove || o.toggle })); }); // QC 2026-11-30: nhóm 2 cấp chỉ hiện lựa chọn sâu nhất
+        (filters.series || []).forEach((v) => out.push({ label: v, remove: () => set({ ...filters, series: filters.series.filter((x) => x !== v) }) }));
+        if (lineG && app.isDesktop) (filters[lineG.key] || []).forEach((v) => out.push({ label: v, remove: () => set({ ...filters, [lineG.key]: filters[lineG.key].filter((x) => x !== v) }) })); // QC 2026-12-01: dòng máy chọn ở hàng dưới tiêu đề vẫn hiện trong "Đã chọn"
+        return out.map((c, k) => ({ ...c, id: 'listing-active-chip-' + (k + 1), aria: 'Bỏ lọc ' + c.label })); })(),
+      heroRef: this.heroRef, heroDotsRef: this.heroDotsRef, heroScroll: this.heroScroll, heroPrev: this.heroPrev, heroNext: this.heroNext, heroHold: this.heroHold, crumbs: D.breadcrumbTrail(cate.slug, null, 'listing'), needs, groups, hasFilters: filterCount > 0, filterCount, clearLabel: 'Xoá tất cả (' + filterCount + ')', clearAll: () => set({}, dropNlq),
+      emptyDesc: derived.length ? 'Câu bạn gõ đã được dịch thành điều kiện lọc, nhưng không máy nào khớp hết các điều kiện' : 'Thử nới rộng khoảng giá hoặc bỏ bớt bộ lọc để xem thêm sản phẩm',
+      hasEmptyReason: !!emptyReason, emptyReason,
+      filterBtnStyle: 'flex:none;display:flex;align-items:center;gap:4px;height:32px;padding:0 10px;border-radius:1000px;font-size:13px;font-weight:500;cursor:pointer;' + (filterCount ? 'border:2px solid var(--zen-fg);background:var(--zen-bg);color:var(--zen-fg)' : 'border:1px solid var(--zen-border);background:var(--zen-bg);color:var(--zen-fg)'), // QC 2026-10-19: viền nút Lọc (chưa lọc) xám #D0D5DD
+      ...priceVals, brandChips: brandsInCate.map((b) => ({ label: b, selected: (filters.brand || []).includes(b), toggle: () => toggle('brand', b) })), sorts,
+      viewItems: [{ value: 'grid', label: app.ic('IconGrid01Line', 16) }, { value: 'list', label: app.ic('IconMenu01Line', 16) }], view, setView: (v) => set(filters, { view: v }),
+      title: cate.label + ((window.dmxBrand || {}).id === 'tgdd' ? '' : ' mới'), /* QC 2026-11-30 (TGDĐ): "Điện thoại mới" → "Điện thoại" — ĐMX giữ "Tivi mới" */ countText: products.length + ' sản phẩm phù hợp', isEmpty: products.length === 0, hasProducts: products.length > 0,
+      emptyTitle: installOn && !products.length ? emptyInstall : 'Không có ' + cate.lower + ' nào khớp với bộ lọc',
+      icons: { filter: app.ic('IconFilterLinesLine', 28) },
+      emptyActions: React.createElement(ZENKaizDesignSystem_fbdf93.Button, { level: 'primary', size: 'medium', onClick: () => (installOn ? toggleInstall() : set({})) }, installOn ? 'Tắt lọc ' + installLabel.toLowerCase() : 'Xoá bộ lọc và xem tất cả'),
+      hasRelax: !app.golive && relax.length > 0, relax,
+      showInstallChip, installOn, installLabel, toggleInstall, installTitle: 'Còn hàng ở siêu thị gần bạn và còn slot thợ của vùng · quỹ slot [Mock]',
+      installStyle: needBase + (installOn ? 'background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);box-shadow:inset 0 0 0 2px var(--zen-brand)' : 'background:var(--zen-bg);color:var(--zen-fg);box-shadow:inset 0 0 0 1px var(--zen-border)'),
+      isGrid: products.length > 0 && view === 'grid', isList: products.length > 0 && view === 'list', products, shown, vidFirstId: shown[0] ? shown[0].id : null, vidOn: !app.golive /* 2026-12-07: Bản go-live 4/1 — bỏ video trên ô SP (video DỰNG) */, flashDemoIds: (this._fdKey === products ? this._fd : (this._fdKey = products, this._fd = new Set(products.filter((_, i) => i % 10 === 3).map((x) => x.id)))) /* QC 2026-12-02 (#8 #12): DỰNG — cứ 10 SP trong lưới có 1 SP (vị trí 4, 14, 24…) chạy kịch bản Flash Sale đang đếm ngược */, rows, endText: 'Bạn đã xem hết ' + products.length + ' sản phẩm',
+      hasMore: more > 0, isEnd: products.length > 0 && more <= 0, moreText: 'Xem thêm', // QC 2026-10-19: chỉ ghi "Xem thêm" (trước: "Xem thêm 20 sản phẩm · còn N")
+      // QC 2026-10-20: cuộn chạm đáy lưới → tự nạp thêm 4 HÀNG (số cột đo từ lưới lúc chạy, làm tròn đủ hàng). Nút "Xem thêm" giữ làm dự phòng / bàn phím
+      gridGapPx: (app.gridGap || 4) + 'px',
+      // QC 2026-11-06: khối "Sản phẩm nổi bật" hiện CÙNG banner hero (trước: cấu hình demo `listingFeatured` thay banner bằng khối SP)
+      featuredOn: cate.products.length >= 6 && (cate.group !== 'ict' || HTG) /* QC 2026-12-01: TGDĐ (toàn ICT) cũng hiện khối Sản phẩm nổi bật dưới banner · */ /* QC 2026-11-10 (rule): NH khai báo dưới 6 SP → tắt khối, từ 6 SP → hiện */, heroOn: cate.group !== 'ict' || HTG, /* 2026-11-05: Điện thoại · Camera · Tai nghe chưa có banner thật — ẩn banner chung (ảnh tivi) thay vì dựng banner */ /* QC 2026-11-25 (đợt 5): TGDĐ (toàn ICT) hiện banner — 3 banner THẬT trang chủ thegioididong.com (1344×448 = khung 3:1) */
+      // QC 2026-12-02 (#6): TGDĐ · Tai nghe — banner THẬT trang thegioididong.com/tai-nghe (crawl 02/12/2026, 672×224 = 3:1): Marshall Mode USB-C · Tai nghe bluetooth · Havit
+      ...(HTG && cate.slug === 'tai-nghe' ? { heroImg1: HTGB + '82/66/8266185e2488f15400bba9a16b7f20e1.png', heroAria1: 'Tai nghe Marshall Mode USB-C — hàng mới về', heroImg2: HTGB + 'ce/0f/ce0fb77b7c7217169a0134ce3832458d.png', heroAria2: 'Tai nghe bluetooth', heroImg3: HTGB + '80/80/80802cd79176c7277a08f34a4c9b4779.png', heroAria3: 'Havit' }
+        : HTG ? { heroImg1: HTGB + '38/66/38664c0928fd687536401c0d1e9c5c6e.png', heroAria1: 'Thế Giới Di Động — iPhone', heroImg2: HTGB + 'f3/c6/f3c67d614726e0c8fbb5d525e3f57e63.png', heroAria2: 'Laptop tại Thế Giới Di Động', heroImg3: HTGB + '35/8d/358dc4df999ee9b32dbf738aa8b0f0b7.png', heroAria3: 'Trả chậm 0% tại Thế Giới Di Động' }
+        : { heroImg1: '/assets/a174260ead5a03ff-2172.webp', heroAria1: 'Giao tận nhà, trao tận tâm', heroImg2: '/assets/78fe5adaf3396c27-2172.webp', heroAria2: 'Khám phá Tivi tại Điện máy XANH', heroImg3: '/assets/40e53dcb34caff3d-1240.webp', heroAria3: 'Sắm vui, sống tiện nghi cùng Điện Máy XANH — Giảm giá đến 50%' }),
+      featured: [...cate.products].sort((a, b) => (b.sold || 0) - (a.sold || 0)).slice(0, 10),
+      featRef: this.setFeatRef, featHoldOn: this.featHoldOn, featHoldOff: this.featHoldOff, featTouch: this.featTouch, featSync: this.featSync,
+      // QC 2026-11-06: chevron ở mọi cỡ màn · ẩn ở đầu / cuối dải (như dải Flash Sale trang chủ)
+      ...(() => { const r = this.state.featR == null ? 1 : this.state.featR, pr = this.state.featP || 0, can = r < 0.99; // QC 2026-11-06: chevron hiện ở CẢ mobile (trước: chỉ desktop)
+        const chev = 'position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:40px;height:40px;display:flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:1000px;background:var(--zen-bg);color:var(--zen-fg);box-shadow:var(--shadow-cf-chevron);cursor:pointer;';
+        return { featPrevOn: can && pr > 0.01, featNextOn: can && pr < 0.99,
+          featChevL: chev + 'left:4px', featChevR: chev + 'right:4px',
+          featPrev: () => this.featMove(-1), featNext: () => this.featMove(1) }; })(),
+      // QC 2026-11-06: 1 HÀNG cuộn ngang tự chạy (như dải Flash Sale trang chủ) — desktop 6 thẻ/khung (QC 2026-11-10, trước: 5) · mobile 2,1 thẻ
+      featuredGridStyle: 'border-radius:16px;color:var(--zen-fg);display:grid;grid-auto-flow:column;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;grid-auto-columns:'
+        + (app.isDesktop ? 'calc((100% - 40px) / 6)' : 'calc((100% - 8px) / 2.1)'),
+      // Tab folder như Flash Sale trang chủ (DMXHome promoTabs, QC 2026-10-14): desktop cao 72 chữ 18 · mobile cao 56 chữ 12 · IN HOA chữ trắng
+      ...(() => { const dk = app.isDesktop, wing = dk ? 44 : 24; return {
+        featTabBarStyle: 'display:flex;padding:0 ' + (dk ? 48 : 36) + 'px',
+        featTabStyle: 'position:relative;z-index:1;flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;min-height:' + (dk ? 72 : 56) + 'px;padding:0 8px',
+        featWingL: 'position:absolute;top:0;left:' + (-wing / 2) + 'px;width:' + wing + 'px;height:100%;display:block',
+        featWingR: 'position:absolute;top:0;right:' + (-wing / 2) + 'px;width:' + wing + 'px;height:100%;display:block;transform:scaleX(-1)',
+        featTabBody: 'position:absolute;top:0;bottom:0;left:' + (wing / 2 - 1) + 'px;right:' + (wing / 2 - 1) + 'px;background:linear-gradient(to top,var(--color-cf-flash-deep),var(--color-cf-flash-panel) 70%)',
+        featTitleStyle: 'margin:0;color:var(--dmx-promo-fg);/* QC 2026-12-07 (đợt 18): theo khối Flash Sale trang chủ (TGDĐ vàng → chữ đậm) */font-weight:800;text-transform:uppercase;white-space:nowrap;font-size:' + (dk ? 18 : 12) + 'px;line-height:' + (dk ? 24 : 16) + 'px',
+        featPanelStyle: 'border-radius:24px;overflow:hidden;background-color:var(--color-cf-flash-panel);background-image:var(--dmx-promo-img);/* QC 2026-12-07 (đợt 18): TGDĐ bỏ hoạ tiết xanh */background-repeat:no-repeat;background-position:center top;background-size:auto 100%;padding:' + (dk ? 16 : 8) + 'px' }; })(),
+      polIconStyle: 'flex:none;display:block;color:var(--zen-fg-accent);width:' + (app.isDesktop ? 20 : 16) + 'px;height:' + (app.isDesktop ? 20 : 16) + 'px',
+      polTitleStyle: 'font-size:' + (app.isDesktop ? '14px;line-height:20px' : '12px;line-height:16px') + ';font-weight:600;color:var(--zen-fg-accent)',
+      polNoteStyle: 'font-size:12px;line-height:16px;color:var(--zen-fg-light)',
+      productsGridStyle: 'display:grid;grid-template-columns:' + (app.isDesktop ? 'repeat(5,minmax(0,1fr))' : 'repeat(auto-fill,minmax(160px,1fr))') + ';gap:' + (app.gridGap || 4) + 'px' + (app.isDesktop ? ';align-content:start;min-height:calc(var(--dmx-vh, 1vh) * 100 - var(--dmx-hdr-h,60px) - 56px)' : ''), /* QC 2026-11-30 (đợt 21): desktop lưới cao tối thiểu ≈ 1 màn — lọc ra ít SP trang không co, cột lọc không nhảy */ // QC 2026-11-02 (đợt 2): desktop cố định 5 cột (đợt 1: 4 cột; trước nữa: tự chia theo bề rộng ≥160px → 5–6 cột)
+      loadMore: () => { const g = document.querySelector('[data-id="listing-products-grid"]'), cols = g ? Math.max(1, getComputedStyle(g).gridTemplateColumns.split(' ').length) : 4;
+        this.setState({ limitKey: lk, limit: Math.ceil((limit + cols * 4) / cols) * cols }); },
+      moreRef: this.moreRef,
+      sheetOpen: this.state.sheet && !app.isDesktop, openSheet: () => { if (prd) return this.setState({ sheet: true, fpDraft: urlF }); this.setState({ sheet: true }); if (E && explainCodes) E.logEvent('attribute_explain_view', { cate: cate.slug, attr_codes: explainCodes }); }, closeSheet: () => this.setState({ sheet: false, fpDraft: null }),
+      // 2026-11-30 (PRD bộ lọc Laptop REQ-005 / 007)
+      prd, sheetTitle: prd ? 'Tất cả bộ lọc' : 'Bộ lọc', sheetClear: filterCount > 0 && !prd, sheetGrab: !prd, sheetFoot1: !prd,
+      fpCta: 'Xem ' + (fpOn ? countWith(filters) : products.length) + ' kết quả', fpClear: () => this.setState({ fpDraft: {} }),
+      fpApply: () => { const nf = filters; this.setState({ sheet: false, fpDraft: null }); app.replaceHash(this.buildHash(cate, nf, q)); },
+      sheetOverlayStyle: 'position:fixed;inset:0;z-index:300;background:var(--zen-bg-scrim);display:flex;align-items:flex-end;justify-content:center',
+      sheetDialogStyle: 'background:var(--zen-bg);display:flex;flex-direction:column;box-sizing:border-box;animation:dmx-sheet-up 200ms cubic-bezier(.2,.8,.2,1);'
+        + (prd ? 'width:100%;height:calc(var(--dmx-vh, 1vh) * 100)' : 'width:100%;max-width:640px;height:calc(var(--dmx-vh, 1vh) * 85);border-radius:28px 28px 0 0'),
+      sheetHeadStyle: 'padding:' + (prd ? '8px 8px 0 16px' : '8px 16px 0'), stop: (e) => e.stopPropagation(), groupTabs: groups.map((g, gi) => { const on = (this.state.fTab || (groups[0] || {}).anchor) === g.anchor; // QC 2026-12-01: tabbar — bấm tab = focus tab đó + cuộn tới nhóm
+        return { id: 'filter-sheet-tab-' + g.key, on: on ? 'true' : 'false', label: g.label + (g.countText ? ' (' + g.countText + ')' : ''),
+          style: 'flex:none;display:inline-flex;align-items:center;height:40px;padding:0 12px;border:0;border-radius:0 !important;background:transparent;font:' + (on ? 600 : 500) + ' 13px/18px Inter,sans-serif;white-space:nowrap;cursor:pointer;transition:color 160ms ease,box-shadow 160ms ease;'
+            + (on ? 'color:var(--zen-fg-accent);box-shadow:inset 0 -2px 0 var(--zen-brand)' : 'color:var(--zen-fg-base);box-shadow:none'),
+          jump: (e) => { this.setState({ fTab: g.anchor }); if (e && e.currentTarget && e.currentTarget.scrollIntoView) e.currentTarget.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+            const el = document.getElementById(g.anchor), c = document.getElementById('filter-sheet-scroll'); if (el && c) c.scrollTo({ top: el.offsetTop - 8, behavior: 'smooth' }); } }; }), sheetCta: 'Xem ' + products.length + ' sản phẩm',
+    };
+  }
+}
+</script>
+</body>
+</html>

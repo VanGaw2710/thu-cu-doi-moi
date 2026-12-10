@@ -1,0 +1,1320 @@
+{
+ "slug": "flycam",
+ "name": "Flycam",
+ "cate_id": "62",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/flycam",
+ "total_on_site": 25,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0164128000142",
+   "model_id": "209197",
+   "cms_id": "368974",
+   "name": "Flycam DJI Neo 2 (Drone Only)",
+   "model_name": "Flycam DJI Neo 2 (Drone Only)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-neo-2-drone-only",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13279/368974/flycam-dji-neo-2-drone-only-thumb-639187970990241092-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 7920000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Bay 19 phút"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 7920000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10,
+   "sold": "Đã bán 10",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0164128000143",
+   "model_id": "209198",
+   "cms_id": "368975",
+   "name": "Flycam DJI Neo 2 Fly More Combo (Drone Only)",
+   "model_name": "Flycam DJI Neo 2 Fly More Combo (Drone Only)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-neo-2-fly-more-combo-drone-only",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000143-thumb530-20261116-52a3dca6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10560000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Bay 19 phút",
+    "Bộ nhớ 49 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10560000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0164128000141",
+   "model_id": "258805",
+   "cms_id": "368973",
+   "name": "Flycam DJI Mini 5 Pro Fly More Combo Plus (DJI RC2)",
+   "model_name": "Flycam DJI Mini 5 Pro Fly More Combo Plus (DJI RC2)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-mini-5-pro-fly-more-combo-plus-dji-rc2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000141-thumb530-20261116-0d5a5f83.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 37690000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Bay 52 phút",
+    "Sạc 2 giờ",
+    "Bộ nhớ 42 GB",
+    "Nặng 249.9g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 37690000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0164128000148",
+   "model_id": "209204",
+   "cms_id": "368981",
+   "name": "Flycam DJI Avata 360 Fly More Combo (DJI RC 2)",
+   "model_name": "Flycam DJI Avata 360 Fly More Combo (DJI RC 2)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-avata-360-fly-more-combo-dji-rc-2",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202611/flycam-dji-avata-360-fly-more-combo-dji-rc-2-thumb204718.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 29960000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Bay 23 phút",
+    "Sạc 100 phút",
+    "15520×7760 pixel",
+    "Bộ nhớ 42 GB",
+    "Nặng 455g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 29960000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0164128000138",
+   "model_id": "209193",
+   "cms_id": "368970",
+   "name": "Flycam DJI Mini 5 Pro",
+   "model_name": "Flycam DJI Mini 5 Pro",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-mini-5-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000138-thumb530-20261116-0d5a5f83.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 25070000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Bay 36 phút",
+    "Sạc 69 phút",
+    "Bộ nhớ 42 GB",
+    "Nặng 249.9g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 25070000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 5,
+   "sold": "Đã bán 5",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0164128000156",
+   "model_id": "209187",
+   "cms_id": "368960",
+   "name": "Flycam DJI Air 3S Fly More Combo (DJI RC-N3)",
+   "model_name": "Flycam DJI Air 3S Fly More Combo (DJI RC-N3)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-air-3s-fly-more-combo-dji-rc-n3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000156-thumb530-20261116-5bfa0ef7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 43530000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Bay 45 phút",
+    "Sạc 80 phút",
+    "Bộ nhớ 42 GB",
+    "Nặng 724g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 43530000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": "Đã bán 1",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0164128000155",
+   "model_id": "209186",
+   "cms_id": "368959",
+   "name": "Flycam DJI Air 3S Fly More Combo (DJI RC 2)",
+   "model_name": "Flycam DJI Air 3S Fly More Combo (DJI RC 2)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-air-3s-fly-more-combo-dji-rc-2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000155-thumb530-20261116-5bfa0ef7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 49230000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Bay 45 phút",
+    "Sạc 80 phút",
+    "Bộ nhớ 42 GB",
+    "Nặng 724g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 49230000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 8,
+   "sold": "Đã bán 8",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0164128000139",
+   "model_id": "258802",
+   "cms_id": "368971",
+   "name": "Flycam DJI Mini 5 Pro Fly More Combo (DJI RC-N3)",
+   "model_name": "Flycam DJI Mini 5 Pro Fly More Combo (DJI RC-N3)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-mini-5-pro-fly-more-combo-dji-rc-n3",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000139-thumb530-20261116-0d5a5f83.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 30870000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 1.050.000₫"
+   ],
+   "chips": [
+    "Bay 36 phút",
+    "Sạc 2 giờ",
+    "Bộ nhớ 42 GB",
+    "Nặng 249.9g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 30870000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 1.050.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0164128000131",
+   "model_id": "210049",
+   "cms_id": "335632",
+   "name": "Flycam DJI Flip Fly More Combo (DJI RC 2)",
+   "model_name": "Flycam DJI Flip Fly More Combo (DJI RC 2)",
+   "variant": "Xám",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-dan-dung-flip-fly-more-combo",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000131-thumb530-20261116-a0960270.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 20300000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Bay 31 phút",
+    "Sạc 70 phút",
+    "Nặng 249g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 20300000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 17,
+   "sold": "Đã bán 17",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0164128000056",
+   "model_id": "209844",
+   "cms_id": "332497",
+   "name": "Flycam DJI Mini 4 Pro (GL) MT4MFVD kèm điều khiển RC151",
+   "model_name": "Flycam DJI Mini 4 Pro (GL) MT4MFVD kèm điều khiển RC151",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-mini-4-pro-gl-mt4mfvd-kem-dieu-khien-rc151",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000056-thumb530-20261116-1e699b94.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19430000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19430000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0164128000055",
+   "model_id": "209843",
+   "cms_id": "332496",
+   "name": "Flycam DJI Mini 2 SE Fly More Combo MT2SD kèm điều khiển RC231",
+   "model_name": "Flycam DJI Mini 2 SE Fly More Combo MT2SD kèm điều khiển RC231",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-mini-2-se-fly-more-combo-mt2sd-kem-dieu-khien-rc231",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000055-thumb530-20261116-c0fbd6b2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10100000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10100000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0164128000054",
+   "model_id": "209842",
+   "cms_id": "332494",
+   "name": "Flycam DJI Air 3 Fly More Combo EB3WBC kèm điều khiển RC331",
+   "model_name": "Flycam DJI Air 3 Fly More Combo EB3WBC kèm điều khiển RC331",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-air-3-fly-more-combo-eb3wbc-kem-dieu-khien-rc331",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000054-thumb530-20261116-c5b0d235.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 29440000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 29440000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0164128000127",
+   "model_id": "209336",
+   "cms_id": "368968",
+   "name": "Flycam DJI Neo",
+   "model_name": "Flycam DJI Neo",
+   "variant": "Xám",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-neo",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000127-thumb530-20261116-6f0d6e0f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 5560000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Bay 18 phút",
+    "Sạc 60 phút",
+    "3840×2160 pixel",
+    "Bộ nhớ 22 GB",
+    "Nặng 135g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 5560000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 12,
+   "sold": "Đã bán 12",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0164128000128",
+   "model_id": "209335",
+   "cms_id": "368967",
+   "name": "Flycam DJI Neo Fly More Combo",
+   "model_name": "Flycam DJI Neo Fly More Combo",
+   "variant": "Xám",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/dji-neo-fly-more-combo",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000128-thumb530-20261116-82a5a7aa.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10090000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Bay 18 phút",
+    "Sạc 60 phút",
+    "Bộ nhớ 22 GB",
+    "Nặng 135g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10090000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9,
+   "sold": "Đã bán 9",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0164128000130",
+   "model_id": "209334",
+   "cms_id": "368963",
+   "name": "Flycam DJI Flip (DJI RC 2) (GL)",
+   "model_name": "Flycam DJI Flip (DJI RC 2) (GL)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-flip-dji-rc-2-gl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000130-thumb530-20261116-6c28305d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 16250000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Bay 31 phút",
+    "Sạc 70 phút",
+    "Nặng 249g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 16250000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 15,
+   "sold": "Đã bán 15",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0164128000129",
+   "model_id": "209333",
+   "cms_id": "368962",
+   "name": "Flycam DJI Flip (GL)",
+   "model_name": "Flycam DJI Flip (GL)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-flip-gl",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000129-thumb530-20261116-6c28305d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 11350000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0% trả trước 0đ",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Bay 31 phút",
+    "Sạc 70 phút",
+    "Nặng 249g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 11350000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0% trả trước 0đ",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0164128000056",
+   "model_id": "209283",
+   "cms_id": "332497",
+   "name": "Flycam DJI Mini 4 Pro (GL) MT4MFVD kèm điều khiển RC151",
+   "model_name": "Flycam DJI Mini 4 Pro (GL) MT4MFVD kèm điều khiển RC151",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-mini-4-pro-gl-mt4mfvd-kem-dieu-khien-rc151",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000041-thumb530-20261116-1e699b94.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 19430000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Bay 34 phút",
+    "Sạc 70 phút",
+    "8064×6048 pixel",
+    "Bộ nhớ 2 GB",
+    "Nặng 249g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 19430000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0164128000055",
+   "model_id": "209282",
+   "cms_id": "332496",
+   "name": "Flycam DJI Mini 2 SE Fly More Combo MT2SD kèm điều khiển RC231",
+   "model_name": "Flycam DJI Mini 2 SE Fly More Combo MT2SD kèm điều khiển RC231",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-mini-2-se-fly-more-combo-mt2sd-kem-dieu-khien-rc231",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000040-thumb530-20261116-c0fbd6b2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10100000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Bay 31 phút"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10100000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 10,
+   "sold": "Đã bán 10",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0164128000039",
+   "model_id": "209281",
+   "cms_id": "332494",
+   "name": "Flycam DJI Air 3 Fly More Combo EB3WBC kèm điều khiển RC331",
+   "model_name": "Flycam DJI Air 3 Fly More Combo EB3WBC kèm điều khiển RC331",
+   "variant": "Đen",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-air-3-fly-more-combo-eb3wbc-kem-dieu-khien-rc331",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000039-thumb530-20261116-c5b0d235.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 29440000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Bay 46 phút",
+    "Sạc 80 phút",
+    "8064×6048 pixel",
+    "Bộ nhớ 8 GB",
+    "Nặng 267g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 29440000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0164128000038",
+   "model_id": "209280",
+   "cms_id": "332491",
+   "name": "Flycam DJI Mini 3 (GL) MT3PD kèm điều khiển RC231",
+   "model_name": "Flycam DJI Mini 3 (GL) MT3PD kèm điều khiển RC231",
+   "variant": "Đen",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-mini-3-gl-mt3pd-kem-dieu-khien-rc231",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000038-thumb530-20261116-56110965.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9415000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Bay 38 phút",
+    "Sạc 64 phút",
+    "4000×3000 pixel"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9415000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 4,
+   "sold": "Đã bán 4",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0164128000154",
+   "model_id": "209210",
+   "cms_id": "368987",
+   "name": "Flycam DJI Lito X1 Fly More Combo (DJI RC 2)",
+   "model_name": "Flycam DJI Lito X1 Fly More Combo (DJI RC 2)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-lito-x1-fly-more-combo-dji-rc-2",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13279/368987/flycam-dji-lito-x1-fly-more-combo-dji-rc-2-thumb-639187985140538741-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 21790000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Bay 36 phút",
+    "Sạc 1 giờ",
+    "Bộ nhớ 42 GB",
+    "Nặng 249g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 21790000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0164128000153",
+   "model_id": "209209",
+   "cms_id": "368986",
+   "name": "Flycam DJI Lito X1 Fly More Combo (DJI RC-N3)",
+   "model_name": "Flycam DJI Lito X1 Fly More Combo (DJI RC-N3)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-lito-x1-fly-more-combo-dji-rc-n3",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/13279/368986/flycam-dji-lito-x1-fly-more-combo-dji-rc-n3-thumb-639187984073141470-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 18500000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Bay 36 phút",
+    "Bộ nhớ 42 GB"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 18500000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0164128000147",
+   "model_id": "209203",
+   "cms_id": "368980",
+   "name": "Flycam DJI Avata 360 (DJI RC 2)",
+   "model_name": "Flycam DJI Avata 360 (DJI RC 2)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-avata-360-dji-rc-2",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202611/flycam-dji-avata-360-dji-rc-2-thumb222158.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 23960000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Bay 23 phút",
+    "Sạc 100 phút",
+    "15520×7760 pixel",
+    "Bộ nhớ 42 GB",
+    "Nặng 455g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 23960000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0164128000157",
+   "model_id": "209188",
+   "cms_id": "368961",
+   "name": "Flycam DJI Air 3S (DJI RC-N3)",
+   "model_name": "Flycam DJI Air 3S (DJI RC-N3)",
+   "variant": null,
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-air-3s-dji-rc-n3",
+   "img": "https://cdnv2.tgdd.vn/pim/cdn/images/202611/flycam-dji-air-3s-dji-rc-n3-thumb215741.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 35590000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Bay 45 phút",
+    "Sạc 80 phút",
+    "8192×6144 pixel",
+    "Bộ nhớ 42 GB",
+    "Nặng 724g"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 35590000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0164128000053",
+   "model_id": "200491",
+   "cms_id": "332491",
+   "name": "Flycam DJI Mini 3 (GL) MT3PD kèm điều khiển RC231",
+   "model_name": "Flycam DJI Mini 3 (GL) MT3PD kèm điều khiển RC231",
+   "variant": "Đen",
+   "brand": "Dji",
+   "url": "https://www.thegioididong.com/flycam/flycam-dji-mini-3-gl-mt3pd-kem-dieu-khien-rc231",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0164128000053-thumb530-20261116-0e80675b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 9415000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "Bay 38 phút",
+    "Sạc 64 phút",
+    "4000×3000 pixel"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 9415000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

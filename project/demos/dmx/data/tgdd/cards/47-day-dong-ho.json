@@ -1,0 +1,1663 @@
+{
+ "slug": "day-dong-ho",
+ "name": "Dây đồng hồ",
+ "cate_id": "40",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/day-dong-ho",
+ "total_on_site": 26,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "1840410000238",
+   "model_id": "200276",
+   "cms_id": "336351",
+   "name": "Dây thép không gỉ Apple Watch Dante Pro Mesh Steel mặt 42/41/40mm UNIQ",
+   "model_name": "Dây thép không gỉ Apple Watch Dante Pro Mesh Steel mặt 42/41/40mm UNIQ",
+   "variant": "Hồng Gold",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-thep-khong-gi-apple-watch-dante-pro-mesh-steel-42-41-40mm-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000238-thumb530-20261116-14a6d1ae.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 693000,
+   "original": 990000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "UniQ",
+    "Dây thép không gỉ",
+    "Apple Watch 38-42mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 693000,
+     "original": 990000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 177,
+   "sold": "Đã bán 177",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng Gold",
+       "url": "day-dong-ho/day-thep-khong-gi-apple-watch-dante-pro-mesh-steel-42-41-40mm-uniq",
+       "color": "#DBA8A4",
+       "codes": [
+        "1840410000238"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "day-dong-ho/day-thep-khong-gi-apple-watch-dante-pro-mesh-steel-42-41-40mm-uniq",
+       "color": "#000000",
+       "codes": [
+        "1840410000236"
+       ]
+      },
+      {
+       "name": "Bạc",
+       "url": "day-dong-ho/day-thep-khong-gi-apple-watch-dante-pro-mesh-steel-42-41-40mm-uniq",
+       "color": "#F0F0F0",
+       "codes": [
+        "1840410000237"
+       ]
+      },
+      {
+       "name": "Vàng đồng",
+       "url": "day-dong-ho/day-thep-khong-gi-apple-watch-dante-pro-mesh-steel-42-41-40mm-uniq",
+       "color": "#BAB4A9",
+       "codes": [
+        "1840410000239"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "code": "1840410000256",
+   "model_id": "200284",
+   "cms_id": "356808",
+   "name": "Dây Silicone Apple Watch FLUO mặt 49-40mm UNIQ",
+   "model_name": "Dây Silicone Apple Watch FLUO mặt 49-40mm UNIQ",
+   "variant": "Cam",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-silicone-apple-watch-fluo-mat-49-40mm-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000256-thumb530-20261116-428d12e8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 763000,
+   "original": 1090000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "UniQ",
+    "Dây silicone",
+    "Apple Watch 40-49mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 763000,
+     "original": 1090000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 187,
+   "sold": "Đã bán 187",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Da",
+       "url": "day-dong-ho/day-silicone-apple-watch-fluo-mat-49-40mm-uniq",
+       "color": "#FFDEAD",
+       "codes": [
+        "1840410000260"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "day-dong-ho/day-silicone-apple-watch-fluo-mat-49-40mm-uniq",
+       "color": "#FFA500",
+       "codes": [
+        "1840410000256"
+       ]
+      },
+      {
+       "name": "Đen",
+       "url": "day-dong-ho/day-silicone-apple-watch-fluo-mat-49-40mm-uniq",
+       "color": "#3C4042",
+       "codes": [
+        "1840410000255"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "day-dong-ho/day-silicone-apple-watch-fluo-mat-49-40mm-uniq",
+       "color": "#808080",
+       "codes": [
+        "1840410000257"
+       ]
+      },
+      {
+       "name": "Vàng",
+       "url": "day-dong-ho/day-silicone-apple-watch-fluo-mat-49-40mm-uniq",
+       "color": "#FFFF00",
+       "codes": [
+        "1840410000259"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "day-dong-ho/day-silicone-apple-watch-fluo-mat-49-40mm-uniq",
+       "color": "#A3C3FF",
+       "codes": [
+        "1840410000258"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "code": "1840410000240",
+   "model_id": "200277",
+   "cms_id": "336352",
+   "name": "Dây thép không gỉ Apple Watch Dante Pro Mesh Steel mặt 49/46/45/44mm UNIQ",
+   "model_name": "Dây thép không gỉ Apple Watch Dante Pro Mesh Steel mặt 49/46/45/44mm UNIQ",
+   "variant": "Đen",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-thep-khong-gi-apple-watch-dante-pro-mesh-steel-49-46-45-44mm-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000240-thumb530-20261116-2644aa50.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 693000,
+   "original": 990000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "UniQ",
+    "Dây thép không gỉ",
+    "Apple Watch 42-49mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 693000,
+     "original": 990000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 187,
+   "sold": "Đã bán 187",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "1840410000229",
+   "model_id": "200274",
+   "cms_id": "336349",
+   "name": "Dây silicone Apple Watch Revix Evo Reversible Magnetic mặt 41/40/38mm UNIQ",
+   "model_name": "Dây silicone Apple Watch Revix Evo Reversible Magnetic mặt 41/40/38mm UNIQ",
+   "variant": "Hồng",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-silicone-apple-watch-revix-evo-reversible-magnetic-41-40-38mm-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000229-thumb530-20261116-adfd0ec3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 805000,
+   "original": 1150000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "UniQ",
+    "Dây silicone",
+    "Apple Watch 38-42mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 805000,
+     "original": 1150000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 84,
+   "sold": "Đã bán 84",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "day-dong-ho/day-silicone-apple-watch-revix-evo-reversible-magnetic-41-40-38mm-uniq",
+       "color": "#FFE3E3",
+       "codes": [
+        "1840410000229"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "day-dong-ho/day-silicone-apple-watch-revix-evo-reversible-magnetic-41-40-38mm-uniq",
+       "color": "#A7CC8E",
+       "codes": [
+        "1840410000231"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "day-dong-ho/day-silicone-apple-watch-revix-evo-reversible-magnetic-41-40-38mm-uniq",
+       "color": "#A3C3FF",
+       "codes": [
+        "1840410000230"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "code": "1840410000197",
+   "model_id": "200270",
+   "cms_id": "328477",
+   "name": "Dây silicone Apple Watch Stride mặt 41/40/38mm UNIQ",
+   "model_name": "Dây silicone Apple Watch Stride mặt 41/40/38mm UNIQ",
+   "variant": "Hồng",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-silicone-apple-watch-stride-41-40-38mm-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000197-thumb530-20261116-06f0210d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1043000,
+   "original": 1490000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "UniQ",
+    "Dây silicone",
+    "Apple Watch 38-42mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1043000,
+     "original": 1490000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 93,
+   "sold": "Đã bán 93",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Hồng",
+       "url": "day-dong-ho/day-silicone-apple-watch-stride-41-40-38mm-uniq",
+       "color": "#FFE3E3",
+       "codes": [
+        "1840410000197"
+       ]
+      },
+      {
+       "name": "Màu be",
+       "url": "day-dong-ho/day-silicone-apple-watch-stride-41-40-38mm-uniq",
+       "color": "#D6C08F",
+       "codes": [
+        "1840410000198"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "day-dong-ho/day-silicone-apple-watch-stride-41-40-38mm-uniq",
+       "color": "#A7CC8E",
+       "codes": [
+        "1840410000199"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "code": "1840410000191",
+   "model_id": "200269",
+   "cms_id": "328476",
+   "name": "Dây silicone Apple Watch Stride mặt 49/45/44/42mm UNIQ",
+   "model_name": "Dây silicone Apple Watch Stride mặt 49/45/44/42mm UNIQ",
+   "variant": "Đen",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-silicone-apple-watch-stride-49-45-44-42mm-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000191-thumb530-20261116-8a252964.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1043000,
+   "original": 1490000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "UniQ",
+    "Dây silicone",
+    "Apple Watch 42-49mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1043000,
+     "original": 1490000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 195,
+   "sold": "Đã bán 195",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Đen",
+       "url": "day-dong-ho/day-silicone-apple-watch-stride-49-45-44-42mm-uniq",
+       "color": "#3C4042",
+       "codes": [
+        "1840410000191"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "day-dong-ho/day-silicone-apple-watch-stride-49-45-44-42mm-uniq",
+       "color": "#A3C3FF",
+       "codes": [
+        "1840410000195"
+       ]
+      },
+      {
+       "name": "Xanh rêu",
+       "url": "day-dong-ho/day-silicone-apple-watch-stride-49-45-44-42mm-uniq",
+       "color": "#557853",
+       "codes": [
+        "1840410000194"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "day-dong-ho/day-silicone-apple-watch-stride-49-45-44-42mm-uniq",
+       "color": "#FFA500",
+       "codes": [
+        "1840410000192"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "day-dong-ho/day-silicone-apple-watch-stride-49-45-44-42mm-uniq",
+       "color": "#808080",
+       "codes": [
+        "1840410000193"
+       ]
+      },
+      {
+       "name": "Xanh lá",
+       "url": "day-dong-ho/day-silicone-apple-watch-stride-49-45-44-42mm-uniq",
+       "color": "#A7CC8E",
+       "codes": [
+        "1840410000196"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "code": "0160017001109",
+   "model_id": "209254",
+   "cms_id": "204409",
+   "name": "Dây silicone Samsung 20mm ET-SFR50MBEGWW",
+   "model_name": "Dây silicone Samsung 20mm ET-SFR50MBEGWW",
+   "variant": "Cam",
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-samsung-galaxy-watch-active-samsung-r500",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0160017001109-thumb530-20261116-e82dd8ce.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 160000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Samsung",
+    "Dây silicone",
+    "Samsung Watch"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 160000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.3,
+   "rating_count": 3,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "1273359000454",
+   "model_id": "208045",
+   "cms_id": "0",
+   "name": "Dây da MVW mặt 40mm M07-03-40",
+   "model_name": "Dây da MVW mặt 40mm M07-03-40 Hồng Đỏ",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-dong-ho-size-40mm-m07-03-40",
+   "img": "https://cdn.tgdd.vn/Products/Images/7978/219997/day-da-dong-ho-apple-watch-size-40mm-hong-do-m07-03-40-thum-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": null,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "MVW",
+    "Dây da",
+    "Apple Watch 40mm"
+   ],
+   "prices": [],
+   "rating": 4.9,
+   "rating_count": 23,
+   "sold": "Đã bán 20",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0233419000213",
+   "model_id": "200282",
+   "cms_id": "339087",
+   "name": "Dây silicone Amazfit Active 2 mặt 43.9 mm",
+   "model_name": "Dây silicone Amazfit Active 2 mặt 43.9 mm",
+   "variant": "Xanh lá",
+   "brand": "Amazfit",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-silicone-amazfit-active-2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000213-thumb530-20261116-3c02bb40.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 280000,
+   "original": 480000,
+   "discount_pct": 41,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Amazfit",
+    "Dây silicone",
+    "Amazfit"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 280000,
+     "original": 480000,
+     "discount_pct": 41,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 37,
+   "sold": "Đã bán 37",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh lá",
+       "url": "day-dong-ho/day-silicone-amazfit-active-2",
+       "color": "#A7CC8E",
+       "codes": [
+        "0233419000213"
+       ]
+      },
+      {
+       "name": "Đỏ",
+       "url": "day-dong-ho/day-silicone-amazfit-active-2",
+       "color": "#F8203E",
+       "codes": [
+        "0233419000210"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "day-dong-ho/day-silicone-amazfit-active-2",
+       "color": "#FFE3E3",
+       "codes": [
+        "0233419000211"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "code": "1840410000235",
+   "model_id": "200275",
+   "cms_id": "336350",
+   "name": "Dây silicone Apple Watch Revix Evo Reversible Magnetic mặt 49/45/44/42mm UNIQ",
+   "model_name": "Dây silicone Apple Watch Revix Evo Reversible Magnetic mặt 49/45/44/42mm UNIQ",
+   "variant": "Vàng",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-silicone-apple-watch-revix-evo-reversible-magnetic-49-45-44-42mm-uniq",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1840410000235-thumb530-20261116-872c4da9.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 777000,
+   "original": 1110000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "UniQ",
+    "Dây silicone",
+    "Apple Watch 42-49mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 777000,
+     "original": 1110000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 134,
+   "sold": "Đã bán 134",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Vàng",
+       "url": "day-dong-ho/day-silicone-apple-watch-revix-evo-reversible-magnetic-49-45-44-42mm-uniq",
+       "color": "#F4E8CF",
+       "codes": [
+        "1840410000235"
+       ]
+      },
+      {
+       "name": "Xanh Dương",
+       "url": "day-dong-ho/day-silicone-apple-watch-revix-evo-reversible-magnetic-49-45-44-42mm-uniq",
+       "color": "#A3C3FF",
+       "codes": [
+        "1840410000233"
+       ]
+      },
+      {
+       "name": "Xanh dương đậm",
+       "url": "day-dong-ho/day-silicone-apple-watch-revix-evo-reversible-magnetic-49-45-44-42mm-uniq",
+       "color": "#001F61",
+       "codes": [
+        "1840410000234"
+       ]
+      },
+      {
+       "name": "Cam",
+       "url": "day-dong-ho/day-silicone-apple-watch-revix-evo-reversible-magnetic-49-45-44-42mm-uniq",
+       "color": "#FFA500",
+       "codes": [
+        "1840410000232"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "code": "0233419000191",
+   "model_id": "200273",
+   "cms_id": "333965",
+   "name": "Dây nylon Redmi Watch 4/5/Band 8 Pro/9 Pro",
+   "model_name": "Dây nylon Redmi Watch 4/5/Band 8 Pro/9 Pro",
+   "variant": "Tím hồng",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-nylon-redmi-watch-5-band-8-pro-9-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000191-thumb530-20261116-a23a4a66.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000,
+   "original": 590000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Xiaomi",
+    "Dây nylon",
+    "Mi Band"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 490000,
+     "original": 590000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 24,
+   "sold": "Đã bán 24",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0233419000188",
+   "model_id": "200272",
+   "cms_id": "333964",
+   "name": "Dây nam châm Redmi Watch 4/5/Band 8 Pro/9 Pro",
+   "model_name": "Dây nam châm Redmi Watch 4/5/Band 8 Pro/9 Pro",
+   "variant": "Nâu",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-nam-cham-redmi-watch-5-band-8-pro-9-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000188-thumb530-20261116-96361ba7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 690000,
+   "original": 790000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Xiaomi",
+    "Dây da silicone",
+    "Mi Band"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 690000,
+     "original": 790000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 27,
+   "sold": "Đã bán 27",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0233419000192",
+   "model_id": "200271",
+   "cms_id": "333963",
+   "name": "Dây da Redmi Watch 4/5/Band 8 Pro/9 Pro",
+   "model_name": "Dây da Redmi Watch 4/5/Band 8 Pro/9 Pro",
+   "variant": "Cam",
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-da-redmi-watch-5-band-8-pro-9-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000192-thumb530-20261116-5166c837.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 490000,
+   "original": 590000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Xiaomi",
+    "Dây da",
+    "Mi Band"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 490000,
+     "original": 590000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 38,
+   "sold": "Đã bán 38",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Cam",
+       "url": "day-dong-ho/day-da-redmi-watch-5-band-8-pro-9-pro",
+       "color": "#FFA500",
+       "codes": [
+        "0233419000192"
+       ]
+      },
+      {
+       "name": "Trắng - Kem",
+       "url": "day-dong-ho/day-da-redmi-watch-5-band-8-pro-9-pro",
+       "color": "#F2E9E3",
+       "codes": [
+        "0233419000194"
+       ]
+      },
+      {
+       "name": "Hồng",
+       "url": "day-dong-ho/day-da-redmi-watch-5-band-8-pro-9-pro",
+       "color": "#FFE3E3",
+       "codes": [
+        "0233419000186"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "code": "0233419000134",
+   "model_id": "200268",
+   "cms_id": "312474",
+   "name": "Dây silicone Apple Watch 45/44/42mm UniQ-Linus Airosoft",
+   "model_name": "Dây silicone Apple Watch 45/44/42mm UniQ-Linus Airosoft",
+   "variant": "Xanh lá",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/day-dong-ho/uniq-linus-airosoft-45-44-42-mm-xam",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000134-thumb530-20261116-542091d3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 553000,
+   "original": 790000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "UniQ",
+    "Dây silicone",
+    "Apple Watch 42-49mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 553000,
+     "original": 790000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 63,
+   "sold": "Đã bán 63",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": [
+    {
+     "label": "Màu sắc master",
+     "values": [
+      {
+       "name": "Xanh lá",
+       "url": "day-dong-ho/uniq-linus-airosoft-45-44-42-mm-xam",
+       "color": "#A7CC8E",
+       "codes": [
+        "0233419000134"
+       ]
+      },
+      {
+       "name": "Xám",
+       "url": "day-dong-ho/uniq-linus-airosoft-45-44-42-mm-xam",
+       "color": "#7B7B7B",
+       "codes": [
+        "0233419000132"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "code": "0233419000174",
+   "model_id": "200266",
+   "cms_id": "312470",
+   "name": "Dây thép không gỉ Apple Watch 41/40/38mm UniQ-Dante Mesh Steel",
+   "model_name": "Dây thép không gỉ Apple Watch 41/40/38mm UniQ-Dante Mesh Steel",
+   "variant": "Xanh lá",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/day-dong-ho/uniq-dante-mesh-steel-41-40-38-mm-xanh-duong",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000174-thumb530-20261116-5bbb84e5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "UniQ",
+    "Dây thép không gỉ",
+    "Apple Watch 38-42mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 16,
+   "sold": "Đã bán 16",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0233419000167",
+   "model_id": "200265",
+   "cms_id": "312461",
+   "name": "Dây silicone Apple Watch 45/44/42mm UniQ-Revix Reversible Magnetic",
+   "model_name": "Dây silicone Apple Watch 45/44/42mm UniQ-Revix Reversible Magnetic",
+   "variant": "Xanh Dương",
+   "brand": "Uniq",
+   "url": "https://www.thegioididong.com/day-dong-ho/uniq-revix-reversible-magnetic-45-44-42-mm-xanh-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000167-thumb530-20261116-d9847130.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 665000,
+   "original": 950000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "UniQ",
+    "Dây silicone",
+    "Apple Watch 42-49mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 665000,
+     "original": 950000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 49,
+   "sold": "Đã bán 49",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "1273359000446",
+   "model_id": "193274",
+   "cms_id": "220018",
+   "name": "Dây silicone MVW mặt 40mm M05-07-40",
+   "model_name": "Dây silicone MVW mặt 40mm M05-07-40 Hoa văn",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-dong-ho-size-40mm-m05-07-40",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1273359000446-thumb530-20261116-cc73a6ef.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "MVW",
+    "Dây silicone",
+    "Apple Watch 40mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 84,
+   "sold": "Đã bán 82",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "1273359000444",
+   "model_id": "193273",
+   "cms_id": "220016",
+   "name": "Dây silicone MVW mặt 40mm M05-05-40",
+   "model_name": "Dây silicone MVW mặt 40mm M05-05-40 Hoa văn",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-dong-ho-size-40mm-m05-05-40",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1273359000444-thumb530-20261116-66fbc36e.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "MVW",
+    "Dây silicone",
+    "Apple Watch 40mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 72,
+   "sold": "Đã bán 70",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "1273359000443",
+   "model_id": "193272",
+   "cms_id": "220015",
+   "name": "Dây silicone MVW mặt 40mm M05-04-40",
+   "model_name": "Dây silicone MVW mặt 40mm M05-04-40 Hoa văn",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-dong-ho-size-40mm-m05-04-40",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1273359000443-thumb530-20261116-cf6c318c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "MVW",
+    "Dây silicone",
+    "Apple Watch 40mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 87,
+   "sold": "Đã bán 85",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "1273359000440",
+   "model_id": "193269",
+   "cms_id": "220012",
+   "name": "Dây silicone MVW mặt 40mm M05-01-40",
+   "model_name": "Dây silicone MVW mặt 40mm M05-01-40 Hoa văn",
+   "variant": null,
+   "brand": "Mvw",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-dong-ho-size-40mm-m05-01-40",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/1273359000440-thumb530-20261116-98f7c985.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 10000.0,
+   "original": null,
+   "discount_pct": null,
+   "labels": [],
+   "chips": [
+    "MVW",
+    "Dây silicone",
+    "Apple Watch 40mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 10000.0,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 76,
+   "sold": "Đã bán 71",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0233419000182",
+   "model_id": "193239",
+   "cms_id": "312657",
+   "name": "Dây thể thao Samsung Galaxy Watch Size S/M Vàng",
+   "model_name": "Dây thể thao Samsung Galaxy Watch Size S/M Vàng",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-the-thao-samsung-galaxy-watch-size-s-m-vang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000182-thumb530-20261116-48b141d5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 730000,
+   "original": 1460000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Samsung",
+    "Dây cao su tổng hợp",
+    "Samsung Watch 45mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 730000,
+     "original": 1460000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 6,
+   "sold": "Đã bán 6",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0233419000181",
+   "model_id": "193238",
+   "cms_id": "312656",
+   "name": "Dây thể thao Samsung Galaxy Watch Size S/M Xanh Mint",
+   "model_name": "Dây thể thao Samsung Galaxy Watch Size S/M Xanh Mint",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-the-thao-samsung-galaxy-watch-size-s-m-xanh-mint",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000181-thumb530-20261116-e282f167.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 730000,
+   "original": 1460000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Samsung",
+    "Dây cao su tổng hợp",
+    "Samsung Watch 45mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 730000,
+     "original": 1460000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 17,
+   "sold": "Đã bán 17",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0233419000180",
+   "model_id": "193237",
+   "cms_id": "312655",
+   "name": "Dây Da Khóa D Samsung Galaxy Watch Size S/M Xanh Dương",
+   "model_name": "Dây Da Khóa D Samsung Galaxy Watch Size S/M Xanh Dương",
+   "variant": null,
+   "brand": "Samsung",
+   "url": "https://www.thegioididong.com/day-dong-ho/day-da-khoa-d-samsung-galaxy-watch-size-s-m-xanh-duong",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000180-thumb530-20261116-b7034118.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1220000,
+   "original": 2450000,
+   "discount_pct": 50,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Samsung",
+    "Dây da",
+    "Samsung Watch"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1220000,
+     "original": 2450000,
+     "discount_pct": 50,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-01T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11,
+   "sold": "Đã bán 11",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0233419000095",
+   "model_id": "193235",
+   "cms_id": "261903",
+   "name": "Dây Nylon Apple Watch 45mm Switch Easy",
+   "model_name": "Dây Nylon Apple Watch 45mm Switch Easy",
+   "variant": null,
+   "brand": "Switch Easy",
+   "url": "https://www.thegioididong.com/day-dong-ho/switch-easy-45mm-nylon",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000095-thumb530-20261116-604fede6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 420000,
+   "original": 600000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Switch Easy",
+    "Dây nylon",
+    "Apple Watch 42-46mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 420000,
+     "original": 600000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 9,
+   "sold": "Đã bán 9",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0233419000086",
+   "model_id": "193234",
+   "cms_id": "251202",
+   "name": "Dây da Apple Watch Native Union Classic 40mm",
+   "model_name": "Dây da Apple Watch Native Union Classic 40mm",
+   "variant": null,
+   "brand": "Native Union",
+   "url": "https://www.thegioididong.com/day-dong-ho/native-union-classic-40mm",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000086-thumb530-20261116-87c57607.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1351000,
+   "original": 1930000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Native Union",
+    "Dây da",
+    "Apple Watch 38-42mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1351000,
+     "original": 1930000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0233419000061",
+   "model_id": "193232",
+   "cms_id": "251195",
+   "name": "Dây Silicone Apple Watch Laut Active 2 40mm",
+   "model_name": "Dây Silicone Apple Watch Laut Active 2 40mm",
+   "variant": null,
+   "brand": "Laut",
+   "url": "https://www.thegioididong.com/day-dong-ho/laut-active-2-40mm-silicone",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0233419000061-thumb530-20261116-9a70baec.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 560000,
+   "original": 800000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Laut",
+    "Dây silicone",
+    "Apple Watch 38-42mm"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 560000,
+     "original": 800000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": null,
+   "rating_count": null,
+   "sold": null,
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

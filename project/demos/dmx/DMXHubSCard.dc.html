@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+</helmet>
+<button data-id="hub-s-product-card" onClick="{{ open }}" aria-label="{{ aria }}" style="display:flex;flex-direction:column;gap:var(--zen-gap-xs);width:100%;min-width:0;padding:0;border:0;background:transparent;text-align:left;cursor:pointer;font-family:var(--zen-font-sans);color:var(--zen-fg)">
+  <div style="position:relative;width:100%;aspect-ratio:{{ ratio }};border-radius:var(--zen-radius-lg);background:var(--zen-bg-alt);display:flex;align-items:center;justify-content:center;color:var(--zen-fg-light);overflow:hidden">
+    <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ icon }}" size="40" hint-size="40px,40px"></x-import>
+    <div style="position:absolute;top:var(--zen-pad-xs);left:var(--zen-pad-xs);right:var(--zen-pad-xs);display:flex;flex-wrap:wrap;gap:var(--zen-gap-2xs)">
+      <sc-for list="{{ labels }}" as="l" hint-placeholder-count="1">
+        <span class="zen-caption" style="{{ l.style }}">{{ l.t }}</span>
+      </sc-for>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:var(--zen-gap-2xs);min-width:0">
+    <span class="zen-body-small" style="font-weight:var(--zen-weight-medium);line-height:20px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-height:40px">{{ name }}</span>
+    <span class="zen-body-base" style="font-weight:var(--zen-weight-bold);color:var(--zen-fg)">{{ price }}</span>
+    <sc-if value="{{ hasOrig }}" hint-placeholder-val="{{ false }}">
+      <span class="zen-caption" style="color:var(--zen-fg-light);text-decoration:line-through">{{ orig }}</span>
+    </sc-if>
+  </div>
+</button>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:200,&quot;height&quot;:320},&quot;product&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;{name:string,price:number,orig?:number,pct?:number,sold?:string,isNew?:boolean,icon?:string}&quot;},&quot;ratio&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;1 / 1&quot;,&quot;4 / 3&quot;],&quot;default&quot;:&quot;1 / 1&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;onOpen&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;(p)=&gt;void&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const p = this.props.product; if (!p) return {};
+    const fmt = (n) => Number(n).toLocaleString('vi-VN') + 'đ';
+    const base = 'display:inline-flex;align-items:center;height:var(--zen-dm-20);padding:0 var(--zen-pad-xs);border-radius:var(--zen-radius-pill);font-weight:var(--zen-weight-bold);';
+    const K = { brand: 'background:var(--zen-bg-accent);color:var(--zen-fg-on-accent)', neg: 'background:var(--zen-negative);color:var(--zen-fg-on-accent)', neutral: 'background:var(--zen-bg);color:var(--zen-fg);box-shadow:var(--zen-shadow-basic)' };
+    const all = [p.isNew && { t: 'Mới', k: 'brand' }, p.pct && { t: '-' + p.pct + '%', k: 'neg' }, p.sold && { t: 'Đã bán ' + p.sold, k: 'neutral' }].filter(Boolean);
+    const labels = all.slice(0, 2).map((l) => ({ t: l.t, style: base + K[l.k] }));
+    return {
+      name: p.name, price: fmt(p.price), orig: p.orig ? fmt(p.orig) : '', hasOrig: !!p.orig, icon: p.icon || 'IconPackageLine',
+      ratio: this.props.ratio || '1 / 1', labels, aria: p.name + ', giá ' + fmt(p.price),
+      open: () => this.props.onOpen && this.props.onOpen(p),
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+{
+ "slug": "bang-treo-do-pegboard",
+ "name": "Bảng treo đồ Pegboard",
+ "cate_id": "141",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/bang-treo-do-pegboard",
+ "total_on_site": 4,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0162771000225",
+   "model_id": "202103",
+   "cms_id": "367520",
+   "name": "Bảng treo đồ Pegboard Hyperwork PG02 Đen",
+   "model_name": "Bảng treo đồ Pegboard Hyperwork PG02 Đen",
+   "variant": null,
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/bang-treo-do-pegboard/bang-treo-do-pegboard-hyperwork-pg02",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162771000225-thumb530-20261116-02167d69.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 555000,
+   "original": 620000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 555000,
+     "original": 620000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 19,
+   "sold": "Đã bán 19",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0162771000226",
+   "model_id": "202102",
+   "cms_id": "367624",
+   "name": "Bảng treo đồ Pegboard Hyperwork PG02 Trắng",
+   "model_name": "Bảng treo đồ Pegboard Hyperwork PG02 Trắng",
+   "variant": null,
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/bang-treo-do-pegboard/bang-treo-do-pegboard-hyperwork-pg02-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162771000226-thumb530-20261116-4d5a9ab8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 555000,
+   "original": 620000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 555000,
+     "original": 620000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 11,
+   "sold": "Đã bán 11",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0162771000227",
+   "model_id": "202101",
+   "cms_id": "367625",
+   "name": "Bảng treo đồ Pegboard Hyperwork PG02 Đỏ",
+   "model_name": "Bảng treo đồ Pegboard Hyperwork PG02 Đỏ",
+   "variant": null,
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/bang-treo-do-pegboard/bang-treo-do-pegboard-hyperwork-pg02-do",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162771000227-thumb530-20261116-615a9e3d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 555000,
+   "original": 620000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 555000,
+     "original": 620000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 7,
+   "sold": "Đã bán 7",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0162771000228",
+   "model_id": "202100",
+   "cms_id": "367626",
+   "name": "Bảng treo đồ Pegboard Hyperwork PG02 Xanh",
+   "model_name": "Bảng treo đồ Pegboard Hyperwork PG02 Xanh",
+   "variant": null,
+   "brand": "Hyperwork",
+   "url": "https://www.thegioididong.com/bang-treo-do-pegboard/bang-treo-do-pegboard-hyperwork-pg02-xanh",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162771000228-thumb530-20261116-7ef57b82.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 555000,
+   "original": 620000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 555000,
+     "original": 620000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2,
+   "sold": "Đã bán 2",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}

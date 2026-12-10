@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
+<script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css"><!-- màu neutral/DMX thay ZEN Kaiz (QC 2026-10-14) -->
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script>
+  <style>body{margin:0;background:var(--zen-bg)} a{color:var(--zen-fg-link)} a:hover{color:var(--zen-brand-hover)}</style>
+</helmet>
+<div data-id="hub-s" data-screen-label="Khám phá Phụ kiện · Variant S" style="background:var(--zen-bg);color:var(--zen-fg);font-family:var(--zen-font-sans)">
+
+  <sc-if value="{{ stickyOn }}" hint-placeholder-val="{{ false }}">
+    <nav data-id="explore-tabbar-scroll" aria-label="Đi tới mục" style="position:fixed;top:var(--dmx-hdr-h,56px);left:0;right:0;z-index:90;background:var(--zen-bg);box-shadow:inset 0 -1px 0 var(--zen-border-pale)">
+      <div style="max-width:1200px;margin:0 auto;padding:var(--zen-pad-xs) var(--zen-pad-md);display:flex;gap:var(--zen-gap-xs);overflow-x:auto;scrollbar-width:none">
+        <sc-for list="{{ anchors }}" as="a" hint-placeholder-count="6">
+          <button onClick="{{ a.go }}" aria-current="{{ a.cur }}" class="zen-body-small" style="{{ a.style }}">
+            <sc-if value="{{ a.isDir }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconMenu01Line" size="18" hint-size="18px,18px"></x-import></sc-if>
+            <span>{{ a.label }}</span>
+          </button>
+        </sc-for>
+      </div>
+    </nav>
+  </sc-if>
+
+  <div style="max-width:1200px;margin:0 auto;padding:var(--zen-pad-sm) var(--zen-pad-md) 0;display:flex;flex-direction:column;gap:{{ secGap }}">
+
+    <div data-id="hub-s-top" style="display:flex;flex-direction:column;gap:var(--zen-gap-md)">
+      <section data-id="hub-s0-search" style="position:relative;width:100%;max-width:720px;margin:0 auto;z-index:120">
+        <div style="display:flex;align-items:center;gap:var(--zen-gap-xs);height:var(--zen-dm-48);padding:0 var(--zen-pad-xs) 0 var(--zen-pad-sm);border-radius:var(--zen-radius-pill);background:var(--zen-bg-alt);box-shadow:{{ searchRing }}">
+          <span style="display:inline-flex;color:var(--zen-fg-base);flex:none"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconSearchMdLine" size="20" hint-size="20px,20px"></x-import></span>
+          <sc-if value="{{ scopeOn }}" hint-placeholder-val="{{ true }}">
+            <button data-id="hub-s-scope-chip" onClick="{{ removeScope }}" aria-label="Bỏ phạm vi Phụ kiện" class="zen-caption" style="flex:none;display:inline-flex;align-items:center;gap:var(--zen-gap-2xs);height:var(--zen-dm-28);padding:0 var(--zen-pad-xs) 0 var(--zen-pad-sm);border:0;border-radius:var(--zen-radius-pill);background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);font-weight:var(--zen-weight-bold);cursor:pointer">Phụ kiện<span aria-hidden="true" class="zen-body-small">×</span></button>
+          </sc-if>
+          <input data-id="hub-s-search-input" value="{{ q }}" onChange="{{ onQ }}" onFocus="{{ openSearch }}" onKeyDown="{{ onSearchKey }}" placeholder="{{ placeholder }}" aria-label="Tìm phụ kiện" class="zen-body-small" style="flex:1;min-width:0;height:100%;border:0;outline:0;background:transparent;color:var(--zen-fg);font-family:inherit">
+          <sc-if value="{{ searchOpen }}" hint-placeholder-val="{{ false }}">
+            <button onClick="{{ closeSearch }}" class="zen-body-small" style="flex:none;height:var(--zen-dm-36);padding:0 var(--zen-pad-sm);border:0;border-radius:var(--zen-radius-pill);background:transparent;color:var(--zen-fg-base);cursor:pointer;font-family:inherit">Huỷ</button>
+          </sc-if>
+        </div>
+
+        <sc-if value="{{ searchOpen }}" hint-placeholder-val="{{ false }}">
+          <div data-id="hub-s-search-panel" style="position:absolute;top:calc(100% + var(--zen-gap-xs));left:0;right:0;z-index:121;background:var(--zen-bg);border-radius:var(--zen-radius-xl);box-shadow:var(--zen-shadow-tertiary), 0 0 0 1px var(--zen-border-pale);padding:var(--zen-pad-md);display:flex;flex-direction:column;gap:var(--zen-gap-lg);max-height:70vh;overflow-y:auto">
+            <sc-if value="{{ zeroQuery }}" hint-placeholder-val="{{ true }}">
+              <div style="display:flex;flex-direction:column;gap:var(--zen-gap-sm)">
+                <div class="zen-all-caps-s" style="color:var(--zen-fg-light)">Gợi ý cho bạn</div>
+                <div style="display:flex;flex-wrap:wrap;gap:var(--zen-gap-xs)">
+                  <sc-for list="{{ zeroChips }}" as="c" hint-placeholder-count="8">
+                    <button onClick="{{ c.go }}" class="zen-body-small" style="height:var(--zen-dm-36);padding:0 var(--zen-pad-sm);border:0;border-radius:var(--zen-radius-pill);background:var(--zen-bg-alt);color:var(--zen-fg);cursor:pointer;font-family:inherit" style-hover="background:var(--zen-bg-subtle)">{{ c.label }}</button>
+                  </sc-for>
+                </div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:var(--zen-gap-sm)">
+                <div class="zen-all-caps-s" style="color:var(--zen-fg-light)">Tìm theo thiết bị</div>
+                <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--zen-gap-xs)">
+                  <sc-for list="{{ devices }}" as="d" hint-placeholder-count="5">
+                    <button data-id="device-tile-sm" onClick="{{ d.go }}" aria-label="{{ d.name }}" style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-2xs);padding:0;border:0;background:transparent;cursor:pointer;color:var(--zen-fg);font-family:inherit">
+                      <span style="width:100%;aspect-ratio:1 / 1;max-width:56px;border-radius:var(--zen-radius-base);background:var(--zen-bg-alt);display:flex;align-items:center;justify-content:center;color:var(--zen-fg-base)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ d.icon }}" size="22" hint-size="22px,22px"></x-import></span>
+                      <span class="zen-caption" style="text-align:center;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical">{{ d.short }}</span>
+                    </button>
+                  </sc-for>
+                </div>
+              </div>
+            </sc-if>
+            <sc-if value="{{ typed }}" hint-placeholder-val="{{ false }}">
+              <sc-if value="{{ hasTypeHits }}" hint-placeholder-val="{{ false }}">
+                <div style="display:flex;flex-direction:column;gap:var(--zen-gap-2xs)">
+                  <div class="zen-all-caps-s" style="color:var(--zen-fg-light);margin-bottom:var(--zen-gap-2xs)">Loại sản phẩm</div>
+                  <sc-for list="{{ typeHits }}" as="t" hint-placeholder-count="2">
+                    <button onClick="{{ t.go }}" style="display:flex;align-items:center;gap:var(--zen-gap-sm);min-height:var(--zen-dm-48);padding:0 var(--zen-pad-xs);border:0;border-radius:var(--zen-radius-base);background:transparent;text-align:left;cursor:pointer;color:var(--zen-fg);font-family:inherit" style-hover="background:var(--zen-bg-alt)">
+                      <span style="width:var(--zen-dm-36);height:var(--zen-dm-36);flex:none;border-radius:var(--zen-radius-sm);background:var(--zen-bg-alt);display:flex;align-items:center;justify-content:center;overflow:hidden"><sc-if value="{{ t.img }}" hint-placeholder-val="{{ false }}"><img src="{{ t.img }}" alt="" loading="lazy" style="width:80%;height:80%;object-fit:contain"></sc-if></span>
+                      <span style="display:flex;flex-direction:column;min-width:0"><span class="zen-body-small" style="font-weight:var(--zen-weight-bold)">{{ t.name }}</span><span class="zen-caption" style="color:var(--zen-fg-base)">trong {{ t.group }}</span></span>
+                    </button>
+                  </sc-for>
+                </div>
+              </sc-if>
+              <sc-if value="{{ hasProdHits }}" hint-placeholder-val="{{ false }}">
+                <div style="display:flex;flex-direction:column;gap:var(--zen-gap-2xs)">
+                  <div class="zen-all-caps-s" style="color:var(--zen-fg-light);margin-bottom:var(--zen-gap-2xs)">Sản phẩm</div>
+                  <sc-for list="{{ prodHits }}" as="p" hint-placeholder-count="3">
+                    <button onClick="{{ p.go }}" style="display:flex;align-items:center;gap:var(--zen-gap-sm);min-height:var(--zen-dm-56);padding:0 var(--zen-pad-xs);border:0;border-radius:var(--zen-radius-base);background:transparent;text-align:left;cursor:pointer;color:var(--zen-fg);font-family:inherit" style-hover="background:var(--zen-bg-alt)">
+                      <span style="width:var(--zen-dm-44);height:var(--zen-dm-44);flex:none;border-radius:var(--zen-radius-sm);background:var(--zen-bg-alt);display:flex;align-items:center;justify-content:center;color:var(--zen-fg-light)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ p.icon }}" size="20" hint-size="20px,20px"></x-import></span>
+                      <span class="zen-body-small" style="flex:1;min-width:0;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:20px">{{ p.name }}</span>
+                      <span class="zen-body-small" style="flex:none;font-weight:var(--zen-weight-bold)">{{ p.price }}</span>
+                    </button>
+                  </sc-for>
+                </div>
+              </sc-if>
+              <button onClick="{{ searchAll }}" class="zen-body-small" style="display:flex;align-items:center;justify-content:space-between;gap:var(--zen-gap-xs);min-height:var(--zen-dm-48);padding:0 var(--zen-pad-xs);border:0;border-top:1px solid var(--zen-border-pale);background:transparent;cursor:pointer;color:var(--zen-fg-link);font-family:inherit;font-weight:var(--zen-weight-medium);text-align:left">
+                <span>Tìm “{{ q }}” trên toàn {{ B.name }}</span><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRightLine" size="18" hint-size="18px,18px"></x-import>
+              </button>
+            </sc-if>
+          </div>
+        </sc-if>
+      </section>
+
+      <section data-id="hub-s1-title" style="display:flex;flex-direction:column;gap:var(--zen-gap-2xs)">
+        <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ true }}">
+          <button onClick="{{ goHome }}" class="zen-caption" style="align-self:flex-start;display:inline-flex;align-items:center;gap:var(--zen-gap-3xs);height:var(--zen-dm-20);padding:0;border:0;background:transparent;color:var(--zen-fg-base);cursor:pointer;font-family:inherit"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronLeftLine" size="16" hint-size="16px,16px"></x-import>Trang chủ</button>
+        </sc-if>
+        <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ false }}">
+          <nav aria-label="Breadcrumb" class="zen-caption" style="display:flex;gap:var(--zen-gap-2xs);color:var(--zen-fg-base)"><a href="#/home" onClick="{{ goHomeLink }}" style="color:var(--zen-fg-base)">Trang chủ</a><span>›</span><span style="color:var(--zen-fg)">Khám phá Phụ kiện</span></nav>
+        </sc-if>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-2xs);text-align:center;padding-top:{{ titlePad }}">
+          <div class="zen-all-caps-s" style="color:var(--zen-fg-accent)">Khám phá Phụ kiện</div>
+          <h1 class="{{ h1Class }}" style="margin:0;max-width:720px">Tìm phụ kiện vừa máy của bạn</h1>
+        </div>
+      </section>
+
+      <sc-if value="{{ showRecent }}" hint-placeholder-val="{{ false }}">
+        <section data-id="hub-s-recent" style="display:flex;align-items:center;justify-content:center;gap:var(--zen-gap-xs);flex-wrap:wrap">
+          <span class="zen-caption" style="color:var(--zen-fg-base)">Đã xem gần đây</span>
+          <sc-for list="{{ recent }}" as="r" hint-placeholder-count="2">
+            <button onClick="{{ r.go }}" class="zen-caption" style="height:var(--zen-dm-32);padding:0 var(--zen-pad-sm);border:0;border-radius:var(--zen-radius-pill);background:var(--zen-bg-alt);color:var(--zen-fg);cursor:pointer;font-family:inherit;font-weight:var(--zen-weight-medium)" style-hover="background:var(--zen-bg-subtle)">{{ r.label }}</button>
+          </sc-for>
+        </section>
+      </sc-if>
+
+      <section data-id="hub-s2-devices" ref="{{ devRef }}" aria-label="Theo thiết bị">
+        <div style="display:grid;grid-template-columns:{{ devCols }};justify-content:center;gap:{{ devGap }}">
+          <sc-for list="{{ devices }}" as="d" hint-placeholder-count="5">
+            <sc-if value="{{ d.skel }}" hint-placeholder-val="{{ false }}">
+              <div style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-xs)"><div style="width:100%;aspect-ratio:{{ devRatio }};border-radius:var(--zen-radius-lg);background:var(--zen-bg-subtle)"></div><div style="width:70%;height:var(--zen-dm-12);border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle)"></div></div>
+            </sc-if>
+            <sc-if value="{{ d.real }}" hint-placeholder-val="{{ true }}">
+              <button data-id="device-tile" onClick="{{ d.go }}" aria-label="Phụ kiện cho {{ d.name }}" style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-xs);min-width:0;padding:0;border:0;background:transparent;cursor:pointer;color:var(--zen-fg);font-family:inherit">
+                <span style="width:100%;aspect-ratio:{{ devRatio }};border-radius:var(--zen-radius-lg);background:var(--zen-bg-alt);display:flex;align-items:center;justify-content:center;color:var(--zen-fg-strong)" style-hover="background:var(--zen-bg-subtle)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ d.icon }}" size="{{ devIcon }}" hint-size="28px,28px"></x-import></span>
+                <span class="{{ devLabelClass }}" style="text-align:center;font-weight:var(--zen-weight-medium);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical">{{ d.label }}</span>
+              </button>
+            </sc-if>
+          </sc-for>
+        </div>
+      </section>
+    </div>
+
+    <section data-id="hub-s3-hero" onClick="{{ heroGo }}" role="link" tabindex="0" aria-label="Phụ kiện iPhone 18 đã về — xem phụ kiện iPhone 18" style="display:grid;grid-template-columns:{{ heroCols }};align-items:center;gap:var(--zen-gap-md);height:{{ heroH }};padding:{{ heroPad }};border-radius:var(--zen-radius-2xl);background:var(--zen-bg-alt);overflow:hidden;cursor:pointer">
+      <div style="display:flex;flex-direction:column;align-items:flex-start;gap:{{ heroGap }};min-width:0">
+        <h2 class="{{ heroTitleClass }}" style="margin:0">Phụ kiện iPhone 18 đã về</h2>
+        <p class="{{ heroSubClass }}" style="margin:0;color:var(--zen-fg-base)">Ốp, kính, sạc vừa máy — chọn đời máy là thấy</p>
+        <span class="zen-body-small" style="display:inline-flex;align-items:center;gap:var(--zen-gap-2xs);height:{{ heroBtnH }};padding:0 var(--zen-pad-md);border-radius:var(--zen-radius-pill);background:var(--zen-brand);color:var(--zen-fg-on-accent);font-weight:var(--zen-weight-bold);white-space:nowrap">Xem phụ kiện iPhone 18<x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRightLine" size="16" hint-size="16px,16px"></x-import></span>
+      </div>
+      <div aria-hidden="true" style="height:100%;border-radius:var(--zen-radius-lg);background:var(--zen-bg-subtle);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--zen-gap-2xs);color:var(--zen-fg-light)">
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconPhoneLine" size="32" hint-size="32px,32px"></x-import>
+        <span class="zen-caption">Ảnh SP</span>
+      </div>
+    </section>
+
+    <section data-id="hub-s4-new" ref="{{ newRef }}" style="display:flex;flex-direction:column;gap:var(--zen-gap-md)">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-2xs);text-align:center">
+        <h2 class="{{ h2Class }}" style="margin:0">Mới về cho iPhone 18</h2>
+        <p class="{{ subClass }}" style="margin:0;color:var(--zen-fg-base)">Hàng mới lên kệ cho đời máy vừa ra mắt</p>
+      </div>
+      <div ref="{{ railNewRef }}" onScroll="{{ scrollNew }}" style="{{ railNewStyle }}">
+        <sc-for list="{{ newItems }}" as="p" hint-placeholder-count="4">
+          <div style="scroll-snap-align:start;min-width:0">
+            <sc-if value="{{ skel }}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-direction:column;gap:var(--zen-gap-xs)"><div style="aspect-ratio:4 / 3;border-radius:var(--zen-radius-lg);background:var(--zen-bg-subtle)"></div><div style="height:var(--zen-dm-12);width:90%;border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle)"></div><div style="height:var(--zen-dm-12);width:50%;border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle)"></div></div></sc-if>
+            <sc-if value="{{ notSkel }}" hint-placeholder-val="{{ true }}"><dc-import name="DMXHubSCard" product="{{ p }}" ratio="4 / 3" on-open="{{ p.open }}" hint-size="100%,280px"></dc-import></sc-if>
+          </div>
+        </sc-for>
+      </div>
+      <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ true }}">
+        <div role="presentation" style="align-self:center;width:var(--zen-dm-64);height:var(--zen-dm-4);border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle);overflow:hidden"><div style="height:100%;border-radius:var(--zen-radius-pill);background:var(--zen-fg);{{ progNew }}"></div></div>
+      </sc-if>
+    </section>
+
+    <section data-id="hub-s5-bento" ref="{{ bentoRef }}" style="display:flex;flex-direction:column;gap:var(--zen-gap-md)">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-2xs);text-align:center">
+        <h2 class="{{ h2Class }}" style="margin:0">Chọn theo nhu cầu</h2>
+        <p class="{{ subClass }}" style="margin:0;color:var(--zen-fg-base)">8 nhóm phụ kiện, chạm là tới đúng loại</p>
+      </div>
+      <div style="display:grid;grid-template-columns:{{ bentoCols }};grid-template-rows:{{ bentoRows }};grid-template-areas:{{ bentoAreas }};gap:var(--zen-gap-xs)">
+        <sc-for list="{{ bento }}" as="b" hint-placeholder-count="8">
+          <div data-id="bento-tile" data-group="{{ b.id }}" onClick="{{ b.tap }}" role="{{ b.role }}" tabindex="0" aria-label="{{ b.aria }}" style="{{ b.style }}">
+            <sc-if value="{{ b.skel }}" hint-placeholder-val="{{ false }}">
+              <div style="display:flex;flex-direction:column;gap:var(--zen-gap-xs)"><div style="height:var(--zen-dm-16);width:60%;border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle)"></div><div style="height:var(--zen-dm-12);width:80%;border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle)"></div></div>
+            </sc-if>
+            <sc-if value="{{ b.real }}" hint-placeholder-val="{{ true }}">
+              <div style="position:relative;z-index:1;display:flex;flex-direction:column;gap:var(--zen-gap-2xs);max-width:{{ b.textW }}">
+                <sc-if value="{{ b.recent }}" hint-placeholder-val="{{ false }}"><span class="zen-caption" style="align-self:flex-start;display:inline-flex;align-items:center;height:var(--zen-dm-20);padding:0 var(--zen-pad-xs);border-radius:var(--zen-radius-pill);background:var(--zen-bg-accent);color:var(--zen-fg-on-accent);font-weight:var(--zen-weight-bold);margin-bottom:var(--zen-gap-2xs)">Bạn vừa xem</span></sc-if>
+                <h3 class="{{ b.nameClass }}" style="margin:0;font-weight:var(--zen-weight-bold)">{{ b.name }}</h3>
+                <p class="zen-caption" style="margin:0;color:var(--zen-fg-base)">{{ b.benefit }}</p>
+              </div>
+              <sc-if value="{{ b.hasChips }}" hint-placeholder-val="{{ false }}">
+                <div style="position:relative;z-index:1;order:2;display:flex;flex-wrap:wrap;gap:var(--zen-gap-2xs);max-width:{{ b.chipW }}">
+                  <sc-for list="{{ b.chips }}" as="c" hint-placeholder-count="3">
+                    <button data-id="bento-leaf-chip" onClick="{{ c.go }}" aria-label="{{ c.aria }}" class="zen-caption" style="display:inline-flex;align-items:center;gap:var(--zen-gap-2xs);min-height:var(--zen-dm-32);padding:0 var(--zen-pad-sm);border:0;border-radius:var(--zen-radius-pill);background:var(--zen-bg);box-shadow:var(--zen-shadow-basic);color:var(--zen-fg);cursor:pointer;font-family:inherit;font-weight:var(--zen-weight-medium);text-align:left" style-hover="box-shadow:var(--zen-shadow-secondary)">
+                      <span>{{ c.label }}</span>
+                      <sc-if value="{{ c.off }}" hint-placeholder-val="{{ false }}"><span style="color:var(--zen-fg-light);font-weight:var(--zen-weight-regular)">· Tạm hết ở TP.HCM</span></sc-if>
+                    </button>
+                  </sc-for>
+                </div>
+              </sc-if>
+              <sc-if value="{{ b.img }}" hint-placeholder-val="{{ false }}"><img src="{{ b.img }}" alt="" loading="lazy" style="{{ b.imgStyle }}"></sc-if>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+      <button onClick="{{ openDirAll }}" class="zen-body-small" style="align-self:center;display:inline-flex;align-items:center;gap:var(--zen-gap-2xs);height:var(--zen-dm-44);padding:0 var(--zen-pad-md);border:0;border-radius:var(--zen-radius-pill);background:transparent;color:var(--zen-fg-link);font-weight:var(--zen-weight-bold);cursor:pointer;font-family:inherit" style-hover="background:var(--zen-bg-alt)">Xem đủ 40 loại phụ kiện<x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRightLine" size="16" hint-size="16px,16px"></x-import></button>
+    </section>
+
+    <section data-id="hub-s6-deal" ref="{{ dealRef }}" style="display:flex;flex-direction:column;gap:var(--zen-gap-md)">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-xs);text-align:center">
+        <h2 class="{{ h2Class }}" style="margin:0">Deal phụ kiện hôm nay</h2>
+        <p class="{{ subClass }}" style="margin:0;color:var(--zen-fg-base)">Giá tốt trong ngày, số lượng có hạn</p>
+        <div data-id="hub-s-countdown" aria-label="Kết thúc sau {{ cdH }} giờ {{ cdM }} phút" style="display:flex;align-items:center;gap:var(--zen-gap-2xs);font-variant-numeric:tabular-nums">
+          <span class="zen-caption" style="color:var(--zen-fg-base)">Kết thúc sau</span>
+          <span class="zen-body-small" style="min-width:var(--zen-dm-28);padding:var(--zen-pad-2xs) var(--zen-pad-xs);border-radius:var(--zen-radius-sm);background:var(--zen-fg);color:var(--zen-fg-inverse);font-weight:var(--zen-weight-bold);text-align:center">{{ cdH }}</span><span>:</span>
+          <span class="zen-body-small" style="min-width:var(--zen-dm-28);padding:var(--zen-pad-2xs) var(--zen-pad-xs);border-radius:var(--zen-radius-sm);background:var(--zen-fg);color:var(--zen-fg-inverse);font-weight:var(--zen-weight-bold);text-align:center">{{ cdM }}</span><span>:</span>
+          <span class="zen-body-small" style="min-width:var(--zen-dm-28);padding:var(--zen-pad-2xs) var(--zen-pad-xs);border-radius:var(--zen-radius-sm);background:var(--zen-fg);color:var(--zen-fg-inverse);font-weight:var(--zen-weight-bold);text-align:center">{{ cdS }}</span>
+        </div>
+      </div>
+      <div ref="{{ railDealRef }}" onScroll="{{ scrollDeal }}" style="{{ railDealStyle }}">
+        <sc-for list="{{ dealItems }}" as="p" hint-placeholder-count="6">
+          <div style="scroll-snap-align:start;min-width:0">
+            <sc-if value="{{ skel }}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-direction:column;gap:var(--zen-gap-xs)"><div style="aspect-ratio:1 / 1;border-radius:var(--zen-radius-lg);background:var(--zen-bg-subtle)"></div><div style="height:var(--zen-dm-12);width:90%;border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle)"></div><div style="height:var(--zen-dm-12);width:50%;border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle)"></div></div></sc-if>
+            <sc-if value="{{ notSkel }}" hint-placeholder-val="{{ true }}"><dc-import name="DMXHubSCard" product="{{ p }}" ratio="1 / 1" on-open="{{ p.open }}" hint-size="100%,260px"></dc-import></sc-if>
+          </div>
+        </sc-for>
+      </div>
+      <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ true }}">
+        <div role="presentation" style="align-self:center;width:var(--zen-dm-64);height:var(--zen-dm-4);border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle);overflow:hidden"><div style="height:100%;border-radius:var(--zen-radius-pill);background:var(--zen-fg);{{ progDeal }}"></div></div>
+      </sc-if>
+      <button onClick="{{ dealAll }}" class="zen-body-small" style="align-self:center;display:inline-flex;align-items:center;gap:var(--zen-gap-2xs);height:var(--zen-dm-44);padding:0 var(--zen-pad-xl);border:0;border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle);color:var(--zen-fg);font-weight:var(--zen-weight-bold);cursor:pointer;font-family:inherit" style-hover="background:var(--zen-bg-solid);color:var(--zen-fg-inverse)">Xem tất cả deal Phụ kiện</button>
+    </section>
+
+    <section data-id="hub-s7-sets" ref="{{ setRef }}" style="display:flex;flex-direction:column;gap:var(--zen-gap-md)">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-2xs);text-align:center">
+        <h2 class="{{ h2Class }}" style="margin:0">Set đồ theo không gian</h2>
+        <p class="{{ subClass }}" style="margin:0;color:var(--zen-fg-base)">Mua một lần, đủ bộ cho từng góc nhà</p>
+      </div>
+      <div ref="{{ railSetRef }}" onScroll="{{ scrollSet }}" style="{{ railSetStyle }}">
+        <sc-for list="{{ sets }}" as="st" hint-placeholder-count="3">
+          <article data-id="story-card" style="scroll-snap-align:start;min-width:0;display:flex;flex-direction:column;gap:var(--zen-gap-sm)">
+            <sc-if value="{{ skel }}" hint-placeholder-val="{{ false }}"><div style="aspect-ratio:2 / 1;border-radius:var(--zen-radius-2xl);background:var(--zen-bg-subtle)"></div><div style="height:var(--zen-dm-16);width:70%;border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle)"></div><div style="height:var(--zen-dm-56);border-radius:var(--zen-radius-base);background:var(--zen-bg-subtle)"></div></sc-if>
+            <sc-if value="{{ notSkel }}" hint-placeholder-val="{{ true }}">
+              <div aria-hidden="true" style="aspect-ratio:2 / 1;border-radius:var(--zen-radius-2xl);background:var(--zen-bg-alt);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--zen-gap-2xs);color:var(--zen-fg-light)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ st.icon }}" size="32" hint-size="32px,32px"></x-import><span class="zen-caption">Ảnh không gian</span></div>
+              <div style="display:flex;flex-direction:column;gap:var(--zen-gap-2xs)">
+                <h3 class="zen-subheading" style="margin:0">{{ st.title }}</h3>
+                <p class="zen-caption" style="margin:0;color:var(--zen-fg-base)">{{ st.line }}</p>
+              </div>
+              <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--zen-gap-xs)">
+                <sc-for list="{{ st.items }}" as="it" hint-placeholder-count="3">
+                  <div title="{{ it.name }}" style="display:flex;flex-direction:column;gap:var(--zen-gap-2xs);min-width:0">
+                    <div style="aspect-ratio:1 / 1;border-radius:var(--zen-radius-base);background:var(--zen-bg-alt);display:flex;align-items:center;justify-content:center;color:var(--zen-fg-light)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ it.icon }}" size="24" hint-size="24px,24px"></x-import></div>
+                    <span class="zen-caption" style="font-weight:var(--zen-weight-bold)">{{ it.priceText }}</span>
+                  </div>
+                </sc-for>
+              </div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:var(--zen-gap-xs)">
+                <div style="display:flex;flex-direction:column;min-width:0"><span class="zen-caption" style="color:var(--zen-fg-base)">Tổng 3 món</span><span class="zen-body-base" style="font-weight:var(--zen-weight-bold)">{{ st.totalText }}</span></div>
+              <button onClick="{{ st.open }}" class="zen-body-small" style="flex:none;display:inline-flex;align-items:center;justify-content:center;gap:var(--zen-gap-2xs);height:var(--zen-dm-44);padding:0 var(--zen-pad-md);border:0;border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle);color:var(--zen-fg);font-weight:var(--zen-weight-bold);cursor:pointer;font-family:inherit" style-hover="background:var(--zen-bg-solid);color:var(--zen-fg-inverse)">Xem cả set<x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRightLine" size="16" hint-size="16px,16px"></x-import></button>
+              </div>
+            </sc-if>
+          </article>
+        </sc-for>
+      </div>
+      <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ true }}">
+        <div role="presentation" style="align-self:center;width:var(--zen-dm-64);height:var(--zen-dm-4);border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle);overflow:hidden"><div style="height:100%;border-radius:var(--zen-radius-pill);background:var(--zen-fg);{{ progSet }}"></div></div>
+      </sc-if>
+    </section>
+
+    <section data-id="hub-s8-best" ref="{{ bestRef }}" style="display:flex;flex-direction:column;gap:var(--zen-gap-md)">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-2xs);text-align:center">
+        <h2 class="{{ h2Class }}" style="margin:0">Bán chạy nhất</h2>
+        <p class="{{ subClass }}" style="margin:0;color:var(--zen-fg-base)">Những món khách {{ B.short }} mua nhiều nhất</p>
+      </div>
+      <div style="position:relative">
+        <div ref="{{ railBestRef }}" onScroll="{{ scrollBest }}" style="{{ railBestStyle }}">
+          <sc-for list="{{ bestItems }}" as="p" hint-placeholder-count="6">
+            <div style="scroll-snap-align:start;min-width:0">
+              <sc-if value="{{ skel }}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-direction:column;gap:var(--zen-gap-xs)"><div style="aspect-ratio:1 / 1;border-radius:var(--zen-radius-lg);background:var(--zen-bg-subtle)"></div><div style="height:var(--zen-dm-12);width:90%;border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle)"></div></div></sc-if>
+              <sc-if value="{{ notSkel }}" hint-placeholder-val="{{ true }}"><dc-import name="DMXHubSCard" product="{{ p }}" ratio="1 / 1" on-open="{{ p.open }}" hint-size="100%,260px"></dc-import></sc-if>
+            </div>
+          </sc-for>
+        </div>
+        <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ false }}">
+          <button onClick="{{ bestPrev }}" aria-label="Trước" style="position:absolute;top:30%;left:calc(-1 * var(--zen-pad-md));width:var(--zen-dm-44);height:var(--zen-dm-44);border:0;border-radius:var(--zen-radius-pill);background:var(--zen-bg);box-shadow:var(--zen-shadow-secondary);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronLeftLine" size="20" hint-size="20px,20px"></x-import></button>
+          <button onClick="{{ bestNext }}" aria-label="Tiếp" style="position:absolute;top:30%;right:calc(-1 * var(--zen-pad-md));width:var(--zen-dm-44);height:var(--zen-dm-44);border:0;border-radius:var(--zen-radius-pill);background:var(--zen-bg);box-shadow:var(--zen-shadow-secondary);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--zen-fg)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRightLine" size="20" hint-size="20px,20px"></x-import></button>
+        </sc-if>
+      </div>
+      <div role="presentation" style="align-self:center;width:var(--zen-dm-64);height:var(--zen-dm-4);border-radius:var(--zen-radius-pill);background:var(--zen-bg-subtle);overflow:hidden"><div style="height:100%;border-radius:var(--zen-radius-pill);background:var(--zen-fg);{{ progBest }}"></div></div>
+    </section>
+
+    <section data-id="hub-s9-brands" style="display:flex;flex-direction:column;gap:var(--zen-gap-md)">
+      <h2 class="zen-subheading" style="margin:0;text-align:center">Thương hiệu phụ kiện</h2>
+      <div data-id="listing-brand-filter-row" style="display:grid;grid-template-columns:{{ brandCols }};gap:var(--zen-gap-xs)">
+        <sc-for list="{{ brands }}" as="br" hint-placeholder-count="8">
+          <button onClick="{{ br.go }}" class="zen-body-small" style="height:var(--zen-dm-48);border:0;border-radius:var(--zen-radius-base);background:var(--zen-bg-alt);color:var(--zen-fg);font-weight:var(--zen-weight-bold);cursor:pointer;font-family:inherit" style-hover="background:var(--zen-bg-subtle)">{{ br.name }}</button>
+        </sc-for>
+      </div>
+    </section>
+
+    <section data-id="hub-s10-trust" style="display:flex;flex-direction:column;gap:var(--zen-gap-md)">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-2xs)">
+        <h2 class="zen-subheading" style="margin:0;text-align:center">Dịch vụ &amp; cam kết</h2>
+        <span class="zen-caption" style="color:var(--zen-fg-light)">Nội dung minh hoạ</span>
+      </div>
+      <div style="display:grid;grid-template-columns:{{ trustCols }};gap:var(--zen-gap-xs)">
+        <sc-for list="{{ trust }}" as="t" hint-placeholder-count="4">
+          <div data-id="trust-badge" style="display:flex;align-items:flex-start;gap:var(--zen-gap-xs);padding:var(--zen-pad-sm);border-radius:var(--zen-radius-base);background:var(--zen-bg-alt)">
+            <span style="display:inline-flex;flex:none;color:var(--zen-fg-accent)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ t.icon }}" size="20" hint-size="20px,20px"></x-import></span>
+            <div style="display:flex;flex-direction:column;gap:var(--zen-gap-3xs);min-width:0"><span class="zen-body-small" style="font-weight:var(--zen-weight-bold)">{{ t.title }}</span><span class="zen-caption" style="color:var(--zen-fg-base)">{{ t.desc }}</span></div>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <section data-id="hub-s11-cross" style="display:flex;flex-direction:column;gap:var(--zen-gap-md)">
+      <h2 class="zen-subheading" style="margin:0;text-align:center">Có thể bạn tìm</h2>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:var(--zen-gap-xs)">
+        <sc-for list="{{ cross }}" as="c" hint-placeholder-count="4">
+          <button onClick="{{ c.go }}" class="zen-body-small" style="display:inline-flex;align-items:center;gap:var(--zen-gap-2xs);height:var(--zen-dm-44);padding:0 var(--zen-pad-md);border:0;border-radius:var(--zen-radius-pill);background:var(--zen-bg-alt);color:var(--zen-fg);font-weight:var(--zen-weight-medium);cursor:pointer;font-family:inherit" style-hover="background:var(--zen-bg-subtle)">{{ c.label }}<x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconArrowUpRightLine" size="16" hint-size="16px,16px"></x-import></button>
+        </sc-for>
+      </div>
+    </section>
+
+    <section data-id="hub-s12-faq" style="display:flex;flex-direction:column;gap:var(--zen-gap-md);width:100%;max-width:800px;margin:0 auto">
+      <h2 class="zen-subheading" style="margin:0;text-align:center">Mua phụ kiện ở {{ B.name }}</h2>
+      <p class="zen-body-small" style="margin:0;color:var(--zen-fg-base);line-height:20px;text-align:center;text-wrap:pretty">Phụ kiện của nhiều hãng — Ugreen, Anker, Baseus, TORRAS, JBL, Logitech… Chọn theo thiết bị để thấy món vừa máy, hoặc theo nhu cầu để so nhiều loại cùng lúc.</p>
+      <div data-id="hub-s-faq" style="display:flex;flex-direction:column">
+        <sc-for list="{{ faq }}" as="f" hint-placeholder-count="4">
+          <div style="border-bottom:1px solid var(--zen-border-pale)">
+            <button onClick="{{ f.toggle }}" aria-expanded="{{ f.open }}" class="zen-body-small" style="display:flex;align-items:center;justify-content:space-between;gap:var(--zen-gap-sm);width:100%;min-height:var(--zen-dm-48);padding:var(--zen-pad-xs) 0;border:0;background:transparent;color:var(--zen-fg);font-weight:var(--zen-weight-bold);text-align:left;cursor:pointer;font-family:inherit"><span>{{ f.q }}</span><span style="display:inline-flex;flex:none;transform:{{ f.rot }};transition:transform .15s"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronDownLine" size="18" hint-size="18px,18px"></x-import></span></button>
+            <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}"><p class="zen-body-small" style="margin:0 0 var(--zen-pad-sm);color:var(--zen-fg-base);line-height:20px">{{ f.a }}</p></sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+  </div>
+  <div aria-hidden="true" style="height:var(--zen-gap-xs);margin-top:{{ secGap }};background:var(--zen-bg-alt)"></div>
+
+  <sc-if value="{{ searchOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeSearch }}" style="position:fixed;inset:0;z-index:110;background:var(--zen-bg-scrim)"></div>
+  </sc-if>
+
+  <sc-if value="{{ dirOpen }}" hint-placeholder-val="{{ false }}">
+    <div data-id="hub-s-directory-sheet" style="position:fixed;inset:0;z-index:320">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.BottomSheet" open="{{ true }}" title="Danh mục Phụ kiện" description="40 loại · 8 nhóm" on-close="{{ closeDir }}" hint-size="100%,100%">
+        <div data-id="CategoryDirectory" style="display:grid;grid-template-columns:minmax(0,132px) minmax(0,1fr);gap:var(--zen-gap-sm);min-height:60vh">
+          <div style="display:flex;flex-direction:column;gap:var(--zen-gap-3xs)">
+            <sc-for list="{{ dirGroups }}" as="g" hint-placeholder-count="8">
+              <button onClick="{{ g.pick }}" aria-current="{{ g.cur }}" class="zen-caption" style="{{ g.style }}"><sc-if value="{{ g.img }}" hint-placeholder-val="{{ false }}"><img src="{{ g.img }}" alt="" loading="lazy" style="width:var(--zen-dm-28);height:var(--zen-dm-28);object-fit:contain;flex:none"></sc-if><span>{{ g.name }}</span></button>
+            </sc-for>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:var(--zen-gap-sm);min-width:0">
+            <button onClick="{{ dirSeeGroup }}" class="zen-body-small" style="display:flex;align-items:center;justify-content:space-between;min-height:var(--zen-dm-44);padding:0;border:0;background:transparent;color:var(--zen-fg);font-weight:var(--zen-weight-bold);cursor:pointer;font-family:inherit;text-align:left"><span>{{ dirActiveName }}</span><span class="zen-caption" style="display:inline-flex;align-items:center;color:var(--zen-fg-link)">Xem tất cả<x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="IconChevronRightLine" size="14" hint-size="14px,14px"></x-import></span></button>
+            <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--zen-gap-xs)">
+              <sc-for list="{{ dirLeaves }}" as="l" hint-placeholder-count="6">
+                <button data-id="directory-leaf" onClick="{{ l.go }}" aria-label="{{ l.aria }}" style="display:flex;flex-direction:column;align-items:center;gap:var(--zen-gap-2xs);padding:var(--zen-pad-xs) var(--zen-pad-2xs);border:0;border-radius:var(--zen-radius-base);background:transparent;cursor:pointer;color:var(--zen-fg);font-family:inherit" style-hover="background:var(--zen-bg-alt)">
+                  <span style="width:var(--zen-dm-48);height:var(--zen-dm-48);border-radius:var(--zen-radius-base);background:var(--zen-bg-alt);display:flex;align-items:center;justify-content:center;overflow:hidden"><sc-if value="{{ l.img }}" hint-placeholder-val="{{ false }}"><img src="{{ l.img }}" alt="" loading="lazy" style="width:80%;height:80%;object-fit:contain"></sc-if></span>
+                  <span class="zen-caption" style="text-align:center;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical">{{ l.name }}</span>
+                  <sc-if value="{{ l.off }}" hint-placeholder-val="{{ false }}"><span class="zen-caption" style="text-align:center;color:var(--zen-fg-light)">Tạm hết ở TP.HCM</span></sc-if>
+                </button>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+      </x-import>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ setOpen }}" hint-placeholder-val="{{ false }}">
+    <div data-id="hub-s-set-sheet" style="position:fixed;inset:0;z-index:320">
+      <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.BottomSheet" open="{{ true }}" title="{{ setTitle }}" description="{{ setLine }}" on-close="{{ closeSet }}" actions="{{ setActions }}" hint-size="100%,100%">
+        <div style="display:flex;flex-direction:column">
+          <sc-for list="{{ setItems }}" as="it" hint-placeholder-count="3">
+            <div style="display:flex;align-items:center;gap:var(--zen-gap-sm);padding:var(--zen-pad-sm) 0;border-bottom:1px solid var(--zen-border-pale)">
+              <span style="width:var(--zen-dm-56);height:var(--zen-dm-56);flex:none;border-radius:var(--zen-radius-base);background:var(--zen-bg-alt);display:flex;align-items:center;justify-content:center;color:var(--zen-fg-light)"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ it.icon }}" size="24" hint-size="24px,24px"></x-import></span>
+              <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:var(--zen-gap-3xs)"><span class="zen-body-small" style="line-height:20px">{{ it.name }}</span><span class="zen-body-small" style="font-weight:var(--zen-weight-bold)">{{ it.priceText }}</span></div>
+              <button onClick="{{ it.add }}" aria-label="Thêm {{ it.name }} vào giỏ" class="zen-caption" style="flex:none;display:inline-flex;align-items:center;gap:var(--zen-gap-2xs);height:var(--zen-dm-44);padding:0 var(--zen-pad-sm);border:0;border-radius:var(--zen-radius-pill);background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent);font-weight:var(--zen-weight-bold);cursor:pointer;font-family:inherit"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Icon" name="{{ it.addIcon }}" size="16" hint-size="16px,16px"></x-import>{{ it.addLabel }}</button>
+            </div>
+          </sc-for>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:var(--zen-pad-sm) 0"><span class="zen-body-small" style="color:var(--zen-fg-base)">Tổng 3 món</span><span class="zen-body-extra" style="font-weight:var(--zen-weight-bold)">{{ setTotal }}</span></div>
+        </div>
+      </x-import>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ hasToast }}" hint-placeholder-val="{{ false }}">
+    <div role="status" class="zen-body-small" style="position:fixed;left:50%;bottom:var(--zen-dm-160);transform:translateX(-50%);z-index:700;max-width:calc(100% - 32px);padding:var(--zen-pad-sm) var(--zen-pad-md);border-radius:var(--zen-radius-base);background:var(--zen-bg-solid);color:var(--zen-fg-inverse)">{{ toast }}</div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;app&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;App&quot;},&quot;guest&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Khách mới&quot;,&quot;Khách quay lại&quot;],&quot;default&quot;:&quot;Khách mới&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Demo state&quot;},&quot;demoState&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Mặc định&quot;,&quot;Ô tìm vừa mở&quot;,&quot;Đang gõ \&quot;sạc iphone\&quot;&quot;,&quot;Sheet danh mục&quot;,&quot;Sheet \&quot;Xem cả set\&quot;&quot;,&quot;Skeleton&quot;],&quot;default&quot;:&quot;Mặc định&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Demo state&quot;}}">
+const IC = { bv: 'IconShieldLine', sac: 'IconZapLine', at: 'IconHeadphonesLine', lv: 'IconBriefcaseLine', lt: 'IconDatabase01Line', kn: 'IconWifiLine', gm: 'IconMonitor01Line', qc: 'IconVideoRecorderLine', tv: 'IconMonitor01Line', pk: 'IconPackageLine' };
+const CDN = 'https://cdn.tgdd.vn/content/', CDN2 = 'https://cdnv2.tgdd.vn/mwg-static/dmx/Common/';
+const DEVICES = [
+  { id: 'iphone-ipad', name: 'iPhone, iPad', short: 'iPhone, iPad', icon: 'IconPhoneLine' },
+  { id: 'android', name: 'Điện thoại, tablet Android', short: 'Điện thoại Android', icon: 'IconPhoneSolid' },
+  { id: 'laptop-pc', name: 'Laptop, PC', short: 'Laptop, PC', icon: 'IconBriefcaseLine' },
+  { id: 'tivi-dien-may', name: 'Tivi & điện máy', short: 'Tivi & điện máy', icon: 'IconMonitor01Line' },
+  { id: 'oto-xe-may', name: 'Ô tô, xe máy', short: 'Ô tô, xe máy', icon: 'IconCar01Line' },
+];
+const L = (name, slug, img, off) => ({ name, slug, img: img.startsWith('http') ? img : CDN + img, off: !!off });
+const GROUPS = [
+  { id: 'bao-ve-may', name: 'Bảo vệ máy', size: 'L', benefit: 'Rơi không lo, xước không sợ', img: CDN + 'op-lung-dien-thoai-100x100-2.png', chips: [0, 1, 2], leaves: [
+    L('Ốp lưng điện thoại', 'op-lung-flipcover', 'op-lung-dien-thoai-100x100-2.png'), L('Miếng dán màn hình', 'mieng-dan-man-hinh', 'dan-man-hinh-60x60-1.png'), L('Balo, túi chống sốc', 'tui-chong-soc', 'balo-100x100-2.png', true),
+    L('Ốp lưng máy tính bảng', 'op-lung-may-tinh-bang', CDN2 + 'b2/6e/b26e5ff8d83a48f7ed2fa52f66da3400.png'), L('Túi đựng phụ kiện', 'tui-dung-phu-kien', CDN2 + '91/6b/916b9a9b6d3d38b6a1e87c6ee2f65ead.png'),
+    L('Miếng dán camera', 'mieng-dan-camera', CDN2 + '00/3f/003fba0866fff66b7a5550cf3f2f817b.png'), L('Dây đeo điện thoại', 'phu-kien-op-lung', CDN2 + 'ea/a7/eaa7240f2f10d9e3f7b63ea0e8eaaef4.png'), L('Túi AirPods, AirTag', 'tui-dung-airpods', CDN2 + 'b9/4d/b94d16edaa7564da20d044ae845ca89f.png')] },
+  { id: 'sac-pin', name: 'Sạc, pin', size: 'S', benefit: 'Đầy pin nhanh, đi cả ngày', img: CDN + 'cap-sac-100x100-3.png', chips: [0, 1, 2], leaves: [
+    L('Sạc, cáp', 'sac-cap', 'cap-sac-100x100-3.png'), L('Sạc dự phòng', 'sac-dtdd', 'sac-du-phong-100x100-1.png'), L('Pin tiểu', 'pin', CDN2 + '44/71/44713c58c333347da9369b0894e60a78.png', true)] },
+  { id: 'am-thanh', name: 'Âm thanh', size: 'S', benefit: 'Nghe rõ từng nốt, gọi rõ từng câu', img: CDN + 'tai-nghe-100x100-2.png', chips: [0, 1, 2], leaves: [
+    L('Tai nghe', 'tai-nghe', 'tai-nghe-100x100-2.png'), L('Loa', 'loa-ldp', 'icon-loa-100x100-100x100-1.png'), L('Micro', 'micro-cac-loai', 'icon-micro-100x100-1.png')] },
+  { id: 'lam-viec-hoc-tap', name: 'Làm việc, học tập', size: 'W', benefit: 'Bàn gọn, làm nhanh hơn', img: CDN + 'chuot-may-tinh-100x100-1.png', chips: [0, 1, 5], leaves: [
+    L('Chuột', 'chuot-may-tinh', 'chuot-may-tinh-100x100-1.png'), L('Bàn phím', 'ban-phim', 'ban-phim-100x100-2.png'), L('Phần mềm', 'phan-mem', 'phan-mem-100x100-1.png'),
+    L('Máy in', 'may-in', CDN2 + '7b/39/7b39ae0e4b2fc533aef14c8948378fd8.png'), L('Lót chuột, phủ phím', 'mieng-lot-chuot', CDN2 + '4d/d3/4dd3200bf2236af67ce9f0197180e740.png'),
+    L('Giá đỡ điện thoại, laptop', 'gia-do-dien-thoai', CDN2 + 'e0/cf/e0cf57dc88f362bba7e7ad41b74f1bff.png'), L('Giá treo màn hình', 'gia-treo-man-hinh', CDN2 + '79/d2/79d2c6dbcae5543dd379e126ed69afb7.png'),
+    L('Máy chiếu', 'may-chieu', CDN2 + 'a7/01/a70134864d52a3d54cf8e5fc57e0fded.png'), L('Bảng vẽ, bút tablet', 'bang-ve-dien-tu', CDN2 + '38/79/3879daabb96fa5705afb3f37e04fa571.png'), L('Ổn áp, bộ lưu điện', 'gia-dung/on-ap', 'on-ap-36x36-54x54.png')] },
+  { id: 'luu-tru', name: 'Lưu trữ', size: 'S', benefit: 'Ảnh, tài liệu luôn đủ chỗ', img: CDN + 'usb-100x100-2.png', chips: [0, 1, 2], leaves: [
+    L('USB', 'usb', 'usb-100x100-2.png'), L('Ổ cứng di động', 'o-cung-di-dong', 'o-cung-100x100-2.png'), L('Thẻ nhớ', 'the-nho', 'the-nho-100x100-1.png')] },
+  { id: 'ket-noi-mang', name: 'Kết nối, mạng', size: 'S', benefit: 'Wifi khỏe, cắm là chạy', img: CDN + 'thiet-bi-mang-100x100-1.png', chips: [0, 1, 2], leaves: [
+    L('Thiết bị mạng', 'thiet-bi-mang', 'thiet-bi-mang-100x100-1.png'), L('Hub, cáp chuyển đổi', 'hub-chuyen-doi', CDN2 + '3d/75/3d75f16329f15b8070cf437568b024a9.png'), L('Cáp HDMI, cáp tivi', 'cap-hdmi-cap-tivi', '131-48x48.png')] },
+  { id: 'gaming', name: 'Gaming', size: 'S', benefit: 'Phản hồi nhanh, chơi bền tay', img: CDN2 + '74/62/74629cfb0ad73cd1cdf431141f8f5554.png', chips: [0, 1, 3], leaves: [
+    L('Chuột gaming', 'chuot-may-tinh?chip=gaming', CDN2 + 'bd/77/bd77c956cb0fb8c54e5fb8a56b7a9fd7.png'), L('Bàn phím gaming', 'ban-phim?chip=gaming', CDN2 + 'c5/49/c549e4a73163370a46b8592626ae8947.png'),
+    L('Tai nghe gaming', 'tai-nghe?chip=gaming', CDN2 + '04/8c/048cbe51a35f57c6563581b69d7ed5d3.png'), L('Tay cầm chơi game', 'may-choi-game-cam-tay-tay-cam-choi-game', CDN2 + '74/62/74629cfb0ad73cd1cdf431141f8f5554.png'),
+    L('Ghế gaming, công thái học', 'ghe-gaming-ghe-cong-thai-hoc', CDN2 + '3c/42/3c42ec0a30c632a7764cd0609bf4e842.png'), L('Quạt tản nhiệt', 'phu-kien-choi-game', CDN2 + '74/69/7469f2da38077be557a3476a02fe76cd.png')] },
+  { id: 'quay-chup-livestream', name: 'Quay chụp, livestream', size: 'S', benefit: 'Khung hình vững, lên sóng tự tin', img: CDN2 + '8e/e1/8ee1d78fda233f33fe5cde2a35823924.png', chips: [0, 1, 2], leaves: [
+    L('Camera hành trình, flycam', 'camera-hanh-trinh-hanh-dong', CDN2 + 'f7/45/f7453878436f6b81f3918829c11dff5e.png'), L('Gimbal, gậy, ống kính', 'gay-tu-suong', CDN2 + '8e/e1/8ee1d78fda233f33fe5cde2a35823924.png'),
+    L('Đèn livestream', 'den-thong-minh', CDN2 + '66/02/660287f2d32d05ca2199d67e82f97357.png'), L('Micro', 'micro-cac-loai', 'icon-micro-100x100-1.png')] },
+];
+const AREA = ['L', 'a', 'b', 'W', 'c', 'd', 'e', 'f'];
+const P = (id, name, price, orig, pct, sold, icon, isNew) => ({ id, name, price, orig, pct, sold, icon, isNew: !!isNew });
+const NEW = [
+  P('n1', 'Ốp lưng Magnetic iPhone 18 Pro Max TPU PC TORRAS Q3 AIR', 1716000, 1950000, 12, null, IC.bv, 1),
+  P('n2', 'Miếng Dán Kính Cường Lực iPhone 17 Pro/18 Pro AR HD Tràn Viền TORRAS', 350000, 410000, 14, null, IC.bv, 1),
+  P('n3', 'Sạc nhanh Type-C 20W TORRAS ICENANO Kèm Cáp Type C 1.2m', 530000, 590000, 10, null, IC.sac, 1),
+  P('n4', 'Adapter sạc Apple USB-C 20W', 540000, null, null, null, IC.sac, 1),
+];
+const DEAL = [
+  P('d1', 'Sạc nhanh 2 cổng Type-C QC3.0 PD 30W Ugreen X516', 190000, 350000, 45, '6,6k', IC.sac),
+  P('d2', 'Tai nghe Bluetooth True Wireless Aukey EP-M3A', 160000, 490000, 67, '184', IC.at),
+  P('d3', 'Pin sạc dự phòng Polymer 10000mAh Type C 10.5W Golf G80-C', 180000, 390000, 53, '501', IC.sac),
+  P('d4', 'Bàn Phím Cơ Bluetooth EDRA ThunderBird TGK375WHE', 895000, 1500000, 40, '92', IC.lv),
+  P('d5', 'Loa Bluetooth Xiaomi Sound Play', 1590000, 1990000, 20, '398', IC.at),
+  P('d6', 'Pin sạc dự phòng Polymer 10000mAh Type C PD QC 3.0 15W Aukey PB-Y46', 305000, 500000, 39, '98', IC.sac),
+];
+const BEST = [
+  P('b1', 'Cáp sạc nhanh và truyền dữ liệu 27W 1m AVA+ L2206', 170000, null, null, '197,7k', IC.sac),
+  P('b2', 'Tai nghe TWS AVA+ Buds Life Air 2 Pro', 370000, 490000, 24, '139,8k', IC.at),
+  P('b3', 'Sạc nhanh Xmobile DS230', 250000, 290000, 13, '82,4k', IC.sac),
+  P('b4', 'Tai nghe TWS OPPO ENCO Buds 3 Pro ETEK1', 870000, 970000, 10, '58,5k', IC.at),
+  P('b5', 'Cáp sạc nhanh và truyền dữ liệu 1m Baseus Glimmer CB000025', 150000, 250000, 40, '51,8k', IC.sac),
+  P('b6', 'Baseus Comet Pro 30W E0027Y kèm Cáp Lightning và Type C', 850000, 1090000, 22, '38,3k', IC.sac),
+];
+const SETS = [
+  { id: 'phong-khach-bong-da', title: 'Phòng khách xem bóng đá', line: 'Treo gọn, cắm đủ, điều khiển trong tầm tay', icon: IC.tv, items: [
+    P('s1', 'Khung treo Tivi 60-85 inch Cố định Camel CMT80', 270000, null, null, null, IC.tv), P('s2', 'Ổ cắm điện Comet 3 lỗ 2 USB 3m CES5303 2500W', 220000, null, null, null, IC.sac), P('s3', 'Điều khiển Tivi LCD-LED LG COSANO RM-LG01 Đen', 70000, null, null, null, IC.pk)] },
+  { id: 'goc-hoc-tap', title: 'Góc học tập, làm việc', line: 'Chuột êm, phím êm, mang đi gọn', icon: IC.lv, items: [
+    P('s4', 'Chuột Bluetooth Silent Logitech Signature M650', 645000, null, null, null, IC.lv), P('s5', 'Bàn Phím Bluetooth Logitech Wave Keys Ergonomic', 1210000, null, null, null, IC.lv), P('s6', 'Balo Laptop 16 inch Togo TGB09', 379000, null, null, null, IC.bv)] },
+  { id: 'di-xa', title: 'Đi xa không lo hết pin', line: 'Sạc nhanh, pin dự phòng, nghe nhạc cả chặng', icon: 'IconCar01Line', items: [
+    P('s7', 'Xmobile 30W JP313 kèm Cáp Lightning và Type C', 690000, null, null, null, IC.sac), P('s8', 'Sạc nhanh Anker Zolo A2698', 270000, null, null, null, IC.sac), P('s9', 'Tai nghe TWS Xiaomi Redmi Buds 8 Lite', 700000, null, null, null, IC.at)] },
+];
+const EXTRA = [P('x1', 'Cáp sạc nhanh và truyền dữ liệu 1m Apple', 540000, null, null, null, IC.sac)];
+const ZERO = ['Ốp iPhone 18 Pro Max', 'Kính cường lực iPhone 17 Pro', 'Sạc nhanh 20W', 'Sạc dự phòng 10000mAh', 'Tai nghe Bluetooth', 'Khung treo tivi 55 inch', 'Chuột không dây', 'Cáp HDMI'];
+const BRANDS = ['Ugreen', 'Anker', 'Baseus', 'TORRAS', 'Xmobile', 'AVA+', 'JBL', 'Logitech'];
+const TRUST = [
+  { icon: 'IconPackageLine', title: 'Giao hàng tận nơi', desc: 'Theo dõi đơn trên ứng dụng' },
+  { icon: 'IconRefreshCw01Line', title: 'Đổi trả dễ dàng', desc: 'Theo chính sách của ' + window.dmxBrand.short },
+  { icon: 'IconShieldTickLine', title: 'Hàng chính hãng', desc: 'Có hoá đơn, bảo hành' },
+  { icon: 'IconCreditCardLine', title: 'Trả khi nhận hàng', desc: 'Hoặc thanh toán online' },
+];
+const CROSS = ['Đồng hồ', 'Camera giám sát', 'Quạt mini', 'Đèn năng lượng mặt trời'];
+const FAQ = [
+  ['Làm sao biết phụ kiện vừa máy của tôi?', 'Chọn thiết bị ở đầu trang, rồi chọn đời máy hoặc cỡ màn hình. Danh sách chỉ hiện món tương thích.'],
+  ['Sạc nhanh có làm hại pin không?', 'Sạc đạt chuẩn PD hoặc QC tự điều chỉnh công suất theo máy. Nên dùng cáp đúng chuẩn đi kèm.'],
+  ['Phụ kiện có được đổi trả không?', 'Có, theo chính sách đổi trả hiện hành của ' + window.dmxBrand.name + ' (nội dung minh hoạ).'],
+  ['Mua theo set có rẻ hơn mua lẻ?', 'Tổng set là tổng giá lẻ hiện tại. Ưu đãi (nếu có) hiện ở giỏ hàng.'],
+];
+const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+const fmt = (n) => Number(n).toLocaleString('vi-VN') + 'đ';
+const STATES = ['Mặc định', 'Ô tìm vừa mở', 'Đang gõ "sạc iphone"', 'Sheet danh mục', 'Sheet "Xem cả set"', 'Skeleton'];
+
+class Component extends DCLogic {
+  state = { q: '', searchOpen: false, scopeOn: true, dirOpen: false, dirGroup: 0, setId: null, added: {}, sticky: false, cur: null, prog: {}, now: Date.now(), faqOpen: -1, toast: null, w: typeof window !== 'undefined' ? window.innerWidth : 375 };
+  devRef = React.createRef(); newRef = React.createRef(); bentoRef = React.createRef(); dealRef = React.createRef(); setRef = React.createRef(); bestRef = React.createRef();
+  rails = { new: React.createRef(), deal: React.createRef(), set: React.createRef(), best: React.createRef() };
+  seen = {};
+  track(name, payload) { const e = { event: name, variant: 'S', ...(payload || {}) }; console.log('[track]', name, e); (window.dataLayer = window.dataLayer || []).push(e); }
+  go(h) { const a = this.props.app; if (a && a.go) a.go(h); else location.hash = h; }
+  toSearch(q) { this.go('#/search?q=' + encodeURIComponent(q)); }
+  isDesk() { const a = this.props.app; return a ? !!a.isDesktop : this.state.w >= 1024; }
+  showToast(t) { clearTimeout(this._tt); this.setState({ toast: t }); this._tt = setTimeout(() => this.setState({ toast: null }), 2200); }
+  measure(k) { const el = this.rails[k].current; if (!el) return; const w = el.scrollWidth ? Math.min(1, el.clientWidth / el.scrollWidth) : 1, l = el.scrollWidth ? el.scrollLeft / el.scrollWidth : 0;
+    const p = this.state.prog[k]; if (!p || Math.abs(p[0] - w) > 0.005 || Math.abs(p[1] - l) > 0.005) this.setState((s) => ({ prog: { ...s.prog, [k]: [w, l] } })); }
+  applyDemo() {
+    const d = this.props.demoState || STATES[0];
+    if (d === this._lastDemo) return; this._lastDemo = d;
+    const base = { searchOpen: false, q: '', dirOpen: false, setId: null };
+    if (d === STATES[1]) this.setState({ ...base, searchOpen: true });
+    else if (d === STATES[2]) this.setState({ ...base, searchOpen: true, q: 'sạc iphone' });
+    else if (d === STATES[3]) this.setState({ ...base, dirOpen: true, dirGroup: 1 });
+    else if (d === STATES[4]) this.setState({ ...base, setId: SETS[0].id });
+    else this.setState(base);
+  }
+  componentDidMount() {
+    this.track('hub_view', { returning: this.returning() });
+    this.applyDemo();
+    this.onS = () => {
+      const d = this.devRef.current; const sticky = !!d && d.getBoundingClientRect().bottom < (parseFloat(getComputedStyle(d).getPropertyValue('--dmx-hdr-h')) || 56); /* 2026-10-22: header v2 cao 100 */
+      const secs = [['new', this.newRef], ['bento', this.bentoRef], ['deal', this.dealRef], ['set', this.setRef], ['best', this.bestRef]];
+      let cur = null; secs.forEach(([k, r]) => { if (r.current && r.current.getBoundingClientRect().top < 140) cur = k; });
+      if (sticky !== this.state.sticky || cur !== this.state.cur) this.setState({ sticky, cur });
+    };
+    this.onR = () => { this.setState({ w: window.innerWidth }); Object.keys(this.rails).forEach((k) => this.measure(k)); };
+    this.onK = (e) => { if (e.key === 'Escape') this.setState({ searchOpen: false, dirOpen: false, setId: null }); };
+    window.addEventListener('scroll', this.onS, { passive: true }); window.addEventListener('resize', this.onR); window.addEventListener('keydown', this.onK);
+    this._tick = setInterval(() => this.setState({ now: Date.now() }), 1000);
+    setTimeout(() => Object.keys(this.rails).forEach((k) => this.measure(k)), 300);
+    if (typeof IntersectionObserver !== 'undefined') {
+      this.io = new IntersectionObserver((ents) => ents.forEach((en) => { const id = en.target.getAttribute('data-id'); if (en.intersectionRatio >= 0.5 && !this.seen[id]) { this.seen[id] = 1; this.track('hub_editorial_view', { section_id: id }); } }), { threshold: [0.5] });
+      setTimeout(() => [this.newRef, this.dealRef, this.setRef, this.bestRef].forEach((r) => r.current && this.io.observe(r.current)), 400);
+    }
+  }
+  componentDidUpdate() { this.applyDemo(); }
+  componentWillUnmount() { window.removeEventListener('scroll', this.onS); window.removeEventListener('resize', this.onR); window.removeEventListener('keydown', this.onK); clearInterval(this._tick); clearTimeout(this._tt); this.io && this.io.disconnect(); }
+  returning() { return (this.props.guest || 'Khách mới') === 'Khách quay lại'; }
+  scrollTo(ref) { const el = ref.current; if (!el) return; window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(el).getPropertyValue('--dmx-hdr-h')) || 56) - 64 /* 2026-10-22: theo cao header (v2 = 100) */, behavior: 'smooth' }); }
+  leaf(g, l, surface) { this.track('hub_leaf_click', { surface, group_id: g.id, leaf_slug: l.slug }); this.setState({ dirOpen: false }); const D = this.props.app && this.props.app.D; if (D && D.CATE_MAP[l.slug]) { this.go('#/listing/' + l.slug); window.scrollTo(0, 0); } else this.toSearch(l.name); } // 2026-11-05: ngành có listing (Tai nghe…) → listing
+  openDir(i, from) { if (from === 'sticky') this.track('hub_sticky_directory_open'); this.setState({ dirOpen: true, dirGroup: i == null ? this.state.dirGroup : i, searchOpen: false }); }
+  prodOpen(section, p, i) { this.track('hub_editorial_click', { section_id: section, product_id: p.id, position: i + 1 }); if (section === 'deal') this.track('hub_deal_click', { product_id: p.id, position: i + 1 }); this.toSearch(p.name); }
+  renderVals() {
+    const s = this.state, desk = this.isDesk(), mob = !desk, returning = this.returning(), skel = (this.props.demoState || '') === 'Skeleton';
+    const rail = (k, colW) => mob
+      ? 'display:grid;grid-auto-flow:column;grid-auto-columns:' + colW + ';gap:var(--zen-gap-sm);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(-1 * var(--zen-pad-md));padding:0 var(--zen-pad-md);scroll-padding:0 var(--zen-pad-md)'
+      : null;
+    const prog = (k) => { const p = s.prog[k] || [0.5, 0]; return 'width:' + (p[0] * 100).toFixed(1) + '%;transform:translateX(' + (p[0] ? (p[1] / p[0] * 100).toFixed(1) : 0) + '%)'; };
+    const onScroll = (k) => () => this.measure(k);
+    const withOpen = (arr, sec) => arr.map((p, i) => ({ ...p, open: () => this.prodOpen(sec, p, i) }));
+    const devices = DEVICES.map((d, i) => ({ ...d, label: mob ? d.short : d.name, skel, real: !skel, go: () => { this.track('hub_device_select', { device_id: d.id, position: i + 1 }); this.setState({ searchOpen: false }); this.toSearch('Phụ kiện cho ' + d.name); } }));
+    // bento
+    const tileBase = 'position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:var(--zen-gap-sm);padding:var(--zen-pad-md);border-radius:var(--zen-radius-2xl);background:var(--zen-bg-alt);overflow:hidden;cursor:pointer;min-width:0;';
+    const bento = GROUPS.map((g, i) => {
+      const size = g.size, big = size !== 'S', hasChips = big || desk, recent = returning && g.id === 'bao-ve-may';
+      const imgSz = size === 'L' ? (desk ? 160 : 72) : size === 'W' ? (desk ? 96 : 56) : (desk ? 72 : 48);
+      const imgPos = size === 'L' ? (desk ? 'position:absolute;right:16px;bottom:16px;' : 'position:relative;order:1;align-self:center;') : 'position:absolute;right:12px;top:12px;';
+      return { id: g.id, name: g.name, benefit: g.benefit, img: g.img, skel, real: !skel, recent, hasChips,
+        role: hasChips ? 'group' : 'button', aria: hasChips ? g.name : g.name + ' — mở danh mục nhóm',
+        nameClass: size === 'L' && desk ? 'zen-heading-4' : desk ? 'zen-subheading' : 'zen-body-base',
+        textW: size === 'W' ? '60%' : size === 'L' ? '100%' : '72%', chipW: size === 'L' ? (desk ? '60%' : '100%') : '100%',
+        style: tileBase + 'grid-area:' + AREA[i] + ';' + (recent ? 'box-shadow:inset 0 0 0 2px var(--zen-border-accent);' : ''),
+        imgStyle: imgPos + 'width:' + imgSz + 'px;height:' + imgSz + 'px;object-fit:contain;pointer-events:none',
+        chips: g.chips.map((ci) => { const l = g.leaves[ci]; return { label: l.name, off: l.off, aria: l.name + (l.off ? ' — tạm hết ở TP.HCM' : ''), go: (e) => { e.stopPropagation(); this.leaf(g, l, 'bento_chip'); } }; }),
+        tap: () => { this.track('hub_bento_tile_click', { group_id: g.id, tile_size: size, position: i + 1 }); if (!hasChips) this.openDir(i); } };
+    });
+    // search
+    const qn = norm(s.q.trim()), typed = !!qn, toks = qn.split(/\s+/).filter((t) => t.length >= 2);
+    let typeHits = [], prodHits = [];
+    if (typed) {
+      const allLeaves = GROUPS.flatMap((g) => g.leaves.map((l) => ({ ...l, group: g.name, g })));
+      const allProds = [...NEW, ...DEAL, ...BEST, ...SETS.flatMap((x) => x.items), ...EXTRA];
+      const fix = /^sac( |$)|iphone/.test(qn) && /sac/.test(qn);
+      if (fix) { typeHits = [allLeaves.find((l) => l.slug === 'sac-cap'), allLeaves.find((l) => l.slug === 'sac-dtdd')]; prodHits = [NEW[3], NEW[2], EXTRA[0]]; }
+      else {
+        typeHits = allLeaves.filter((l) => toks.some((t) => t.length >= 3 && norm(l.name).includes(t))).slice(0, 3);
+        prodHits = allProds.filter((p) => toks.every((t) => norm(p.name).includes(t))).slice(0, 3);
+      }
+    }
+    const pickSug = (label, kind) => { this.track('hub_search_suggestion_click', { suggestion_type: kind, label }); this.setState({ searchOpen: false }); this.toSearch(label); };
+    // countdown
+    const end = new Date(s.now); end.setHours(24, 0, 0, 0); const left = Math.max(0, end - s.now), pad = (n) => String(n).padStart(2, '0');
+    // directory sheet
+    const dg = GROUPS[s.dirGroup] || GROUPS[0];
+    const dirGroups = GROUPS.map((g, i) => ({ name: g.name, img: g.img, cur: i === s.dirGroup ? 'true' : 'false', pick: () => this.setState({ dirGroup: i }),
+      style: 'display:flex;align-items:center;gap:var(--zen-gap-xs);min-height:var(--zen-dm-48);padding:var(--zen-pad-2xs) var(--zen-pad-xs);border:0;border-radius:var(--zen-radius-base);text-align:left;cursor:pointer;font-family:inherit;font-weight:var(--zen-weight-medium);color:var(--zen-fg);' + (i === s.dirGroup ? 'background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent)' : 'background:transparent') }));
+    // set sheet
+    const st = SETS.find((x) => x.id === s.setId);
+    const setAddAll = () => { st.items.forEach((it) => this.track('hub_set_add_to_cart', { set_id: st.id, product_id: it.id })); this.setState({ added: { ...s.added, ...Object.fromEntries(st.items.map((it) => [it.id, 1])) } }); this.showToast('Đã thêm 3 món vào giỏ (mô phỏng)'); };
+    const setActions = st ? React.createElement(ZENKaizDesignSystem_fbdf93.Button, { level: 'primary', size: 'large', fullWidth: true, onClick: setAddAll }, 'Thêm cả 3 vào giỏ · ' + fmt(st.items.reduce((a, b) => a + b.price, 0))) : null;
+    const anchorBase = 'flex:none;display:inline-flex;align-items:center;gap:var(--zen-gap-2xs);height:var(--zen-dm-40);padding:0 var(--zen-pad-md);border:0;border-radius:var(--zen-radius-pill);cursor:pointer;font-family:inherit;font-weight:var(--zen-weight-medium);white-space:nowrap;';
+    const anchors = [['dir', 'Danh mục'], ['new', 'Mới về', this.newRef], ['bento', 'Nhu cầu', this.bentoRef], ['deal', 'Deal', this.dealRef], ['set', 'Set đồ', this.setRef], ['best', 'Bán chạy', this.bestRef]]
+      .map(([k, label, ref]) => { const cur = k === s.cur, dir = k === 'dir'; return { label, isDir: dir, cur: cur ? 'true' : 'false',
+        style: anchorBase + (dir ? 'background:var(--zen-fg);color:var(--zen-fg-inverse)' : cur ? 'background:var(--zen-bg-accent-subtle);color:var(--zen-fg-accent)' : 'background:var(--zen-bg-alt);color:var(--zen-fg)'),
+        go: () => dir ? this.openDir(null, 'sticky') : this.scrollTo(ref) }; });
+    return { B: window.dmxBrand, /* 2026-11-25: lớp thương hiệu (brand.js) — template đọc {{ B.name }}… */
+      isMobile: mob, isDesktop: desk, skel, notSkel: !skel,
+      secGap: desk ? 'var(--zen-gap-giant)' : 'var(--zen-gap-xl)',
+      h1Class: desk ? 'zen-display-1' : 'zen-heading-1', h2Class: desk ? 'zen-heading-2' : 'zen-heading-4', subClass: desk ? 'zen-body-base' : 'zen-body-small', titlePad: desk ? 'var(--zen-pad-xl)' : '0',
+      // S0
+      q: s.q, scopeOn: s.scopeOn, searchOpen: s.searchOpen, zeroQuery: !typed, typed,
+      placeholder: s.scopeOn ? 'Tìm phụ kiện: ốp iPhone 18, khung treo tivi…' : 'Tìm trên toàn ' + window.dmxBrand.name,
+      searchRing: s.searchOpen ? 'inset 0 0 0 2px var(--zen-border-accent)' : 'none',
+      onQ: (e) => this.setState({ q: e.target.value, searchOpen: true }),
+      openSearch: () => { if (!s.searchOpen) this.track('hub_search_open'); this.setState({ searchOpen: true }); },
+      closeSearch: () => this.setState({ searchOpen: false, q: '' }),
+      onSearchKey: (e) => { if (e.key === 'Enter' && s.q.trim()) { this.setState({ searchOpen: false }); this.toSearch((s.scopeOn ? 'Phụ kiện ' : '') + s.q.trim()); } },
+      removeScope: () => this.setState({ scopeOn: false }),
+      zeroChips: ZERO.map((label) => ({ label, go: () => pickSug(label, 'zero_query') })),
+      typeHits: typeHits.map((l) => ({ name: l.name, group: l.group, img: l.img, go: () => { this.track('hub_search_suggestion_click', { suggestion_type: 'typed', kind: 'category', slug: l.slug }); this.setState({ searchOpen: false }); this.toSearch(l.name); } })),
+      prodHits: prodHits.map((p) => ({ name: p.name, price: fmt(p.price), icon: p.icon, go: () => pickSug(p.name, 'typed') })),
+      hasTypeHits: typeHits.length > 0, hasProdHits: prodHits.length > 0,
+      searchAll: () => { this.track('hub_search_suggestion_click', { suggestion_type: 'typed', kind: 'global' }); this.setState({ searchOpen: false }); this.toSearch(s.q.trim()); },
+      goHome: () => this.go('#/home'), goHomeLink: (e) => { e.preventDefault(); this.go('#/home'); },
+      showRecent: returning, recent: ['Ốp lưng điện thoại', 'Sạc, cáp'].map((label) => ({ label, go: () => this.toSearch(label) })),
+      // S2
+      devRef: this.devRef, devices, devCols: desk ? 'repeat(5,200px)' : 'repeat(5,minmax(0,1fr))', devGap: desk ? 'var(--zen-gap-md)' : 'var(--zen-gap-xs)',
+      devRatio: desk ? '10 / 7' : '1 / 1', devIcon: desk ? 56 : 28, devLabelClass: desk ? 'zen-body-base' : 'zen-caption',
+      // S3
+      heroCols: desk ? 'minmax(0,1fr) minmax(0,1fr)' : 'minmax(0,1.35fr) minmax(0,1fr)', heroH: desk ? '320px' : '200px', heroPad: desk ? 'var(--zen-pad-2xl) var(--zen-pad-2xl) var(--zen-pad-2xl) var(--zen-pad-4xl)' : 'var(--zen-pad-md)',
+      heroGap: desk ? 'var(--zen-gap-md)' : 'var(--zen-gap-xs)', heroTitleClass: desk ? 'zen-heading-2' : 'zen-subheading', heroSubClass: desk ? 'zen-body-extra' : 'zen-caption', heroBtnH: desk ? 'var(--zen-dm-48)' : 'var(--zen-dm-36)',
+      heroGo: () => { this.track('hub_banner_click', { slot: 'editorial', target: 'iphone-ipad', preset: 'iPhone 18 Pro Max' }); this.toSearch('Phụ kiện iPhone 18 Pro Max'); },
+      // S4
+      newRef: this.newRef, railNewRef: this.rails.new, scrollNew: onScroll('new'), progNew: prog('new'),
+      railNewStyle: rail('new', '200px') || 'display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--zen-gap-lg)', newItems: withOpen(NEW, 'hub-s4-new'),
+      // S5
+      bentoRef: this.bentoRef, bento,
+      bentoCols: desk ? 'repeat(4,minmax(0,1fr))' : 'repeat(2,minmax(0,1fr))',
+      bentoRows: desk ? '220px 220px 200px' : '128px 132px 150px 116px 116px',
+      bentoAreas: desk ? '"L L a b" "L L W W" "c d e f"' : '"L a" "L b" "W W" "c d" "e f"',
+      openDirAll: () => this.openDir(0),
+      // S6
+      dealRef: this.dealRef, railDealRef: this.rails.deal, scrollDeal: onScroll('deal'), progDeal: prog('deal'),
+      railDealStyle: rail('deal', '140px') || 'display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--zen-gap-md)', dealItems: withOpen(DEAL, 'deal'),
+      cdH: pad(Math.floor(left / 3600000)), cdM: pad(Math.floor(left / 60000) % 60), cdS: pad(Math.floor(left / 1000) % 60),
+      dealAll: () => { this.track('hub_deal_click', { target: 'view_all' }); this.toSearch('Deal phụ kiện'); },
+      // S7
+      setRef: this.setRef, railSetRef: this.rails.set, scrollSet: onScroll('set'), progSet: prog('set'),
+      railSetStyle: rail('set', '260px') || 'display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--zen-gap-lg)',
+      sets: SETS.map((x) => ({ ...x, totalText: fmt(x.items.reduce((a, b) => a + b.price, 0)), items: x.items.map((it) => ({ ...it, priceText: fmt(it.price) })),
+        open: () => { this.track('hub_set_open', { set_id: x.id }); this.setState({ setId: x.id }); } })),
+      // S8
+      bestRef: this.bestRef, railBestRef: this.rails.best, scrollBest: onScroll('best'), progBest: prog('best'), bestItems: withOpen(BEST, 'hub-s8-best'),
+      railBestStyle: rail('best', '140px') || 'display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 4 * var(--zen-gap-md)) / 5);gap:var(--zen-gap-md);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none',
+      bestPrev: () => { const el = this.rails.best.current; el && el.scrollBy({ left: -el.clientWidth, behavior: 'smooth' }); },
+      bestNext: () => { const el = this.rails.best.current; el && el.scrollBy({ left: el.clientWidth, behavior: 'smooth' }); },
+      // S9–S12
+      brandCols: desk ? 'repeat(8,minmax(0,1fr))' : 'repeat(4,minmax(0,1fr))', brands: BRANDS.map((name) => ({ name, go: () => this.toSearch('Phụ kiện ' + name) })),
+      trustCols: desk ? 'repeat(4,minmax(0,1fr))' : 'repeat(2,minmax(0,1fr))', trust: TRUST,
+      cross: CROSS.map((label) => ({ label, go: () => this.toSearch(label) })),
+      faq: FAQ.map(([q, a], i) => ({ q, a, open: s.faqOpen === i, rot: s.faqOpen === i ? 'rotate(180deg)' : 'none', toggle: () => this.setState({ faqOpen: s.faqOpen === i ? -1 : i }) })),
+      // sticky + sheets
+      stickyOn: s.sticky, anchors,
+      dirOpen: s.dirOpen, closeDir: () => this.setState({ dirOpen: false }), dirGroups, dirActiveName: dg.name,
+      dirLeaves: dg.leaves.map((l) => ({ ...l, aria: l.name + (l.off ? ' — tạm hết ở TP.HCM' : ''), go: () => this.leaf(dg, l, 'sheet') })),
+      dirSeeGroup: () => { this.setState({ dirOpen: false }); this.toSearch(dg.name); },
+      setOpen: !!st, closeSet: () => this.setState({ setId: null }), setTitle: st ? st.title : '', setLine: st ? st.line : '', setActions,
+      setTotal: st ? fmt(st.items.reduce((a, b) => a + b.price, 0)) : '',
+      setItems: st ? st.items.map((it) => { const done = !!s.added[it.id]; return { ...it, priceText: fmt(it.price), addLabel: done ? 'Đã thêm' : 'Thêm vào giỏ', addIcon: done ? 'IconCheckLine' : 'IconPlusLine',
+        add: () => { if (done) return; this.track('hub_set_add_to_cart', { set_id: st.id, product_id: it.id }); this.setState({ added: { ...s.added, [it.id]: 1 } }); this.showToast('Đã thêm vào giỏ (mô phỏng)'); } }; }) : [],
+      hasToast: !!s.toast, toast: s.toast,
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,2644 @@
+{
+ "slug": "thiet-bi-mang",
+ "name": "Thiết bị mạng",
+ "cate_id": "35",
+ "filters": [
+  {
+   "filterId": 1,
+   "filterTypeId": 6,
+   "sortName": "FEATURED_PRODUCTS",
+   "url": ""
+  }
+ ],
+ "url": "https://www.thegioididong.com/thiet-bi-mang",
+ "total_on_site": 109,
+ "crawled_at": "2026-11-25 16:14",
+ "source": "THẬT — crawl www.thegioididong.com (giá TP.HCM)",
+ "products": [
+  {
+   "rank": 1,
+   "code": "0162351000121",
+   "model_id": "196289",
+   "cms_id": "342374",
+   "name": "Router Wifi Chuẩn Wifi 6 AX1500 TP-Link Archer AX12",
+   "model_name": "Router Wifi Chuẩn Wifi 6 AX1500 TP-Link Archer AX12",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-wifi-6-ax1500-tp-link-archer-ax12",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000121-thumb530-20261116-b4fcc245.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 900000,
+   "original": 1100000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 60 user",
+    "Phủ sóng: 10 m",
+    "Tốc độ tối đa: 1201 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 900000,
+     "original": 1100000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 518,
+     "scenario": 4,
+     "price": 850000,
+     "original": 1100000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 549,
+   "sold": "Đã bán 548",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 2,
+   "code": "0162351000103",
+   "model_id": "196271",
+   "cms_id": "327913",
+   "name": "Router Wifi Chuẩn Wifi 6 Asus RT-AX52",
+   "model_name": "Router Wifi Chuẩn Wifi 6 Asus RT-AX52",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-wifi-6-asus-rt-ax52",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000103-thumb530-20261116-82aefb59.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1165000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 30 user",
+    "Phủ sóng: 15 - 20 m",
+    "Tốc độ tối đa: 1201 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1165000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 521,
+   "sold": "Đã bán 520",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 3,
+   "code": "0162351000115",
+   "model_id": "196283",
+   "cms_id": "340249",
+   "name": "Router Wifi Chuẩn AC1200 D-Link DIR-825M",
+   "model_name": "Router Wifi Chuẩn AC1200 D-Link DIR-825M",
+   "variant": null,
+   "brand": "D-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-ac1200-d-link-dir-825m",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000115-thumb530-20261116-f64a0619.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 540000,
+   "original": 690000,
+   "discount_pct": 21,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 25 - 30 user",
+    "Tốc độ tối đa: 867 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 540000,
+     "original": 690000,
+     "discount_pct": 21,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 129,
+   "sold": "Đã bán 129",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 4,
+   "code": "0162351000082",
+   "model_id": "196263",
+   "cms_id": "269275",
+   "name": "Router Wifi Chuẩn AC1200 TP-Link Archer C64 Gigabit",
+   "model_name": "Router Wifi Chuẩn AC1200 TP-Link Archer C64 Gigabit",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-ac1200-tp-link-archer-c64-gigabit",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000082-thumb530-20261116-f71a4263.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 650000,
+   "original": 750000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 25 - 30 user",
+    "Phủ sóng: 25 m",
+    "Tốc độ tối đa: 867 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 650000,
+     "original": 750000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1487,
+   "sold": "Đã bán 1,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 5,
+   "code": "0162351000030",
+   "model_id": "215235",
+   "cms_id": "221633",
+   "name": "Router Wifi Chuẩn AC1500UHP Asus AC1500",
+   "model_name": "Router Wifi Chuẩn AC1500UHP Asus AC1500",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-ac1500uhp-bang-tan-kep-asus-ac1500-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000030-thumb530-20261116-165322db.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1950000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 30 user",
+    "Phủ sóng: 20 - 30 m",
+    "Tốc độ tối đa: 867 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1950000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.8,
+   "rating_count": 31,
+   "sold": "Đã bán 25",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 6,
+   "code": "0162351000129",
+   "model_id": "196297",
+   "cms_id": "363645",
+   "name": "Router Wifi Chuẩn Wifi 7 TP-Link Archer BE220",
+   "model_name": "Router Wifi Chuẩn Wifi 7 TP-Link Archer BE220",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-wifi-7-tp-link-archer-be220",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000129-thumb530-20261116-68df4519.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1700000,
+   "original": 1950000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 32 user",
+    "Phủ sóng: 10 m",
+    "Tốc độ tối đa: 2882 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1700000,
+     "original": 1950000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 53,
+   "sold": "Đã bán 53",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 7,
+   "code": "0162351000117",
+   "model_id": "196285",
+   "cms_id": "340254",
+   "name": "Bộ phát Wifi di động 4G LTE 300Mbps D-Link DWR-M905",
+   "model_name": "Bộ phát Wifi di động 4G LTE 300Mbps D-Link DWR-M905",
+   "variant": null,
+   "brand": "D-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/bo-phat-wifi-di-dong-4g-lte-300mbps-d-link-dwr-m905",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000117-thumb530-20261116-29904f47.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 760000,
+   "original": 890000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 25 - 30 user",
+    "Tốc độ tối đa: 300 Mbps (2.4GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 760000,
+     "original": 890000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 581,
+   "sold": "Đã bán 579",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 8,
+   "code": "0163479000052",
+   "model_id": "196341",
+   "cms_id": "363653",
+   "name": "USB Bluetooth 5.4 TP-Link UB500 Plus",
+   "model_name": "USB Bluetooth 5.4 TP-Link UB500 Plus",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-bluetooth-5-4-tp-link-ub500-plus",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000052-thumb530-20261116-b86d022b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 170000,
+   "original": 180000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: Bluetooth 5.3",
+    "Truy cập tối đa: 1 user"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 170000,
+     "original": 180000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 247,
+   "sold": "Đã bán 247",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 9,
+   "code": "0163479000055",
+   "model_id": "196344",
+   "cms_id": "363649",
+   "name": "USB Wifi Chuẩn Wifi 6 Bluetooth 5.3 TP-Link Archer TX10UB Nano",
+   "model_name": "USB Wifi Chuẩn Wifi 6 Bluetooth 5.3 TP-Link Archer TX10UB Nano",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-chuan-wifi-6-bluetooth-5-3-tp-link-archer-tx10ub-nano",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000055-thumb530-20261116-cf892135.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 360000,
+   "original": 380000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz, Bluetooth 5.3",
+    "Truy cập tối đa: 1 user",
+    "Tốc độ tối đa: 600 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 360000,
+     "original": 380000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 184,
+   "sold": "Đã bán 184",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 10,
+   "code": "0162351000025",
+   "model_id": "196258",
+   "cms_id": "216296",
+   "name": "USB Wifi 300Mbps TP-Link TL-WN823N",
+   "model_name": "USB Wifi 300Mbps TP-Link TL-WN823N",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-300-mbps-tp-link-tl-wn823n-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000025-thumb530-20261116-9748752b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 190000,
+   "original": 250000,
+   "discount_pct": 24,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4 ~ 2.4835GHz",
+    "Tốc độ tối đa: 300 Mbps"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 190000,
+     "original": 250000,
+     "discount_pct": 24,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 8736,
+   "sold": "Đã bán 8,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 11,
+   "code": "0162351000026",
+   "model_id": "196259",
+   "cms_id": "217480",
+   "name": "Bộ phát Wifi di động 4G LTE 150Mbps TP-Link M7350",
+   "model_name": "Bộ phát Wifi di động 4G LTE 150Mbps TP-Link M7350",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/bo-phat-wifi-di-dong-4g-lte-tp-link-m7350-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000026-thumb530-20261116-cb6f9a41.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1390000,
+   "original": 1650000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 10 user",
+    "Phủ sóng: 10 - 15 m",
+    "Tốc độ tối đa: 150 Mbps"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1390000,
+     "original": 1650000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6168,
+   "sold": "Đã bán 6,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 12,
+   "code": "0163479000035",
+   "model_id": "196324",
+   "cms_id": "339372",
+   "name": "Repeater mở rộng sóng Wifi AC1200 TP-Link RE315",
+   "model_name": "Repeater mở rộng sóng Wifi AC1200 TP-Link RE315",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/repeater-mo-rong-song-wifi-ac1200-tp-link-re315",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000035-thumb530-20261116-df46e442.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 545000,
+   "original": 645000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 32 user",
+    "Phủ sóng: 30 m",
+    "Tốc độ tối đa: 867 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 545000,
+     "original": 645000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2630,
+   "sold": "Đã bán 2,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 13,
+   "code": "0162351000119",
+   "model_id": "196287",
+   "cms_id": "341416",
+   "name": "Router Wifi Chuẩn Wifi 6 Xiaomi AX3000T",
+   "model_name": "Router Wifi Chuẩn Wifi 6 Xiaomi AX3000T",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-wifi-6-xiaomi-ax3000t",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000119-thumb530-20261116-e4878237.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1040000,
+   "original": 1090000,
+   "discount_pct": 4,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 128 user",
+    "Phủ sóng: 90 m",
+    "Tốc độ tối đa: 2402 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1040000,
+     "original": 1090000,
+     "discount_pct": 4,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 333,
+   "sold": "Đã bán 332",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 14,
+   "code": "0162351000135",
+   "model_id": "196303",
+   "cms_id": "364283",
+   "name": "Bộ phát Wifi di động 4G LTE N300 TP-Link TL-MR105",
+   "model_name": "Bộ phát Wifi di động 4G LTE N300 TP-Link TL-MR105",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/bo-phat-wifi-di-dong-4g-lte-n300-tp-link-tl-mr105",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000135-thumb530-20261116-1452c57d.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1090000,
+   "original": 1190000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 32 user",
+    "Phủ sóng: 10 m",
+    "Tốc độ tối đa: 300 Mbps"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1090000,
+     "original": 1190000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 518,
+     "scenario": 4,
+     "price": 990000,
+     "original": 1190000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 58,
+   "sold": "Đã bán 58",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 15,
+   "code": "0163479000023",
+   "model_id": "196315",
+   "cms_id": "331549",
+   "name": "Router Wifi Chuẩn Wifi 6 Totolink X2000R-V2",
+   "model_name": "Router Wifi Chuẩn Wifi 6 Totolink X2000R-V2",
+   "variant": null,
+   "brand": "Totolink",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-wifi-6-totolink-x2000r-v2",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/4727/331549/router-wifi-chuan-wifi-6-totolink-x2000r-v2-041124-105630-590-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 710000,
+   "original": 1190000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz, 5GHz",
+    "Truy cập tối đa: 64 user",
+    "Phủ sóng: 15 m",
+    "Tốc độ tối đa: 1201 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 710000,
+     "original": 1190000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 650000,
+     "original": 1190000,
+     "discount_pct": 45,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 253,
+   "sold": "Đã bán 253",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 16,
+   "code": "0162351000102",
+   "model_id": "196270",
+   "cms_id": "322841",
+   "name": "Bộ phát Wifi di động 4G LTE TP-Link M7000",
+   "model_name": "Bộ phát Wifi di động 4G LTE 300Mbps TP-Link M7000",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/bo-phat-wifi-di-dong-4g-lte-150mbps-tp-link-m7000",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000102-thumb530-20261116-964eb293.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1190000,
+   "original": 1300000,
+   "discount_pct": 8,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 10 user",
+    "Phủ sóng: 10 - 15 m",
+    "Tốc độ tối đa: Lên đến 300 Mpds"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1190000,
+     "original": 1300000,
+     "discount_pct": 8,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 15915,
+   "sold": "Đã bán 15,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 17,
+   "code": "0163479000041",
+   "model_id": "196330",
+   "cms_id": "342381",
+   "name": "USB Wifi Chuẩn Wifi 6 TP-Link Archer TX1U Nano",
+   "model_name": "USB Wifi Chuẩn Wifi 6 TP-Link Archer TX1U Nano",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-chuan-wifi-6-tp-link-archer-tx1u-nano",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000041-thumb530-20261116-388378b8.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 150000,
+   "original": 160000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Tốc độ tối đa: 287 Mbps (2.4GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 150000,
+     "original": 160000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 356,
+   "sold": "Đã bán 356",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 18,
+   "code": "0163479000034",
+   "model_id": "196323",
+   "cms_id": "339348",
+   "name": "USB Wifi AC650 Totolink AC650UA",
+   "model_name": "USB Wifi AC650 Totolink AC650UA",
+   "variant": null,
+   "brand": "Totolink",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-ac650-totolink-ac650ua",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000034-thumb530-20261116-8e2054fe.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 235000,
+   "original": 325000,
+   "discount_pct": 27,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Tốc độ tối đa: 433 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 235000,
+     "original": 325000,
+     "discount_pct": 27,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 708,
+   "sold": "Đã bán 708",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 19,
+   "code": "0162351000107",
+   "model_id": "196275",
+   "cms_id": "330155",
+   "name": "Router Wifi Chuẩn Wifi 7 TP-Link Archer BE230",
+   "model_name": "Router Wifi Chuẩn Wifi 7 TP-Link Archer BE230",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/bo-phat-song-wifi-router-chuan-wifi-7-tp-link-archer-be230",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000107-thumb530-20261116-9e58ad2a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2190000,
+   "original": 2540000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz, 5GHz",
+    "Truy cập tối đa: 50 - 75 user",
+    "Phủ sóng: 50 m",
+    "Tốc độ tối đa: 2882 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2190000,
+     "original": 2540000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 160,
+   "sold": "Đã bán 160",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 20,
+   "code": "0163479000037",
+   "model_id": "196326",
+   "cms_id": "340253",
+   "name": "USB Wifi Chuẩn Wifi 6 D-Link DWA-X305",
+   "model_name": "USB Wifi Chuẩn Wifi 6 D-Link DWA-X305",
+   "variant": null,
+   "brand": "D-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-chuan-wifi-6-d-link-dwa-x305",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000037-thumb530-20261116-f174a7d3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 135000,
+   "original": 160000,
+   "discount_pct": 15,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Phủ sóng: 30 m",
+    "Tốc độ tối đa: Lên đến 286.8 Mbps (2.4GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 135000,
+     "original": 160000,
+     "discount_pct": 15,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1373,
+   "sold": "Đã bán 1,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 21,
+   "code": "0163479000014",
+   "model_id": "196308",
+   "cms_id": "309765",
+   "name": "USB Wifi Chuẩn AC600 Bluetooth 4.2 TP-Link Archer T2UB Nano",
+   "model_name": "USB Wifi Chuẩn AC600 Bluetooth 4.2 TP-Link Archer T2UB Nano",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-chuan-ac600-bluetooth-4-2-tp-link-archer-t2ub-nano",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000014-thumb530-20261116-6430f6a1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 275000,
+   "original": 310000,
+   "discount_pct": 11,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz, 5GHz",
+    "Tốc độ tối đa: 433 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 275000,
+     "original": 310000,
+     "discount_pct": 11,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 6635,
+   "sold": "Đã bán 6,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 22,
+   "code": "0162351000118",
+   "model_id": "196286",
+   "cms_id": "341415",
+   "name": "Router Wifi Chuẩn Wifi 6 Xiaomi AX1500",
+   "model_name": "Router Wifi Chuẩn Wifi 6 Xiaomi AX1500",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-wifi-6-xiaomi-ax1500",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000118-thumb530-20261116-460da26f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 840000,
+   "discount_pct": 5,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 128 user",
+    "Phủ sóng: 90 m",
+    "Tốc độ tối đa: 1201 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 840000,
+     "discount_pct": 5,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 470,
+   "sold": "Đã bán 469",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 23,
+   "code": "0162351000120",
+   "model_id": "196288",
+   "cms_id": "342376",
+   "name": "Router Wifi Chuẩn Wifi 6 AX1500 Tenda TX2L Pro",
+   "model_name": "Router Wifi Chuẩn Wifi 6 AX1500 Tenda TX2L Pro",
+   "variant": null,
+   "brand": "Tenda",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-wifi-6-ax1500-tenda-tx2l-pro",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000120-thumb530-20261116-36342e72.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 790000,
+   "original": 990000,
+   "discount_pct": 20,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 25 - 30 user",
+    "Phủ sóng: 15 m",
+    "Tốc độ tối đa: 1201 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 790000,
+     "original": 990000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 730000,
+     "original": 990000,
+     "discount_pct": 26,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 188,
+   "sold": "Đã bán 188",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 24,
+   "code": "0162351000128",
+   "model_id": "196296",
+   "cms_id": "360342",
+   "name": "Router Wifi Chuẩn Wifi 7 Asus Gaming TUF-BE3600 V2",
+   "model_name": "Router Wifi Chuẩn Wifi 7 Asus Gaming TUF-BE3600 V2",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-wifi-7-asus-gaming-tuf-be3600-v2",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000128-thumb530-20261116-f2b6dd0c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2990000,
+   "original": 3090000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 50 user",
+    "Phủ sóng: 10 m",
+    "Tốc độ tối đa: 2882 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2990000,
+     "original": 3090000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 2490000,
+     "original": 3090000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 51,
+   "sold": "Đã bán 51",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 25,
+   "code": "0162351000134",
+   "model_id": "196302",
+   "cms_id": "364282",
+   "name": "Router Wifi Mesh 2 Pack AX1500 TP-Link Deco X10",
+   "model_name": "Router Wifi Mesh 2 Pack AX1500 TP-Link Deco X10",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-mesh-2-pack-ax1500-tp-link-deco-x10",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000134-thumb530-20261116-687a849b.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2350000,
+   "original": 2390000,
+   "discount_pct": 1,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 120 user",
+    "Phủ sóng: 25 m",
+    "Tốc độ tối đa: 1201 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2350000,
+     "original": 2390000,
+     "discount_pct": 1,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 31,
+   "sold": "Đã bán 31",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 26,
+   "code": "0163479000039",
+   "model_id": "196328",
+   "cms_id": "342384",
+   "name": "USB Wifi Chuẩn Wifi 6 Tenda W311MI",
+   "model_name": "USB Wifi Chuẩn Wifi 6 Tenda W311MI",
+   "variant": null,
+   "brand": "Tenda",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-chuan-wifi-6-tenda-w311mi",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000039-thumb530-20261116-e2fcfa86.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 140000,
+   "original": 160000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Tốc độ tối đa: Lên đến 286 Mbps (2.4GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 140000,
+     "original": 160000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 599,
+   "sold": "Đã bán 599",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 27,
+   "code": "0162351000127",
+   "model_id": "196295",
+   "cms_id": "360341",
+   "name": "Router Wifi Chuẩn Wifi 7 Asus RT-BE58U",
+   "model_name": "Router Wifi Chuẩn Wifi 7 Asus RT-BE58U",
+   "variant": null,
+   "brand": "Asus",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-wifi-7-asus-rt-be58u",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000127-thumb530-20261116-e4de4bad.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 2890000,
+   "original": 2990000,
+   "discount_pct": 3,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 50 user",
+    "Phủ sóng: 10 m",
+    "Tốc độ tối đa: 2882 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 2890000,
+     "original": 2990000,
+     "discount_pct": 3,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 310,
+     "scenario": 4,
+     "price": 2390000,
+     "original": 2990000,
+     "discount_pct": 20,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-25T00:00:00",
+     "end": "2026-11-25T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 44,
+   "sold": "Đã bán 44",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 28,
+   "code": "0162351000076",
+   "model_id": "196262",
+   "cms_id": "247289",
+   "name": "Router Wifi Chuẩn AC1200 TP-Link Archer C54",
+   "model_name": "Router Wifi Chuẩn AC1200 TP-Link Archer C54",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-ac1200-tp-link-archer-c54",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000076-thumb530-20261116-f6ff30a2.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 420000,
+   "original": 550000,
+   "discount_pct": 23,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz, 5GHz",
+    "Truy cập tối đa: 25 - 30 user",
+    "Phủ sóng: 25 m",
+    "Tốc độ tối đa: 867 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 420000,
+     "original": 550000,
+     "discount_pct": 23,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 9918,
+   "sold": "Đã bán 9,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 29,
+   "code": "0162351000022",
+   "model_id": "196257",
+   "cms_id": "216294",
+   "name": "Repeater mở rộng sóng Wifi Chuẩn N TP-Link TL-WA850RE",
+   "model_name": "Repeater mở rộng sóng Wifi Chuẩn N TP-Link TL-WA850RE",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/repeater-wifi-ac220v-tp-link-tl-wa850re-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000022-thumb530-20261116-75deae9a.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 245000,
+   "original": 280000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 10 user",
+    "Phủ sóng: 28 m",
+    "Tốc độ tối đa: 300 Mbps"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 245000,
+     "original": 280000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 8628,
+   "sold": "Đã bán 8,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 30,
+   "code": "0162351000113",
+   "model_id": "196281",
+   "cms_id": "339373",
+   "name": "Bộ phát Wifi di động 4G LTE 300Mbps Mercusys MB115-4G",
+   "model_name": "Bộ phát Wifi di động 4G LTE 300Mbps Mercusys MB115-4G",
+   "variant": null,
+   "brand": "Mercusys",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/bo-phat-wifi-di-dong-4g-lte-300mbps-mercusys-mb115-4g",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000113-thumb530-20261116-b47c19e7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 990000,
+   "original": 1075000,
+   "discount_pct": 7,
+   "labels": [
+    "Trả chậm 0%",
+    "Quà 50.000₫"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 32 user",
+    "Phủ sóng: 30 m",
+    "Tốc độ tối đa: 300 Mbps"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 990000,
+     "original": 1075000,
+     "discount_pct": 7,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%",
+      "Quà 50.000₫"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2572,
+   "sold": "Đã bán 2,6k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 31,
+   "code": "0163479000031",
+   "model_id": "196321",
+   "cms_id": "333745",
+   "name": "USB Bluetooth 5.3 Nano Mercusys MA530",
+   "model_name": "USB Bluetooth 5.3 Nano Mercusys MA530",
+   "variant": null,
+   "brand": "Mercusys",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-bluetooth-5-3-nano-mercusys-ma530",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000031-thumb530-20261116-1908ad32.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 115000,
+   "original": null,
+   "discount_pct": null,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: Bluetooth 5.3"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 115000,
+     "original": null,
+     "discount_pct": null,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1798,
+   "sold": "Đã bán 1,8k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 32,
+   "code": "0162351000101",
+   "model_id": "196269",
+   "cms_id": "322840",
+   "name": "Bộ phát Wifi 4G 300 Mbps TP-Link TL-MR100",
+   "model_name": "Bộ phát Wifi 4G 300 Mbps TP-Link TL-MR100",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/bo-phat-wifi-4g-300-mbps-tp-link-tl-mr100",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000101-thumb530-20261116-06ad2bb6.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 950000,
+   "original": 1110000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 15 user",
+    "Phủ sóng: 10 - 15 m",
+    "Tốc độ tối đa: 300 Mbps (2.4GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 950000,
+     "original": 1110000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 4283,
+   "sold": "Đã bán 4,3k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 33,
+   "code": "0162351000112",
+   "model_id": "196280",
+   "cms_id": "339347",
+   "name": "Bộ phát Wifi di động 4G LTE Wifi 6 AX300 Totolink M3L",
+   "model_name": "Bộ phát Wifi di động 4G LTE Wifi 6 AX300 Totolink M3L",
+   "variant": null,
+   "brand": "Totolink",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/bo-phat-wifi-di-dong-4g-lte-wifi-6-ax300-totolink-m3l",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000112-thumb530-20261116-7d348a23.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 895000,
+   "original": 1070000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 10 user",
+    "Tốc độ tối đa: 287/229 Mbps (2, 4 GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 895000,
+     "original": 1070000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1976,
+   "sold": "Đã bán 2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 34,
+   "code": "0163479000092",
+   "model_id": "223147",
+   "cms_id": "370119",
+   "name": "USB Wifi 5 TP-Link Archer T3U Plus",
+   "model_name": "USB Wifi 5 TP-Link Archer T3U Plus",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-5-tp-link-archer-t3u-plus",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000092-thumb530-20261116-ebca0e36.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 410000,
+   "original": 675000,
+   "discount_pct": 39,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Tốc độ tối đa: 867 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 410000,
+     "original": 675000,
+     "discount_pct": 39,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    },
+    {
+     "program": 518,
+     "scenario": 4,
+     "price": 390000.0,
+     "original": 675000.0,
+     "discount_pct": 42,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": null,
+     "end": null,
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 223,
+   "sold": "Đã bán 223",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 35,
+   "code": "0163479000038",
+   "model_id": "196327",
+   "cms_id": "341414",
+   "name": "Repeater mở rộng sóng Wifi Xiaomi Wifi Range Extender N300",
+   "model_name": "Repeater mở rộng sóng Wifi Xiaomi Wifi Range Extender N300",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/repeater-mo-rong-song-wifi-xiaomi-wifi-range-extender-n300",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/4727/341414/repeater-mo-rong-song-wifi-xiaomi-wifi-range-extender-n300-thumb-638890332266694325-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 250000,
+   "original": 290000,
+   "discount_pct": 13,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 24 user sử dụng đồng thời",
+    "Phủ sóng: 60 m",
+    "Tốc độ tối đa: 300 Mbps (2.4GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 250000,
+     "original": 290000,
+     "discount_pct": 13,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2386,
+   "sold": "Đã bán 2,4k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 36,
+   "code": "0162351000014",
+   "model_id": "196256",
+   "cms_id": "208838",
+   "name": "Repeater Wifi 300Mbps Totolink EX200 Trắng",
+   "model_name": "Repeater Wifi 300Mbps Totolink EX200 Trắng",
+   "variant": null,
+   "brand": "Totolink",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/bo-mo-rong-song-wifi-ac220v-totolink-ex200-trang",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000014-thumb530-20261116-373095a7.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 220000,
+   "original": 345000,
+   "discount_pct": 36,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 5 - 8 user",
+    "Phủ sóng: 25 m",
+    "Tốc độ tối đa: 300 Mbps"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 220000,
+     "original": 345000,
+     "discount_pct": 36,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2556,
+   "sold": "Đã bán 2,5k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 37,
+   "code": "0163479000093",
+   "model_id": "223148",
+   "cms_id": "370120",
+   "name": "USB Wifi 5 TP-Link Archer T2U Nano",
+   "model_name": "USB Wifi 5 TP-Link Archer T2U Nano",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-5-tp-link-archer-t2u-nano",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000093-thumb530-20261116-561259a0.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 230000,
+   "original": 385000,
+   "discount_pct": 40,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Tốc độ tối đa: 433 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 230000,
+     "original": 385000,
+     "discount_pct": 40,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 263,
+   "sold": "Đã bán 263",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 38,
+   "code": "0163479000027",
+   "model_id": "196317",
+   "cms_id": "332149",
+   "name": "USB Wifi Chuẩn AC1300 TP-Link Archer T3U Nano",
+   "model_name": "USB Wifi Chuẩn AC1300 TP-Link Archer T3U Nano",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-chuan-ac1300-tp-link-archer-t3u-nano",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000027-thumb530-20261116-10d64f2f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 310000,
+   "original": 330000,
+   "discount_pct": 6,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Tốc độ tối đa: 867 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 310000,
+     "original": 330000,
+     "discount_pct": 6,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 2198,
+   "sold": "Đã bán 2,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 39,
+   "code": "0163479000046",
+   "model_id": "196335",
+   "cms_id": "360319",
+   "name": "USB Wifi Chuẩn AC600 TP-Link Archer T2U Plus",
+   "model_name": "USB Wifi Chuẩn AC600 TP-Link Archer T2U Plus",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-chuan-ac600-tp-link-archer-t2u-plus",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000046-thumb530-20261116-11b5cd93.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 265000,
+   "original": 295000,
+   "discount_pct": 10,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz & 5GHz",
+    "Truy cập tối đa: 1 user",
+    "Tốc độ tối đa: 433 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 265000,
+     "original": 295000,
+     "discount_pct": 10,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 795,
+   "sold": "Đã bán 795",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 40,
+   "code": "0163479000036",
+   "model_id": "196325",
+   "cms_id": "340252",
+   "name": "USB Wifi Chuẩn Wifi 6 D-Link DWA-X300",
+   "model_name": "USB Wifi Chuẩn Wifi 6 D-Link DWA-X300",
+   "variant": null,
+   "brand": "D-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-chuan-wifi-6-d-link-dwa-x300",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000036-thumb530-20261116-f0f2effe.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 130000,
+   "original": 155000,
+   "discount_pct": 16,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Phủ sóng: 30 m",
+    "Tốc độ tối đa: Lên đến 286.8 Mbps (2.4GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 130000,
+     "original": 155000,
+     "discount_pct": 16,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 1145,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 41,
+   "code": "0162351000114",
+   "model_id": "196282",
+   "cms_id": "339375",
+   "name": "Router Wifi Chuẩn N Mercusys MW302R",
+   "model_name": "Router Wifi Chuẩn N Mercusys MW302R",
+   "variant": null,
+   "brand": "Mercusys",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/router-wifi-chuan-n-mercusys-mw302r",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000114-thumb530-20261116-3bb8b58f.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 245000,
+   "original": 315000,
+   "discount_pct": 22,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 32 user",
+    "Phủ sóng: 30 m",
+    "Tốc độ tối đa: 300 Mbps"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 245000,
+     "original": 315000,
+     "discount_pct": 22,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1137,
+   "sold": "Đã bán 1,1k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 42,
+   "code": "0162351000059",
+   "model_id": "196260",
+   "cms_id": "233705",
+   "name": "USB Wifi AC650 Mercusys MU6H",
+   "model_name": "USB Wifi AC650 Mercusys MU6H",
+   "variant": null,
+   "brand": "Mercusys",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-ac650-mercusys-mu6h-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0162351000059-thumb530-20261116-e7ca922c.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 175000,
+   "original": 215000,
+   "discount_pct": 18,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz, 5GHz",
+    "Tốc độ tối đa: 433 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 175000,
+     "original": 215000,
+     "discount_pct": 18,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 3719,
+   "sold": "Đã bán 3,7k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 43,
+   "code": "0163479000019",
+   "model_id": "196311",
+   "cms_id": "318345",
+   "name": "Repeater mở rộng sóng Wifi Chuẩn N Xiaomi Pro CE R03",
+   "model_name": "Repeater mở rộng sóng Wifi Chuẩn N Xiaomi Pro CE R03",
+   "variant": null,
+   "brand": "Xiaomi",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/repeater-mo-rong-song-wifi-chuan-n-xiaomi-pro-ce-r03-den",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000019-thumb530-20261116-eb6559a3.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 240000,
+   "original": 245000,
+   "discount_pct": 2,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 64 user",
+    "Phủ sóng: 25 m",
+    "Tốc độ tối đa: 300 Mbps (2.4GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 240000,
+     "original": 245000,
+     "discount_pct": 2,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 11193,
+   "sold": "Đã bán 11,2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 44,
+   "code": "0163479000043",
+   "model_id": "196332",
+   "cms_id": "342382",
+   "name": "USB Wifi Chuẩn Wifi 6 Mercusys MA14N",
+   "model_name": "USB Wifi Chuẩn Wifi 6 Mercusys MA14N",
+   "variant": null,
+   "brand": "Mercusys",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-chuan-wifi-6-mercusys-ma14n",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000043-thumb530-20261116-28e042f1.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 110000,
+   "original": 155000,
+   "discount_pct": 29,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Tốc độ tối đa: 287 Mbps (2.4GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 110000,
+     "original": 155000,
+     "discount_pct": 29,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 1929,
+   "sold": "Đã bán 1,9k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 45,
+   "code": "0163479000033",
+   "model_id": "196322",
+   "cms_id": "335183",
+   "name": "USB Wifi Chuẩn Wifi 6 Totolink X900USM",
+   "model_name": "USB Wifi Chuẩn Wifi 6 Totolink X900USM",
+   "variant": null,
+   "brand": "Totolink",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-wifi-chuan-wifi-6-totolink-x900usm",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000033-thumb530-20261116-a13d86f5.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 225000,
+   "original": 325000,
+   "discount_pct": 30,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz, 5GHz",
+    "Tốc độ tối đa: 600 Mbps (5GHz)"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 225000,
+     "original": 325000,
+     "discount_pct": 30,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 4.9,
+   "rating_count": 2000,
+   "sold": "Đã bán 2k",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 46,
+   "code": "0163479000077",
+   "model_id": "196364",
+   "cms_id": "366908",
+   "name": "USB Bluetooth 5.4 TP-Link UB600 Nano",
+   "model_name": "USB Bluetooth 5.4 TP-Link UB600 Nano",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/usb-bluetooth-5-4-tp-link-ub600-nano",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000077-thumb530-20261116-921d50ee.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 170000,
+   "original": 195000,
+   "discount_pct": 12,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: Bluetooth 6.0",
+    "Truy cập tối đa: 7 user"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 170000,
+     "original": 195000,
+     "discount_pct": 12,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 144,
+   "sold": "Đã bán 144",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 47,
+   "code": "0163479000042",
+   "model_id": "196331",
+   "cms_id": "342385",
+   "name": "Repeater mở rộng sóng Wifi Chuẩn N TP-Link TL-WA855RE",
+   "model_name": "Repeater mở rộng sóng Wifi Chuẩn N TP-Link TL-WA855RE",
+   "variant": null,
+   "brand": "Tp-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/repeater-mo-rong-song-wifi-chuan-n-tp-link-tl-wa855re",
+   "img": "https://cdn.tgdd.vn/2026/11/timerseo/0163479000042-thumb530-20261116-a5e1ff93.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 300000,
+   "original": 350000,
+   "discount_pct": 14,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 32 user",
+    "Phủ sóng: 10 m",
+    "Tốc độ tối đa: 300 Mbps"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 300000,
+     "original": 350000,
+     "discount_pct": 14,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 941,
+   "sold": "Đã bán 941",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  },
+  {
+   "rank": 48,
+   "code": "0162351000138",
+   "model_id": "196306",
+   "cms_id": "363683",
+   "name": "Bộ phát Wifi di động 4G LTE Wifi 6 D-Link DWR-940M",
+   "model_name": "Bộ phát Wifi di động 4G LTE Wifi 6 D-Link DWR-940M",
+   "variant": null,
+   "brand": "D-Link",
+   "url": "https://www.thegioididong.com/thiet-bi-mang/bo-phat-wifi-di-dong-4g-lte-wifi-6-d-link-dwr-940m",
+   "img": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/4727/363683/bo-phat-wifi-di-dong-4g-lte-wifi-6-d-link-dwr-940m-thumb-639089956118586801-600x600.jpg",
+   "frame_img": null,
+   "video": null,
+   "price": 1355000,
+   "original": 1690000,
+   "discount_pct": 19,
+   "labels": [
+    "Trả chậm 0%"
+   ],
+   "chips": [
+    "Băng tần: 2.4GHz",
+    "Truy cập tối đa: 32 user",
+    "Tốc độ tối đa: 286 Mbps"
+   ],
+   "prices": [
+    {
+     "program": 302,
+     "scenario": 0,
+     "price": 1355000,
+     "original": 1690000,
+     "discount_pct": 19,
+     "label": null,
+     "labels": [
+      "Trả chậm 0%"
+     ],
+     "start": "2026-11-18T00:00:00",
+     "end": "2026-11-30T23:59:59",
+     "can_buy": true,
+     "warning": null
+    }
+   ],
+   "rating": 5,
+   "rating_count": 227,
+   "sold": "Đã bán 227",
+   "gift_value": null,
+   "flash_sale": null,
+   "online_only": false,
+   "store_only": false,
+   "hidden_price": false,
+   "text_promotions": null,
+   "variants": []
+  }
+ ]
+}
