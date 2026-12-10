@@ -1069,6 +1069,8 @@
     </div>
     </sc-if>
   </div>
+  <!-- 2026-12-10 (PRD thu cũ đổi mới REQ-005..012): popup "Định giá thu cũ" 5 bước — mở từ dòng Thu cũ - Đổi mới ở khung giá -->
+  <sc-if value="{{ tiOpen }}" hint-placeholder-val="{{ false }}"><dc-import name="DMXTradeIn" ti="{{ tiProps }}" hint-size="100%,100%"></dc-import></sc-if>
   <!-- QC 2026-11-05: popup "Chọn hình thức trả chậm" chuyển từ giỏ hàng (cart-bnpl-dropdown, Figma New Core 5526:172818) sang PDP — mobile bottom sheet, desktop hộp giữa màn hình.
        Chọn 1 hình thức = thêm SP (cấu hình đang chọn) vào giỏ rồi sang Thanh toán, chọn sẵn phương thức tương ứng; chưa đăng nhập → đăng nhập trước -->
   <sc-if value="{{ bnplOpen }}" hint-placeholder-val="{{ false }}">
@@ -1347,7 +1349,7 @@ class Component extends DCLogic {
   renderVals() {
     const { app } = this.props; if (!app || !app.D) return {};
     const D = app.D, id = app.route.params[0], p = D.findProduct(id) || D.ALL_PRODUCTS[0], cate = D.CATE_MAP[p.cate];
-    if (this.state.pid !== p.id) { setTimeout(() => { this.setState({ pid: p.id, relEdge: null, promoPick: null, promoPicked: false, bnplOpen: false, pdpTab: 'gallery', vi: null, pkg: null, items: null, svcSheet: false, specDlg: false, removeOld: false, hours: null, group: 'overview', info: false, img: 0, realOpen: false, realPick: null, v360: false, f360: 0, rmSheet: false, rmDraft: null, rmWhy: false, rmOpen: true, rvSheet: false, rvCtx: {}, rvSort: 'new', rvPage: 1, planSel: 'maker', famDone: false, aio: 'idle', aioStep: 0, aioShown: 0, aioOpen: false, aioBarClosed: false, aioQ: '', addons: [], addonNote: '', ...this.famSeed(app, p) }); this.aioClear(); this._aioEl = null; this.aioLauncher(false); app.markViewed(p.id); }, 0); }
+    if (this.state.pid !== p.id) { setTimeout(() => { this.setState({ pid: p.id, ti: null, relEdge: null, promoPick: null, promoPicked: false, bnplOpen: false, pdpTab: 'gallery', vi: null, pkg: null, items: null, svcSheet: false, specDlg: false, removeOld: false, hours: null, group: 'overview', info: false, img: 0, realOpen: false, realPick: null, v360: false, f360: 0, rmSheet: false, rmDraft: null, rmWhy: false, rmOpen: true, rvSheet: false, rvCtx: {}, rvSort: 'new', rvPage: 1, planSel: 'maker', famDone: false, aio: 'idle', aioStep: 0, aioShown: 0, aioOpen: false, aioBarClosed: false, aioQ: '', addons: [], addonNote: '', ...this.famSeed(app, p) }); this.aioClear(); this._aioEl = null; this.aioLauncher(false); app.markViewed(p.id); }, 0); }
     const vi = this.state.vi == null ? p.selected : this.state.vi, v = p.variants[vi] || p.variants[0];
     const pkgs = D.pkgsOf(p), defPkg = pkgs.find((k) => k.price === 0 && !k.items.length) || pkgs[0] || { id: null, items: [] };
     const pkgId = this.state.pkg || defPkg.id, pkg = pkgs.find((k) => k.id === pkgId) || defPkg;
@@ -1795,7 +1797,10 @@ class Component extends DCLogic {
     // Nút thanh mua theo kịch bản (DS ScenarioBuyBar "Rule show nút Mua"): full · buy · service · combo · notify · none
     const scBuy = sc ? (sc.restock === 'form' && scDone ? 'none' : sc.buy) : 'full';
     const famQ = app.route.query || {};
-    const buybox = { scn, famPkg: famQ.from === 'fam' ? famQ.pkg || null : null, famBy: famQ.by ? decodeURIComponent(famQ.by) : 'Người thân', priceLoading: !app.V, buyDisabled: !v.inStock || !!this.state.adding, eduBnpl: () => { if (v.inStock) this.setState({ bnplOpen: true }); } /* QC 2026-11-25 (đợt 5): nút xs Trả chậm thẻ HSSV = nút Trả chậm thanh mua */, app, p, cate, v, vi, discount, pkgs, pkgId, pkg, sel, svcTotal, ship, total, feeRows, wallet, tierInfo, voucherDeal: vDeal, shipMode, shipStdFee: shipStd, fastFee: FAST_FEE, isFlash, setShipMode: (m) => this.setState({ shipMode: m }), promoPicks: PROMO_PICKS, promoItems: PI, tierOff, /* QC 2026-11-05: KM tổng đơn — dòng "Đã áp dụng khuyến mãi" */ promoPick, realPromo, promoValidText: realPromo ? (sc && sc.promo ? 'Giá và khuyến mãi dự kiến áp dụng đến 23:59 | 30/11' : p.promoValidText || '') : '', pickPromo: (i) => this.setState({ promoPick: i, promoPicked: true, promoPickPid: p.id }), removeOld: this.state.removeOld, f35,
+    // 2026-12-10 (PRD thu cũ đổi mới REQ-007): điện thoại / máy tính bảng → dòng Thu cũ ở khung giá mở popup định giá (DMXTradeIn), máy mới chọn sẵn = máy đang xem
+    const TI = Component.TI; if (!TI && !Component.tiLoading) { Component.tiLoading = true; import(new URL('./trade-in-data.js', location.href).href).then((m) => { Component.TI = m; this.setState({ tiTick: Date.now() }); }).catch((e) => console.error('trade-in-data', e)); }
+    const tradeIn = TI && TI.CATES.includes(p.cate) ? { open: (o) => this.setState({ ti: { ci: o && o.ci != null ? o.ci : -1, face: (o && o.face) || 0 } }), from: (face) => TI.fmt(TI.fromPrice(v.price, face || 0, p.cate)) } : null;
+    const buybox = { scn, tradeIn, famPkg: famQ.from === 'fam' ? famQ.pkg || null : null, famBy: famQ.by ? decodeURIComponent(famQ.by) : 'Người thân', priceLoading: !app.V, buyDisabled: !v.inStock || !!this.state.adding, eduBnpl: () => { if (v.inStock) this.setState({ bnplOpen: true }); } /* QC 2026-11-25 (đợt 5): nút xs Trả chậm thẻ HSSV = nút Trả chậm thanh mua */, app, p, cate, v, vi, discount, pkgs, pkgId, pkg, sel, svcTotal, ship, total, feeRows, wallet, tierInfo, voucherDeal: vDeal, shipMode, shipStdFee: shipStd, fastFee: FAST_FEE, isFlash, setShipMode: (m) => this.setState({ shipMode: m }), promoPicks: PROMO_PICKS, promoItems: PI, tierOff, /* QC 2026-11-05: KM tổng đơn — dòng "Đã áp dụng khuyến mãi" */ promoPick, realPromo, promoValidText: realPromo ? (sc && sc.promo ? 'Giá và khuyến mãi dự kiến áp dụng đến 23:59 | 30/11' : p.promoValidText || '') : '', pickPromo: (i) => this.setState({ promoPick: i, promoPicked: true, promoPickPid: p.id }), removeOld: this.state.removeOld, f35,
       // F17 — bốn câu cam kết + bảng so gói hiển thị trong overlay "Cam kết Điện máy XANH" của ô mua
       trust: { rows: trustRows, hasPlan: !!plan, deltaText: plan ? T.fmt(plan.delta) : '', yearsText: plan ? plan.years + ' năm' : '',
         src: plan ? 'Nguồn chênh giá: ' + plan.src : '', makerOn: planSel === 'maker', planOn: planSel === 'plan',
@@ -2051,6 +2056,8 @@ class Component extends DCLogic {
         return { id: 'pdp-tabbar-' + k, label, current: on ? 'true' : undefined, go: () => this.tabGo(k),
           style: 'flex:none;height:44px;padding:0;border:0;background:transparent;font-family:Inter,sans-serif;font-size:14px;line-height:20px;white-space:nowrap;cursor:pointer;' + (on ? 'color:var(--zen-fg-accent);font-weight:600;box-shadow:inset 0 -2px 0 var(--zen-brand)' : 'color:#475467;font-weight:500') }; }),
       // QC 2026-11-05: popup trả chậm (chuyển từ giỏ) — 3 hình thức như cart-data / Figma 5526:172818; chọn = thêm SP vào giỏ + sang Thanh toán chọn sẵn phương thức
+      tiOpen: !!this.state.ti && !!tradeIn, tiProps: this.state.ti ? { name: p.name, image: p.image, cate: p.cate, variants: p.variants.map((o) => ({ label: o.label, price: o.price })), colors: (p.colors && p.colors.length > 1 ? p.colors : []).map((c) => ({ name: c.name, hex: c.hex })),
+        vi, ci: this.state.ti.ci, subsidy: this.state.ti.face, isDesktop: !!app.isDesktop, onClose: () => this.setState({ ti: null }) } : null,
       bnplOpen: !!this.state.bnplOpen, bnplLayout: app.isDesktop ? 'popup' : 'sheet', openBnpl: () => { if (v.inStock) this.setState({ bnplOpen: true }); }, closeBnpl: () => this.setState({ bnplOpen: false }),
       bnplDesc: app.auth.on ? 'Vui lòng chọn 1 hình thức trả chậm' /* QC 2026-11-09 (trước: 'Chọn 1 hình thức — chuyển sang bước thanh toán…') */ : 'Cần đăng nhập để xét duyệt trả chậm.',
       bnplOpts: [ // QC 2026-11-12 (#7): bỏ "(0%)" ở tên hình thức khi gói không 0%
