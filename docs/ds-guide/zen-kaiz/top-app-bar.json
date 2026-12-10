@@ -1,0 +1,57 @@
+{
+  "slug": "top-app-bar",
+  "type": "main",
+  "summary": "Top App Bar: thanh đầu màn hình mobile, dùng để nhận diện màn hiện tại và đặt lối quay lại hoặc các thao tác của màn đó.",
+  "usage": "Đặt nút Quay lại trong leadingAction ở màn con, dùng logo hoặc Avatar ở màn chính. Giữ tối đa hai nút bên phải và gom các lệnh dư vào Popover Menu. Khi nội dung cần cuộn bên dưới thanh, dùng sticky cùng variant glass.",
+  "useWhen": [
+    "Hiện tên cửa hàng và nút thông báo ở màn chính",
+    "Hiện mã đơn, trạng thái giao hàng và nút Quay lại ở màn chi tiết đơn",
+    "Hiện tên bước và vạch tiến độ trong luồng thiết lập ban đầu"
+  ],
+  "dont": [
+    {
+      "text": "Điều hướng giữa các màn hình gốc của ứng dụng mobile",
+      "use": "bottom-navigation"
+    },
+    {
+      "text": "Hiện thông báo toàn trang dính ở mép trên",
+      "use": "alert-banner"
+    }
+  ],
+  "keywords": [
+    "thanh đầu màn",
+    "thanh tiêu đề",
+    "nút quay lại",
+    "đầu trang",
+    "top app bar",
+    "mobile header",
+    "app bar",
+    "onboarding"
+  ],
+  "anatomy": [
+    {
+      "part": "Leading Action",
+      "desc": "Vùng bên trái cho nút Quay lại, logo hoặc ảnh đại diện, lấy từ leadingAction."
+    },
+    {
+      "part": "Title",
+      "desc": "Tên màn hình hoặc bước hiện tại, lấy từ title và cắt khi thiếu chỗ."
+    },
+    {
+      "part": "Subtitle",
+      "desc": "Dòng ngữ cảnh dưới tiêu đề, lấy từ subtitle."
+    },
+    {
+      "part": "Trailing Actions",
+      "desc": "Vùng bên phải dành cho hành động của màn, lấy từ trailingActions."
+    },
+    {
+      "part": "Children",
+      "desc": "Slot dưới hàng tiêu đề, có thể đặt Search Bar, Segmented hoặc Tabs."
+    },
+    {
+      "part": "Progress",
+      "desc": "Vạch ở mép dưới biểu thị mức hoàn thành, lấy từ progress."
+    }
+  ]
+}

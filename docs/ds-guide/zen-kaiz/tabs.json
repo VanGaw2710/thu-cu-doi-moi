@@ -1,0 +1,55 @@
+{
+  "slug": "tabs",
+  "type": "main",
+  "summary": "Tabs: thanh tiêu đề có dấu chỉ mục đang chọn, dùng để chuyển giữa các nhóm nội dung cùng cấp trên một màn hình.",
+  "usage": "Đặt thanh tab ngay trên vùng nội dung và dùng value cùng onChange để ứng dụng hiển thị nhóm đang chọn. Giữ nhãn ngắn để dễ quét, trên mobile có thể cuộn ngang nếu các mục tràn.",
+  "useWhen": [
+    "Chuyển giữa Thông số, Đánh giá và Hỏi đáp trên trang sản phẩm",
+    "Xem các nhóm đơn đang giao, đã giao và đã huỷ trong lịch sử đơn hàng"
+  ],
+  "dont": [
+    {
+      "text": "Đổi giữa chế độ lưới và danh sách cho cùng một tập sản phẩm",
+      "use": "segmented"
+    },
+    {
+      "text": "Đi giữa các màn hình gốc của ứng dụng mobile",
+      "use": "bottom-navigation"
+    }
+  ],
+  "keywords": [
+    "thanh tab",
+    "chuyển mục",
+    "nhóm nội dung",
+    "thẻ chuyển mục",
+    "tabs",
+    "tab bar",
+    "tab navigation"
+  ],
+  "anatomy": [
+    {
+      "part": "Tab Bar",
+      "desc": "Chứa các mục tab và cho cuộn ngang khi thiếu chỗ."
+    },
+    {
+      "part": "Tab Item",
+      "desc": "Một mục trong items, được chọn khi value của mục trùng với value của thanh."
+    },
+    {
+      "part": "Label",
+      "desc": "Tên nhóm nội dung, lấy từ label của mục."
+    },
+    {
+      "part": "Icon",
+      "desc": "Biểu tượng đi cùng nhãn, lấy từ icon của mục."
+    },
+    {
+      "part": "Badge",
+      "desc": "Hiện số đếm hoặc nội dung ngắn lấy từ badge của mục."
+    },
+    {
+      "part": "Indicator",
+      "desc": "Đánh dấu tab đang chọn bằng gạch chân hoặc nền trượt theo variant."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "progress",
+  "type": "main",
+  "summary": "Progress: thanh ngang có phần màu thay đổi theo giá trị, để báo mức hoàn thành của tác vụ hoặc mức hiện tại của một chỉ số.",
+  "usage": "Truyền phần trăm qua value và dùng aria-label để mô tả việc đang chạy. Chọn theme status khi màu cần phản ánh mức tốt hay xấu. Bật indeterminate khi tác vụ đang chạy mà chưa biết phần trăm.",
+  "useWhen": [
+    "Báo phần trăm ảnh sản phẩm đã tải",
+    "Báo hệ thống đang xử lý khi chưa đo được tiến độ",
+    "Hiện mức đầy hiện tại của kho"
+  ],
+  "dont": [
+    {
+      "text": "Cho người dùng biết bước hiện tại trong quy trình thanh toán có tên từng bước",
+      "use": "stepper"
+    },
+    {
+      "text": "Giữ chỗ cho ảnh và chữ của thẻ sản phẩm đang chờ dữ liệu",
+      "use": "skeleton"
+    }
+  ],
+  "keywords": [
+    "thanh tiến độ",
+    "thanh tải",
+    "thanh phần trăm",
+    "đang tải",
+    "mức hoàn thành",
+    "progress bar",
+    "loading bar",
+    "indeterminate"
+  ],
+  "notProps": [
+    "None",
+    "Low",
+    "Medium",
+    "Good",
+    "Done"
+  ],
+  "anatomy": [
+    {
+      "part": "Track",
+      "desc": "Thanh nền biểu thị toàn dải, dùng class bg-bg-neutral-subtle."
+    },
+    {
+      "part": "Fill",
+      "desc": "Phần màu lấp theo value hoặc trượt lặp khi indeterminate được bật."
+    },
+    {
+      "part": "Label",
+      "desc": "Chữ bên phải mặc định hiện phần trăm. Truyền label để đổi nội dung hoặc dùng giá trị null để ẩn."
+    }
+  ]
+}

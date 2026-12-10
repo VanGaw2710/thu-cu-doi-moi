@@ -1,0 +1,62 @@
+{
+  "slug": "modal",
+  "type": "main",
+  "summary": "Modal & Dialog: hộp thoại phủ lên màn hình, để người dùng xác nhận quyết định quan trọng hoặc tập trung xử lý một việc ngắn.",
+  "usage": "Điều khiển trạng thái bằng open và cập nhật lại khi onClose được gọi. Viết rõ hệ quả trong description, đặt nút chính ở đầu actions và gắn onClick cho thao tác cần thực hiện.",
+  "useWhen": [
+    "Xác nhận huỷ đơn khi ưu đãi đi kèm cũng bị huỷ",
+    "Hỏi lại trước khi xoá tài khoản",
+    "Hỏi người dùng có muốn rời trang khi còn thay đổi chưa lưu"
+  ],
+  "dont": [
+    {
+      "text": "Mở danh sách lựa chọn trên điện thoại",
+      "use": "bottom-sheet"
+    },
+    {
+      "text": "Đặt hướng dẫn hoặc cảnh báo cạnh nội dung liên quan để người dùng vẫn thao tác được",
+      "use": "inline-message"
+    }
+  ],
+  "keywords": [
+    "hộp thoại",
+    "hộp xác nhận",
+    "cửa sổ nổi",
+    "lớp phủ",
+    "ô xác nhận",
+    "modal",
+    "dialog",
+    "popup",
+    "confirmation dialog"
+  ],
+  "anatomy": [
+    {
+      "part": "Backdrop",
+      "desc": "Nền mờ dùng class bg-bg-overlay. Bấm nền để đóng khi dismissible được bật."
+    },
+    {
+      "part": "Content Container",
+      "desc": "Khung giữa màn hình chứa nội dung hộp thoại và nhận nội dung bổ sung qua children."
+    },
+    {
+      "part": "Icon Wrapper",
+      "desc": "Vùng biểu tượng theo theme, xuất hiện với theme khác default."
+    },
+    {
+      "part": "Heading",
+      "desc": "Tiêu đề lấy từ title, nêu quyết định hoặc nội dung chính."
+    },
+    {
+      "part": "Close",
+      "desc": "Nút Đóng ở góc trên để thoát khỏi hộp thoại."
+    },
+    {
+      "part": "Caption",
+      "desc": "Đoạn mô tả lấy từ description, giải thích hệ quả hoặc cung cấp thông tin cần đọc."
+    },
+    {
+      "part": "Actions",
+      "desc": "Nhóm nút lấy từ actions và xếp ngang hoặc dọc theo direction."
+    }
+  ]
+}

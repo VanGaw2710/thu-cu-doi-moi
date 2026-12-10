@@ -1,0 +1,53 @@
+{
+  "slug": "accordion",
+  "type": "main",
+  "summary": "Accordion: nhóm mục có tiêu đề bấm để mở hoặc thu gọn, giúp người dùng đọc phần chi tiết cần xem ngay trên trang.",
+  "usage": "Truyền id, title và content cho từng mục trong items. Với FAQ dài, dùng type là single để người đọc tập trung vào một câu trả lời. Khi cần đối chiếu nội dung nhiều mục, dùng type là multiple.",
+  "useWhen": [
+    "Tra câu trả lời về thời gian giao hàng hoặc lắp đặt",
+    "Đọc điều kiện đổi trả theo từng mục chính sách",
+    "Xem từng nhóm thông số trên trang chi tiết sản phẩm"
+  ],
+  "dont": [
+    {
+      "text": "Nội dung quan trọng cần thấy ngay, không nên giấu sau thao tác mở",
+      "use": "card"
+    },
+    {
+      "text": "Chuyển qua lại giữa các nhóm nội dung cùng cấp như Tổng quan và Đánh giá",
+      "use": "tabs"
+    }
+  ],
+  "keywords": [
+    "hỏi đáp",
+    "thu gọn",
+    "thông số",
+    "mục xếp gọn",
+    "accordion",
+    "FAQ",
+    "collapsible panel",
+    "expandable section"
+  ],
+  "anatomy": [
+    {
+      "part": "Item",
+      "desc": "Khung bọc từng mục trong items, có nền riêng hoặc vạch phân cách theo prop theme."
+    },
+    {
+      "part": "Trigger",
+      "desc": "Hàng bấm phía trên, điều khiển việc mở hoặc đóng nội dung."
+    },
+    {
+      "part": "Title",
+      "desc": "Tiêu đề lấy từ title của mỗi mục."
+    },
+    {
+      "part": "Chevron",
+      "desc": "Icon ở cuối hàng bấm, xoay khi mục mở."
+    },
+    {
+      "part": "Content",
+      "desc": "Vùng chi tiết lấy từ content của mỗi mục, nằm dưới hàng bấm."
+    }
+  ]
+}

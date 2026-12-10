@@ -1,0 +1,61 @@
+{
+  "slug": "toast",
+  "type": "main",
+  "summary": "Toast: thông báo ngắn ở mép dưới màn hình, dùng để phản hồi ngay sau một thao tác.",
+  "usage": "Bọc vùng ứng dụng bằng Toaster rồi gọi toast qua useToast sau thao tác. Giữ title trong một dòng, thêm actionLabel và onAction nếu có thao tác tiếp theo như Hoàn tác.",
+  "useWhen": [
+    "Xác nhận sản phẩm vừa được thêm vào giỏ",
+    "Báo mã giảm giá đã được sao chép",
+    "Cho hoàn tác ngay sau khi xoá sản phẩm khỏi giỏ"
+  ],
+  "dont": [
+    {
+      "text": "Báo lỗi cạnh nội dung đang làm và giữ hướng dẫn sửa tại chỗ",
+      "use": "inline-message"
+    },
+    {
+      "text": "Yêu cầu xác nhận trước khi thực hiện thao tác quan trọng",
+      "use": "modal"
+    }
+  ],
+  "keywords": [
+    "thông báo nhanh",
+    "phản hồi",
+    "báo đã lưu",
+    "hoàn tác",
+    "toast",
+    "snackbar",
+    "notification",
+    "action feedback"
+  ],
+  "anatomy": [
+    {
+      "part": "Icon Container",
+      "desc": "Hiện biểu tượng theo type hoặc dùng biểu tượng được truyền qua icon."
+    },
+    {
+      "part": "Body",
+      "desc": "Nhóm phần chữ và nút hành động trên cùng hàng."
+    },
+    {
+      "part": "Title",
+      "desc": "Hiện kết quả chính của thao tác, lấy từ title."
+    },
+    {
+      "part": "Description",
+      "desc": "Bổ sung chi tiết khi có description."
+    },
+    {
+      "part": "Button",
+      "desc": "Hiện chữ từ actionLabel và gọi onAction khi bấm."
+    },
+    {
+      "part": "Close",
+      "desc": "Nút đóng thông báo, xuất hiện khi có onClose."
+    },
+    {
+      "part": "Progress Bar",
+      "desc": "Vạch cho biết thời gian còn lại, hiện khi duration lớn hơn 0. Toaster quản lý việc tự đóng thông báo."
+    }
+  ]
+}

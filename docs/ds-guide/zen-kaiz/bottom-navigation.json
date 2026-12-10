@@ -1,0 +1,48 @@
+{
+  "slug": "bottom-navigation",
+  "type": "main",
+  "summary": "Bottom Navigation: thanh mục ở đáy ứng dụng mobile, để chuyển giữa các khu vực cấp gốc và nhận ra khu vực đang mở.",
+  "usage": "Đặt dưới vùng nội dung chính và giữ từ 3 đến 5 mục cấp gốc. Truyền value của mục đang mở và cập nhật màn hình qua onChange. Cấp label cho từng mục, dùng icon nét khi chưa chọn và activeIcon dạng đặc khi được chọn.",
+  "useWhen": [
+    "Chuyển giữa Trang chủ, Giỏ hàng, Thông báo và Tài khoản trong app mua sắm",
+    "Báo có thông báo mới ngay trên mục Thông báo"
+  ],
+  "dont": [
+    {
+      "text": "Chuyển nhóm nội dung trong cùng một màn hình mà vẫn ở nguyên khu vực hiện tại",
+      "use": "tabs"
+    },
+    {
+      "text": "Xác nhận xoá dữ liệu trước khi thực hiện thao tác không hoàn tác được",
+      "use": "modal"
+    }
+  ],
+  "keywords": [
+    "điều hướng chính",
+    "menu dưới",
+    "thanh đáy",
+    "mục cấp gốc",
+    "bottom navigation",
+    "tab bar",
+    "mobile navigation",
+    "notification dot"
+  ],
+  "anatomy": [
+    {
+      "part": "Items",
+      "desc": "Các mục lấy từ items, hiển thị icon, nhãn theo showLabel và chấm báo theo dot của từng mục."
+    },
+    {
+      "part": "Active Indicator",
+      "desc": "Vạch hoặc nền bo tròn đi theo mục khớp với value."
+    },
+    {
+      "part": "Pill",
+      "desc": "Khung bo tròn chứa các mục khi dùng variant floating hoặc floating-glass."
+    },
+    {
+      "part": "CTA",
+      "desc": "Nút hành động tròn đứng riêng bên phải thanh nổi khi có prop cta."
+    }
+  ]
+}

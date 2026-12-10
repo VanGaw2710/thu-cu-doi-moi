@@ -1,0 +1,40 @@
+{
+  "slug": "tooltip",
+  "type": "main",
+  "summary": "Tooltip: nhãn chú thích hiện cạnh điểm kích hoạt khi rê chuột hoặc nhận focus, dùng để giải thích nhanh biểu tượng hoặc chữ viết tắt.",
+  "usage": "Bọc nút có thể nhận focus bằng Tooltip và truyền một câu ngắn qua content. Với nút chỉ có biểu tượng, đặt nhãn cho chính nút. Trên mobile, hiển thị trực tiếp chữ cần để hiểu hoặc thực hiện thao tác.",
+  "useWhen": [
+    "Giải thích nút biểu tượng Chia sẻ bên cạnh sản phẩm",
+    "Hiện tên thao tác xoá cạnh nút biểu tượng trong giỏ hàng",
+    "Nói rõ điều kiện trả góp qua thẻ tín dụng cạnh nhãn trả góp"
+  ],
+  "dont": [
+    {
+      "text": "Hiện hướng dẫn bắt buộc ngay cạnh nội dung cần xử lý",
+      "use": "inline-message"
+    },
+    {
+      "text": "Mở danh sách lệnh có thể bấm từ nút ba chấm",
+      "use": "popover-menu"
+    }
+  ],
+  "keywords": [
+    "chú thích",
+    "gợi ý ngắn",
+    "nhãn nổi",
+    "rê chuột",
+    "tooltip",
+    "hover hint",
+    "help text"
+  ],
+  "anatomy": [
+    {
+      "part": "Trigger",
+      "desc": "Phần tử nhận qua children, làm mốc đặt nhãn và nhận tương tác rê chuột hoặc focus."
+    },
+    {
+      "part": "Content",
+      "desc": "Hiện chữ từ content, nằm về phía được đặt bằng side."
+    }
+  ]
+}

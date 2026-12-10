@@ -1,0 +1,43 @@
+{
+  "slug": "card",
+  "type": "main",
+  "summary": "Card: khung chứa nội dung, dùng để gom thông tin, hình ảnh và thao tác của cùng một đối tượng.",
+  "usage": "Đưa nội dung vào children. Nếu cả thẻ là một lựa chọn, truyền onClick và dùng active để đánh dấu thẻ đang chọn. Nếu thẻ chứa nút riêng như Yêu thích, để thao tác ở nút đó.",
+  "useWhen": [
+    "Gom ảnh, tên, giá và nút mua trong thẻ sản phẩm",
+    "Cho người dùng chọn một loại ngày nghỉ bằng cách bấm cả thẻ"
+  ],
+  "dont": [
+    {
+      "text": "Hiện một chỉ số làm trọng tâm, kèm đơn vị và xu hướng",
+      "use": "metric-card"
+    },
+    {
+      "text": "Trình bày từng mục trong danh sách bằng một hàng có tiêu đề, phụ đề và thao tác cuối hàng",
+      "use": "list-item"
+    }
+  ],
+  "keywords": [
+    "thẻ sản phẩm",
+    "khung nội dung",
+    "ô thông tin",
+    "thẻ chọn",
+    "card",
+    "product card",
+    "content card"
+  ],
+  "anatomy": [
+    {
+      "part": "Container",
+      "desc": "Khung xếp nội dung theo chiều dọc. Dùng theme cho bề mặt, spacing cho khoảng đệm và active cho viền khi được chọn."
+    },
+    {
+      "part": "Content",
+      "desc": "Vùng nhận children để đặt nội dung và nút riêng theo bố cục của thẻ."
+    },
+    {
+      "part": "Sub-Action",
+      "desc": "Thao tác phụ tuỳ chọn, chẳng hạn nút Yêu thích. Đặt trong children vì Card không có prop riêng cho phần này."
+    }
+  ]
+}

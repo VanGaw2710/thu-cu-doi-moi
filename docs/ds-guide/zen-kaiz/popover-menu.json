@@ -1,0 +1,58 @@
+{
+  "slug": "popover-menu",
+  "type": "main",
+  "summary": "Popover Menu: danh sách lệnh neo vào nút mở, để người dùng chọn thao tác liên quan đến một mục hoặc khu vực trên màn hình.",
+  "usage": "Đặt nút mở vào trigger, chẳng hạn IconButton ở cuối List Item hoặc nút chứa Avatar. Truyền các nhóm lệnh qua groups và gắn onSelect cho từng mục. Để hành động phá huỷ ở nhóm cuối và đánh dấu bằng danger.",
+  "useWhen": [
+    "Mở nhóm lệnh sửa, sao chép hoặc chia sẻ một đơn hàng",
+    "Mở lối vào hồ sơ, cài đặt và đăng xuất từ ảnh đại diện",
+    "Chọn cách sắp xếp từ nút cạnh danh sách kết quả"
+  ],
+  "dont": [
+    {
+      "text": "Xác nhận lại trước khi xoá hoặc huỷ một đơn hàng",
+      "use": "modal"
+    },
+    {
+      "text": "Trình bày danh sách lệnh dài trên điện thoại",
+      "use": "bottom-sheet"
+    },
+    {
+      "text": "Chọn một giá trị để điền vào trường trong biểu mẫu",
+      "use": "input"
+    }
+  ],
+  "keywords": [
+    "menu thả xuống",
+    "menu ba chấm",
+    "menu tài khoản",
+    "menu ngữ cảnh",
+    "tuỳ chọn nhanh",
+    "popover menu",
+    "action menu",
+    "context menu",
+    "dropdown menu"
+  ],
+  "anatomy": [
+    {
+      "part": "Trigger",
+      "desc": "Nút mở menu do prop trigger cung cấp."
+    },
+    {
+      "part": "Panel",
+      "desc": "Khung nổi chứa các nhóm lệnh, đặt theo align và side so với nút mở."
+    },
+    {
+      "part": "Separator",
+      "desc": "Đường kẻ phân tách các nhóm trong groups."
+    },
+    {
+      "part": "Menu Item",
+      "desc": "Hàng lệnh có label và tuỳ chọn icon hoặc description. Khi chọn, hàng gọi onSelect."
+    },
+    {
+      "part": "Shortcut",
+      "desc": "Nhãn gợi ý phím tắt lấy từ shortcut và hiển thị bên phải."
+    }
+  ]
+}

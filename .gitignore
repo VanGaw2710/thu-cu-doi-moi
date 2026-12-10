@@ -1,0 +1,13 @@
+
+# workspace (workspace@0.7)
+node_modules/
+.next/
+.cache/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.env*.local
+.vercel
+project/assets/inbox/
+.qc/

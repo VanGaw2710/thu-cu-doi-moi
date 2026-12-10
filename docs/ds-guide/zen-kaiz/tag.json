@@ -1,0 +1,53 @@
+{
+  "slug": "tag",
+  "type": "main",
+  "summary": "Tag: nhãn gắn với một giá trị đã có, dùng để nhận diện thuộc tính hoặc cho phép gỡ giá trị đó.",
+  "usage": "Đặt cạnh thông tin được gắn nhãn hoặc ngay dưới ô nhập nhiều giá trị. Giữ chữ ngắn và truyền onRemove nếu cần gỡ, cập nhật danh sách khi hàm này được gọi.",
+  "useWhen": [
+    "Hiện kỹ năng vừa thêm vào hồ sơ",
+    "Hiện bộ lọc đã áp dụng và cho gỡ từng mục",
+    "Hiện từ khoá hoặc phân loại đã chọn ngay dưới ô nhập nhiều giá trị"
+  ],
+  "dont": [
+    {
+      "text": "Chọn hoặc bỏ chọn các tiêu chí lọc trong danh sách",
+      "use": "chip"
+    },
+    {
+      "text": "Hiện số mục chưa đọc hoặc trạng thái chỉ để xem",
+      "use": "badge"
+    }
+  ],
+  "keywords": [
+    "nhãn gắn",
+    "giá trị nhập",
+    "thẻ từ khoá",
+    "thẻ xoá được",
+    "tag",
+    "removable tag",
+    "keyword tag",
+    "label"
+  ],
+  "notProps": [
+    "Hover",
+    "Focused"
+  ],
+  "anatomy": [
+    {
+      "part": "Leading Icon",
+      "desc": "Biểu tượng đứng trước chữ, nhận từ prop icon."
+    },
+    {
+      "part": "Leading Photo",
+      "desc": "Ảnh nhỏ đứng trước chữ, nhận đường dẫn từ prop photo."
+    },
+    {
+      "part": "Text Wrapper",
+      "desc": "Hiện giá trị lấy từ children và cắt chữ khi thiếu chỗ."
+    },
+    {
+      "part": "Remove",
+      "desc": "Nút gỡ nhãn, xuất hiện khi có onRemove và gọi hàm đó sau hiệu ứng xoá."
+    }
+  ]
+}

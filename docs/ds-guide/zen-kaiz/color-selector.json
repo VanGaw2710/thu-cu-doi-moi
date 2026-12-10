@@ -1,0 +1,52 @@
+{
+  "slug": "color-selector",
+  "type": "main",
+  "summary": "Color Selector: nhóm mẫu màu tròn, dùng để chọn một màu cho biến thể sản phẩm hoặc chủ đề.",
+  "usage": "Truyền colors và nối value với onChange. Đặt name cho từng mẫu, ưu tiên token CSS cho màu hệ thống và dùng light cho mẫu nền sáng để dấu tick hiện màu tối. Cho dãy mẫu xuống dòng khi có nhiều màu trên mobile.",
+  "useWhen": [
+    "Chọn màu điện thoại trên trang chi tiết sản phẩm",
+    "Chọn màu chủ đề trong phần cài đặt giao diện"
+  ],
+  "dont": [
+    {
+      "text": "Chọn một thuộc tính như dung lượng máy bằng tên từng lựa chọn",
+      "use": "radio"
+    },
+    {
+      "text": "Hiện nhãn màu để đọc trạng thái của một đơn hàng",
+      "use": "badge"
+    }
+  ],
+  "keywords": [
+    "chọn màu",
+    "mẫu màu",
+    "màu biến thể",
+    "chấm màu",
+    "ô màu",
+    "color selector",
+    "color swatch",
+    "theme color"
+  ],
+  "notProps": [
+    "Hover",
+    "Focused"
+  ],
+  "anatomy": [
+    {
+      "part": "Swatch",
+      "desc": "Mẫu tròn hiển thị màu từ color và có tên đọc được từ name."
+    },
+    {
+      "part": "Ring",
+      "desc": "Viền quanh mẫu xuất hiện khi rê chuột hoặc khi selected bật."
+    },
+    {
+      "part": "Focus Halo",
+      "desc": "Quầng ngoài báo mẫu nhận focus bàn phím, hiện bằng biến thể group-focus-visible/sw."
+    },
+    {
+      "part": "Check",
+      "desc": "Dấu tick hiện khi selected bật. Prop light chuyển dấu tick sang màu tối trên nền sáng."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "toggle",
+  "type": "main",
+  "summary": "Toggle: công tắc hai trạng thái, dùng để bật hoặc tắt một cài đặt có hiệu lực ngay.",
+  "usage": "Đặt ở hàng cài đặt và dùng label để nói rõ điều gì xảy ra khi bật. Thêm caption nếu cần giải thích phạm vi cài đặt, dùng checked và onChange để cập nhật giá trị khi gạt.",
+  "useWhen": [
+    "Bật thông báo cập nhật đơn hàng từ màn cài đặt",
+    "Tắt thông báo khuyến mãi",
+    "Bật chế độ tối và áp dụng ngay"
+  ],
+  "dont": [
+    {
+      "text": "Đánh dấu đồng ý điều khoản trước khi gửi biểu mẫu",
+      "use": "checkbox"
+    },
+    {
+      "text": "Chọn một phương thức thanh toán trong nhóm lựa chọn loại trừ nhau",
+      "use": "radio"
+    }
+  ],
+  "keywords": [
+    "công tắc",
+    "bật tắt",
+    "gạt nút",
+    "nút gạt",
+    "cài đặt",
+    "toggle",
+    "switch",
+    "settings switch"
+  ],
+  "anatomy": [
+    {
+      "part": "Track",
+      "desc": "Rãnh công tắc đổi màu theo checked và disabled."
+    },
+    {
+      "part": "Knob",
+      "desc": "Nút tròn trượt sang trái hoặc phải khi giá trị checked đổi."
+    },
+    {
+      "part": "Label",
+      "desc": "Tên cài đặt lấy từ label, có thể bấm để đổi trạng thái."
+    },
+    {
+      "part": "Caption",
+      "desc": "Dòng giải thích dưới nhãn, lấy từ caption."
+    }
+  ]
+}

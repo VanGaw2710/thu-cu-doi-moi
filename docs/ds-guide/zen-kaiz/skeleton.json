@@ -1,0 +1,49 @@
+{
+  "slug": "skeleton",
+  "type": "main",
+  "summary": "Skeleton: khối giữ chỗ mô phỏng hình và chữ, dùng để giữ bố cục của vùng nội dung đang tải.",
+  "usage": "Đặt các khối đúng chỗ nội dung thật sẽ xuất hiện và đặt aria-busy trên vùng đang tải. Với khối có kích thước riêng, bật block và đặt kích thước qua className. Thay toàn bộ khối giữ chỗ bằng nội dung khi dữ liệu về.",
+  "useWhen": [
+    "Giữ chỗ cho ảnh đại diện trong thẻ đánh giá đang tải",
+    "Giữ bố cục tiêu đề và đoạn mô tả trong lúc chờ nội dung",
+    "Giữ chỗ cho khung ảnh trong thẻ sản phẩm đang tải"
+  ],
+  "dont": [
+    {
+      "text": "Theo dõi mức hoàn thành của một lượt tải lên",
+      "use": "progress"
+    },
+    {
+      "text": "Báo danh sách đã tải xong và không có mục nào",
+      "use": "empty-state"
+    }
+  ],
+  "keywords": [
+    "đang tải",
+    "khối giữ chỗ",
+    "khung xám",
+    "dòng giả",
+    "skeleton",
+    "placeholder",
+    "shimmer",
+    "loading"
+  ],
+  "anatomy": [
+    {
+      "part": "Skeleton",
+      "desc": "Giữ chỗ cho ảnh hoặc khối nội dung, lấy hình từ shape."
+    },
+    {
+      "part": "Skeleton Heading",
+      "desc": "Giữ chỗ cho tiêu đề, lấy kích thước từ size."
+    },
+    {
+      "part": "Skeleton Text",
+      "desc": "Giữ chỗ cho đoạn văn, lấy số dòng từ lines."
+    },
+    {
+      "part": "Shimmer",
+      "desc": "Vệt sáng chạy ngang trên các khối, dùng class animate-shimmer."
+    }
+  ]
+}

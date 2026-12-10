@@ -1,0 +1,40 @@
+{
+  "slug": "divider",
+  "type": "main",
+  "summary": "Divider: đường kẻ mảnh, dùng để phân ranh giữa các mục trên một hàng hoặc giữa các nhóm nội dung.",
+  "usage": "Dùng màu default giữa các mục trong danh sách hoặc thẻ, màu medium để tách các nhóm lớn. Thêm label trên đường ngang khi cần chữ nối như hoặc. Ưu tiên khoảng trắng nếu chỉ cần nới bố cục.",
+  "useWhen": [
+    "Ngăn các mục liền nhau trong một danh sách",
+    "Tách hai phương thức đăng nhập bằng nhãn hoặc",
+    "Phân cách các mục thông tin trên cùng một hàng"
+  ],
+  "dont": [
+    {
+      "text": "Cho người dùng bấm để chuyển giữa Tổng quan, Thông số và Đánh giá",
+      "use": "tabs"
+    },
+    {
+      "text": "Cho người dùng mở hoặc thu gọn từng nhóm câu hỏi thường gặp",
+      "use": "accordion"
+    }
+  ],
+  "keywords": [
+    "đường kẻ",
+    "đường phân cách",
+    "kẻ ngang",
+    "vạch ngăn",
+    "divider",
+    "separator",
+    "horizontal rule"
+  ],
+  "anatomy": [
+    {
+      "part": "Line",
+      "desc": "Nét phân cách có hướng theo orientation và độ đậm theo color. Bản ngang có nhãn dùng hai đoạn nét."
+    },
+    {
+      "part": "Label",
+      "desc": "Chữ truyền qua label, nằm giữa hai đoạn của đường ngang."
+    }
+  ]
+}

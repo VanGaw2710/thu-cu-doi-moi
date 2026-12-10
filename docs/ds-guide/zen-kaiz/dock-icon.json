@@ -1,0 +1,40 @@
+{
+  "slug": "dock-icon",
+  "type": "main",
+  "summary": "Dock Icon: biểu tượng trong nền tròn, dùng để nhận diện danh mục, tiện ích hoặc loại giao dịch.",
+  "usage": "Đặt biểu tượng trên nhãn trong lưới tiện ích và giữ màu nhất quán cho cùng một danh mục. Khi cả ô có thể bấm, bọc biểu tượng và nhãn bằng nút. Chỉ truyền label cho trình đọc màn hình khi biểu tượng tự mang nghĩa.",
+  "useWhen": [
+    "Nhận diện mục Đơn hàng trong lưới tiện ích tài khoản",
+    "Phân biệt nhóm Ưu đãi với nhóm Trả góp bằng biểu tượng và màu"
+  ],
+  "dont": [
+    {
+      "text": "Dùng biểu tượng đứng riêng để thực hiện ngay một thao tác như đóng hoặc xoá",
+      "use": "button"
+    },
+    {
+      "text": "Hiện ảnh hoặc chữ cái để nhận diện chủ tài khoản",
+      "use": "avatar"
+    }
+  ],
+  "keywords": [
+    "biểu tượng tròn",
+    "icon danh mục",
+    "lưới tiện ích",
+    "icon có nền",
+    "icon tròn",
+    "dock icon",
+    "category icon",
+    "shortcut icon"
+  ],
+  "anatomy": [
+    {
+      "part": "Container",
+      "desc": "Khối nền tròn dùng class rounded-full, lấy màu từ tone và variant, lấy kích thước từ size."
+    },
+    {
+      "part": "Icon",
+      "desc": "Biểu tượng ở giữa nhận từ icon và đổi kích thước theo size."
+    }
+  ]
+}

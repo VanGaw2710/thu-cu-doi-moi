@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<!-- DỰNG (2026-11-26) — ảnh giữ chỗ cho mục research mẫu của template workspace -->
+<rect width="390" height="844" fill="#F4F4F5"/>
+<rect x="0" y="0" width="390" height="56" fill="#E4E4E7"/>
+<rect x="24" y="88" width="200" height="22" rx="6" fill="#D4D4D8"/>
+<rect x="24" y="124" width="300" height="14" rx="5" fill="#E4E4E7"/>
+<rect x="24" y="180" width="342" height="52" rx="12" fill="#FFFFFF" stroke="#D4D4D8"/>
+<rect x="24" y="248" width="342" height="52" rx="12" fill="#FFFFFF" stroke="#D4D4D8"/>
+<text x="195" y="430" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#52525B">R4 · Ref Mobbin</text>
+<text x="195" y="470" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" fill="#71717A">App tham chiếu web</text>
+<rect x="24" y="740" width="342" height="56" rx="14" fill="#71717A"/>
+</svg>

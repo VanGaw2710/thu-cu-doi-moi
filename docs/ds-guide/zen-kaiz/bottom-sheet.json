@@ -1,0 +1,53 @@
+{
+  "slug": "bottom-sheet",
+  "type": "main",
+  "summary": "Bottom Sheet: khung phủ trượt lên từ đáy màn hình, để người dùng xem nội dung bổ sung hoặc chọn phương án ngay trong luồng hiện tại.",
+  "usage": "Mở từ nút tại chỗ người dùng cần chọn và điều khiển qua open cùng onClose. Với danh sách lựa chọn, dùng SheetActionItem và truyền selected cho mục đang chọn, thêm nút xác nhận trong footer nếu cần. Chỉ mở một sheet tại một thời điểm.",
+  "useWhen": [
+    "Chọn hình thức giao hàng trong bước thanh toán",
+    "Chọn địa chỉ nhận hàng để xem phí giao và thời gian dự kiến",
+    "Chọn biến thể sản phẩm trên mobile"
+  ],
+  "dont": [
+    {
+      "text": "Cần người dùng xác nhận một quyết định quan trọng như xoá dữ liệu",
+      "use": "modal"
+    },
+    {
+      "text": "Mở nhóm lệnh ngắn ngay cạnh nút ba chấm trên desktop",
+      "use": "popover-menu"
+    }
+  ],
+  "keywords": [
+    "khung trượt",
+    "tấm kéo",
+    "kéo xuống",
+    "danh sách chọn",
+    "bottom sheet",
+    "action sheet",
+    "drag handle",
+    "mobile overlay"
+  ],
+  "anatomy": [
+    {
+      "part": "System/Top-Indicator",
+      "desc": "Thanh bám ở mép trên để kéo đổi chiều cao hoặc kéo xuống đóng sheet."
+    },
+    {
+      "part": "Header",
+      "desc": "Vùng tiêu đề lấy từ title, thêm description khi có và nút đóng khi có onClose."
+    },
+    {
+      "part": "Body",
+      "desc": "Vùng cuộn chứa nội dung truyền qua children."
+    },
+    {
+      "part": "Footer",
+      "desc": "Vùng cố định dưới nội dung, nhận các nút thao tác qua footer."
+    },
+    {
+      "part": "Sheet-Actions/Item",
+      "desc": "Một hàng hành động hoặc lựa chọn trong thân sheet, hiển thị dấu chọn khi có selected."
+    }
+  ]
+}

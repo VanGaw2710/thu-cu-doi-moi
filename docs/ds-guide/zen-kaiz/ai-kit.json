@@ -1,0 +1,60 @@
+{
+  "slug": "ai-kit",
+  "type": "main",
+  "summary": "AI Kit: bộ khối giao diện cho gợi ý và quy trình xử lý của AI, giúp người dùng hiểu lý do, theo dõi từng bước và tự quyết định có áp dụng gợi ý hay không.",
+  "usage": "Trong AIInsightCard, viết reasoning dựa trên dữ liệu người dùng có thể đối chiếu và để họ tự chỉnh hoặc ẩn gợi ý qua secondaryAction hoặc onDismiss. Dùng activeStepIndex của AIThinkingSteps để hiển thị bước đang chạy theo tiến độ xử lý thực tế.",
+  "useWhen": [
+    "Đề xuất dời giờ chạy máy giặt sang lúc hệ thống có điện dư",
+    "Hiện từng bước phân tích ảnh trong lúc AI xử lý"
+  ],
+  "dont": [
+    {
+      "text": "Báo phân tích đã xong bằng một thông điệp ngay trong nội dung",
+      "use": "inline-message"
+    },
+    {
+      "text": "Chỉ cần một thanh báo tiến độ mà không cần nêu từng bước xử lý",
+      "use": "progress"
+    }
+  ],
+  "keywords": [
+    "gợi ý AI",
+    "lý do",
+    "bước xử lý",
+    "đang phân tích",
+    "AI suggestion",
+    "explainable AI",
+    "thinking steps",
+    "human oversight"
+  ],
+  "anatomy": [
+    {
+      "part": "Badge Label",
+      "desc": "Nhãn nhận diện gợi ý của AI, lấy chữ từ badgeLabel."
+    },
+    {
+      "part": "Impact Tag",
+      "desc": "Nhãn nêu tác động dự kiến khi có impactTag, lấy màu từ impactTone."
+    },
+    {
+      "part": "Title",
+      "desc": "Nêu gợi ý cụ thể từ title. Prop description thêm ngữ cảnh bên dưới."
+    },
+    {
+      "part": "Reasoning",
+      "desc": "Khối giải thích vì sao có gợi ý, lấy nội dung từ reasoning."
+    },
+    {
+      "part": "Actions",
+      "desc": "Các nút áp dụng hoặc tự xử lý theo primaryAction và secondaryAction. Nút ẩn riêng xuất hiện khi có onDismiss."
+    },
+    {
+      "part": "Step Status",
+      "desc": "Icon hoặc chấm cho biết bước đã xong, đang chạy hay đang chờ theo activeStepIndex hoặc autoPlay."
+    },
+    {
+      "part": "Step Label And Detail",
+      "desc": "Tên bước lấy từ label trong steps, kèm detail nếu có và bước đã bắt đầu."
+    }
+  ]
+}

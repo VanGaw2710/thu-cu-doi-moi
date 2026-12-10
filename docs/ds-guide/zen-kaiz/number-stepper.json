@@ -1,0 +1,63 @@
+{
+  "slug": "number-stepper",
+  "type": "main",
+  "summary": "Number Stepper & Slider: bộ điều khiển số bằng nút tăng giảm hoặc thanh kéo, để chỉnh một giá trị hay chọn khoảng số có giới hạn.",
+  "usage": "Truyền value và cập nhật lại qua onChange. Đặt min, max và step theo giới hạn nghiệp vụ. Dùng NumberStepper cho số lượng nhỏ, RangeSlider cho mức hoặc khoảng, và dùng formatValue để hiện đơn vị trên thanh kéo.",
+  "useWhen": [
+    "Tăng giảm số hộp cần mua",
+    "Chỉnh bán kính tìm điểm thu gom",
+    "Lọc điểm thu gom theo khoảng ngân sách",
+    "Đặt mức pin tối thiểu cho bộ lọc"
+  ],
+  "dont": [
+    {
+      "text": "Nhập chính xác một mức giá lớn bằng bàn phím",
+      "use": "input"
+    },
+    {
+      "text": "Chọn đúng một phương thức giao hàng từ các phương án có tên",
+      "use": "radio"
+    }
+  ],
+  "keywords": [
+    "số lượng",
+    "tăng giảm số",
+    "nút cộng trừ",
+    "thanh kéo",
+    "khoảng giá",
+    "number stepper",
+    "range slider",
+    "quantity",
+    "spinbutton"
+  ],
+  "anatomy": [
+    {
+      "part": "Minus",
+      "desc": "Nút giảm value theo step, bị vô hiệu hoá khi chạm min hoặc khi disabled."
+    },
+    {
+      "part": "Value",
+      "desc": "Số hiện tại của NumberStepper, kèm đơn vị khi có prop unit."
+    },
+    {
+      "part": "Plus",
+      "desc": "Nút tăng value theo step, bị vô hiệu hoá khi chạm max hoặc khi disabled."
+    },
+    {
+      "part": "Track",
+      "desc": "Thanh nền biểu thị toàn dải từ min đến max của RangeSlider."
+    },
+    {
+      "part": "Fill",
+      "desc": "Phần màu biểu thị đoạn từ min đến giá trị đang chọn hoặc đoạn giữa hai đầu khoảng."
+    },
+    {
+      "part": "Thumb",
+      "desc": "Nút kéo đặt theo value. RangeSlider hiện hai nút khi value là một cặp số."
+    },
+    {
+      "part": "Value Label",
+      "desc": "Nhãn nổi trên nút kéo khi rê chuột, lấy nét bằng bàn phím hoặc kéo. Nội dung do formatValue định dạng."
+    }
+  ]
+}

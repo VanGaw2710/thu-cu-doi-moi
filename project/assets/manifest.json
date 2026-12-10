@@ -1,0 +1,74 @@
+{
+  "10a2504d048475ca": {
+    "kind": "local",
+    "src": "/assets/10a2504d048475ca.svg",
+    "from": [
+      "research/vi-du-flow-dang-nhap/05.svg"
+    ],
+    "added": "2026-11-26"
+  },
+  "18f618be916501a9": {
+    "kind": "local",
+    "src": "/assets/18f618be916501a9.svg",
+    "from": [
+      "research/vi-du-case/04.svg"
+    ],
+    "added": "2026-11-26"
+  },
+  "2084f14ed256b3fc": {
+    "kind": "local",
+    "src": "/assets/2084f14ed256b3fc.svg",
+    "from": [
+      "research/vi-du-case/01.svg"
+    ],
+    "added": "2026-11-26"
+  },
+  "2db82c8fdaae9d05": {
+    "kind": "local",
+    "src": "/assets/2db82c8fdaae9d05.svg",
+    "from": [
+      "research/vi-du-case/03.svg"
+    ],
+    "added": "2026-11-26"
+  },
+  "2e10f74f20761976": {
+    "kind": "local",
+    "src": "/assets/2e10f74f20761976.svg",
+    "from": [
+      "research/vi-du-flow-dang-nhap/02.svg"
+    ],
+    "added": "2026-11-26"
+  },
+  "59197a0e20b6b4e3": {
+    "kind": "local",
+    "src": "/assets/59197a0e20b6b4e3.svg",
+    "from": [
+      "research/vi-du-case/02.svg"
+    ],
+    "added": "2026-11-26"
+  },
+  "7e378f0cf4fe7509": {
+    "kind": "local",
+    "src": "/assets/7e378f0cf4fe7509.svg",
+    "from": [
+      "research/vi-du-flow-dang-nhap/04.svg"
+    ],
+    "added": "2026-11-26"
+  },
+  "bba43a9d89003040": {
+    "kind": "local",
+    "src": "/assets/bba43a9d89003040.svg",
+    "from": [
+      "research/vi-du-flow-dang-nhap/03.svg"
+    ],
+    "added": "2026-11-26"
+  },
+  "ff6c025b6514ebe5": {
+    "kind": "local",
+    "src": "/assets/ff6c025b6514ebe5.svg",
+    "from": [
+      "research/vi-du-flow-dang-nhap/01.svg"
+    ],
+    "added": "2026-11-26"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "checkbox",
+  "type": "main",
+  "summary": "Checkbox: ô đánh dấu, dùng để xác nhận một mục hoặc chọn nhiều mục độc lập trong cùng danh sách.",
+  "usage": "Đặt label cạnh ô và dùng caption khi cần giải thích thêm. Với dòng Chọn tất cả, truyền indeterminate khi mới chọn một phần danh sách và dùng checked khi đã chọn hết.",
+  "useWhen": [
+    "Chọn các sản phẩm cần thanh toán trong giỏ hàng",
+    "Xác nhận đã đồng ý với điều khoản trước khi thanh toán",
+    "Đánh dấu yêu cầu xuất hoá đơn công ty"
+  ],
+  "dont": [
+    {
+      "text": "Chọn đúng một phương thức thanh toán trong một nhóm",
+      "use": "radio"
+    },
+    {
+      "text": "Bật hoặc tắt một cài đặt có hiệu lực ngay",
+      "use": "toggle"
+    }
+  ],
+  "keywords": [
+    "ô đánh dấu",
+    "chọn nhiều",
+    "chọn tất cả",
+    "ô tick",
+    "tích chọn",
+    "checkbox",
+    "multi select",
+    "indeterminate"
+  ],
+  "notProps": [
+    "Hover-Mark",
+    "Hover-Row",
+    "Focus"
+  ],
+  "anatomy": [
+    {
+      "part": "Container",
+      "desc": "Hàng bọc ô và phần chữ, cho phép bấm nhãn để đổi lựa chọn. Prop side đổi vị trí ô so với chữ."
+    },
+    {
+      "part": "Check-Wrapper",
+      "desc": "Vùng căn ô với dòng chữ và chứa quầng hiện khi rê chuột."
+    },
+    {
+      "part": "Check-Mark",
+      "desc": "Ô hiện dấu tick khi checked hoặc dấu gạch ngang khi indeterminate."
+    },
+    {
+      "part": "Content",
+      "desc": "Vùng chữ cạnh ô, nhận nhãn qua label và dòng giải thích qua caption."
+    }
+  ]
+}

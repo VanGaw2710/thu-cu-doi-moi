@@ -1,0 +1,49 @@
+{
+  "slug": "alert-banner",
+  "type": "main",
+  "summary": "Alert Banner: thanh thông báo toàn chiều ngang ở đầu trang, để báo sự việc ảnh hưởng đến toàn trang hoặc ứng dụng.",
+  "usage": "Đặt trên header và chỉ hiển thị một banner tại một thời điểm. Viết nội dung gọn trong một dòng, tối đa 80 ký tự. Nếu cần nút xử lý, dùng size md và truyền actionLabel cùng onAction.",
+  "useWhen": [
+    "Báo lịch bảo trì hệ thống trên toàn trang",
+    "Cảnh báo mất kết nối máy chủ ảnh hưởng đến ứng dụng",
+    "Thông báo đợt khuyến mãi áp dụng trên toàn site"
+  ],
+  "dont": [
+    {
+      "text": "Hiện phản hồi riêng cho một biểu mẫu ngay cạnh nội dung liên quan",
+      "use": "inline-message"
+    },
+    {
+      "text": "Báo ngắn rằng thao tác vừa hoàn tất rồi tự ẩn thông báo",
+      "use": "toast"
+    }
+  ],
+  "keywords": [
+    "thanh thông báo",
+    "cảnh báo",
+    "bảo trì",
+    "mất kết nối",
+    "banner đầu trang",
+    "alert banner",
+    "system notice",
+    "sitewide alert"
+  ],
+  "anatomy": [
+    {
+      "part": "Visual",
+      "desc": "Icon đầu thanh báo hiệu loại thông báo theo theme, có thể thay qua prop icon."
+    },
+    {
+      "part": "Text",
+      "desc": "Câu thông báo lấy từ children, chiếm phần chiều ngang còn lại."
+    },
+    {
+      "part": "Actions",
+      "desc": "Nút xử lý hiện ở size md khi có actionLabel và gọi onAction khi bấm."
+    },
+    {
+      "part": "Close",
+      "desc": "Nút đóng hiện khi dismissible bật, thu thanh rồi gọi onDismiss nếu được truyền."
+    }
+  ]
+}

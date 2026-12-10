@@ -1,0 +1,53 @@
+{
+  "slug": "segmented",
+  "type": "main",
+  "summary": "Segmented: cụm nút có một mục được chọn, dùng để đổi cách xem cùng một tập dữ liệu ngay tại chỗ.",
+  "usage": "Đặt cạnh vùng dữ liệu mà nó điều khiển, truyền options và dùng value cùng onChange để cập nhật phần hiển thị. Giữ nhãn ngắn, gần bằng nhau và dùng block nếu cần chia đều chiều ngang trên mobile.",
+  "useWhen": [
+    "Đổi kỳ xem doanh số giữa Ngày, Tuần và Tháng",
+    "Chuyển danh sách sản phẩm giữa dạng lưới và dạng danh sách",
+    "Lọc cùng một danh sách theo Tất cả, Mới hoặc Giảm giá"
+  ],
+  "dont": [
+    {
+      "text": "Chuyển giữa Thông số, Đánh giá và Hỏi đáp trong trang sản phẩm",
+      "use": "tabs"
+    },
+    {
+      "text": "Bật nhiều bộ lọc sản phẩm độc lập cùng lúc",
+      "use": "chip"
+    }
+  ],
+  "keywords": [
+    "chuyển chế độ",
+    "đổi cách xem",
+    "nút chia đoạn",
+    "lọc thời gian",
+    "lưới danh sách",
+    "segmented",
+    "segmented control",
+    "view switcher"
+  ],
+  "anatomy": [
+    {
+      "part": "Container",
+      "desc": "Bao các lựa chọn, dùng block để giãn cả nhóm theo chiều ngang."
+    },
+    {
+      "part": "Thumb",
+      "desc": "Nền trượt theo vị trí của mục có value đang chọn."
+    },
+    {
+      "part": "Item",
+      "desc": "Nút đại diện cho một mục trong options, gọi onChange với giá trị của mục khi bấm."
+    },
+    {
+      "part": "Icon",
+      "desc": "Biểu tượng bổ sung cho lựa chọn, lấy từ icon của mục."
+    },
+    {
+      "part": "Label",
+      "desc": "Tên hiển thị của lựa chọn, lấy từ label của mục."
+    }
+  ]
+}

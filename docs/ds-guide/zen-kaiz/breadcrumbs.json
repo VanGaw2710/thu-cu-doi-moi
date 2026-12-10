@@ -1,0 +1,48 @@
+{
+  "slug": "breadcrumbs",
+  "type": "main",
+  "summary": "Breadcrumbs: dãy nhãn theo cấp từ trang gốc đến trang hiện tại, để người dùng biết mình đang ở đâu và quay về một cấp cha.",
+  "usage": "Dùng từ cấp ba trở xuống, truyền items theo thứ tự từ trang gốc và cấp href cho các mục cha. Mục cuối biểu thị trang hiện tại và chỉ hiển thị nhãn. Trên mobile, đặt maxItems là 3 để thu gọn đường dẫn dài.",
+  "useWhen": [
+    "Hiện các cấp danh mục trên trang chi tiết tivi",
+    "Cho người dùng quay từ danh mục Samsung về danh mục Tivi"
+  ],
+  "dont": [
+    {
+      "text": "Chuyển giữa các khu vực cấp gốc như Trang chủ và Tài khoản trên mobile",
+      "use": "bottom-navigation"
+    },
+    {
+      "text": "Chuyển giữa các nhóm nội dung cùng cấp trong một trang",
+      "use": "tabs"
+    }
+  ],
+  "keywords": [
+    "đường dẫn",
+    "vị trí trang",
+    "danh mục cha",
+    "thanh đường dẫn",
+    "breadcrumbs",
+    "navigation path",
+    "parent page",
+    "current page"
+  ],
+  "anatomy": [
+    {
+      "part": "Master",
+      "desc": "Mục đầu dẫn về cấp gốc, có thể hiện icon nhà qua homeIcon."
+    },
+    {
+      "part": "Separator",
+      "desc": "Icon phân cách các cấp liên tiếp trên đường dẫn."
+    },
+    {
+      "part": "Sub",
+      "desc": "Mục trung gian đưa người dùng về cấp cha qua href."
+    },
+    {
+      "part": "Current Page",
+      "desc": "Nhãn của mục cuối, đánh dấu trang đang xem và không bấm được."
+    }
+  ]
+}

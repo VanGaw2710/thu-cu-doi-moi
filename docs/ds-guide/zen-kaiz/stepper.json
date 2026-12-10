@@ -1,0 +1,57 @@
+{
+  "slug": "stepper",
+  "type": "main",
+  "summary": "Stepper: chuỗi mốc có tên và đường nối, dùng để cho biết người dùng đang ở đâu trong một quy trình nhiều bước.",
+  "usage": "Truyền danh sách steps và cập nhật current khi nút Tiếp tục hoặc Quay lại đổi bước. Giữ tiêu đề từng bước ngắn và dùng errorIndex để đánh dấu bước lỗi. Với bố cục dọc, có thể đặt nội dung của bước hiện tại trong content.",
+  "useWhen": [
+    "Chỉ bước hiện tại khi khách đi từ giỏ hàng sang giao hàng và thanh toán",
+    "Hiện tiến trình đăng ký hồ sơ nhiều bước, kèm nội dung của bước đang điền",
+    "Đánh dấu bước thanh toán khi thẻ bị từ chối"
+  ],
+  "dont": [
+    {
+      "text": "Chuyển tự do giữa các nhóm nội dung cùng cấp",
+      "use": "tabs"
+    },
+    {
+      "text": "Hiện phần trăm hoàn thành của một thao tác tải lên",
+      "use": "progress"
+    }
+  ],
+  "keywords": [
+    "các bước",
+    "bước hiện tại",
+    "thanh bước",
+    "tiến trình",
+    "stepper",
+    "wizard",
+    "checkout",
+    "step indicator"
+  ],
+  "anatomy": [
+    {
+      "part": "Step Style Container",
+      "desc": "Xếp mốc và đường nối của từng bước, theo hướng do orientation quyết định."
+    },
+    {
+      "part": "Line",
+      "desc": "Nối các mốc, tô phần tiến trình đã đi qua dựa trên current."
+    },
+    {
+      "part": "Item",
+      "desc": "Mốc tròn hiện số thứ tự, dấu hoàn tất hoặc biểu tượng lỗi tuỳ bước và style."
+    },
+    {
+      "part": "Contents",
+      "desc": "Vùng chữ của bước, có thể mở nội dung content ở bước hiện tại trong bố cục dọc."
+    },
+    {
+      "part": "Title",
+      "desc": "Hiện tên của bước, lấy từ title."
+    },
+    {
+      "part": "Caption",
+      "desc": "Hiện thông tin phụ hoặc lý do lỗi, lấy từ caption."
+    }
+  ]
+}

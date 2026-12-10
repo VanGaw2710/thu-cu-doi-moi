@@ -1,0 +1,52 @@
+{
+  "slug": "list-item",
+  "type": "main",
+  "summary": "List Item: hàng có tiêu đề và các vùng nội dung phụ, để trình bày hoặc chọn từng mục trong danh sách.",
+  "usage": "Giữ title trên một dòng và đưa thông tin bổ sung vào subtitle. Dùng selected cùng onClick khi cả hàng là một lựa chọn. Khi cần nút thao tác riêng ở trailing, để hàng tĩnh và đặt các thao tác bổ sung vào Popover Menu.",
+  "useWhen": [
+    "Chọn cửa hàng nhận máy từ danh sách có địa chỉ và tồn kho",
+    "Hiện từng đơn hàng kèm thời gian giao và tổng tiền",
+    "Hiện đầu mối chăm sóc khách hàng kèm nút nhắn tin"
+  ],
+  "dont": [
+    {
+      "text": "Chọn một phương thức thanh toán trong nhóm cần dấu chọn rõ ràng ở mỗi phương án",
+      "use": "radio"
+    },
+    {
+      "text": "Trình bày một sản phẩm bằng ảnh lớn, nội dung mô tả và nút mua",
+      "use": "card"
+    }
+  ],
+  "keywords": [
+    "hàng danh sách",
+    "dòng danh sách",
+    "hàng lựa chọn",
+    "dòng đơn hàng",
+    "hàng có ảnh",
+    "list item",
+    "list row",
+    "selected row"
+  ],
+  "notProps": [
+    "Hover"
+  ],
+  "anatomy": [
+    {
+      "part": "Interactive Background",
+      "desc": "Nền của hàng. selected tô nền đã chọn, còn onClick cho phép bấm cả hàng."
+    },
+    {
+      "part": "Leading",
+      "desc": "Vùng đầu hàng nhận nội dung qua leading, thường là Avatar hoặc Dock Icon."
+    },
+    {
+      "part": "Info Content",
+      "desc": "Khối gồm title và subtitle bên dưới. Cả hai đều rút gọn khi thiếu chỗ."
+    },
+    {
+      "part": "Trailing",
+      "desc": "Vùng cuối hàng nhận nội dung qua trailing, chẳng hạn giá, trạng thái hoặc nút thao tác."
+    }
+  ]
+}

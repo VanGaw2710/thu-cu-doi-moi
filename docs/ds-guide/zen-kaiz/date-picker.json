@@ -1,0 +1,53 @@
+{
+  "slug": "date-picker",
+  "type": "main",
+  "summary": "Date Picker: bộ chọn theo dải ngày hoặc lịch tháng, dùng để chọn một ngày và kèm khung giờ khi cần.",
+  "usage": "Khi đặt lịch trên mobile, đặt dải ngày trong Bottom Sheet. Bật showTimeSlots và truyền timeSlots nếu cần chọn giờ. Truyền startDate cố định để giữ ngày đầu của dải khi value đổi, dùng minDate và maxDate để khoá ngày ngoài khoảng cho phép.",
+  "useWhen": [
+    "Đặt lịch hẹn bằng cách chọn ngày rồi chọn giờ",
+    "Chọn ngày trên lịch tháng và nhìn chấm đánh dấu ngày đã có lịch"
+  ],
+  "dont": [
+    {
+      "text": "Chỉ chọn một giờ trong các khung có sẵn khi ngày đã được ấn định",
+      "use": "chip"
+    }
+  ],
+  "keywords": [
+    "chọn ngày",
+    "đặt lịch",
+    "khung giờ",
+    "lịch hẹn",
+    "ô chọn ngày",
+    "lịch cuộn",
+    "date picker",
+    "calendar",
+    "time slot"
+  ],
+  "anatomy": [
+    {
+      "part": "Presets",
+      "desc": "Hàng chọn nhanh phía trên, tạo từ quickPresets và gọi onChange khi chọn."
+    },
+    {
+      "part": "Strip",
+      "desc": "Dải ngày cuộn ngang khi mode là strip. Prop days quy định số ô."
+    },
+    {
+      "part": "Calendar",
+      "desc": "Lưới ngày của tháng có tên tháng và nút chuyển tháng khi mode là calendar."
+    },
+    {
+      "part": "Day",
+      "desc": "Ô bấm hiển thị số ngày và đánh dấu ngày khớp với value."
+    },
+    {
+      "part": "Dot",
+      "desc": "Chấm dưới số ngày, lấy ngày và trạng thái từ highlightDates."
+    },
+    {
+      "part": "Time Slots",
+      "desc": "Các khung giờ lấy từ timeSlots, hiện khi showTimeSlots bật và danh sách có giờ."
+    }
+  ]
+}

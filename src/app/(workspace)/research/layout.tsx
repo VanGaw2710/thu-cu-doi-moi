@@ -1,0 +1,21 @@
+import { ResearchNavPanel } from '@/components/workspace/organisms/ResearchNavPanel/ResearchNavPanel';
+import { SidePanel } from '@/components/workspace/organisms/SidePanel/SidePanel';
+import { getProject } from '@/lib/store/project';
+import { TAB_LABEL } from '@/lib/tabs';
+import { getResearchList } from '@/lib/store/research';
+
+/**
+ * Khung chung tab Research (D4 ô thứ 4, 2026-11-26): side panel (tìm · chủ đề · mục lục theo loại) nằm ở LAYOUT →
+ * đổi mục không dựng lại panel (giữ chữ đang tìm, chủ đề đang lọc, accordion) — như tab Flow viewer.
+ */
+export default async function ResearchLayout({ children }: { children: React.ReactNode }) {
+  const [project, entries] = await Promise.all([getProject(), getResearchList()]);
+  return (
+    <>
+      <SidePanel dataId="research-panel" title={TAB_LABEL['research']} meta={project.name}>
+        <ResearchNavPanel entries={entries} />
+      </SidePanel>
+      {children}
+    </>
+  );
+}

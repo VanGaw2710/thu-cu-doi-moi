@@ -1,0 +1,55 @@
+{
+  "slug": "button",
+  "type": "main",
+  "summary": "Button: điểm bấm có nhãn chữ hoặc icon, để người dùng khởi chạy một thao tác cụ thể như thêm vào giỏ hoặc xác nhận.",
+  "usage": "Đặt một nút level primary cho hành động chính trên mỗi màn hình, dùng tertiary hoặc flat cho hành động phụ. Dùng loading trong lúc xử lý để khoá bấm. Nếu nút chỉ có icon, dùng IconButton và truyền label để trình đọc màn hình gọi tên thao tác.",
+  "useWhen": [
+    "Thêm sản phẩm vào giỏ",
+    "Xác nhận hoặc lưu thông tin đã nhập",
+    "Chạy thao tác chia sẻ bằng nút chỉ có icon"
+  ],
+  "dont": [
+    {
+      "text": "Bật hoặc tắt một cài đặt có hiệu lực ngay",
+      "use": "toggle"
+    },
+    {
+      "text": "Chọn đúng một phương án trong nhóm lựa chọn loại trừ nhau",
+      "use": "radio"
+    }
+  ],
+  "keywords": [
+    "nút bấm",
+    "nút hành động",
+    "nút chính",
+    "nút xác nhận",
+    "nút có icon",
+    "button",
+    "CTA",
+    "icon button",
+    "loading button"
+  ],
+  "notProps": [
+    "Hover",
+    "Pressed",
+    "Focused"
+  ],
+  "anatomy": [
+    {
+      "part": "Container",
+      "desc": "Vùng bấm căn giữa nhãn và icon, lấy mức nhấn từ level và kích cỡ từ size."
+    },
+    {
+      "part": "Leading-Icon",
+      "desc": "Icon đầu lấy từ leadingIcon, được thay bằng vòng xoay khi loading."
+    },
+    {
+      "part": "Label-Wrapper",
+      "desc": "Khung hiển thị nhãn hành động từ children."
+    },
+    {
+      "part": "Trailing-Icon",
+      "desc": "Icon cuối lấy từ trailingIcon, ẩn trong lúc loading."
+    }
+  ]
+}

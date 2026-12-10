@@ -1,0 +1,57 @@
+{
+  "slug": "chip",
+  "type": "main",
+  "summary": "Chip / Pill: nhãn gọn có thể bấm, dùng để chọn nhanh một hoặc nhiều giá trị lọc.",
+  "usage": "Đặt nhóm bộ lọc trong hàng cuộn ngang trên mobile và cập nhật selected khi người dùng chọn. Với bộ lọc nhiều lựa chọn, dùng showCheck trên các chip không có icon hoặc ảnh đầu để có dấu nhận biết ngoài màu.",
+  "useWhen": [
+    "Chọn nhiều hãng trên danh sách điện thoại",
+    "Chọn một khoảng giá có sẵn khi lọc sản phẩm",
+    "Hiện các bộ lọc đang áp dụng để người dùng bỏ từng mục"
+  ],
+  "dont": [
+    {
+      "text": "Thực hiện hành động chính như mua ngay hoặc gửi biểu mẫu",
+      "use": "button"
+    },
+    {
+      "text": "Gắn nhãn cho từ khoá người dùng đã nhập và cho phép xoá từng từ",
+      "use": "tag"
+    }
+  ],
+  "keywords": [
+    "bộ lọc",
+    "chọn nhanh",
+    "lọc theo hãng",
+    "nút lọc",
+    "nhãn lọc",
+    "chip",
+    "pill",
+    "filter chip"
+  ],
+  "anatomy": [
+    {
+      "part": "Container",
+      "desc": "Vùng bấm bao quanh nội dung. Prop selected đánh dấu lựa chọn hiện tại."
+    },
+    {
+      "part": "Leading Icon",
+      "desc": "Biểu tượng đầu chip nhận từ icon."
+    },
+    {
+      "part": "Leading Photo",
+      "desc": "Ảnh tròn đầu chip lấy từ đường dẫn photo."
+    },
+    {
+      "part": "Check",
+      "desc": "Dấu tick xuất hiện khi showCheck và selected cùng bật, đồng thời không có icon hoặc photo."
+    },
+    {
+      "part": "Label",
+      "desc": "Chữ hoặc số của lựa chọn, truyền qua children."
+    },
+    {
+      "part": "Trailing",
+      "desc": "Phần cuối hiện dấu mở danh sách hoặc nút bỏ chọn theo trailing. Nút bỏ chọn gọi onRemove."
+    }
+  ]
+}

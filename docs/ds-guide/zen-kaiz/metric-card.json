@@ -1,0 +1,62 @@
+{
+  "slug": "metric-card",
+  "type": "main",
+  "summary": "Metric Card: thẻ làm nổi bật một chỉ số, để đọc nhanh giá trị và đối chiếu với kỳ trước hoặc mục tiêu.",
+  "usage": "Đặt tên chỉ số ở label, truyền số liệu qua value và thêm đơn vị qua unit khi cần. Dùng caption để ghi nguồn hoặc kỳ so sánh, đặt positiveIsGood trong delta thành false nếu chỉ số giảm là tín hiệu tốt. Dùng biểu đồ cột cho số liệu theo kỳ và biểu đồ đường cho xu hướng liên tục.",
+  "useWhen": [
+    "Hiện sản lượng điện mặt trời và mức tăng so với kỳ trước",
+    "Theo dõi lượng nước tiêu thụ qua các kỳ",
+    "Hiện số hộ đã tham gia so với mục tiêu"
+  ],
+  "dont": [
+    {
+      "text": "Giới thiệu một sản phẩm bằng ảnh, mô tả và nút mua",
+      "use": "card"
+    },
+    {
+      "text": "Chỉ cần báo tác vụ tải ảnh đã chạy được bao nhiêu",
+      "use": "progress"
+    }
+  ],
+  "keywords": [
+    "chỉ số",
+    "số liệu",
+    "thẻ chỉ số",
+    "ô thống kê",
+    "xu hướng",
+    "KPI",
+    "metric card",
+    "sparkline",
+    "dashboard metric"
+  ],
+  "anatomy": [
+    {
+      "part": "Icon",
+      "desc": "Biểu tượng tuỳ chọn lấy từ icon, đặt trong vòng tròn có màu theo tone."
+    },
+    {
+      "part": "Label",
+      "desc": "Tên chỉ số lấy từ label và rút gọn khi thiếu chỗ."
+    },
+    {
+      "part": "Value",
+      "desc": "Số liệu chính lấy từ value, có thể kèm đơn vị qua unit."
+    },
+    {
+      "part": "Delta",
+      "desc": "Mức thay đổi lấy từ delta, có dấu hiệu chiều tăng giảm và màu theo ý nghĩa tốt, xấu hoặc đi ngang."
+    },
+    {
+      "part": "Sparkline",
+      "desc": "Biểu đồ nhỏ lấy dữ liệu từ sparkline. Prop chart chọn cách vẽ đường hoặc cột."
+    },
+    {
+      "part": "Ring",
+      "desc": "Vòng tiến độ lấy giá trị từ progress, xuất hiện khi không truyền sparkline."
+    },
+    {
+      "part": "Caption",
+      "desc": "Ghi chú lấy từ caption, dùng để hiện nguồn, kỳ so sánh hoặc mục tiêu."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "radio",
+  "type": "main",
+  "summary": "Radio Button: nút chọn tròn trong một nhóm phương án loại trừ nhau, để người dùng chọn đúng một phương án.",
+  "usage": "Bọc các Radio trong RadioGroup, truyền value và onChange cho nhóm, rồi đặt giá trị mặc định hợp lý. Dùng label cho tên lựa chọn và caption cho thông tin như phí hoặc thời gian giao.",
+  "useWhen": [
+    "Chọn giao tận nơi hoặc nhận tại siêu thị khi đặt hàng",
+    "Chọn một phương thức thanh toán khi thanh toán đơn hàng",
+    "Chọn ngôn ngữ giao diện trong cài đặt"
+  ],
+  "dont": [
+    {
+      "text": "Chọn một hoặc nhiều mặt hàng trong giỏ theo từng mục độc lập",
+      "use": "checkbox"
+    },
+    {
+      "text": "Chọn một giá trị từ danh sách dài trong biểu mẫu như tỉnh thành",
+      "use": "input"
+    },
+    {
+      "text": "Bật hoặc tắt thông báo và áp dụng ngay",
+      "use": "toggle"
+    }
+  ],
+  "keywords": [
+    "nút tròn",
+    "nút chọn tròn",
+    "chọn một",
+    "chọn duy nhất",
+    "ô chọn tròn",
+    "radio",
+    "radio button",
+    "radio group",
+    "single select"
+  ],
+  "notProps": [
+    "Hover"
+  ],
+  "anatomy": [
+    {
+      "part": "Radio Mark",
+      "desc": "Vòng tròn hiển thị trạng thái chọn, có thể nằm trước hoặc sau chữ theo prop side."
+    },
+    {
+      "part": "Icon Radio",
+      "desc": "Chấm giữa vòng tròn xuất hiện khi lựa chọn được đánh dấu."
+    },
+    {
+      "part": "Label",
+      "desc": "Tên lựa chọn lấy từ label, có thể in đậm qua bold."
+    },
+    {
+      "part": "Caption",
+      "desc": "Thông tin bổ sung dưới tên lựa chọn, lấy từ caption."
+    }
+  ]
+}

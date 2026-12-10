@@ -1,0 +1,54 @@
+{
+  "slug": "search-bar",
+  "type": "main",
+  "summary": "Search Bar: ô nhập từ khoá kèm danh sách gợi ý, giúp tìm nội dung hoặc chọn lại lượt tìm gần đây.",
+  "usage": "Quản lý value và onChange ở component cha, lọc suggestions theo từ khoá và thêm category nếu gợi ý thuộc nhiều nhóm. Truyền recentSearches để hiện lượt tìm gần đây khi ô trống. Đặt Empty State trong vùng kết quả nếu không tìm thấy mục khớp.",
+  "useWhen": [
+    "Tìm sản phẩm theo tên trong cửa hàng",
+    "Gợi ý vé và hoá đơn khi người dùng gõ từ khoá",
+    "Tìm lại từ khoá gần đây khi mở ô tìm kiếm"
+  ],
+  "dont": [
+    {
+      "text": "Nhập tên hoặc địa chỉ trong biểu mẫu",
+      "use": "input"
+    },
+    {
+      "text": "Mở danh sách lệnh từ nút ba chấm",
+      "use": "popover-menu"
+    }
+  ],
+  "keywords": [
+    "tìm kiếm",
+    "từ khoá",
+    "gợi ý tìm",
+    "tìm gần đây",
+    "ô tìm",
+    "thanh tìm kiếm",
+    "search bar",
+    "autocomplete",
+    "recent searches"
+  ],
+  "anatomy": [
+    {
+      "part": "Search Icon",
+      "desc": "Báo đây là ô tìm kiếm."
+    },
+    {
+      "part": "Input",
+      "desc": "Nhận từ khoá qua value và onChange, dùng placeholder để gợi ý nội dung cần nhập."
+    },
+    {
+      "part": "Clear Button",
+      "desc": "Xoá từ khoá hiện tại. Khi loading bật, biểu tượng đang tải thay thế nút này."
+    },
+    {
+      "part": "Listbox",
+      "desc": "Mở dưới ô nhập, lấy mục từ suggestions hoặc recentSearches tuỳ nội dung ô."
+    },
+    {
+      "part": "Option",
+      "desc": "Hiện nhãn có phần khớp in đậm và tên nhóm nếu mục có category."
+    }
+  ]
+}

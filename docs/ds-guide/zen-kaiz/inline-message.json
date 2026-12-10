@@ -1,0 +1,53 @@
+{
+  "slug": "inline-message",
+  "type": "main",
+  "summary": "Inline Message: khối thông điệp có biểu tượng, dùng để báo lỗi, rủi ro, xác nhận hoặc gợi ý cạnh nội dung liên quan.",
+  "usage": "Đặt khối ngay trên hoặc dưới phần liên quan, chẳng hạn khu vực thanh toán hoặc thông tin giao hàng. Chọn theme theo ý nghĩa thông điệp, dùng actionLabel và onAction khi có bước xử lý. Tránh đặt quá hai khối liền nhau.",
+  "useWhen": [
+    "Báo thẻ bị từ chối ngay trong khối thanh toán",
+    "Nhắc bổ sung số nhà cạnh phần địa chỉ giao hàng",
+    "Xác nhận mã giảm giá đã được áp dụng ngay trong giỏ hàng",
+    "Báo sắp hết hàng cạnh thông tin sản phẩm và cho phép đặt trước"
+  ],
+  "dont": [
+    {
+      "text": "Báo nhanh một thao tác vừa xong rồi tự biến mất",
+      "use": "toast"
+    },
+    {
+      "text": "Đặt thông báo chung cho cả trang ở mép trên",
+      "use": "alert-banner"
+    }
+  ],
+  "keywords": [
+    "thông báo lỗi",
+    "cảnh báo",
+    "hộp lưu ý",
+    "nhắc tại chỗ",
+    "inline message",
+    "callout",
+    "contextual message"
+  ],
+  "anatomy": [
+    {
+      "part": "Container",
+      "desc": "Khung nền bo góc dùng class rounded-lg và đổi màu theo theme."
+    },
+    {
+      "part": "Icon-Wrapper",
+      "desc": "Vùng biểu tượng đầu khối, lấy biểu tượng mặc định theo theme hoặc nhận icon riêng."
+    },
+    {
+      "part": "Content",
+      "desc": "Cụm chữ nhận tiêu đề qua title và phần mô tả qua children."
+    },
+    {
+      "part": "Action",
+      "desc": "Nút tuỳ chọn bên dưới phần chữ. Prop actionLabel đặt nhãn và onAction xử lý khi bấm."
+    },
+    {
+      "part": "Close",
+      "desc": "Nút ở cuối khối, chỉ hiện khi dismissible bật và thu gọn thông điệp khi bấm."
+    }
+  ]
+}

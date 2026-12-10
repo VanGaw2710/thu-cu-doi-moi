@@ -1,0 +1,49 @@
+{
+  "slug": "badge",
+  "type": "main",
+  "summary": "Badge: nhãn ngắn đặt cạnh đối tượng hoặc trên icon, để đọc nhanh trạng thái, phân loại hoặc số đếm.",
+  "usage": "Giữ nhãn trong một hoặc hai từ và ghi 99+ nếu số đếm vượt 99. Dùng tone phù hợp với ý nghĩa trạng thái. Nếu gắn số đếm lên nút chỉ có icon, đưa cả số đếm vào nhãn hỗ trợ đọc màn hình của nút cha.",
+  "useWhen": [
+    "Hiện số thông báo chưa đọc trên icon chuông",
+    "Đánh dấu đơn hàng Đã giao trong danh sách",
+    "Gắn nhãn Giao 2h để phân loại dịch vụ giao hàng"
+  ],
+  "dont": [
+    {
+      "text": "Bấm để chọn nhanh một tiêu chí lọc sản phẩm",
+      "use": "chip"
+    },
+    {
+      "text": "Hiện và xoá từng từ khoá người dùng đã nhập",
+      "use": "tag"
+    }
+  ],
+  "keywords": [
+    "nhãn trạng thái",
+    "số đếm",
+    "chấm báo",
+    "chưa đọc",
+    "nhãn nhỏ",
+    "badge",
+    "status label",
+    "notification count"
+  ],
+  "anatomy": [
+    {
+      "part": "Container",
+      "desc": "Khung bo tròn theo class rounded-full, màu lấy từ tone và variant."
+    },
+    {
+      "part": "Leading",
+      "desc": "Dấu hiệu ở đầu nhãn, dùng icon nếu được truyền hoặc chấm tròn khi bật dot."
+    },
+    {
+      "part": "Text-Wrapper",
+      "desc": "Khung chữ hoặc số lấy từ children."
+    },
+    {
+      "part": "Remove",
+      "desc": "Nút xoá nhãn hiện khi có onRemove, gọi hàm sau hiệu ứng thu nhỏ."
+    }
+  ]
+}

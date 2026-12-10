@@ -1,0 +1,69 @@
+{
+  "slug": "input",
+  "type": "main",
+  "summary": "Input: ô nhập liệu và ô chọn trong biểu mẫu, để người dùng điền thông tin hoặc chọn giá trị có sẵn.",
+  "usage": "Luôn đặt label trên ô và dùng placeholder để gợi ý. Dùng SelectField cho danh sách giá trị định sẵn, TextArea cho nội dung nhiều dòng. Kiểm tra khi người dùng rời ô hoặc gửi biểu mẫu, rồi dùng error để nói cách sửa.",
+  "useWhen": [
+    "Nhập họ tên và số điện thoại nhận hàng",
+    "Chọn tỉnh hoặc thành phố trong biểu mẫu địa chỉ",
+    "Viết ghi chú cho người giao hàng"
+  ],
+  "dont": [
+    {
+      "text": "Tìm sản phẩm theo từ khoá kèm gợi ý hoặc lịch sử tìm kiếm",
+      "use": "search-bar"
+    },
+    {
+      "text": "Chọn một trong vài phương thức giao hàng cần hiện hết để so sánh",
+      "use": "radio"
+    }
+  ],
+  "keywords": [
+    "ô nhập",
+    "nhập liệu",
+    "ô điền",
+    "hộp chọn",
+    "biểu mẫu",
+    "input",
+    "text field",
+    "select field",
+    "textarea",
+    "form field"
+  ],
+  "notProps": [
+    "Hover",
+    "Focused",
+    "Typing",
+    "Inputted"
+  ],
+  "anatomy": [
+    {
+      "part": "Label",
+      "desc": "Tên trường lấy từ label. Prop required hiện dấu bắt buộc, còn TextArea hiện bộ đếm khi bật showCount và có maxLength."
+    },
+    {
+      "part": "Field",
+      "desc": "Khung bao quanh ô nhập hoặc nút mở danh sách chọn."
+    },
+    {
+      "part": "Leading Icon / Prefix",
+      "desc": "Phần đầu ô. leadingIcon hiện biểu tượng trong TextField và SelectField, còn prefix thêm nội dung cố định trước giá trị trong TextField."
+    },
+    {
+      "part": "Content",
+      "desc": "Vùng hiển thị nội dung nhập, lựa chọn hiện tại hoặc placeholder khi chưa có giá trị."
+    },
+    {
+      "part": "Clear",
+      "desc": "Nút xoá của TextField xuất hiện khi bật clearable, có value và ô chỉnh sửa được. Nút gọi onClear."
+    },
+    {
+      "part": "Trailing / Suffix",
+      "desc": "Phần cuối ô, có thể hiện suffix hoặc nút hiện mật khẩu của TextField, hay biểu tượng mở danh sách của SelectField."
+    },
+    {
+      "part": "Help Text",
+      "desc": "Dòng dưới ô, ưu tiên error, rồi success nếu có hỗ trợ, sau đó đến helpText."
+    }
+  ]
+}
