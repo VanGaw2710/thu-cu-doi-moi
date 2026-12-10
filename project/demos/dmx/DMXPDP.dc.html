@@ -654,8 +654,8 @@
         <sc-if value="{{ specBentoOn }}" hint-placeholder-val="{{ true }}">
         <div data-id="pdp-specs-bento" style="{{ specBentoStyle }}">
           <sc-for list="{{ specBento }}" as="r" hint-placeholder-count="3">
-            <!-- QC 2026-12-10 (đợt 1 · thu-cu #2): ô Thông số gọn lại — padding 12 → 8/12, cao tối thiểu 72 → 56 -->
-            <div data-id="pdp-specs-bento-item" style="display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0;min-height:56px;padding:8px 12px;border-radius:12px;background:#F9FAFB;box-shadow:inset 0 0 0 1px #EAECF0">
+            <!-- QC 2026-12-10 (đợt 2 · thu-cu): TRẢ LẠI ô Thông số như cũ (padding 12, cao tối thiểu 72) — bỏ thay đổi đợt 1 #2 -->
+            <div data-id="pdp-specs-bento-item" style="display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0;min-height:72px;padding:12px;border-radius:12px;background:#F9FAFB;box-shadow:inset 0 0 0 1px #EAECF0">
               <span style="font-size:12px;line-height:16px;color:#475467">{{ r.label }}</span>
               <span style="font-size:14px;line-height:20px;font-weight:600;color:#333333;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ r.value }}</span>
               <!-- QC 2026-10-20: ẩn dòng gợi ý dưới giá trị bento ("Đủ cho phim và truyền hình"…) --><sc-if value="{{ false }}" hint-placeholder-val="{{ false }}"><span style="font-size:12px;line-height:16px;color:var(--zen-fg-accent);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ r.hint }}</span></sc-if>
