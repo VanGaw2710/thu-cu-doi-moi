@@ -1,0 +1,20 @@
+tieu_chi,cellphones,fpt_shop,hoang_ha,di_dong_viet,apple_vn,tgdd_hien_tai
+url,https://cellphones.com.vn/thu-cu-doi-moi,https://fptshop.com.vn/ctkm/thu-cu-doi-moi,https://hoanghamobile.com/thu-cu-doi-moi,https://didongviet.vn/trade-in.html,https://www.apple.com/vn/shop/trade-in,https://www.thegioididong.com/thu-cu-doi-moi
+dang_luong,Modal 4 bước có stepper,1 trang cuộn dọc 2 bước,Trang riêng có URL từng bước + stepper 4 bước,Lưới thẻ (chưa chạy hết luồng),Bảng ước tính + mua online,Modal form 3 dropdown
+o_search_may_cu,Có - lọc tức thì theo model+dung lượng,Có - gợi ý theo SKU màu + mã model,Có - Enter để tìm,Có,Không (bảng theo model),Có - gợi ý theo dung lượng
+chip_hang,Có,Có (ở bước máy mới),Có,Có (nhóm),Có (iPhone/Watch/iPad/Mac),Không
+gia_tren_the_may_cu,Giá thu đến + Trợ giá đến,Giá thu mua lên đến,Giá thu,Giá thu + Trợ giá + D-Member = Giá thu cuối,Lên tới …,Không
+gia_tung_loai_truoc_khi_chon,Có,Không,Có,—,—,Không
+so_loai_tinh_trang,5 (Đã kích hoạt + L1-L4),5 (L1-L5),5 (Fullbox + L1-L4),6 cấp (theo bài viết),—,5 (L1-L5)
+tach_chi_ban_vs_len_doi,Có - 2 nút cuối bước 2 (nút Chỉ thu cũ ẩn khi chọn Loại 1),Không,Có - 3 nút Tôi muốn: lên đời/chỉ bán/máy nát,—,Có nhánh tái chế,Không
+hien_khoang_gia,Không (1 số),Không (1 số),Không (1 số),Không (1 số),Lên tới …,Không (1 số)
+tach_gia_thu_tro_gia_tien_bu,Có - Giá máy mới/Giá máy cũ/Tổng trợ giá/Bù chỉ từ,Có - Niêm yết/Sau KM/Giá máy cũ/Trợ giá/Cần bù,—,Có (phía máy cũ),—,Không - gộp tiền xác + hỗ trợ
+goi_y_may_moi,Flagship mới nhất xếp đầu,Kém - vòng đeo tay rẻ bù 0đ,Top máy lên đời nhiều nhất + Trợ giá đến,—,—,Mặc định Galaxy A07; search 17 Pro Max chỉ ra 2TB
+chon_dung_luong_mau_may_moi,Trong bước 4,Chip dung lượng trên thẻ + màu ở tổng kết,—,—,—,Chip sau khi chọn
+dinh_gia_o_pdp,Có - Lên đời chỉ từ + Trợ giá đến + mở modal máy mới chọn sẵn,Chưa kiểm,Chưa kiểm,Chưa kiểm,—,Chỉ dòng text + link (theo họp)
+ton_kho_theo_shop,Có ở PDP (49 chi nhánh lọc tỉnh/quận),Danh sách shop theo phường ở landing,Ghé shop thẩm định (form chọn cửa hàng),Thu tận nhà,—,Không
+bat_nhap_thong_tin_truoc_khi_xem_gia,Không,Không,Không,Không,Không,Có - họ tên + SĐT trong cùng modal
+cta_cuoi,Mua ngay / Thêm giỏ,Đặt hàng ngay,Xác nhận thông tin,Chọn,Mua iPhone,Xác nhận
+url_seo_theo_hang,Có /trade-in-iphone /trade-in-samsung …,Có /thu-cu-doi-moi/samsung,Lọc trong trang,?tiGroup=,Theo dòng sản phẩm,Không
+diem_dang_hoc,Giá từng loại + 2 nút ý định + PDP chọn sẵn máy mới,Thẻ máy mới tách giá rõ nhất + bảng giá tham khảo,Nút Tôi muốn 3 ý định + Top máy lên đời + URL từng bước,Cộng dồn giá thu cuối công khai + giữ giá 7 ngày,Hero tối giản + nhánh tái chế,—
+nen_tranh,Nút Chỉ thu cũ biến mất khi đổi loại,Gợi ý SKU màu dài; gợi ý máy mới vô nghĩa; không có chỉ bán,Giá chỉ bán cao hơn lên đời gây khó hiểu,—,—,Placeholder xx.xxx.xxx; giá gộp; bắt nhập SĐT; lộ tên đối tác

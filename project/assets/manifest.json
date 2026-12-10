@@ -1,1 +1,605 @@
-{}
+{
+  "04a171ee1c74b64f": {
+    "kind": "local",
+    "src": "/assets/04a171ee1c74b64f-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "fpt-5-the-may-moi.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "0aad6d5449aa0a82": {
+    "kind": "local",
+    "src": "/assets/0aad6d5449aa0a82-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "fpt-3-gia-thu-buoc-2.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "179e95eac3165696": {
+    "kind": "local",
+    "src": "/assets/179e95eac3165696-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1328,
+    "from": [
+      "v3-popup-12-ket-qua-tu-pdp.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "18c09224d625ea66": {
+    "kind": "local",
+    "src": "/assets/18c09224d625ea66-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1261,
+    "from": [
+      "v3-popup-04-ket-qua-len-doi.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "2bf5e68452c53b14": {
+    "kind": "local",
+    "src": "/assets/2bf5e68452c53b14-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "cps-5-pdp-block.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "332a58fd887f0712": {
+    "kind": "local",
+    "src": "/assets/332a58fd887f0712-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "hh-1-tim-may-cu.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "356ae44fb8ebb2d3": {
+    "kind": "local",
+    "src": "/assets/356ae44fb8ebb2d3-560.webp",
+    "widths": [
+      480,
+      560
+    ],
+    "w": 560,
+    "h": 376,
+    "from": [
+      "hh-3-chi-ban.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "3b4995b809e223c0": {
+    "kind": "local",
+    "src": "/assets/3b4995b809e223c0-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "cps-2-tinh-trang.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "3f33696290c71bb4": {
+    "kind": "local",
+    "src": "/assets/3f33696290c71bb4-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "cps-4-xac-nhan.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "461c478c8a65ce85": {
+    "kind": "local",
+    "src": "/assets/461c478c8a65ce85-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1027,
+    "from": [
+      "v3-popup-01-may-cu-chon-model.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "47243d4a67af9ea1": {
+    "kind": "local",
+    "src": "/assets/47243d4a67af9ea1-375.webp",
+    "widths": [
+      375
+    ],
+    "w": 375,
+    "h": 3842,
+    "from": [
+      "v4-mobile-1-trang-chu.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "47d2169694b1a8d0": {
+    "kind": "local",
+    "src": "/assets/47d2169694b1a8d0-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1070,
+    "from": [
+      "v3-popup-06-hoan-tat.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "50bade052b2b07c3": {
+    "kind": "local",
+    "src": "/assets/50bade052b2b07c3-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "cps-3-chon-may-moi.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "56d9932776f39f7e": {
+    "kind": "local",
+    "src": "/assets/56d9932776f39f7e-760.webp",
+    "widths": [
+      480,
+      760
+    ],
+    "w": 760,
+    "h": 2200,
+    "from": [
+      "v4-desktop-5-hop-thoai.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "5aebbdfdbdbe109a": {
+    "kind": "local",
+    "src": "/assets/5aebbdfdbdbe109a-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1056,
+    "from": [
+      "v3-popup-11-sai-dinh-dang.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "5b412dce7c3628f0": {
+    "kind": "local",
+    "src": "/assets/5b412dce7c3628f0-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1027,
+    "from": [
+      "v3-popup-07-khong-tim-thay.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "611a64ea35daaf3b": {
+    "kind": "local",
+    "src": "/assets/611a64ea35daaf3b-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "tgdd-1-landing.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "619a08cf80d1a22c": {
+    "kind": "local",
+    "src": "/assets/619a08cf80d1a22c-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1149,
+    "from": [
+      "v3-popup-02-tinh-trang-loai-1.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "64c60fca7f1c5cde": {
+    "kind": "local",
+    "src": "/assets/64c60fca7f1c5cde-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "fpt-6-tong-ket.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "75f18be9d4252bea": {
+    "kind": "local",
+    "src": "/assets/75f18be9d4252bea-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1096,
+    "from": [
+      "v3-popup-05-thong-tin-hop-le.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "79df91a43fdac5d1": {
+    "kind": "local",
+    "src": "/assets/79df91a43fdac5d1-375.webp",
+    "widths": [
+      375
+    ],
+    "w": 375,
+    "h": 2522,
+    "from": [
+      "v4-mobile-3-len-doi.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "7aede1902424102a": {
+    "kind": "local",
+    "src": "/assets/7aede1902424102a-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "tgdd-4-ket-qua.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "8053836e563802a5": {
+    "kind": "local",
+    "src": "/assets/8053836e563802a5-1024.webp",
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "w": 1024,
+    "h": 1158,
+    "from": [
+      "v4-desktop-3-len-doi.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "8a8ce5bafcd1de3f": {
+    "kind": "local",
+    "src": "/assets/8a8ce5bafcd1de3f-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "fpt-2-chon-tinh-trang.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "9b494bd3bd3c625e": {
+    "kind": "local",
+    "src": "/assets/9b494bd3bd3c625e-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "cps-1-landing.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "9b939354e35d02b2": {
+    "kind": "local",
+    "src": "/assets/9b939354e35d02b2-1024.webp",
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "w": 1024,
+    "h": 2163,
+    "from": [
+      "v4-desktop-1-trang-chu.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "9c3d86a33dd3446a": {
+    "kind": "local",
+    "src": "/assets/9c3d86a33dd3446a-402.webp",
+    "widths": [
+      402
+    ],
+    "w": 402,
+    "h": 8585,
+    "from": [
+      "v2-app-thu-cu-iphone.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "9f8e163994b33188": {
+    "kind": "local",
+    "src": "/assets/9f8e163994b33188-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "fpt-1-goi-y-tim-kiem.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "a7d047af5f0a3e2a": {
+    "kind": "local",
+    "src": "/assets/a7d047af5f0a3e2a-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1027,
+    "from": [
+      "v3-popup-08-nhu-cau-chi-thu-cu.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "b6b95c06368badb1": {
+    "kind": "local",
+    "src": "/assets/b6b95c06368badb1-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 544,
+    "from": [
+      "hh-2-y-dinh-len-doi.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "bfaac80c47399f15": {
+    "kind": "local",
+    "src": "/assets/bfaac80c47399f15-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "cps-6-pdp-modal.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "c492610d49dd1e3c": {
+    "kind": "local",
+    "src": "/assets/c492610d49dd1e3c-1024.webp",
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "w": 1024,
+    "h": 1633,
+    "from": [
+      "v4-desktop-4-pdp.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "d91f70eabed13a65": {
+    "kind": "local",
+    "src": "/assets/d91f70eabed13a65-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1082,
+    "from": [
+      "v3-popup-03-nhu-cau-len-doi.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "df3314c7f523ea4d": {
+    "kind": "local",
+    "src": "/assets/df3314c7f523ea4d-375.webp",
+    "widths": [
+      375
+    ],
+    "w": 375,
+    "h": 2162,
+    "from": [
+      "v4-mobile-2-chi-thu-cu.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "e14d4e86be0251ba": {
+    "kind": "local",
+    "src": "/assets/e14d4e86be0251ba-375.webp",
+    "widths": [
+      375
+    ],
+    "w": 375,
+    "h": 2686,
+    "from": [
+      "v4-mobile-4-pdp.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "e3cb594fd32d278c": {
+    "kind": "local",
+    "src": "/assets/e3cb594fd32d278c-1024.webp",
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "w": 1024,
+    "h": 4098,
+    "from": [
+      "v2-web-thu-cu-iphone.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "e5553aab4d8e53fa": {
+    "kind": "local",
+    "src": "/assets/e5553aab4d8e53fa-1024.webp",
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "w": 1024,
+    "h": 1408,
+    "from": [
+      "v4-desktop-2-chi-thu-cu.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "e6753be7b961ee49": {
+    "kind": "local",
+    "src": "/assets/e6753be7b961ee49-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "fpt-4-goi-y-may-moi.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "efe0d4f1f58eeadc": {
+    "kind": "local",
+    "src": "/assets/efe0d4f1f58eeadc-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1056,
+    "from": [
+      "v3-popup-10-thieu-sdt.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "f1d74c68bec2bc4d": {
+    "kind": "local",
+    "src": "/assets/f1d74c68bec2bc4d-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "tgdd-3-tinh-trang.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "f2c3fc7ccd86ef6f": {
+    "kind": "local",
+    "src": "/assets/f2c3fc7ccd86ef6f-920.webp",
+    "widths": [
+      480,
+      920
+    ],
+    "w": 920,
+    "h": 1187,
+    "from": [
+      "v3-popup-09-ket-qua-chi-thu-cu.png"
+    ],
+    "added": "2026-12-10"
+  },
+  "f73a847a9920856e": {
+    "kind": "local",
+    "src": "/assets/f73a847a9920856e-800.webp",
+    "widths": [
+      480,
+      800
+    ],
+    "w": 800,
+    "h": 537,
+    "from": [
+      "tgdd-2-modal-trong.jpg"
+    ],
+    "added": "2026-12-10"
+  },
+  "f9cf4ddd37c712f5": {
+    "kind": "local",
+    "src": "/assets/f9cf4ddd37c712f5-1024.webp",
+    "widths": [
+      480,
+      960,
+      1024
+    ],
+    "w": 1024,
+    "h": 2209,
+    "from": [
+      "v2-thu-cu-may-tinh.png"
+    ],
+    "added": "2026-12-10"
+  }
+}

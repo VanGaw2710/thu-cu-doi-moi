@@ -1,0 +1,16 @@
+ben,y_dinh,loai,mo_ta,gia_thu_vnd
+cellphones,len_doi,Máy đã kích hoạt,Chính hãng VN màn đẹp thân đẹp đủ hộp kích hoạt <= 90 ngày,5932500
+cellphones,len_doi,Loại 1,Hoạt động bình thường màn đẹp thân đẹp,5650000
+cellphones,len_doi,Loại 2,Màn đẹp thân trầy xước nhẹ,4950000
+cellphones,len_doi,Loại 3,Màn trầy nhẹ thân cấn móp nhẹ,4150000
+cellphones,len_doi,Loại 4,Ngoại hình xấu màn còn hiển thị và cảm ứng,1000000
+hoang_ha,len_doi,Máy Fullbox,Không xước cấn đủ hộp kích hoạt trong 90 ngày,5250000
+hoang_ha,len_doi,Loại 1,Màn đẹp thân đẹp đủ hộp phụ kiện,5000000
+hoang_ha,len_doi,Loại 2,Màn đẹp thân trầy xước nhẹ,4400000
+hoang_ha,len_doi,Loại 3,Màn trầy nhẹ thân cấn móp nhẹ,3400000
+hoang_ha,len_doi,Loại 4,Màn trầy nhiều thân cấn móp nặng,2400000
+hoang_ha,chi_ban,Máy Fullbox,(như trên),6300000
+hoang_ha,chi_ban,Loại 1,(như trên),6000000
+hoang_ha,chi_ban,Loại 2,(như trên),5280000
+fpt_shop,len_doi,Loại 1,Hoạt động bình thường không trầy xước (giá không hiện theo từng loại),5160000
+tgdd,len_doi,Loại 1,Giá máy cũ gộp tiền xác + hỗ trợ khi lên 17 Pro Max 2TB,6785000

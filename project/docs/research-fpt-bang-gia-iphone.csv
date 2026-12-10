@@ -1,0 +1,68 @@
+# FPT Shop - bảng giá thu cũ iPhone tham khảo (máy đẹp trầy nhẹ pin >= 85%) + bảng trợ giá - lấy từ https://fptshop.com.vn/ctkm/thu-cu-doi-moi ngày 2026-12-10
+bang,model,dung_luong_hoac_dieu_kien,gia_vnd
+gia_thu,iPhone 17 Pro Max,256GB,24350000
+gia_thu,iPhone 17 Pro Max,512GB,25650000
+gia_thu,iPhone 17 Pro Max,1TB,26650000
+gia_thu,iPhone 17 Pro Max,2TB,27910000
+gia_thu,iPhone 17 Pro,256GB,20740000
+gia_thu,iPhone 17 Pro,512GB,22550000
+gia_thu,iPhone 17 Pro,1TB,23550000
+gia_thu,iPhone Air,256GB,13160000
+gia_thu,iPhone Air,512GB,14880000
+gia_thu,iPhone Air,1TB,16380000
+gia_thu,iPhone 17,256GB,15480000
+gia_thu,iPhone 17,512GB,17180000
+gia_thu,iPhone 16 Pro Max,256GB,18140000
+gia_thu,iPhone 16 Pro Max,512GB,19440000
+gia_thu,iPhone 16 Pro Max,1TB,20440000
+gia_thu,iPhone 16 Pro,128GB,14430000
+gia_thu,iPhone 16 Pro,256GB,15630000
+gia_thu,iPhone 16 Pro,512GB,16630000
+gia_thu,iPhone 16 Pro,1TB,17640000
+gia_thu,iPhone 16,128GB,10920000
+gia_thu,iPhone 16,256GB,11920000
+gia_thu,iPhone 16,512GB,12930000
+gia_thu,iPhone 16e,128GB,7450000
+gia_thu,iPhone 16e,256GB,8260000
+gia_thu,iPhone 16e,512GB,9440000
+gia_thu,iPhone 16 Plus,128GB,12530000
+gia_thu,iPhone 16 Plus,256GB,13130000
+gia_thu,iPhone 16 Plus,512GB,14130000
+gia_thu,iPhone 15 Pro Max,256GB,14580000
+gia_thu,iPhone 15 Pro Max,512GB,15580000
+gia_thu,iPhone 15 Pro Max,1TB,16180000
+gia_thu,iPhone 15 Pro,128GB,11150000
+gia_thu,iPhone 15 Pro,256GB,11840000
+gia_thu,iPhone 15 Pro,512GB,12430000
+gia_thu,iPhone 15 Pro,1TB,12730000
+gia_thu,iPhone 15,128GB,8570000
+gia_thu,iPhone 15,256GB,9570000
+gia_thu,iPhone 15,512GB,9800000
+gia_thu,iPhone 15 Plus,128GB,9370000
+gia_thu,iPhone 15 Plus,256GB,9870000
+gia_thu,iPhone 15 Plus,512GB,10420000
+gia_thu,iPhone 14 Pro Max,128GB,11170000
+gia_thu,iPhone 14 Pro Max,256GB,11670000
+gia_thu,iPhone 14 Pro Max,512GB,12180000
+gia_thu,iPhone 14 Pro Max,1TB,12690000
+gia_thu,iPhone 14 Pro,128GB,8800000
+gia_thu,iPhone 14 Pro,256GB,9240000
+gia_thu,iPhone 14 Pro,512GB,10020000
+gia_thu,iPhone 14 Pro,1TB,10540000
+gia_thu,iPhone 14,128GB,6260000
+gia_thu,iPhone 14,256GB,6960000
+gia_thu,iPhone 14,512GB,7260000
+gia_thu,iPhone 14 Plus,128GB,7260000
+gia_thu,iPhone 14 Plus,256GB,7840000
+gia_thu,iPhone 14 Plus,512GB,8390000
+tro_gia_dien_thoai,Máy cũ dưới 500K,iPhone/Samsung/Xiaomi/Huawei...,200000-1500000
+tro_gia_dien_thoai,Máy cũ dưới 2tr,iPhone/Samsung/Xiaomi/Huawei...,500000-1500000
+tro_gia_dien_thoai,Máy cũ dưới 5tr,iPhone/Samsung/Xiaomi/Huawei...,800000-2000000
+tro_gia_dien_thoai,Máy cũ dưới 10tr,iPhone/Samsung/Xiaomi/Huawei...,1000000-3000000
+tro_gia_dien_thoai,Máy cũ dưới 15tr,iPhone/Samsung/Xiaomi/Huawei...,1500000-4000000
+tro_gia_dien_thoai,Máy cũ trên 15tr,iPhone/Samsung/Xiaomi/Huawei...,2000000-10000000
+tro_gia_dien_thoai,Tablet,iPhone/Samsung/Xiaomi/Huawei...,200000-5000000
+tro_gia_dien_thoai,Máy xác 2G,iPhone/Samsung/Xiaomi/Huawei...,100000-500000
+tro_gia_laptop,Laptop/Màn hình/Macbook,lên Macbook,500000-2000000
+tro_gia_laptop,Laptop/Màn hình/Macbook,lên Laptop,1500000-6000000
+tro_gia_laptop,Laptop/Màn hình/Macbook,lên Màn hình,100000-600000

@@ -1,7 +1,42 @@
 ---
 # DỰNG (2026-11-21) — tài liệu của dự án. href: URL ngoài (https://…) hoặc đường dẫn trong repo (file .md mẫu: project/docs/ — mở drawer ở tab Tổng quan).
 # type: PRD · SAS · Note · BRD · Research · Repo · Khác (PRD/SAS/Note = 3 cột icon ở Timeline) — id dùng để timeline.md trỏ tới (docs: [id, …])
-items: []
+items:
+  - id: hop-2026-10-14
+    title: Note — Họp 14/10 Tối ưu giao diện Thu cũ đổi mới (tóm tắt + yêu cầu)
+    href: project/docs/hop-2026-10-14-tom-tat.md
+    type: Note
+    date: 2026-10-14
+  - id: hop-2026-10-14-transcript
+    title: Transcript thô — Họp 14/10 (NotebookLM)
+    href: project/docs/hop-2026-10-14-transcript.md
+    type: Khác
+    date: 2026-10-14
+  - id: notebooklm-thu-cu
+    title: NotebookLM — Tối Ưu Hóa Giao Diện Thu Cũ Đổi Mới
+    href: https://notebook.google.com/notebook/297d557f-7ac8-4e9e-a61d-5d7066cf411a
+    type: Khác
+    date: 2026-10-14
+  - id: research-doi-thu
+    title: Research — Luồng thu cũ đổi mới đối thủ (CellphoneS, FPT, Hoàng Hà, DĐV, Apple) + TGDĐ
+    href: project/docs/research-doi-thu-thu-cu.md
+    type: Research
+    date: 2026-12-10
+  - id: figma-thu-cu
+    title: Figma — Thu cũ đổi mới | Thái (Demo)
+    href: https://www.figma.com/design/NeTJhdqM6DxPLAuF9DDX4D/Thu-c%C5%A9-%C4%91%E1%BB%95i-m%E1%BB%9Bi-%7C-Th%C3%A1i-%7C-250324?node-id=1-2413
+    type: Khác
+    date: 2026-12-10
+  - id: figma-demo
+    title: Figma Demo — các màn thu cũ đã vẽ (v1–v4)
+    href: project/docs/figma-demo-thu-cu.md
+    type: Note
+    date: 2026-12-10
+  - id: prd-thu-cu
+    title: PRD — Thu cũ đổi mới trên web (v0.1 Draft)
+    href: project/docs/prd-thu-cu-doi-moi.md
+    type: PRD
+    date: 2026-12-10
 ---
 
 Danh sách tài liệu nằm ở frontmatter `items` — phần thân file này không hiển thị trên UI.
