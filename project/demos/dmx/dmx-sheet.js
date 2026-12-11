@@ -117,7 +117,9 @@
   window.__dmxScrollLock = true;
   const css = document.createElement('style');
   // QC 2026-11-09 (#21): CHỈ khoá <html>. Khoá cả body (html/body cao 100%) → body thành khung cắt cao 1 màn hình, trang nhảy về đầu khi mở popup
-  css.textContent = 'html.dmx-scroll-lock{overflow:hidden!important}' +
+  // QC 2026-12-11: máy có thanh cuộn cố định (chuột ngoài / "luôn hiện thanh cuộn") — overflow:hidden làm mất thanh cuộn → trang nền nới rộng ~15px,
+  // cả trang dịch ngang mỗi lần mở / đóng popup (giật). scrollbar-gutter:stable giữ chỗ thanh cuộn khi khoá → bề rộng trang không đổi
+  css.textContent = 'html.dmx-scroll-lock{overflow:hidden!important;scrollbar-gutter:stable}' +
     '[aria-modal="true"]{overscroll-behavior:contain}'; // CHỈ trên popup — gắn cho cả phần tử con thì con overflow:hidden chặn chuỗi cuộn (lăn chuột trên thẻ KM không cuộn popup)
   document.head.appendChild(css);
   let queued = false;
