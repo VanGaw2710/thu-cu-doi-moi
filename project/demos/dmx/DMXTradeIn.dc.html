@@ -42,6 +42,8 @@
   /* QC 2026-12-11 (đợt 7 #11 #12 #13): mobile — đầu / thân / đáy sheet đệm trái phải 20 → 8 (thanh bước dính theo cùng lề) */
   [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-header"],[data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-body"],[data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-footer"]{padding-left:8px!important;padding-right:8px!important}
   /* QC 2026-12-11 (đợt 11 #4): thanh bước đệm trái phải thêm 8 — mobile 8 → 16 · desktop 20 → 28 (inline) */
+  /* QC 2026-12-11 (đợt 12 #8): mobile — nút X bỏ lề âm phải (−6) → mép nút thẳng lề 8 của đầu sheet (trước: cách mép màn ~2px) */
+  [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-close"]{margin-right:0!important}
   [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-steps"]{margin-left:-8px!important;margin-right:-8px!important;padding-left:16px!important;padding-right:16px!important}
   /* QC 2026-12-11 (đợt 11 #5): ô tìm máy có viền xám nhạt cho dễ nhìn (Input DS small chỉ có nền xám) */
   [data-id="ti-search"] div:has(> input):not(:focus-within){box-shadow:inset 0 0 0 1px var(--zen-border)!important}
