@@ -21,7 +21,7 @@
   [data-id="ti-sheet"][data-layout="popup"] [data-id="ti-sheet-header"]{padding-top:20px!important}
   [data-id="ti-sheet"][data-layout="sheet"] [role="dialog"]{height:88%}
   [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-header"]{padding-top:10px!important}
-  [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-handle"]{margin-bottom:18px!important}
+  [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-handle"]{margin-bottom:4px!important}/* QC 2026-12-11 (đợt 13 #9): khoảng thanh kéo → tiêu đề 18 → 4 */
   /* QC 2026-12-11 (đợt 3 #6): mô tả nằm dưới tiêu đề, chung cột chữ tiêu đề — thụt bằng illustration 24 + khoảng 8, không chạy dưới nút X */
   [data-id="ti-sheet-desc"]{margin-left:32px!important;margin-right:38px!important}
   /* QC 2026-12-11 (đợt 2 #7): chọn model → khối dung lượng trượt xuống ngay dưới ô sản phẩm đó */
@@ -40,11 +40,11 @@
   /* QC 2026-12-11 (đợt 6 #9): chip phiên bản / màu đang chọn = viền xanh (Chip secondary) + nền xanh nhạt — bản secondary DS nền trắng */
   [data-id="ti-new-variant"][aria-checked="true"],[data-id="ti-new-color"][aria-checked="true"]{background:var(--zen-bg-accent-subtle)!important}
   /* QC 2026-12-11 (đợt 7 #11 #12 #13): mobile — đầu / thân / đáy sheet đệm trái phải 20 → 8 (thanh bước dính theo cùng lề) */
-  [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-header"],[data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-body"],[data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-footer"]{padding-left:8px!important;padding-right:8px!important}
+  [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-header"],[data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-body"],[data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-footer"]{padding-left:12px!important;padding-right:12px!important}/* QC 2026-12-11 (đợt 13 #6 #7 #8): đệm trái phải 8 → 12 */
   /* QC 2026-12-11 (đợt 11 #4): thanh bước đệm trái phải thêm 8 — mobile 8 → 16 · desktop 20 → 28 (inline) */
   /* QC 2026-12-11 (đợt 12 #8): mobile — nút X bỏ lề âm phải (−6) → mép nút thẳng lề 8 của đầu sheet (trước: cách mép màn ~2px) */
   [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-close"]{margin-right:0!important}
-  [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-steps"]{margin-left:-8px!important;margin-right:-8px!important;padding-left:16px!important;padding-right:16px!important}
+  [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-steps"]{margin-left:-12px!important;margin-right:-12px!important;padding-left:20px!important;padding-right:20px!important}/* QC 2026-12-11 (đợt 13 #6): theo lề mới 12 — thanh bước giữ +8 so với nội dung (16 → 20) */
   /* QC 2026-12-11 (đợt 11 #5): ô tìm máy có viền xám nhạt cho dễ nhìn (Input DS small chỉ có nền xám) */
   [data-id="ti-search"] div:has(> input):not(:focus-within){box-shadow:inset 0 0 0 1px var(--zen-border)!important}
   /* QC 2026-12-11 (đợt 7 #3): chip dung lượng đang chọn = viền xanh + nền xanh nhạt như chip phiên bản / màu */
@@ -200,7 +200,7 @@
             <div data-id="ti-calc-old" style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:var(--zen-fg-light)">Giá máy thu cũ dự kiến</span><span style="font-weight:600;color:var(--zen-fg);text-align:right">−{{ oldRange }}</span><!-- QC 2026-12-11 (đợt 9 #4 #5): nhãn «Giá máy thu cũ dự kiến» · 1 giá cao nhất (= giá ở bước Tình trạng) --></div>
             <div data-id="ti-calc-subsidy" style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:var(--zen-fg-light)">Trợ giá lên đời</span><span style="font-weight:600;color:var(--zen-positive)">−{{ subsidy }}</span></div>
           </div>
-          <div data-id="ti-calc-topup" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:12px;background:var(--zen-bg-accent-subtle)">
+          <div data-id="ti-calc-topup" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:0 12px 12px"><!-- QC 2026-12-11 (đợt 13 #3): bỏ nền xanh — cùng nền xám nhạt với phần tạm tính phía trên (đệm trên 0: khối trên đã có đệm dưới 12) -->
             <span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">Khách bù dự kiến</span>
             <span style="font-size:18px;line-height:26px;font-weight:700;color:var(--color-content-negative-base)">{{ topUp }}</span><!-- QC 2026-12-11 (đợt 9 #6): 1 giá, màu đỏ -->
           </div>
@@ -356,6 +356,18 @@ class Component extends DCLogic {
   // Esc · khoá cuộn trang nền · hiệu ứng mở / đóng: BottomSheet dùng chung (dmx-sheet.js) lo
   componentDidMount() { import(new URL('./trade-in-data.js', location.href).href).then((T) => this.setState({ T })).catch((e) => console.error('trade-in-data', e)); }
   close = () => { const t = this.props.ti; t && t.onClose && t.onClose(); };
+  // QC 2026-12-11 (đợt 13 #5): nút «Xong» — trượt popup / sheet xuống, GIỮ nguyên khổ, rồi mới gỡ.
+  // Trước: gỡ ngay → lớp đóng dùng chung (dmx-sheet.js) dựng bản sao nằm ngoài [data-id="ti-sheet"], mất luật popup 480×640 → bung full màn rồi mới trượt (nhìn như zoom out)
+  finish = () => {
+    const sc = document.querySelector('[data-id="ti-sheet-scrim"]'), d = document.querySelector('[data-id="ti-sheet-dialog"]');
+    if (!d || matchMedia('(prefers-reduced-motion: reduce)').matches) return this.close();
+    if (this._finishing) return; this._finishing = true;
+    if (sc) { sc.setAttribute('data-dmx-out', '1'); sc.animate([{ backgroundColor: getComputedStyle(sc).backgroundColor }, { backgroundColor: 'rgba(0,0,0,0)' }], { duration: 220, easing: 'ease', fill: 'forwards' }); }
+    const r = d.getBoundingClientRect(), floor = sc ? sc.getBoundingClientRect().bottom : window.innerHeight;
+    d.style.animation = 'none';
+    d.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(' + Math.ceil(floor - r.top) + 'px)' }], { duration: 220, easing: 'cubic-bezier(.4,0,1,1)', fill: 'forwards' });
+    setTimeout(() => { this._finishing = false; this.close(); }, 220);
+  };
   scrollTop() { setTimeout(() => { const b = document.querySelector('[data-id="ti-sheet-body"]'); if (b) b.scrollTop = 0; }, 0); }
   go(step, extra) { this.setState({ step, ...(extra || {}) }); this.scrollTop(); }
 
@@ -378,7 +390,7 @@ class Component extends DCLogic {
         : cur ? 'background:var(--color-background-accent-subtle-default);color:var(--color-content-accent-base);box-shadow:inset 0 0 0 2px var(--color-border-accent-solid-default)'
         : 'background:var(--color-background-neutral-pale-default);color:var(--color-content-neutral-light);box-shadow:inset 0 0 0 1px var(--color-border-neutral-subtle-default)';
       return { n, label, done, notDone: !done, notLast: n < LABELS.length, current: cur ? 'step' : 'false',
-        dotStyle: 'position:relative;z-index:1;flex:none;display:flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:1000px;font-size:10px;line-height:16px;font-weight:600;' + dot, // QC 2026-12-11 (đợt 2 #2): chấm 28 → 24 · đợt 11 #2: 24 → 16 (số 10, tick 12)
+        dotStyle: 'position:relative;z-index:1;flex:none;display:flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:1000px;font-size:12px;line-height:20px;font-weight:600;' + dot, // QC 2026-12-11 (đợt 2 #2): chấm 28 → 24 · đợt 11 #2: 24 → 16 (số 10, tick 12) · đợt 13 #1: 16 → 20 (số 12, tick 12)
         liStyle: 'display:flex;align-items:center;min-width:0;flex:' + (n < LABELS.length ? '1 1 0' : 'none'), // QC 2026-12-11 (đợt 10 #2 #3)
         lineStyle: 'flex:1;min-width:0;margin:0 8px;height:1px; /* QC 2026-12-11 (đợt 11 #3): vạch 2 → 1 */border-radius:1000px;background:' + (done ? 'var(--color-background-accent-solid-default)' : 'var(--color-border-neutral-subtle-default)'),
       }; });
@@ -420,7 +432,7 @@ class Component extends DCLogic {
     // Bước 2
     const tiers = cap ? T.TIERS.map((t) => { const on = !!tier && t.id === tier.id;
       return { name: t.name, desc: t.desc, ...pickOf(on), style: card(on), radioStyle: radio(on), price: T.fmt(T.range(cap.base, t)[1]) /* QC 2026-12-11 (đợt 7 #5): chỉ giá cao nhất */,
-        priceStyle: 'flex:none;font-size:14px;line-height:20px;font-weight:600;white-space:nowrap;color:' + (on ? 'var(--zen-positive)' /* QC 2026-12-11 (đợt 11 #6): giá đang chọn xanh lá (trước: xanh link) */ : 'var(--zen-fg)'), pick: () => this.setState({ tier: t.id }) }; }) : [];
+        priceStyle: 'flex:none;font-size:14px;line-height:20px;font-weight:600;white-space:nowrap;color:var(--zen-positive)' /* QC 2026-12-11 (đợt 11 #6): giá đang chọn xanh lá · đợt 13 #2: mọi tình trạng đều xanh lá (trước: chưa chọn = chữ đen) */, pick: () => this.setState({ tier: t.id }) }; }) : [];
     // Bước 3
     const newVariants = vars.map((o, i) => ({ label: o.label, ...pickOf(i === vi), pick: () => this.setState({ vi: i, store: null }) }));
     const newColors = cols.map((c, i) => ({ name: c.name, ...pickOf(i === ci), dot: h('span', { 'aria-hidden': 'true', style: { display: 'flex', alignItems: 'center', justifyContent: 'center', width: '100%', height: '100%' } }, // QC 2026-12-11 (đợt 2 #13): chấm màu 16 canh giữa ô icon 20 của Chip
@@ -459,7 +471,7 @@ class Component extends DCLogic {
       if (s === 2) { if (!tier) return; return this.go(3); }
       if (s === 3 || s === 4) { // QC 2026-12-11 (đợt 7 #14): bước Kết quả gửi luôn (trước: sang bước Thông tin)
         if (s === 3) this.setState({ store: storeSel ? storeSel.id : null }); if (nameErr || phoneErr || !st.agree) return this.setState({ tried: true }); return this.go(5, { code: T.requestCode() }); }
-      if (s === 5) return this.close();
+      if (s === 5) return this.finish(); // QC 2026-12-11 (đợt 13 #5): trượt xuống giữ khổ (trước: close() gỡ ngay)
     };
     const back = () => { if (s === 4 && st.unpriced) return this.go(1, { tried: false }); if (s > 1) this.go(s - 1, { tried: false }); };
     const btn = (id, level, label, onClick, disabled) => h(NS.Button, { key: id, 'data-id': id, level, size: 'medium', fullWidth: true, disabled: !!disabled, onClick }, label);
