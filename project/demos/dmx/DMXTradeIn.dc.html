@@ -56,8 +56,8 @@
   /* QC 2026-12-11 (đợt 14 #8): thanh cuộn thân popup dạng overlay — ẩn thanh hệ thống (chiếm 15px bề ngang), vẽ thanh mảnh nổi trên nội dung (ti-scroll-thumb, JS cuối file) */
   [data-id="ti-sheet-body"]{scrollbar-width:none}
   [data-id="ti-sheet-body"]::-webkit-scrollbar{display:none}
-  [data-id="ti-sheet-dialog"]{position:relative}
-  [data-id="ti-scroll-thumb"]{position:absolute;right:3px;z-index:3;width:4px;border-radius:1000px;background:var(--zen-fg-light);opacity:0;pointer-events:none;transition:opacity 300ms ease}
+  /* QC 2026-12-11 (đợt 16 #2): KHÔNG đặt position cho khung popup — ô tick ẩn của Checkbox (absolute) lấy khung làm mốc, rơi dưới đáy → bấm «Tôi đồng ý» trình duyệt cuộn cả khung, mất đầu popup. Thumb tự tính toạ độ theo thân popup */
+  [data-id="ti-scroll-thumb"]{position:absolute;z-index:3;width:4px;border-radius:1000px;background:var(--zen-fg-light);opacity:0;pointer-events:none;transition:opacity 300ms ease}
   [data-id="ti-scroll-thumb"][data-on]{opacity:.45;transition-duration:80ms}
   .ti-select{width:100%;height:48px;box-sizing:border-box;padding:0 40px 0 16px;border:0;border-radius:var(--zen-radius-lg);background:var(--zen-bg-pale);font-family:inherit;font-size:14px;line-height:20px;color:var(--zen-fg);appearance:none;-webkit-appearance:none;cursor:pointer}
   .ti-select:focus-visible{outline:2px solid var(--color-border-accent-solid-default);outline-offset:0}
@@ -376,7 +376,9 @@ class Component extends DCLogic {
     let hide;
     const draw = (show) => { const H = b.clientHeight, S = b.scrollHeight;
       if (S <= H + 1) { t.style.display = 'none'; return; } t.style.display = 'block';
-      const th = Math.max(24, H * H / S); t.style.height = th + 'px'; t.style.top = (b.offsetTop + 4 + (H - th - 8) * b.scrollTop / (S - H)) + 'px';
+      const th = Math.max(24, H * H / S); t.style.height = th + 'px';
+      t.style.top = '0px'; t.style.left = '0px'; const o = t.getBoundingClientRect(), r = b.getBoundingClientRect(); // mốc = khối chứa thật của thumb (lớp phủ), đo lại mỗi lần vẽ
+      t.style.left = (r.right - o.left - 7) + 'px'; t.style.top = (r.top - o.top + 4 + (H - th - 8) * b.scrollTop / (S - H)) + 'px';
       if (show) { t.setAttribute('data-on', ''); clearTimeout(hide); hide = setTimeout(() => t.removeAttribute('data-on'), 800); } };
     const onScroll = () => draw(true), ro = new ResizeObserver(() => draw(false));
     b.addEventListener('scroll', onScroll, { passive: true }); ro.observe(b); b.firstElementChild && ro.observe(b.firstElementChild); draw(false);
@@ -446,7 +448,7 @@ class Component extends DCLogic {
     const q = st.q.trim(), found = q ? T.search(q) : [], notAccepted = !!q && T.NOT_ACCEPTED.test(q), notFound = !!q && !found.length;
     const list = q ? found : T.POPULAR.map((n) => T.MODELS.find((m) => m.name === n)).filter(Boolean);
     const models = list.slice(0, 9).map((m) => ({ name: m.name, ...pickOf(m.id === st.model), img: m.img, hasImg: !!m.img, noImg: !m.img,
-      bg: m.id === st.model ? 'var(--zen-bg);box-shadow:inset 0 0 0 0.5px var(--color-border-active-accent-solid)' : 'var(--zen-bg-pale)', // QC 2026-12-11 (đợt 14 #7): ô đang chọn = nền trắng + viền xanh (trước: nền xanh nhạt) · đợt 2 #7: mở dung lượng ngay dưới
+      bg: m.id === st.model ? 'var(--zen-bg);box-shadow:inset 0 0 0 1px var(--color-border-active-accent-solid)' /* QC 2026-12-11 (đợt 16 #1): viền 0.5 → 1px */ : 'var(--zen-bg-pale)', // QC 2026-12-11 (đợt 14 #7): ô đang chọn = nền trắng + viền xanh (trước: nền xanh nhạt) · đợt 2 #7: mở dung lượng ngay dưới
       chevStyle: 'flex:none;display:flex;color:var(--zen-fg-light);transition:transform 200ms ease;transform:rotate(' + (m.id === st.model ? 180 : 0) + 'deg)',
       // QC 2026-12-11 (đợt 3 #5): bấm lại ô đang mở → đóng (bỏ chọn model + dung lượng)
       pick: () => (m.id === st.model ? this.setState({ model: null, cap: null }) : this.setState({ model: m.id, cap: m.caps.length === 1 ? m.caps[0].cap : null })) }));
