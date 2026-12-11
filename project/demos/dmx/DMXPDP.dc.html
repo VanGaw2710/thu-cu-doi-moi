@@ -1509,7 +1509,8 @@ class Component extends DCLogic {
     const dead = this._dead || (this._dead = {});
     const gal = [p.image].concat(p.gallery || []).filter((u, i, a) => u && !dead[u] && a.indexOf(u) === i);
     // QC 2026-10-16: ô 0 của gallery là video (chỉ ngành có video demo) → state.img 0 = video, ảnh dời +1
-    const galVid = p.cate === 'tivi' ? '/videos/tivi-samsung.mp4' : '', vOff = galVid ? 1 : 0;
+    // QC 2026-12-11: video demo là tivi Samsung → chỉ gắn cho tivi hãng Samsung (trước: mọi tivi — trang Toshiba / LG hiện video Samsung)
+    const galVid = p.cate === 'tivi' && /samsung/i.test(p.brand || p.name || '') ? '/videos/tivi-samsung.mp4' : '', vOff = galVid ? 1 : 0;
     const realPick = this.state.realOpen ? this.state.realPick : null, galOnReal = realPick != null; // ô "Ảnh tại siêu thị" đang xem (0–4) hay không
     const galSel = Math.min(this.state.img, Math.max(0, gal.length - 1 + vOff)), galOnVideo = !galOnReal && !!galVid && galSel === 0;
     const imgIdx = Math.max(0, galSel - vOff);
