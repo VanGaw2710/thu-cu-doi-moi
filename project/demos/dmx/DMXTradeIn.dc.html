@@ -197,6 +197,39 @@
             <span style="font-size:18px;line-height:26px;font-weight:700;color:var(--zen-fg-link)">{{ topUp }}</span>
           </div>
         </div>
+      </sc-if>
+
+      <!-- ===== Bước «Thông tin» cũ (REQ-011) — QC 2026-12-11 (đợt 7 #14): bỏ bước riêng, form liên hệ nằm ngay trong bước Kết quả (trên mục Siêu thị) rồi gửi luôn.
+           Nhánh không tìm thấy máy (unpriced) vẫn cần 1 màn chỉ có form — dùng lại step 4 nội bộ, thanh bước hiện ở chấm 3 ===== -->
+      <sc-if value="{{ s4 }}" hint-placeholder-val="{{ false }}">
+        <div data-id="ti-summary" style="display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:var(--zen-radius-lg);background:var(--zen-bg-pale)">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">Thu cũ lên đời</span><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="brand" background="subtle" size="xsmall" hint-size="auto,20px">Giá tham khảo</x-import></div>
+          <!-- QC 2026-12-11 (đợt 2 #17): máy cũ → máy mới = 2 thẻ sản phẩm (ảnh + tên) nối bằng icon đổi (trước: 1 dòng chữ sumLine) -->
+          <!-- QC 2026-12-11 (đợt 3 #2 #12): 2 thẻ xếp trên – dưới (trước: nằm ngang), icon đổi xoay dọc -->
+          <!-- QC 2026-12-11 (đợt 4 #8): 2 thẻ sát nhau (khe 4 → 2), icon đổi = nút tròn nằm đè lên mép giữa 2 thẻ -->
+          <div data-id="ti-sum-pair" style="position:relative;display:flex;flex-direction:column;align-items:stretch;gap:2px;margin-top:8px">
+            <div data-id="ti-sum-old" style="min-width:0;display:flex;align-items:center;gap:8px;padding:8px;border-radius:var(--zen-radius-md);background:var(--zen-bg)">
+              <sc-if value="{{ oldHasImg }}" hint-placeholder-val="{{ true }}"><img data-id="ti-old-img" src="{{ oldImg }}" alt="" aria-hidden="true" width="40" height="40" style="flex:none;width:40px;height:40px;object-fit:contain;border-radius:var(--zen-radius-md);background:var(--zen-bg)"></sc-if><sc-if value="{{ oldNoImg }}" hint-placeholder-val="{{ false }}"><span data-id="ti-old-img" aria-hidden="true" style="flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:var(--zen-radius-md);background:var(--zen-bg);color:var(--zen-fg-light)"><svg viewBox="0 0 20 20" width="20" height="20" fill="none"><rect x="5.5" y="2.5" width="9" height="15" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M9 15h2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></sc-if>
+              <span style="min-width:0;display:flex;flex-direction:column"><span style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg)">{{ sumOldName }}</span><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ sumOldSub }}</span></span>
+            </div>
+            <span aria-hidden="true" style="position:absolute;top:50%;right:16px;z-index:1;display:flex;align-items:center;justify-content:center;width:28px;height:28px;margin-top:-14px;border-radius:1000px;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border-pale);color:var(--zen-fg-light)"><span style="display:flex;transform:rotate(90deg)"><svg viewBox="0 0 20 20" width="20" height="20" fill="none"><path d="M3.5 7.5h12m0 0L12.5 4.5m3 3l-3 3M16.5 12.5h-12m0 0l3-3m-3 3l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+            <div data-id="ti-sum-new" style="min-width:0;display:flex;align-items:center;gap:8px;padding:8px;border-radius:var(--zen-radius-md);background:var(--zen-bg)">
+              <img src="{{ newImg }}" alt="" aria-hidden="true" width="40" height="40" style="flex:none;width:40px;height:40px;object-fit:contain">
+              <span style="min-width:0;display:flex;flex-direction:column"><span style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg)">{{ newShort }}</span><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ colorName }}</span></span>
+            </div>
+          </div>
+          <!-- QC 2026-12-11 (đợt 4 #5): thêm «Khách bù dự kiến» vào khối tóm tắt (vẫn giữ ở cụm nút đáy — đợt 3 #1) -->
+          <sc-if value="{{ priced }}" hint-placeholder-val="{{ true }}"><div data-id="ti-sum-topup" style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:8px"><span style="font-size:14px;line-height:20px;color:var(--zen-fg-light)">Khách bù dự kiến</span><span style="font-size:16px;line-height:24px;font-weight:700;color:var(--zen-fg-link)">{{ topUp }}</span></div></sc-if>
+          <!-- QC 2026-12-11 (đợt 3 #1): «Khách bù dự kiến» chuyển xuống cụm nút dính đáy (actions) -->
+          <sc-if value="{{ unpriced }}" hint-placeholder-val="{{ false }}"><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Chưa có giá cho máy này — nhân viên sẽ định giá giúp bạn khi gọi lại.</span></sc-if>
+        </div>
+      </sc-if>
+      <sc-if value="{{ hasForm }}" hint-placeholder-val="{{ false }}">
+        <sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}"><div data-id="ti-contact-title" style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">Thông tin liên hệ</div></sc-if>
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-name" size="small" label="{{ nameLabel }}" value="{{ name }}" on-change="{{ setName }}" autocomplete="name" placeholder="Nguyễn Văn A" invalid="{{ hasNameErr }}" help-text="{{ nameHelp }}" help-theme="negative" hint-size="100%,64px"><!-- QC 2026-12-11 (đợt 3 #13): họ tên bắt buộc, dấu * đỏ · (đợt 5 #7): ô họ tên + SĐT 48 → 40 (Input DS size small) --></x-import>
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-phone" size="small" label="{{ phoneLabel }}" type="tel" inputmode="numeric" autocomplete="tel" value="{{ phone }}" on-change="{{ setPhone }}" placeholder="09xx xxx xxx" invalid="{{ hasPhoneErr }}" help-text="{{ phoneHelp }}" help-theme="{{ phoneHelpTheme }}" hint-size="100%,64px"></x-import>
+      </sc-if>
+      <sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}">
         <!-- REQ-010: siêu thị còn máy mới tới màu · lọc tỉnh / quận · "chuyển hàng" tách riêng · chỉ tham khảo, không giữ hàng -->
         <div data-id="ti-stores" style="display:flex;flex-direction:column;gap:8px">
           <div style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">Siêu thị có {{ newShort }}</div>
@@ -242,32 +275,7 @@
           <!-- QC 2026-12-11 (đợt 6 #4): bỏ dòng «Tồn kho chỉ để tham khảo…» -->
         </div>
       </sc-if>
-
-      <!-- ===== Bước 4 · Thông tin (REQ-011) ===== -->
       <sc-if value="{{ s4 }}" hint-placeholder-val="{{ false }}">
-        <div data-id="ti-summary" style="display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:var(--zen-radius-lg);background:var(--zen-bg-pale)">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">Thu cũ lên đời</span><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" theme="brand" background="subtle" size="xsmall" hint-size="auto,20px">Giá tham khảo</x-import></div>
-          <!-- QC 2026-12-11 (đợt 2 #17): máy cũ → máy mới = 2 thẻ sản phẩm (ảnh + tên) nối bằng icon đổi (trước: 1 dòng chữ sumLine) -->
-          <!-- QC 2026-12-11 (đợt 3 #2 #12): 2 thẻ xếp trên – dưới (trước: nằm ngang), icon đổi xoay dọc -->
-          <!-- QC 2026-12-11 (đợt 4 #8): 2 thẻ sát nhau (khe 4 → 2), icon đổi = nút tròn nằm đè lên mép giữa 2 thẻ -->
-          <div data-id="ti-sum-pair" style="position:relative;display:flex;flex-direction:column;align-items:stretch;gap:2px;margin-top:8px">
-            <div data-id="ti-sum-old" style="min-width:0;display:flex;align-items:center;gap:8px;padding:8px;border-radius:var(--zen-radius-md);background:var(--zen-bg)">
-              <sc-if value="{{ oldHasImg }}" hint-placeholder-val="{{ true }}"><img data-id="ti-old-img" src="{{ oldImg }}" alt="" aria-hidden="true" width="40" height="40" style="flex:none;width:40px;height:40px;object-fit:contain;border-radius:var(--zen-radius-md);background:var(--zen-bg)"></sc-if><sc-if value="{{ oldNoImg }}" hint-placeholder-val="{{ false }}"><span data-id="ti-old-img" aria-hidden="true" style="flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:var(--zen-radius-md);background:var(--zen-bg);color:var(--zen-fg-light)"><svg viewBox="0 0 20 20" width="20" height="20" fill="none"><rect x="5.5" y="2.5" width="9" height="15" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M9 15h2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></sc-if>
-              <span style="min-width:0;display:flex;flex-direction:column"><span style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg)">{{ sumOldName }}</span><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ sumOldSub }}</span></span>
-            </div>
-            <span aria-hidden="true" style="position:absolute;top:50%;right:16px;z-index:1;display:flex;align-items:center;justify-content:center;width:28px;height:28px;margin-top:-14px;border-radius:1000px;background:var(--zen-bg);box-shadow:inset 0 0 0 1px var(--zen-border-pale);color:var(--zen-fg-light)"><span style="display:flex;transform:rotate(90deg)"><svg viewBox="0 0 20 20" width="20" height="20" fill="none"><path d="M3.5 7.5h12m0 0L12.5 4.5m3 3l-3 3M16.5 12.5h-12m0 0l3-3m-3 3l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
-            <div data-id="ti-sum-new" style="min-width:0;display:flex;align-items:center;gap:8px;padding:8px;border-radius:var(--zen-radius-md);background:var(--zen-bg)">
-              <img src="{{ newImg }}" alt="" aria-hidden="true" width="40" height="40" style="flex:none;width:40px;height:40px;object-fit:contain">
-              <span style="min-width:0;display:flex;flex-direction:column"><span style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg)">{{ newShort }}</span><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ colorName }}</span></span>
-            </div>
-          </div>
-          <!-- QC 2026-12-11 (đợt 4 #5): thêm «Khách bù dự kiến» vào khối tóm tắt (vẫn giữ ở cụm nút đáy — đợt 3 #1) -->
-          <sc-if value="{{ priced }}" hint-placeholder-val="{{ true }}"><div data-id="ti-sum-topup" style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:8px"><span style="font-size:14px;line-height:20px;color:var(--zen-fg-light)">Khách bù dự kiến</span><span style="font-size:16px;line-height:24px;font-weight:700;color:var(--zen-fg-link)">{{ topUp }}</span></div></sc-if>
-          <!-- QC 2026-12-11 (đợt 3 #1): «Khách bù dự kiến» chuyển xuống cụm nút dính đáy (actions) -->
-          <sc-if value="{{ unpriced }}" hint-placeholder-val="{{ false }}"><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Chưa có giá cho máy này — nhân viên sẽ định giá giúp bạn khi gọi lại.</span></sc-if>
-        </div>
-        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-name" size="small" label="{{ nameLabel }}" value="{{ name }}" on-change="{{ setName }}" autocomplete="name" placeholder="Nguyễn Văn A" invalid="{{ hasNameErr }}" help-text="{{ nameHelp }}" help-theme="negative" hint-size="100%,64px"><!-- QC 2026-12-11 (đợt 3 #13): họ tên bắt buộc, dấu * đỏ · (đợt 5 #7): ô họ tên + SĐT 48 → 40 (Input DS size small) --></x-import>
-        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-phone" size="small" label="{{ phoneLabel }}" type="tel" inputmode="numeric" autocomplete="tel" value="{{ phone }}" on-change="{{ setPhone }}" placeholder="09xx xxx xxx" invalid="{{ hasPhoneErr }}" help-text="{{ phoneHelp }}" help-theme="{{ phoneHelpTheme }}" hint-size="100%,64px"></x-import>
         <sc-if value="{{ hasStore }}" hint-placeholder-val="{{ true }}">
           <!-- QC 2026-12-11 (đợt 2 #20): «Siêu thị muốn đến kiểm máy» = tiêu đề nằm ngoài thẻ -->
           <div style="display:flex;flex-direction:column;gap:8px">
@@ -282,6 +290,8 @@
             </div>
           </div>
         </sc-if>
+      </sc-if>
+      <sc-if value="{{ hasForm }}" hint-placeholder-val="{{ false }}">
         <!-- §7 PRD: câu đồng ý cho nhân viên liên hệ trước khi gửi -->
         <div data-id="ti-consent" style="display:flex;flex-direction:column;gap:4px">
           <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Checkbox" data-id="ti-consent-box" checked="{{ agree }}" on-change="{{ toggleAgree }}" label="Tôi đồng ý để nhân viên gọi điện tư vấn thu cũ và đồng ý với Chính sách xử lý dữ liệu cá nhân." hint-size="100%,40px"></x-import>
@@ -289,6 +299,7 @@
         </div>
         <!-- QC 2026-12-11 (đợt 4 #9): bỏ dòng «Chỉ đăng ký tư vấn, không tạo đơn hàng…» -->
       </sc-if>
+
 
       <!-- ===== Bước 5 · Hoàn tất — mã yêu cầu (REQ-011 AC4). Không ghi "gọi trong 30 phút": PRD Q8 chưa chốt ===== -->
       <sc-if value="{{ s5 }}" hint-placeholder-val="{{ false }}">
@@ -343,8 +354,10 @@ class Component extends DCLogic {
       h('img', { 'data-id': 'ti-illo', src: '/assets/ad50b6fb60b35ae1-480.webp', alt: '', 'aria-hidden': 'true', width: 24, height: 24, style: { flex: 'none', display: 'block', width: 24, height: 24, objectFit: 'contain' } }), 'Định giá thu cũ');
     const DESC = ['', '', '', '', '']; // QC 2026-12-11: bỏ mô tả mọi bước — đợt 5 #2 (Máy cũ) · đợt 4 #7 (Thông tin) · đợt 7 #1 #9 (Tình trạng, Kết quả)
     // Thanh bước — luồng rút gọn từ PDP (Figma v3 frame 12) · không tìm thấy máy → bỏ qua Tình trạng + Kết quả
-    const LABELS = ['Máy cũ', 'Tình trạng', 'Kết quả', 'Thông tin', 'Xong'];
-    const steps = LABELS.map((label, i) => { const n = i + 1, skipped = st.unpriced && (n === 2 || n === 3), done = !skipped && (n < st.step || st.step === 5), cur = n === st.step && !done;
+    // QC 2026-12-11 (đợt 7 #14): 4 chấm — bỏ bước Thông tin (form nằm trong Kết quả). Step nội bộ 4 = màn form của nhánh không tìm thấy máy → hiện ở chấm 3
+    const dotAt = st.step <= 3 ? st.step : st.step === 4 ? 3 : 4;
+    const LABELS = ['Máy cũ', 'Tình trạng', st.unpriced ? 'Thông tin' : 'Kết quả', 'Xong'];
+    const steps = LABELS.map((label, i) => { const n = i + 1, skipped = st.unpriced && n === 2, done = !skipped && (n < dotAt || st.step === 5), cur = n === dotAt && !done;
       const dot = done ? 'background:var(--color-background-accent-solid-default);color:var(--color-content-on-accent-default)'
         : cur ? 'background:var(--color-background-accent-subtle-default);color:var(--color-content-accent-base);box-shadow:inset 0 0 0 2px var(--color-border-accent-solid-default)'
         : 'background:var(--color-background-neutral-pale-default);color:var(--color-content-neutral-light);box-shadow:inset 0 0 0 1px var(--color-border-neutral-subtle-default)';
@@ -360,7 +373,7 @@ class Component extends DCLogic {
       stepTitle: STEP_TITLES[st.step - 1] || '', hasStepTitle: !!STEP_TITLES[st.step - 1],
       msgStyle: { alignItems: 'flex-start', lineHeight: '18px' },
       infoIcon: icon('IconInfoCircleLine', 16), warnIcon: icon('IconAlertTriangleLine', 16), errIcon: icon('IconAlertCircleLine', 16), checkIcon: icon('IconCheckLine', 16, 'var(--zen-positive)') };
-    if (!T) return { ...base, loading: true, s1: false, s2: false, s3: false, s4: false, s5: false, actions: null };
+    if (!T) return { ...base, loading: true, s1: false, s2: false, s3: false, s4: false, s5: false, hasForm: false, actions: null };
 
     const model = st.model ? T.MODELS.find((m) => m.id === st.model) : null, cap = model && st.cap ? model.caps.find((c) => c.cap === st.cap) : null;
     const tier = T.TIERS.find((t) => t.id === st.tier) || T.TIERS[1];
@@ -423,12 +436,12 @@ class Component extends DCLogic {
     // Đáy sheet — nút DS chia đều 1 hàng (BottomSheet dùng chung), 1 nút thì full ngang
     const s = st.step;
     const nextDisabled = s === 1 && !(model && cap) && !(notFound && !notAccepted);
-    const nextLabel = s === 1 && notFound && !notAccepted ? 'Để lại thông tin' : s === 4 ? 'Gửi thông tin' : s === 5 ? 'Xong' : 'Tiếp tục';
+    const nextLabel = s === 1 && notFound && !notAccepted ? 'Để lại thông tin' : s === 3 || s === 4 ? 'Gửi thông tin' : s === 5 ? 'Xong' : 'Tiếp tục';
     const next = () => {
       if (s === 1) { if (notFound && !notAccepted) return this.go(4, { unpriced: true }); if (model && cap) return this.go(2, { unpriced: false }); return; }
       if (s === 2) return this.go(3);
-      if (s === 3) return this.go(4, { store: storeSel ? storeSel.id : null });
-      if (s === 4) { if (nameErr || phoneErr || !st.agree) return this.setState({ tried: true }); return this.go(5, { code: T.requestCode() }); }
+      if (s === 3 || s === 4) { // QC 2026-12-11 (đợt 7 #14): bước Kết quả gửi luôn (trước: sang bước Thông tin)
+        if (s === 3) this.setState({ store: storeSel ? storeSel.id : null }); if (nameErr || phoneErr || !st.agree) return this.setState({ tried: true }); return this.go(5, { code: T.requestCode() }); }
       if (s === 5) return this.close();
     };
     const back = () => { if (s === 4 && st.unpriced) return this.go(1, { tried: false }); if (s > 1) this.go(s - 1, { tried: false }); };
@@ -441,14 +454,14 @@ class Component extends DCLogic {
         h('span', { style: { fontSize: 14, lineHeight: '20px', color: 'var(--zen-fg-light)' } }, label),
         h('span', { style: { fontSize: 16, lineHeight: '24px', fontWeight: 700, color: 'var(--zen-fg-link)' } }, val)),
       h('div', { style: { display: 'flex', gap: 8 } }, kids.map((b) => h('div', { key: b.key, style: { flex: '1 1 0', minWidth: 0 } }, b))))];
-    const actions = s === 2 && range ? footRow('ti-foot-old', 'Giá thu cũ dự kiến', T.fmt(range[1]), btns) : s === 4 && priced ? [h('div', { key: 'ti-foot', 'data-id': 'ti-foot', style: { display: 'flex', flexDirection: 'column', gap: 12 } },
+    const actions = s === 2 && range ? footRow('ti-foot-old', 'Giá thu cũ dự kiến', T.fmt(range[1]), btns) : s === 3 && priced ? [ /* QC 2026-12-11 (đợt 7 #14): «Khách bù dự kiến» theo bước gửi — nay là Kết quả */h('div', { key: 'ti-foot', 'data-id': 'ti-foot', style: { display: 'flex', flexDirection: 'column', gap: 12 } },
       h('div', { 'data-id': 'ti-foot-topup', style: { display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 12, flexWrap: 'wrap' } },
         h('span', { style: { fontSize: 14, lineHeight: '20px', color: 'var(--zen-fg-light)' } }, 'Khách bù dự kiến'),
         h('span', { style: { fontSize: 16, lineHeight: '24px', fontWeight: 700, color: 'var(--zen-fg-link)' } }, top ? T.fmtRange(top) : '')),
       h('div', { style: { display: 'flex', gap: 8 } }, btns.map((b) => h('div', { key: b.key, style: { flex: '1 1 0', minWidth: 0 } }, b))))] : btns;
 
     return { ...base, loading: false,
-      s1: s === 1, s2: s === 2, s3: s === 3, s4: s === 4, s5: s === 5, actions,
+      s1: s === 1, s2: s === 2, s3: s === 3, s4: s === 4, s5: s === 5, hasForm: s === 3 || s === 4, actions,
       q: st.q, setQ: (e) => this.setState({ q: e.target.value }), searchIcon: icon('IconSearchMdLine', 20, 'var(--zen-fg-light)'), searchClear,
       showModels: !notFound, modelsTitle: q ? 'Kết quả cho “' + q + '”' : 'Model phổ biến', models,
       notFound, nfIcon: h(NS.Icon, { name: 'IconSearchMdLine', size: 24 }), nfTitle: notAccepted ? 'Chưa nhận thu laptop / máy tính' : 'Chưa có kết quả cho “' + q + '”',
