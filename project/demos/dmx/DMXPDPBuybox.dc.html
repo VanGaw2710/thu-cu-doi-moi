@@ -1260,7 +1260,7 @@ class Component extends DCLogic {
   railMove = (ref, dir) => { const el = ref.current; if (el) el.scrollBy({ left: dir * Math.max(120, el.clientWidth * 0.7), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
   // QC 2026-11-12 (#13): tự cuộn các dải KM đồng bộ — tốc độ 30px/s, nghỉ 1,5s ở 2 đầu; (#12) khách kéo / vuốt / lăn → dừng tự cuộn 4s
   promoTick = (now) => { this._mqRaf = requestAnimationFrame(this.promoTick);
-    const root = document.querySelector('[data-id="pdp-promo-block" data-ds="BuyboxPromoList"]'); if (!root) return;
+    const root = document.querySelector('[data-id="pdp-promo-block"]'); if (!root) return;
     if (root !== this._mqRoot) { this._mqRoot = root; const hold = () => { this._mqHold = performance.now() + 4000; this._mqT0 = null; };
       root.addEventListener('touchstart', hold, { passive: true }); root.addEventListener('wheel', hold, { passive: true });
       root.addEventListener('mousedown', (e) => { const c = e.target.closest && e.target.closest('.dmx-promo-clip'); if (!c || e.button !== 0) return; hold();

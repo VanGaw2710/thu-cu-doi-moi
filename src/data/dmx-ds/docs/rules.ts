@@ -1515,6 +1515,21 @@ export const SECTION_RULES: Record<string, ComponentRule> = {
     usedOn: ['Header, footer, tài liệu'],
     groups: [{ title: 'Rule', items: ['Chỉ dùng file trong `public/brands` / `public/coreflow`. Vàng logo `#FFF200` vs `#FFF500` còn là câu hỏi mở — không tự chọn.'] }],
   },
+  'illo-set': {
+    purpose: 'Bộ illustration 3D của Core Flow — minh hoạ ưu đãi, cam kết bán hàng, gói dịch vụ (2026-12-11, chép từ kho ảnh DMX-AI-UI).',
+    usedOn: ['PDP › buybox: dòng Thu cũ đổi mới + thẻ HSSV (BuyboxCondPromo)', 'PDP › khối Cam kết bán hàng (prototype `pdp-commit-col-illo` — DS chưa có component)', 'PDP › popup Gói dịch vụ (khiên gói bảo hành)'],
+    groups: [{ title: 'Rule', items: [
+      'Ảnh là `<img>` file WebP nền trong trong `public/coreflow/promo` · `public/coreflow/illo` — KHÔNG vẽ lại bằng SVG, KHÔNG đổi màu bằng CSS.',
+      'Trang trí → `alt=""` + `aria-hidden` (chữ cạnh ảnh đã nói nghĩa).',
+      'Thu cũ đổi mới dùng CHUNG mọi ngành (QC 2026-12-10) — không làm ảnh riêng từng ngành.',
+      'Cam kết bán hàng: chỉ 3 cam kết có illustration (Bảo hành chính hãng · Hư gì đổi nấy · Lắp đặt miễn phí, QC 2026-12-10 đợt 2); cam kết khác giữ icon 20 trong ô 40 cho thẳng hàng.',
+    ] }],
+  },
+  'illo-sizes': {
+    purpose: 'Cỡ hiển thị thật của từng illustration trên prototype.',
+    usedOn: ['Như bộ illustration'],
+    groups: [{ title: 'Rule', items: ['24px trong dòng ưu đãi buybox · 32px popup gói dịch vụ · 40px khối cam kết. Dùng `object-contain`, ảnh không chạm mép.'] }],
+  },
   'brand-group': {
     purpose: 'Logo thương hiệu cùng tập đoàn MWG.',
     usedOn: ['Footer'],

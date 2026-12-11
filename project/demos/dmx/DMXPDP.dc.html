@@ -1122,7 +1122,7 @@ class Component extends DCLogic {
   specBodyRef = React.createRef(); specTabsRef = React.createRef(); infoBodyRef = React.createRef();
   // QC 2026-10-21 (đợt 6): breadcrumb cuộn tới cuối (mục đang đứng) khi mở / đổi SP — chỉ 1 lần mỗi SP để người dùng tự cuộn lại được
   // QC 2026-11-05: tabbar PDP mobile — khối đích theo thứ tự trên trang; khóa theo dõi 700ms sau khi bấm để tab không nhảy trong lúc cuộn mượt
-  TABS = [['gallery', '[data-id="pdp-gallery" data-ds="PDPGallery"]'], ['price', '[data-id="pdp-price-block"]'], ['specs', '[data-id="pdp-specs" data-ds="PDPSpecs"]'], ['reviews', '#pdp-reviews']];
+  TABS = [['gallery', '[data-id="pdp-gallery"]'], ['price', '[data-id="pdp-price-block"]'], ['specs', '[data-id="pdp-specs"]'], ['reviews', '#pdp-reviews']];
   tabGo = (k) => { const t = this.TABS.find((x) => x[0] === k), el = t && document.querySelector(t[1]), bar = this._tabEl; if (!el) return;
     const sc = document.querySelector('[data-phone-scroll]'), off = (bar ? bar.offsetHeight : 44) + 8;
     this._tabLock = Date.now() + 700; this.setState({ pdpTab: k });
@@ -1295,7 +1295,7 @@ class Component extends DCLogic {
   aioLauncher(hidden) { try { window.dispatchEvent(new CustomEvent('dmx-ai-launcher', { detail: { hidden } })); } catch (e) {} }
   // F08 — nhúng JSON-LD thật vào <head> để bot đọc được khi không chạy JS (AC-F08.01, BR-GEO-001)
   // QC 2026-11-10: hiện dòng Tổng dự kiến khi gallery đã cuộn lên quá 120px so với lúc vào trang (đo theo toạ độ → chạy cả khung Mobile 375 lẫn cuộn cửa sổ)
-  totSpy = () => { if (this._totRaf) return; this._totRaf = requestAnimationFrame(() => { this._totRaf = 0; const g = document.querySelector('[data-id="pdp-gallery" data-ds="PDPGallery"]'); if (!g) return;
+  totSpy = () => { if (this._totRaf) return; this._totRaf = requestAnimationFrame(() => { this._totRaf = 0; const g = document.querySelector('[data-id="pdp-gallery"]'); if (!g) return;
     const t = g.getBoundingClientRect().top; if (this._totTop0 == null) this._totTop0 = t; const on = t < this._totTop0 - 120; if (on !== !!this.state.totOn) this.setState({ totOn: on });
     // QC 2026-12-01 (đợt 21 #3): thẻ thanh mua desktop — cuộn xuống thu 980 · cuộn lên mở 1280 · chạm footer (thẻ nằm vào chỗ trên footer) mở 1280. Bỏ qua rung < 6px
     // QC 2026-12-02 (#2): mốc _bbT gán ngay lần đo đầu (trước: chỉ gán khi lệch ≥ 6px mà lần đầu lệch = 0 → mốc rỗng mãi, cuộn lên không mở lại 1280)

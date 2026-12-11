@@ -76,6 +76,7 @@ export const DOCS_NAV: DocsGroup[] = [
       { title: 'Đổ bóng & chuyển động', href: '/foundations/elevation' },
       { title: 'Icon', href: '/foundations/icons' },
       { title: 'Logo & thương hiệu', href: '/foundations/brand' },
+      { title: 'Illustration', href: '/foundations/illustration' },
     ],
   },
   // Tái cấu trúc 2026-10-29 (QC): thành phần dùng lại (molecule) gom vào "Component" xếp A→Z, gắn tag vị trí — PolicyStrip, ProductCard… nằm nhiều trang

@@ -4,8 +4,8 @@ Sinh bởi `node scripts/sync-dmx-ds.mjs` — sửa ở `~/DMX-DS-new` rồi ch�
 
 | | |
 |---|---|
-| Ngày sync | 2026-12-10 |
-| Commit nguồn | `f56c11f2265d234b45bb8ec1434014d9c39afa97` (2026-12-01T19:02:14+07:00) |
+| Ngày sync | 2026-12-11 |
+| Commit nguồn | `c7c40fd3c85b2276779c8d1d3ad16d609057bec2` (2026-12-11T09:05:23+07:00) |
 | Thay đổi chưa commit ở nguồn | không |
 | Component | 177 (atoms · molecules · organisms, trừ Timeline*) |
 | Kèm | `src/data/dmx-ds/{coreflow,docs}` · `src/app/(dmx-ds)/` (layout · globals.css · (docs) · preview) · `public/coreflow` · `public/brands/{icons,promo-icons}` |

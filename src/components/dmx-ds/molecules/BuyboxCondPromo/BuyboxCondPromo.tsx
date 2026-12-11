@@ -9,7 +9,7 @@ interface BuyboxCondPromoProps {
   edu?: boolean;
 }
 
-const ILLO_TRADE_IN = '/coreflow/promo/illo-thu-cu-doi-moi.webp';
+const ILLO_TRADE_IN = '/coreflow/promo/illo-thu-cu-doi-moi.webp'; // QC 2026-12-10: ảnh mới dùng chung mọi ngành (AI DỰNG) — bộ đủ ở /foundations/illustration
 const ILLO_EDU = '/coreflow/promo/illo-hssv.webp';
 
 /** Số tiền trợ giá thu cũ: ≥ 1 triệu → "1,5 triệu" · nhỏ hơn → "500.000đ" (prototype `tiAmt`, QC 2026-12-01 đợt 11) */
