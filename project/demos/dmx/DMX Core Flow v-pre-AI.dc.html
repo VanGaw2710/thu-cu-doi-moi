@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* 2026-12-11 — KHOÁ 1 TRANG (tạm): luôn site TGDĐ, mở thẳng PDP iPhone 18 Pro. Mở khoá: ?unlock=1 */(function () { var q = new URLSearchParams(location.search); if (q.has('unlock')) return; var h = location.hash.replace(/^#/, '').split('?')[0]; if (q.get('brand') !== 'tgdd' || h !== '/pdp/0131491005393') { q.set('brand', 'tgdd'); try { sessionStorage.setItem('dmx-brand', 'tgdd'); } catch (e) {} location.replace(location.pathname + '?' + q.toString() + (h === '/pdp/0131491005393' ? location.hash : '#/pdp/0131491005393')); } })();</script>
 <script src="./support.js"></script>
 <script src="./brand.js"></script><!-- 2026-11-25: lớp thương hiệu ĐMX / TGDĐ (?brand=tgdd) -->
 <script src="./asset-map.js"></script><!-- Phase 3 (2026-11-22): tên ảnh cũ → link kho /assets -->
@@ -892,6 +893,7 @@
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;scenario&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;Core · Mặc định (hiện đủ)&quot;,&quot;options&quot;:[&quot;Core · Mặc định (hiện đủ)&quot;,&quot;AC1 · Máy lạnh · Rõ hết 1.5 HP từ 15 triệu&quot;,&quot;AC2 · Máy lạnh · Chưa rõ nhu cầu&quot;,&quot;AC3 · Máy lạnh · Biết diện tích phòng&quot;,&quot;AC5 · Máy lạnh · Từ link quảng cáo&quot;,&quot;AC6 · Máy lạnh · Quay lại, có giỏ&quot;,&quot;TV1 · Tivi · Chưa rõ mục đích &amp; kích thước&quot;,&quot;TV2 · Tivi · Rõ hết 55 inch 15–20 triệu&quot;,&quot;TV3 · Tivi · Rõ mục đích bóng đá/game&quot;,&quot;TV5 · Tivi · Hỏi Trợ lý từ đầu&quot;,&quot;TV6 · Tivi · Quay lại, đã xem 3 máy&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Kịch bản mua hàng&quot;},&quot;compareMax&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:3,&quot;min&quot;:2,&quot;max&quot;:6,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;So sánh&quot;},&quot;defaultRegion&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;hcm&quot;,&quot;options&quot;:[&quot;hcm&quot;,&quot;hn&quot;,&quot;dn&quot;,&quot;bd&quot;,&quot;ct&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Giá all-in&quot;},&quot;showQuiz&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Tư vấn&quot;},&quot;startRoute&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;#/home&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Điều hướng&quot;},&quot;roomMatchStyle&quot;:{&quot;editor&quot;:&quot;radio&quot;,&quot;default&quot;:&quot;A&quot;,&quot;options&quot;:[&quot;A&quot;,&quot;B&quot;,&quot;C&quot;],&quot;tsType&quot;:&quot;'A'|'B'|'C'&quot;,&quot;section&quot;:&quot;Cổng khớp phòng (F09)&quot;},&quot;reviewPageSize&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:3,&quot;min&quot;:3,&quot;max&quot;:12,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Đánh giá (F15)&quot;},&quot;installSlaHours&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:48,&quot;min&quot;:0,&quot;max&quot;:72,&quot;step&quot;:4,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Cam kết (F17)&quot;},&quot;pageLoadMs&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:0,&quot;min&quot;:0,&quot;max&quot;:3000,&quot;step&quot;:50,&quot;unit&quot;:&quot;ms&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Trạng thái tải&quot;},&quot;sectionLoadMs&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:0,&quot;min&quot;:0,&quot;max&quot;:5000,&quot;step&quot;:100,&quot;unit&quot;:&quot;ms&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Trạng thái tải&quot;},&quot;nudgeDelay&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:8,&quot;min&quot;:3,&quot;max&quot;:60,&quot;unit&quot;:&quot;giây&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Trợ lý ĐMX&quot;},&quot;forceWidth&quot;:{&quot;editor&quot;:null,&quot;default&quot;:null,&quot;tsType&quot;:&quot;number&quot;}}">
+const LOCK_PATH = '/pdp/0131491005393'; // khoá 1 trang (2026-12-11)
 class Component extends DCLogic {
   state = { route: this.parseHash(), w: (this.props && this.props.forceWidth) || (typeof window !== 'undefined' ? window.innerWidth : 390), D: null, N: null, E: null, T: null, V: null, house: null, compare: { ids: [], pinned: null },
     wishlist: [], viewed: [], region: 'hcm', compareCollapsed: true, navHidden: false, sheet: null, confirm: null, toast: null, aiOpen: false, aiText: '',
@@ -906,8 +908,13 @@ class Component extends DCLogic {
     this._suppressType = !!this.parseHash().query.q;
     if (this._suppressType && this._typeEl) this._typeEl.textContent = '';
   }
+  // 2026-12-11 — KHOÁ 1 TRANG (tạm): chỉ mở PDP iPhone 18 Pro, không chuyển trang khác, không đổi site. Mở khoá: thêm ?unlock=1 vào URL
+  lockOn() { return typeof location !== 'undefined' && !new URLSearchParams(location.search).has('unlock'); }
+  lockOk(h) { return (h || '').replace(/^#/, '').split('?')[0] === LOCK_PATH; }
+  lockMsg() { this.toast('Bản demo đang khoá ở trang PDP iPhone 18 Pro'); }
   parseHash() {
-    const h = (typeof location !== 'undefined' ? location.hash : '') || '#/home';
+    let h = (typeof location !== 'undefined' ? location.hash : '') || '#/home';
+    if (this.lockOn() && !this.lockOk(h)) { h = '#' + LOCK_PATH; try { history.replaceState(history.state, '', location.pathname + location.search + h); } catch (e) {} }
     const [path, qs] = h.replace(/^#/, '').split('?');
     const seg = path.split('/').filter(Boolean);
     const query = {}; new URLSearchParams(qs || '').forEach((v, k) => { query[k] = v; });
@@ -987,6 +994,7 @@ class Component extends DCLogic {
     const getY = () => { const sc = scroller(); return sc ? sc.scrollTop : window.scrollY; };
     const setY = (y) => { const sc = scroller(); if (sc) sc.scrollTop = y; else window.scrollTo(0, y); };
     this.onHash = () => {
+      if (this.lockOn() && !this.lockOk(location.hash)) { try { history.replaceState(history.state, '', location.pathname + location.search + (this.lockOk(this.state.route.hash) ? this.state.route.hash : '#' + LOCK_PATH)); } catch (e) {} this.lockMsg(); return; }
       const prev = this.state.route.hash; this.scrollPos[prev] = getY();
       const route = this.parseHash(), old = this.state.route;
       // Đổi trang (khác màn hoặc khác sản phẩm) thì hiện skeleton đúng bố cục trang đích; chỉ đổi query (lọc, sắp xếp) thì không
@@ -1017,6 +1025,8 @@ class Component extends DCLogic {
       clearTimeout(this._ovT); this._ovT = setTimeout(() => { if (this._ovThumb) this._ovThumb.style.opacity = '0'; }, 800); };
     document.addEventListener('scroll', this.onOverlayScroll, true);
     window.addEventListener('hashchange', this.onHash); window.addEventListener('resize', this.onResize); window.addEventListener('popstate', this.onPop);
+    this.onLockClick = (e) => { if (!this.lockOn()) return; const a = e.target.closest && e.target.closest('a[href]'); if (!a) return; const u = new URL(a.getAttribute('href'), location.href); if (u.origin + u.pathname !== location.origin + location.pathname) { e.preventDefault(); this.lockMsg(); } };
+    document.addEventListener('click', this.onLockClick, true); /* khoá 1 trang: chặn link sang file / site khác */
     if (!location.hash) location.hash = this.props.startRoute || '#/home';
     const cmp = this.load('dmx-compare-v2', { ids: [], pinned: null });
     this.pendingCmp = cmp; // giữ lại, lọc theo catalog khi catalog-data về
@@ -1748,7 +1758,7 @@ class Component extends DCLogic {
       siteOpts: Object.values(window.dmxBrands || {}).map((x) => { const on = x.id === B.id; return { id: 'main-header-site-' + x.id, name: x.name, markStyle: 'width:32px;height:32px;border-radius:8px;display:block;flex:none;background:url(' + x.logoMark + ') center/contain no-repeat', on: String(on),
         style: 'display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:6px 8px;border:0;border-radius:12px;cursor:pointer;font-family:inherit;text-align:left;background:' + (on ? '#F2F4F7' : 'transparent'),
         dotStyle: 'width:20px;height:20px;flex:none;border-radius:1000px;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 ' + (on ? '6px #1D2939' : '1.5px #D0D5DD') + ';background:#FFFFFF',
-        pick: () => { if (on) { this.setState({ siteMenu: false }); return; } try { sessionStorage.setItem('dmx-brand', x.id); } catch (e) {} const u = new URL(location.href); u.searchParams.set('brand', x.id); location.href = u.toString(); } }; }),
+        pick: () => { if (on) { this.setState({ siteMenu: false }); return; } if (this.lockOn()) { this.setState({ siteMenu: false }); this.lockMsg(); return; } try { sessionStorage.setItem('dmx-brand', x.id); } catch (e) {} const u = new URL(location.href); u.searchParams.set('brand', x.id); location.href = u.toString(); } }; }),
       acctHoverIn: () => { clearTimeout(this._acctT); if (s.auth && !s.acctMenu) this.setState({ acctMenu: true }); },
       acctHoverOut: () => { clearTimeout(this._acctT); this._acctT = setTimeout(() => this.setState({ acctMenu: false }), 150); }, acctMenuOpen: !!(s.auth && s.acctMenu), authOn: !!s.auth, profileTextDisplay: 'flex', /* QC 2026-11-04: nút tài khoản HUG theo nội dung ở mọi desktop (trước: < 1120px ẩn tên + khu vực) — ô tìm kiếm fill phần còn lại */ authOff: !s.auth, acctChevron: s.auth && s.acctMenu ? 'rotate(180deg)' : 'none', closeAcctMenu: () => this.setState({ acctMenu: false }),
       hideBannerAttr: s.hideBanner ? 'true' : 'false', toggleBanner: this.toggleBanner,
