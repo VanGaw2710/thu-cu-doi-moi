@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* #data=<bộ> → đổi trade-in-data.js sang bộ dữ liệu lỗi (project/demos/handoff/_sf/data/<bộ>.js) bằng import map — không sửa DMXTradeIn */
+(function () { var d = new URLSearchParams(location.hash.slice(1)).get('data'); if (!d || !/^[a-z-]+$/.test(d)) return;
+  var m = document.createElement('script'); m.type = 'importmap'; m.textContent = JSON.stringify({ imports: { '/proto/dmx/trade-in-data.js': '/proto/handoff/_sf/data/' + d + '.js' } }); document.currentScript.after(m); })();</script>
+<script src="./support.js"></script>
+<script src="./brand.js"></script>
+<script src="./asset-map.js"></script>
+</head>
+<body>
+<!-- 2026-12-11 — Trang chứa ĐỘC LẬP cho preview Snowflake SF-01 · SF-02 · SF-03 (project/demos/handoff/sf-0n-*/index.html).
+     Chạy component THẬT DMXTradeIn (popup định giá thu cũ) với máy mới chọn theo #p=… — dữ liệu máy mới DỰNG (giá 256GB = giá THẬT TGDĐ 11/12, còn lại DỰNG).
+     Đặt cạnh DMXTradeIn vì component nạp ./trade-in-data.js theo đường dẫn trang. Preview điều khiển bằng thao tác DOM (cùng origin /proto). -->
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/tokens/fonts.css">
+  <link rel="stylesheet" href="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/styles.css">
+  <link rel="stylesheet" href="./dmx-theme.css">
+  <script src="../_ds/zen-kaiz-design-system-fbdf9302-bcc0-4b38-8695-82f8e02ddef9/_ds_bundle.js"></script><!-- nạp DS trước khi DMXTradeIn render (như PDP) -->
+  <script src="./dmx-sheet.js"></script>
+  <style>html,body{margin:0;min-height:100vh;background:var(--zen-bg-pale);font-family:Inter,system-ui,sans-serif}</style>
+</helmet>
+<div data-id="sf-host" data-closed="{{ closedAttr }}" style="min-height:100vh">
+  <sc-if value="{{ open }}" hint-placeholder-val="{{ true }}"><dc-import name="DMXTradeIn" ti="{{ ti }}" hint-size="100%,100%"></dc-import></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { w: window.innerWidth, closed: false };
+  componentDidMount() { this._r = () => this.setState({ w: window.innerWidth }); window.addEventListener('resize', this._r); }
+  componentWillUnmount() { window.removeEventListener('resize', this._r); }
+  renderVals() {
+    const IMG = 'https://cdn.tgdd.vn/Products/Images/42/370977/iphone-18-pro-do-thumb.jpg';
+    const COLORS = [{ name: 'Đỏ Burgundy', hex: '#7B1F2B' }, { name: 'Bạc', hex: '#E3E4E6' }, { name: 'Xanh Đậm', hex: '#2C3E57' }];
+    const VARS = [{ label: '256 GB', price: 38990000 }, { label: '512 GB', price: 45990000 }, { label: '1 TB', price: 52990000 }];
+    // Bộ máy mới (DỰNG) — chọn bằng #p=<id>
+    const P = {
+      default: { name: 'iPhone 18 Pro 256GB', image: IMG, cate: 'dien-thoai', variants: VARS, colors: COLORS, vi: 0, ci: 0, subsidy: 2000000 },
+      nocolor: { name: 'iPhone 18 Pro 256GB', image: IMG, cate: 'dien-thoai', variants: VARS, colors: [], vi: 0, ci: 0, subsidy: 2000000 },
+      nosubsidy: { name: 'iPhone 18 Pro 256GB', image: IMG, cate: 'dien-thoai', variants: VARS, colors: COLORS, vi: 0, ci: 0, subsidy: 0 },
+      cheap: { name: 'Samsung Galaxy A17 128GB', image: '', cate: 'dien-thoai', variants: [{ label: '128 GB', price: 4990000 }], colors: [], vi: 0, ci: 0, subsidy: 500000 },
+      badvi: { name: 'iPhone 18 Pro 256GB', image: IMG, cate: 'dien-thoai', variants: VARS, colors: COLORS, vi: 9, ci: 0, subsidy: 2000000 },
+      novariant: { name: 'iPhone 18 Pro 256GB', image: IMG, cate: 'dien-thoai', variants: [], colors: COLORS, vi: 0, ci: 0, subsidy: 2000000 },
+      longname: { name: 'Samsung Galaxy Z Fold8 Phiên bản Đặc biệt Kỷ niệm 10 năm Siêu mỏng 512GB', image: IMG, cate: 'dien-thoai', variants: [{ label: '512 GB', price: 51990000 }, { label: '1 TB', price: 57990000 }], colors: [{ name: 'Xanh Navy Ánh Kim Phiên bản Giới hạn', hex: '#1F2A44' }, { name: 'Bạc', hex: '#E3E4E6' }], vi: 0, ci: 0, subsidy: 3000000 },
+    };
+    const q = new URLSearchParams(location.hash.slice(1)), key = q.get('p') || 'default';
+    const desk = q.get('desk') === '1' || (q.get('desk') !== '0' && this.state.w >= 1024); // ngưỡng 1024 = app.isDesktop của DMX Core Flow
+    const ti = { ...(P[key] || P.default), isDesktop: desk,
+      onClose: () => { try { window.parent.postMessage({ sf: 'event', name: 'ti.onClose', data: {} }, location.origin); } catch (e) {} this.setState({ closed: true }); } };
+    return { open: !this.state.closed, closedAttr: this.state.closed ? '1' : '0', ti };
+  }
+}
+</script>
+</body>
+</html>

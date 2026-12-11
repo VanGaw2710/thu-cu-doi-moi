@@ -37,6 +37,26 @@ items:
     href: project/docs/prd-thu-cu-doi-moi.md
     type: PRD
     date: 2026-12-10
+  - id: sf-handoff-danh-muc
+    title: Danh mục bàn giao Snowflake — popup định giá thu cũ (SF-01..03)
+    href: project/docs/handoff/danh-muc-snowflake.md
+    type: Khác
+    date: 2026-12-11
+  - id: sf-01-chon-model
+    title: SF-01 · Snowflake — Chọn model máy cũ (preview /proto/handoff/sf-01-chon-model-may-cu/index.html)
+    href: project/docs/handoff/SF-01-chon-model-may-cu.md
+    type: Khác
+    date: 2026-12-11
+  - id: sf-02-tinh-trang
+    title: SF-02 · Snowflake — Chọn tình trạng máy kèm giá thu (preview /proto/handoff/sf-02-tinh-trang-may/index.html)
+    href: project/docs/handoff/SF-02-tinh-trang-may.md
+    type: Khác
+    date: 2026-12-11
+  - id: sf-03-tam-tinh
+    title: SF-03 · Snowflake — Khối tạm tính lên đời (preview /proto/handoff/sf-03-tam-tinh-len-doi/index.html)
+    href: project/docs/handoff/SF-03-tam-tinh-len-doi.md
+    type: Khác
+    date: 2026-12-11
 ---
 
 Danh sách tài liệu nằm ở frontmatter `items` — phần thân file này không hiển thị trên UI.

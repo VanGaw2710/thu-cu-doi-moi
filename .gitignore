@@ -11,3 +11,6 @@ next-env.d.ts
 .vercel
 project/assets/inbox/
 .qc/
+
+# báo cáo audit hand-off / snowflake (không commit)
+.handoff-audit/
