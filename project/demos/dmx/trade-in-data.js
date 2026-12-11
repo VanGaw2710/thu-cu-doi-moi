@@ -26,12 +26,25 @@ const M = [
   ['iPad Air 11 M2', 'may-tinh-bang', [['128GB', 9200000], ['256GB', 10400000]]],
   ['iPad 10', 'may-tinh-bang', [['64GB', 4600000], ['256GB', 5900000]]],
 ];
-// QC 2026-12-11: ảnh model máy cũ — ảnh THẬT TGDĐ (thumb trong data/tgdd-catalog.json, cào 2026-12). Model chưa có trong catalog → ô xám icon máy (chờ ảnh)
+// QC 2026-12-11: ảnh model máy cũ — ảnh THẬT TGDĐ: og:image trang sản phẩm thegioididong.com (cào 11/12/2026); iPhone 17 Pro Max lấy thumb data/tgdd-catalog.json (trang trả 502 lúc cào)
+const TG = 'https://cdn.tgdd.vn/Products/Images/';
 const IMG = {
-  'iPhone 17 Pro Max': 'https://cdn.tgdd.vn/Products/Images/42/342679/iphone-17-pro-max-xanh-duong-thumb.jpg',
-  'iPhone 17 Pro': 'https://cdn.tgdd.vn/Products/Images/42/342676/iphone-17-pro-xanh-duong-thumb.jpg',
-  'iPhone 16': 'https://cdn.tgdd.vn/Products/Images/42/329135/iphone-16-black.png',
-  'iPhone 15': 'https://cdn.tgdd.vn/Products/Images/42/281570/iphone-15-xanh-thumb.jpg',
+  'iPhone 17 Pro Max': TG + '42/342679/iphone-17-pro-max-xanh-duong-thumb.jpg',
+  'iPhone 17 Pro': TG + '42/342676/iphone-17-pro-xanh-duong-thumb.jpg',
+  'iPhone 17': TG + '42/342667/iphone-17-tim-thumb-0.jpg',
+  'iPhone 16 Pro Max': TG + '42/329149/iphone-16-pro-max-titan-trang-thumb.png',
+  'iPhone 16 Pro': TG + '42/329143/iphone-16-pro-titan-trang.png',
+  'iPhone 16': TG + '42/329135/iphone-16-white.png',
+  'iPhone 15 Pro Max': TG + '42/305658/iphone-15-pro-max-black-thumbnew-600x600.jpg',
+  'iPhone 15': TG + '42/281570/iphone-15-xanh-thumb.jpg',
+  'iPhone 14': TG + '42/240259/iPhone-14-plus-thumb-xanh-600x600.jpg',
+  'iPhone 13': TG + '42/223602/iphone-13-midnight-2-600x600.jpg',
+  'Samsung Galaxy S25 Ultra': TG + '42/333347/samsung-galaxy-s25-ultra-blue-thumbai.jpg',
+  'Samsung Galaxy S24': TG + '42/307171/samsung-galaxy-s24-gold-thumb-600x600.jpg',
+  'Samsung Galaxy Z Flip6': TG + '42/320722/samsung-galaxy-z-flip6-thumb-1-600x600.jpg',
+  'OPPO Find X8': TG + '42/322128/oppo-find-x8-thumb-600x600.jpg',
+  'iPad Air 11 M2': TG + '522/325501/ipad-air-11-inch-m2-wifi-kem-thumb.jpg',
+  'iPad 10': TG + '522/293543/iPad-Gen-10-Pink-thumb.jpg',
 };
 export const MODELS = M.map(([name, cate, caps], i) => ({ id: 'm' + i, name, cate, img: IMG[name] || '', caps: caps.map(([cap, base]) => ({ cap, base })) }));
 // "Model phổ biến" — 6 ô đầu bước 1 (Figma v3 01)
