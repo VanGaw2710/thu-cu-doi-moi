@@ -181,8 +181,8 @@
         </div>
         <div data-id="ti-new-card" style="position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:10px;padding:16px 12px 12px;border-radius:var(--zen-radius-lg);border:1px solid var(--zen-border-pale)">
           <!-- QC 2026-12-11 (đợt 2 #11 #12): bỏ badge «Từ trang sản phẩm» cạnh tên · badge «Sản phẩm muốn đổi» góc trên trái thẻ (data-id ti-new-badge giữ) -->
-          <!-- QC 2026-12-11 (đợt 6 #7): badge nằm đè lên viền trên của thẻ (tâm badge = viền) -->
-          <span style="position:absolute;top:-11px;left:12px;display:flex;line-height:0"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" data-id="ti-new-badge" theme="brand" background="subtle" size="xsmall" hint-size="auto,20px">Sản phẩm muốn đổi</x-import></span>
+          <!-- QC 2026-12-11 (đợt 6 #7): badge nằm đè lên viền trên của thẻ (tâm badge = viền) · đợt 19 #1: nền xanh đậm chữ trắng (Badge solid) -->
+          <span style="position:absolute;top:-11px;left:12px;display:flex;line-height:0"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" data-id="ti-new-badge" theme="brand" background="solid" size="xsmall" hint-size="auto,20px">Sản phẩm muốn đổi</x-import></span>
           <!-- QC 2026-12-11 (đợt 14 #11 #12): tên căn lề trên ảnh · màu tách 1 dòng xám «Màu: …» sát lề dưới ảnh (trước: tên + màu chung 1 dòng, canh giữa dọc) -->
           <div style="align-self:stretch;display:flex;align-items:stretch;gap:12px">
             <img data-id="ti-new-img" src="{{ newImg }}" alt="" aria-hidden="true" width="48" height="48" style="flex:none;width:48px;height:48px;object-fit:contain">
@@ -250,7 +250,7 @@
         </div>
       </sc-if>
       <sc-if value="{{ hasForm }}" hint-placeholder-val="{{ false }}">
-        <sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}"><div data-id="ti-contact-title" style="font-size:16px;line-height:24px;font-weight:600;color:var(--zen-fg)">Thông tin liên hệ</div><!-- QC 2026-12-11 (đợt 17 #2): 14 → 16 --></sc-if>
+        <sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}"><div data-id="ti-contact-title" style="margin-top:8px;font-size:16px;line-height:24px;font-weight:600;color:var(--zen-fg)">Thông tin liên hệ</div><!-- QC 2026-12-11 (đợt 17 #2): 14 → 16 · đợt 19 #2: cách khối tạm tính 8 → 16 (khe thân 8 + 8) --></sc-if>
         <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-name" size="small" label="{{ nameLabel }}" value="{{ name }}" on-change="{{ setName }}" autocomplete="name" placeholder="Nguyễn Văn A" invalid="{{ hasNameErr }}" help-text="{{ nameHelp }}" help-theme="negative" hint-size="100%,64px"><!-- QC 2026-12-11 (đợt 3 #13): họ tên bắt buộc, dấu * đỏ · (đợt 5 #7): ô họ tên + SĐT 48 → 40 (Input DS size small) --></x-import>
         <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-phone" size="small" label="{{ phoneLabel }}" type="tel" inputmode="numeric" autocomplete="tel" value="{{ phone }}" on-change="{{ setPhone }}" placeholder="09xx xxx xxx" invalid="{{ hasPhoneErr }}" help-text="{{ phoneHelp }}" help-theme="{{ phoneHelpTheme }}" hint-size="100%,64px"></x-import>
       </sc-if>
