@@ -30,7 +30,7 @@ Rail trái 4 tab: Tổng quan dự án · Flow viewer · Design System · Resear
 ## 3. Không được làm
 - KHÔNG emoji / ký tự Unicode làm icon · KHÔNG hardcode hex / px trong `.tsx` — dùng token ZEN
 - KHÔNG sửa `src/components/zen/` hay `src/styles/tokens.css` bằng tay
-- KHÔNG thêm UI library ngoài, database, auth, realtime (1 người dùng)
+- KHÔNG thêm UI library ngoài, database, auth, realtime (1 người dùng) — trừ lớp mật khẩu chung `src/middleware.ts` (2026-12-11, user cho phép): chỉ bật khi có env `SITE_PASSWORD` (đặt trên Vercel), local không hỏi
 - KHÔNG ghi `project/` bằng `fs` rải rác — đi qua `src/lib/store/` (UI · MCP · CLI dùng chung)
 - KHÔNG làm mất `data-id` khi thay markup · KHÔNG dùng ký tự `₫` — viết `2.600.000đ`
 - UI Annotate = 1 kho `uia::` — chỗ nạp mới dùng 1 trong 2 bộ nạp (engine `public/ui-annotate/` · bundle `public/annotate/ui-annotate.js`), KHÔNG tự khai store / prefix
