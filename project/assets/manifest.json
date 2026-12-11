@@ -3068,6 +3068,20 @@
     ],
     "added": "2026-11-22"
   },
+  "8a457bcdc446ec04": {
+    "kind": "local",
+    "src": "/assets/8a457bcdc446ec04-556.webp",
+    "widths": [
+      480,
+      556
+    ],
+    "w": 556,
+    "h": 566,
+    "from": [
+      "tgdd-mascot-dang-ky-thanh-cong.png"
+    ],
+    "added": "2026-12-11"
+  },
   "8a7c1f7b847582c9": {
     "kind": "local",
     "src": "/assets/8a7c1f7b847582c9-1024.webp",
