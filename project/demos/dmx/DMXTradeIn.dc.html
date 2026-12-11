@@ -319,7 +319,7 @@
       </sc-if>
       <sc-if value="{{ hasForm }}" hint-placeholder-val="{{ false }}">
         <!-- §7 PRD: câu đồng ý cho nhân viên liên hệ trước khi gửi -->
-        <div data-id="ti-consent" style="display:flex;flex-direction:column;gap:4px">
+        <div data-id="ti-consent" style="display:flex;flex-direction:column;gap:4px;margin-top:8px"><!-- QC 2026-12-11 (đợt 18): cách ô nhập phía trên 8 → 16 (khe thân 8 + 8) -->
           <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Checkbox" data-id="ti-consent-box" checked="{{ agree }}" on-change="{{ toggleAgree }}" label="Tôi đồng ý để nhân viên gọi điện tư vấn thu cũ và đồng ý với Chính sách xử lý dữ liệu cá nhân." hint-size="100%,40px"></x-import>
           <sc-if value="{{ hasAgreeErr }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.InlineMessage" data-id="ti-consent-error" role="alert" theme="negative" size="small" icon="{{ errIcon }}" hint-size="100%,20px"><span>Bạn cần đồng ý để nhân viên liên hệ.</span></x-import></sc-if>
         </div>
