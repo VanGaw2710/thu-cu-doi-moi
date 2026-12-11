@@ -26,7 +26,14 @@ const M = [
   ['iPad Air 11 M2', 'may-tinh-bang', [['128GB', 9200000], ['256GB', 10400000]]],
   ['iPad 10', 'may-tinh-bang', [['64GB', 4600000], ['256GB', 5900000]]],
 ];
-export const MODELS = M.map(([name, cate, caps], i) => ({ id: 'm' + i, name, cate, caps: caps.map(([cap, base]) => ({ cap, base })) }));
+// QC 2026-12-11: ảnh model máy cũ — ảnh THẬT TGDĐ (thumb trong data/tgdd-catalog.json, cào 2026-12). Model chưa có trong catalog → ô xám icon máy (chờ ảnh)
+const IMG = {
+  'iPhone 17 Pro Max': 'https://cdn.tgdd.vn/Products/Images/42/342679/iphone-17-pro-max-xanh-duong-thumb.jpg',
+  'iPhone 17 Pro': 'https://cdn.tgdd.vn/Products/Images/42/342676/iphone-17-pro-xanh-duong-thumb.jpg',
+  'iPhone 16': 'https://cdn.tgdd.vn/Products/Images/42/329135/iphone-16-black.png',
+  'iPhone 15': 'https://cdn.tgdd.vn/Products/Images/42/281570/iphone-15-xanh-thumb.jpg',
+};
+export const MODELS = M.map(([name, cate, caps], i) => ({ id: 'm' + i, name, cate, img: IMG[name] || '', caps: caps.map(([cap, base]) => ({ cap, base })) }));
 // "Model phổ biến" — 6 ô đầu bước 1 (Figma v3 01)
 export const POPULAR = ['iPhone 16 Pro Max', 'iPhone 15', 'iPhone 13', 'iPhone 17 Pro', 'Samsung Galaxy S25 Ultra', 'Samsung Galaxy S24'];
 
