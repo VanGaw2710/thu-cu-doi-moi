@@ -51,6 +51,14 @@
   [data-id="ti-cap"][aria-checked="true"]{background:var(--zen-bg-accent-subtle)!important}
   /* QC 2026-12-11 (đợt 9 #3): mọi trạng thái đang chọn trong popup — viền 0.5px (chip DS secondary mặc định 2px · thẻ tình trạng 1px) */
   [data-id="ti-cap"][aria-checked="true"],[data-id="ti-new-variant"][aria-checked="true"],[data-id="ti-new-color"][aria-checked="true"]{box-shadow:inset 0 0 0 0.5px var(--color-border-active-accent-solid)!important}
+  /* QC 2026-12-11 (đợt 14 #5): nút X đóng = nút tròn nền trắng + shadow nhẹ (trước: nền trong suốt) */
+  [data-id="ti-sheet-close"]{background:var(--zen-bg)!important;box-shadow:var(--zen-shadow-basic),0 0 0 1px var(--zen-border-pale)!important}
+  /* QC 2026-12-11 (đợt 14 #8): thanh cuộn thân popup dạng overlay — ẩn thanh hệ thống (chiếm 15px bề ngang), vẽ thanh mảnh nổi trên nội dung (ti-scroll-thumb, JS cuối file) */
+  [data-id="ti-sheet-body"]{scrollbar-width:none}
+  [data-id="ti-sheet-body"]::-webkit-scrollbar{display:none}
+  [data-id="ti-sheet-dialog"]{position:relative}
+  [data-id="ti-scroll-thumb"]{position:absolute;right:3px;z-index:3;width:4px;border-radius:1000px;background:var(--zen-fg-light);opacity:0;pointer-events:none;transition:opacity 300ms ease}
+  [data-id="ti-scroll-thumb"][data-on]{opacity:.45;transition-duration:80ms}
   .ti-select{width:100%;height:48px;box-sizing:border-box;padding:0 40px 0 16px;border:0;border-radius:var(--zen-radius-lg);background:var(--zen-bg-pale);font-family:inherit;font-size:14px;line-height:20px;color:var(--zen-fg);appearance:none;-webkit-appearance:none;cursor:pointer}
   .ti-select:focus-visible{outline:2px solid var(--color-border-accent-solid-default);outline-offset:0}
   </style>
@@ -61,9 +69,9 @@
      thẻ chọn 1 + chấm radio theo SheetRadioList (DS ĐMX) · thanh bước theo thông số Stepper ZEN · tiêu đề kèm illustration Thu cũ đổi mới (Foundation › Illustration, 24px). Dữ liệu giá / siêu thị = DỰNG (trade-in-data.js) -->
 <div data-id="ti-sheet" data-layout="{{ layout }}" style="position:fixed;inset:0;z-index:600">
   <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.BottomSheet" open="{{ true }}" title="{{ sheetTitle }}" aria-label="Định giá thu cũ" description="{{ stepDesc }}" on-close="{{ close }}" handle="{{ isMobile }}" actions="{{ actions }}" sheet-id="ti-sheet" hint-size="100%,88%">
-    <div data-id="ti-body" style="display:flex;flex-direction:column;gap:16px">
+    <div data-id="ti-body" style="display:flex;flex-direction:column;gap:8px"><!-- QC 2026-12-11 (đợt 14 #6): khoảng giữa các khối 16 → 8 -->
       <!-- Thanh bước — dính trên cùng vùng cuộn -->
-      <div data-id="ti-steps" aria-label="Các bước định giá" style="position:sticky;top:-4px;z-index:2;margin:-4px -20px 0;padding:8px 28px;background:var(--zen-bg)"><!-- QC 2026-12-11 (đợt 7 #2): đệm dọc 12 → 8 · đợt 11 #4: đệm ngang 20 → 28 -->
+      <div data-id="ti-steps" aria-label="Các bước định giá" style="position:sticky;top:-4px;z-index:2;margin:-4px -20px 0;padding:0 28px 8px;background:var(--zen-bg)"><!-- QC 2026-12-11 (đợt 14 #4): bỏ đệm trên 8 → 0 · đợt 7 #2: đệm dọc 12 → 8 · đợt 11 #4: đệm ngang 20 → 28 -->
         <!-- Theo thông số Stepper ngang ZEN (chấm 28 · vạch nối 2 · nhãn 14) — bản DS chạy trong prototype (_ds_bundle.js gọn) chưa có Stepper nên dựng lại đúng thông số -->
         <!-- QC 2026-12-11 (đợt 2 #1 #3): thanh bước căn giữa — chấm + nhãn canh giữa từng cột, vạch nối chạy giữa 2 chấm -->
         <ol style="display:flex;margin:0;padding:0;list-style:none">
@@ -129,7 +137,7 @@
 
       <!-- ===== Bước 2 · Tình trạng (REQ-003, REQ-005) — mỗi bậc 1 khoảng giá · thẻ chọn 1 theo SheetRadioList ===== -->
       <sc-if value="{{ s2 }}" hint-placeholder-val="{{ false }}">
-        <div data-id="ti-old-card" style="display:flex;align-items:center;gap:12px;padding:12px;border-radius:var(--zen-radius-lg);background:var(--zen-bg-pale)">
+        <div data-id="ti-old-card" style="display:flex;align-items:center;gap:12px;padding:12px;border-radius:var(--zen-radius-lg);background:var(--zen-bg-accent-subtle)"><!-- QC 2026-12-11 (đợt 14 #2 #3): nền xanh nhạt (trước: xám) -->
           <!-- QC 2026-12-11 (đợt 2 #9): thêm ảnh máy cũ -->
           <sc-if value="{{ oldHasImg }}" hint-placeholder-val="{{ true }}"><img data-id="ti-old-img" src="{{ oldImg }}" alt="" aria-hidden="true" width="40" height="40" style="flex:none;width:40px;height:40px;object-fit:contain;border-radius:var(--zen-radius-md);background:var(--zen-bg)"></sc-if><sc-if value="{{ oldNoImg }}" hint-placeholder-val="{{ false }}"><span data-id="ti-old-img" aria-hidden="true" style="flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:var(--zen-radius-md);background:var(--zen-bg);color:var(--zen-fg-light)"><svg viewBox="0 0 20 20" width="20" height="20" fill="none"><rect x="5.5" y="2.5" width="9" height="15" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M9 15h2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></sc-if>
           <span style="flex:1;min-width:0;display:flex;flex-direction:column">
@@ -156,7 +164,7 @@
 
       <!-- ===== Bước 3 · Kết quả (REQ-006, REQ-007, REQ-008, REQ-010) ===== -->
       <sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}">
-        <div data-id="ti-old-card" style="display:flex;align-items:center;gap:12px;padding:12px;border-radius:var(--zen-radius-lg);background:var(--zen-bg-pale)">
+        <div data-id="ti-old-card" style="display:flex;align-items:center;gap:12px;padding:12px;border-radius:var(--zen-radius-lg);background:var(--zen-bg-accent-subtle)"><!-- QC 2026-12-11 (đợt 14 #2 #3): nền xanh nhạt (trước: xám) -->
           <!-- QC 2026-12-11 (đợt 2 #9): thêm ảnh máy cũ -->
           <sc-if value="{{ oldHasImg }}" hint-placeholder-val="{{ true }}"><img data-id="ti-old-img" src="{{ oldImg }}" alt="" aria-hidden="true" width="40" height="40" style="flex:none;width:40px;height:40px;object-fit:contain;border-radius:var(--zen-radius-md);background:var(--zen-bg)"></sc-if><sc-if value="{{ oldNoImg }}" hint-placeholder-val="{{ false }}"><span data-id="ti-old-img" aria-hidden="true" style="flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:var(--zen-radius-md);background:var(--zen-bg);color:var(--zen-fg-light)"><svg viewBox="0 0 20 20" width="20" height="20" fill="none"><rect x="5.5" y="2.5" width="9" height="15" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M9 15h2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></sc-if>
           <span style="flex:1;min-width:0;display:flex;flex-direction:column">
@@ -170,9 +178,13 @@
           <!-- QC 2026-12-11 (đợt 2 #11 #12): bỏ badge «Từ trang sản phẩm» cạnh tên · badge «Sản phẩm muốn đổi» góc trên trái thẻ (data-id ti-new-badge giữ) -->
           <!-- QC 2026-12-11 (đợt 6 #7): badge nằm đè lên viền trên của thẻ (tâm badge = viền) -->
           <span style="position:absolute;top:-11px;left:12px;display:flex;line-height:0"><x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Badge" data-id="ti-new-badge" theme="brand" background="subtle" size="xsmall" hint-size="auto,20px">Sản phẩm muốn đổi</x-import></span>
-          <div style="align-self:stretch;display:flex;align-items:center;gap:12px">
+          <!-- QC 2026-12-11 (đợt 14 #11 #12): tên căn lề trên ảnh · màu tách 1 dòng xám «Màu: …» sát lề dưới ảnh (trước: tên + màu chung 1 dòng, canh giữa dọc) -->
+          <div style="align-self:stretch;display:flex;align-items:stretch;gap:12px">
             <img data-id="ti-new-img" src="{{ newImg }}" alt="" aria-hidden="true" width="48" height="48" style="flex:none;width:48px;height:48px;object-fit:contain">
-            <span style="flex:1;min-width:0;font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">{{ newName }}</span>
+            <span style="flex:1;min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:4px">
+              <span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">{{ newShort }}</span>
+              <sc-if value="{{ colorName }}" hint-placeholder-val="{{ true }}"><span data-id="ti-new-color-line" style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Màu: {{ colorName }}</span></sc-if>
+            </span>
           </div>
           <div style="align-self:stretch;display:flex;flex-direction:column;gap:8px">
             <span style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg)">Phiên bản</span>
@@ -197,11 +209,11 @@
         <div data-id="ti-calc" style="display:flex;flex-direction:column;border-radius:var(--zen-radius-lg);background:var(--zen-bg-pale);overflow:hidden">
           <div style="display:flex;flex-direction:column;gap:8px;padding:12px">
             <div data-id="ti-calc-new" style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:var(--zen-fg-light)">Giá máy mới</span><span style="font-weight:600;color:var(--zen-fg)">{{ newPrice }}</span></div>
-            <div data-id="ti-calc-old" style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:var(--zen-fg-light)">Giá máy thu cũ dự kiến</span><span style="font-weight:600;color:var(--zen-fg);text-align:right">−{{ oldRange }}</span><!-- QC 2026-12-11 (đợt 9 #4 #5): nhãn «Giá máy thu cũ dự kiến» · 1 giá cao nhất (= giá ở bước Tình trạng) --></div>
+            <div data-id="ti-calc-old" style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:var(--zen-fg-light)">Giá máy thu cũ dự kiến</span><span style="font-weight:600;color:var(--zen-positive);text-align:right">−{{ oldRange }}</span><!-- QC 2026-12-11 (đợt 14 #13): giá thu cũ xanh lá --><!-- QC 2026-12-11 (đợt 9 #4 #5): nhãn «Giá máy thu cũ dự kiến» · 1 giá cao nhất (= giá ở bước Tình trạng) --></div>
             <div data-id="ti-calc-subsidy" style="display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:20px"><span style="color:var(--zen-fg-light)">Trợ giá lên đời</span><span style="font-weight:600;color:var(--zen-positive)">−{{ subsidy }}</span></div>
           </div>
           <div data-id="ti-calc-topup" style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:0 12px 12px"><!-- QC 2026-12-11 (đợt 13 #3): bỏ nền xanh — cùng nền xám nhạt với phần tạm tính phía trên (đệm trên 0: khối trên đã có đệm dưới 12) -->
-            <span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">Khách bù dự kiến</span>
+            <span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">Dự kiến cần trả</span><!-- QC 2026-12-11 (đợt 14 #9): «Khách bù dự kiến» → «Dự kiến cần trả» -->
             <span style="font-size:18px;line-height:26px;font-weight:700;color:var(--color-content-negative-base)">{{ topUp }}</span><!-- QC 2026-12-11 (đợt 9 #6): 1 giá, màu đỏ -->
           </div>
         </div>
@@ -343,7 +355,7 @@
           <sc-for list="{{ checklist }}" as="c" hint-placeholder-count="2">
             <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.InlineMessage" theme="default" size="medium" icon="{{ checkIcon }}" style="{{ msgStyle }}" hint-size="100%,20px"><span>{{ c }}</span></x-import>
           </sc-for>
-          <span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ batteryNote }}</span>
+          <!-- QC 2026-12-11 (đợt 14 #14): bỏ dòng «Áp dụng pin từ 90%…» ở bước Xong -->
         </div>
       </sc-if>
     </div>
@@ -354,6 +366,22 @@
 class Component extends DCLogic {
   state = { T: null, step: 1, q: '', sq: '', model: null, cap: null, tier: null /* QC 2026-12-11 (đợt 10 #4): không chọn sẵn tình trạng */, vi: null, ci: null, prov: 'hcm', dist: null, /* QC 2026-12-11 (đợt 2 #15): chưa chọn phường */ store: null, name: '', phone: '', agree: false, tried: false, code: '', unpriced: false };
   // Esc · khoá cuộn trang nền · hiệu ứng mở / đóng: BottomSheet dùng chung (dmx-sheet.js) lo
+  // QC 2026-12-11 (đợt 14 #8): thanh cuộn overlay — thumb mảnh nổi trên nội dung, hiện khi cuộn rồi mờ dần
+  componentDidUpdate() { this.attachBar(); }
+  componentWillUnmount() { this._barOff && this._barOff(); }
+  attachBar() {
+    const b = document.querySelector('[data-id="ti-sheet-body"]'), d = b && b.closest('[role="dialog"]');
+    if (!b || !d || this._barEl === b) return; this._barOff && this._barOff(); this._barEl = b;
+    const t = document.createElement('div'); t.setAttribute('data-id', 'ti-scroll-thumb'); t.setAttribute('aria-hidden', 'true'); d.appendChild(t);
+    let hide;
+    const draw = (show) => { const H = b.clientHeight, S = b.scrollHeight;
+      if (S <= H + 1) { t.style.display = 'none'; return; } t.style.display = 'block';
+      const th = Math.max(24, H * H / S); t.style.height = th + 'px'; t.style.top = (b.offsetTop + 4 + (H - th - 8) * b.scrollTop / (S - H)) + 'px';
+      if (show) { t.setAttribute('data-on', ''); clearTimeout(hide); hide = setTimeout(() => t.removeAttribute('data-on'), 800); } };
+    const onScroll = () => draw(true), ro = new ResizeObserver(() => draw(false));
+    b.addEventListener('scroll', onScroll, { passive: true }); ro.observe(b); b.firstElementChild && ro.observe(b.firstElementChild); draw(false);
+    this._barOff = () => { b.removeEventListener('scroll', onScroll); ro.disconnect(); clearTimeout(hide); t.remove(); this._barEl = null; };
+  }
   componentDidMount() { import(new URL('./trade-in-data.js', location.href).href).then((T) => this.setState({ T })).catch((e) => console.error('trade-in-data', e)); }
   close = () => { const t = this.props.ti; t && t.onClose && t.onClose(); };
   // QC 2026-12-11 (đợt 13 #5): nút «Xong» — trượt popup / sheet xuống, GIỮ nguyên khổ, rồi mới gỡ.
@@ -418,7 +446,7 @@ class Component extends DCLogic {
     const q = st.q.trim(), found = q ? T.search(q) : [], notAccepted = !!q && T.NOT_ACCEPTED.test(q), notFound = !!q && !found.length;
     const list = q ? found : T.POPULAR.map((n) => T.MODELS.find((m) => m.name === n)).filter(Boolean);
     const models = list.slice(0, 9).map((m) => ({ name: m.name, ...pickOf(m.id === st.model), img: m.img, hasImg: !!m.img, noImg: !m.img,
-      bg: m.id === st.model ? 'var(--zen-bg-accent-subtle)' : 'var(--zen-bg-pale)', // QC 2026-12-11 (đợt 2 #7): ô đang chọn nền xanh nhạt, mở dung lượng ngay dưới
+      bg: m.id === st.model ? 'var(--zen-bg);box-shadow:inset 0 0 0 0.5px var(--color-border-active-accent-solid)' : 'var(--zen-bg-pale)', // QC 2026-12-11 (đợt 14 #7): ô đang chọn = nền trắng + viền xanh (trước: nền xanh nhạt) · đợt 2 #7: mở dung lượng ngay dưới
       chevStyle: 'flex:none;display:flex;color:var(--zen-fg-light);transition:transform 200ms ease;transform:rotate(' + (m.id === st.model ? 180 : 0) + 'deg)',
       // QC 2026-12-11 (đợt 3 #5): bấm lại ô đang mở → đóng (bỏ chọn model + dung lượng)
       pick: () => (m.id === st.model ? this.setState({ model: null, cap: null }) : this.setState({ model: m.id, cap: m.caps.length === 1 ? m.caps[0].cap : null })) }));
@@ -485,7 +513,7 @@ class Component extends DCLogic {
       h('div', { style: { display: 'flex', gap: 8 } }, kids.map((b) => h('div', { key: b.key, style: { flex: '1 1 0', minWidth: 0 } }, b))))];
     const actions = s === 2 && range ? footRow('ti-foot-old', 'Giá thu cũ dự kiến', T.fmt(range[1]), btns) : s === 3 && priced ? [ /* QC 2026-12-11 (đợt 7 #14): «Khách bù dự kiến» theo bước gửi — nay là Kết quả */h('div', { key: 'ti-foot', 'data-id': 'ti-foot', style: { display: 'flex', flexDirection: 'column', gap: 12 } },
       h('div', { 'data-id': 'ti-foot-topup', style: { display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 12, flexWrap: 'wrap' } },
-        h('span', { style: { fontSize: 14, lineHeight: '20px', color: 'var(--zen-fg-light)' } }, 'Khách bù dự kiến'),
+        h('span', { style: { fontSize: 14, lineHeight: '20px', color: 'var(--zen-fg-light)' } }, 'Dự kiến cần trả'), // QC 2026-12-11 (đợt 14 #10): trước «Khách bù dự kiến»
         h('span', { style: { fontSize: 16, lineHeight: '24px', fontWeight: 700, color: 'var(--color-content-negative-base)' } }, top ? T.fmt(top[0]) : '')), // QC 2026-12-11 (đợt 9 #7): đồng bộ bảng tạm tính — 1 giá, đỏ
       h('div', { style: { display: 'flex', gap: 8 } }, btns.map((b) => h('div', { key: b.key, style: { flex: '1 1 0', minWidth: 0 } }, b))))] : btns;
 
