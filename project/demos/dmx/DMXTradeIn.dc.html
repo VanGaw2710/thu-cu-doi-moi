@@ -239,7 +239,7 @@
             </div>
           </div>
           <!-- QC 2026-12-11 (đợt 4 #5): thêm «Khách bù dự kiến» vào khối tóm tắt (vẫn giữ ở cụm nút đáy — đợt 3 #1) -->
-          <sc-if value="{{ priced }}" hint-placeholder-val="{{ true }}"><div data-id="ti-sum-topup" style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:8px"><span style="font-size:14px;line-height:20px;color:var(--zen-fg-light)">Khách bù dự kiến</span><span style="font-size:16px;line-height:24px;font-weight:700;color:var(--color-content-negative-base)">{{ topUp }}</span></div></sc-if>
+          <sc-if value="{{ priced }}" hint-placeholder-val="{{ true }}"><div data-id="ti-sum-topup" style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:8px"><span style="font-size:14px;line-height:20px;color:var(--zen-fg-light)">Dự kiến cần trả</span><!-- QC 2026-12-11 (đợt 15): đồng bộ nhãn với đợt 14 #9 #10 --><span style="font-size:16px;line-height:24px;font-weight:700;color:var(--color-content-negative-base)">{{ topUp }}</span></div></sc-if>
           <!-- QC 2026-12-11 (đợt 3 #1): «Khách bù dự kiến» chuyển xuống cụm nút dính đáy (actions) -->
           <sc-if value="{{ unpriced }}" hint-placeholder-val="{{ false }}"><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Chưa có giá cho máy này — nhân viên sẽ định giá giúp bạn khi gọi lại.</span></sc-if>
         </div>
@@ -347,7 +347,7 @@
               <span style="min-width:0;display:flex;flex-direction:column"><span style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg)">{{ newShort }}</span><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ colorName }}</span></span>
             </div>
           </div>
-          <sc-if value="{{ priced }}" hint-placeholder-val="{{ true }}"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><span style="font-size:14px;line-height:20px;color:var(--zen-fg-light)">Khách bù dự kiến</span><span style="font-size:16px;line-height:24px;font-weight:700;color:var(--color-content-negative-base)">{{ topUp }}</span></div></sc-if>
+          <sc-if value="{{ priced }}" hint-placeholder-val="{{ true }}"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><span style="font-size:14px;line-height:20px;color:var(--zen-fg-light)">Dự kiến cần trả</span><!-- QC 2026-12-11 (đợt 15): đồng bộ nhãn với đợt 14 #9 #10 --><span style="font-size:16px;line-height:24px;font-weight:700;color:var(--color-content-negative-base)">{{ topUp }}</span></div></sc-if>
           <sc-if value="{{ hasStore }}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-direction:column;margin-top:4px;padding-top:8px;border-top:1px solid var(--zen-border-pale)"><span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">{{ storeName }}</span><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ storeAddr }}</span></div></sc-if>
         </div>
         <div data-id="ti-checklist" style="display:flex;flex-direction:column;gap:8px">
