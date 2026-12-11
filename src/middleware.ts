@@ -5,6 +5,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 
 const COOKIE = 'site-auth';
 const LOGIN_PATH = '/__login';
+const LOGIN_PAGE = '/site-login';
 
 async function hash(text: string) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('thu-cu-doi-moi:' + text));
@@ -14,28 +15,17 @@ async function hash(text: string) {
 // Chỉ nhận đường dẫn nội bộ cho tham số quay lại — chặn chuyển hướng ra site ngoài
 const safeNext = (v: unknown) => (typeof v === 'string' && v.startsWith('/') && !v.startsWith('//') ? v : '/');
 
-const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c] as string);
-
-// Trang đăng nhập dựng sẵn trong middleware (chưa nạp CSS của app) — dùng màu hệ thống của trình duyệt, không hardcode mã màu
-function loginPage(next: string, wrong: boolean) {
-  const html = `<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex"><title>Đăng nhập · Thu cũ đổi mới</title>
-<style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px;font-family:Inter,system-ui,sans-serif;background:Canvas;color:CanvasText}
-form{width:100%;max-width:360px;display:flex;flex-direction:column;gap:12px}
-h1{margin:0;font-size:20px;line-height:28px;font-weight:600}p{margin:0;font-size:14px;line-height:20px;color:GrayText}
-input{height:44px;padding:0 12px;border:1px solid GrayText;border-radius:8px;font:inherit;font-size:16px;background:Canvas;color:CanvasText}
-button{height:44px;border:0;border-radius:8px;font:inherit;font-size:16px;font-weight:600;background:Highlight;color:HighlightText;cursor:pointer}
-.err{color:CanvasText;font-weight:600}
-</style></head><body>
-<form method="post" action="${LOGIN_PATH}">
-<h1>Thu cũ đổi mới</h1><p>Nhập mật khẩu để xem workspace dự án.</p>
-${wrong ? '<p class="err" role="alert">Mật khẩu chưa đúng, thử lại.</p>' : ''}
-<input type="password" name="password" aria-label="Mật khẩu" placeholder="Mật khẩu" autocomplete="current-password" required autofocus>
-<input type="hidden" name="next" value="${esc(next)}">
-<button type="submit">Vào xem</button>
-</form></body></html>`;
-  return new NextResponse(html, { status: 401, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
+// Trang đăng nhập = route Next thật `src/app/(login)/site-login` dựng bằng ZEN Kaiz (2026-12-11 — trước: HTML thô trong file này).
+// Rewrite giữ nguyên URL trên thanh địa chỉ; file CSS/JS của trang nằm ở /_next/static nên không bị chặn.
+function loginPage(req: NextRequest, next: string, wrong: boolean) {
+  const url = new URL(LOGIN_PAGE, req.url);
+  url.search = '';
+  url.searchParams.set('next', next);
+  if (wrong) url.searchParams.set('e', '1');
+  const res = NextResponse.rewrite(url);
+  res.headers.set('cache-control', 'no-store');
+  res.headers.set('x-robots-tag', 'noindex');
+  return res;
 }
 
 export async function middleware(req: NextRequest) {
@@ -47,14 +37,24 @@ export async function middleware(req: NextRequest) {
   if (pathname === LOGIN_PATH && req.method === 'POST') {
     const form = await req.formData();
     const next = safeNext(form.get('next'));
-    if ((await hash(String(form.get('password') ?? ''))) !== expected) return loginPage(next, true);
+    // Sai → về GET /__login?e=1 (trang Next không nhận POST)
+    if ((await hash(String(form.get('password') ?? ''))) !== expected) {
+      const back = new URL(LOGIN_PATH, req.url);
+      back.searchParams.set('next', next);
+      back.searchParams.set('e', '1');
+      return NextResponse.redirect(back, 303);
+    }
     const res = NextResponse.redirect(new URL(next, req.url), 303);
     res.cookies.set(COOKIE, expected, { httpOnly: true, secure: true, sameSite: 'lax', path: '/', maxAge: 60 * 60 * 24 * 30 });
     return res;
   }
 
   if (req.cookies.get(COOKIE)?.value === expected) return NextResponse.next();
-  return loginPage(pathname === LOGIN_PATH ? '/' : pathname + search, false);
+  if (pathname === LOGIN_PATH) {
+    const q = req.nextUrl.searchParams;
+    return loginPage(req, safeNext(q.get('next')), q.get('e') === '1');
+  }
+  return loginPage(req, pathname + search, false);
 }
 
 export const config = {

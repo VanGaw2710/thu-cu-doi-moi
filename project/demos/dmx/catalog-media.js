@@ -31,7 +31,9 @@ function patch(p, d) {
   p.regularPrice = d.rg || null;
 }
 
-export function attach(products, onUpdate) {
+// 2026-12-11 (tăng tốc PDP): `first` = ngành đang mở (PDP) — nạp ngành đó TRƯỚC, xong mới nạp các ngành còn lại
+// (trước: 28 file ~7MB tải cùng lúc, PDP chờ file chậm nhất mới có gallery / khuyến mãi). Không có `first` → như cũ, tải song song hết.
+export function attach(products, onUpdate, first) {
   const byCate = {};
   for (const p of products) (byCate[p.cate] = byCate[p.cate] || []).push(p);
   const offers = fetch(dataUrl('payment-offers.json')).then((r) => r.text()).then((t) => JSON.parse(t.replace(/₫/g, 'đ'))) // Rule DS 2026-10-30: không hiện ₫
@@ -46,12 +48,19 @@ export function attach(products, onUpdate) {
     .then(() => cate === 'dien-thoai' && ps.some((p) => /iphone/i.test(p.name || '')) && fetch(dataUrl('tgdd-desc-iphone.json')).then((r) => r.json())
       .then((j) => { for (const p of ps) { const x = j.products[p.id]; if (x && x.blocks.length) p.desc = x.blocks; } if (onUpdate) onUpdate(cate); }))
     .catch((e) => console.error('catalog-media', cate, e));
-  return Promise.all(Object.entries(byCate).map(([cate, ps]) => (CATE_MAP[cate] || {}).src === 'tgdd' ? tgdd(cate, ps) : ICT.has(cate)
+  const load = ([cate, ps]) => (CATE_MAP[cate] || {}).src === 'tgdd' ? tgdd(cate, ps) : ICT.has(cate)
     // QC 2026-11-05: ngành ICT không có file detail/NN — chi tiết nằm sẵn trong data/ict-live.json
     // 2026-11-05: SP trùng mã staging → khuyến mãi / ưu đãi thanh toán / cam kết (+ gallery khi TGDĐ ≤ 1 ảnh) THẬT staging đè lên (data/ict-staging.json)
     ? offers.then(() => { for (const p of ps) patch(p, ICT_LIVE.detail[p.id] && { ...ICT_LIVE.detail[p.id], ...(ICT_STG.detail[p.id] || {}) }); if (onUpdate) onUpdate(cate); })
     : Promise.all([fetch(dataUrl('detail/' + PAD(ps[0].cateNo) + '-' + cate + '.json'))
       .then((r) => r.text()).then((t) => JSON.parse(t.replace(/₫/g, 'đ'))), offers]) // Rule DS 2026-10-30: không hiện ₫
     .then(([j]) => { if (cate === 'may-loc-nuoc') Object.assign(j.products, MLN_LIVE.detail); for (const p of ps) patch(p, j.products[p.id]); if (onUpdate) onUpdate(cate); }) // QC 2026-11-05: chi tiết 48 SP crawl live đè bản staging
-    .catch((e) => console.error('catalog-media', cate, e))));
+    .catch((e) => console.error('catalog-media', cate, e));
+  const all = Object.entries(byCate);
+  const head = first && byCate[first] ? all.filter(([c]) => c === first) : [];
+  if (!head.length) return Promise.all(all.map(load));
+  // Ngành còn lại chờ thêm 1,5s: để các khối PDP (buybox, thẻ SP, dữ liệu phụ) tải trước — trình duyệt chỉ mở ~6 kết nối / máy chủ,
+  // 27 file chi tiết chen vào cùng lúc thì buybox bị xếp hàng sau chúng (đo local: giá + khuyến mãi hiện ở 3,4s)
+  const rest = () => new Promise((r) => setTimeout(r, 1500)).then(() => Promise.all(all.filter(([c]) => c !== first).map(load)));
+  return Promise.all(head.map(load)).then(rest);
 }

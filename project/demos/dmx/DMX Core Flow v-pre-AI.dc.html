@@ -1043,7 +1043,10 @@ class Component extends DCLogic {
       this.setState({ D, compare: { ids, pinned: ids.includes(c.pinned) ? c.pinned : ids[0] || null },
         wishlist: this.state.wishlist.filter(live), viewed: this.state.viewed.filter(live) });
     }).catch((e) => console.error('catalog-data', e));
-    Promise.all([pD, pM]).then(([D, M]) => { /* 1 lần vẽ lại sau khi đủ 28 ngành (+3 ngành mở rộng 2026-11-05) — tránh vẽ lại mọi thẻ SP theo từng file */ M.attach(D.ALL_PRODUCTS.concat(D.EXTRA_PRODUCTS || [])).then(() => this.forceUpdate()); }).catch((e) => console.error('catalog-media', e));
+    Promise.all([pD, pM]).then(([D, M]) => { /* 1 lần vẽ lại sau khi đủ 28 ngành (+3 ngành mở rộng 2026-11-05) — tránh vẽ lại mọi thẻ SP theo từng file */
+      /* 2026-12-11 (tăng tốc PDP): đang ở / mở PDP → ngành của SP đó nạp TRƯỚC và vẽ lại ngay khi xong, không chờ đủ 28 ngành */
+      const pdpCate = () => { const r = this.state.route; const p = r && r.name === 'pdp' && D.findProduct(r.params[0]); return p ? p.cate : null; };
+      M.attach(D.ALL_PRODUCTS.concat(D.EXTRA_PRODUCTS || []), (cate) => { if (cate === pdpCate()) this.forceUpdate(); }, pdpCate()).then(() => this.forceUpdate()); }).catch((e) => console.error('catalog-media', e));
     import(new URL('./nlq-data.js', location.href).href).then((N) => this.setState({ N })).catch((e) => console.error('nlq-data', e));
     // BRD 02 — bảng hằng số của bước Đánh giá (m² → HP, giá điện bậc thang, phí lắp)
     import(new URL('./eval-data.js', location.href).href).then(lag((E) => this.setState({ E }))).catch((e) => console.error('eval-data', e));

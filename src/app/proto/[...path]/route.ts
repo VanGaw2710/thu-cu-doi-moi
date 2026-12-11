@@ -8,7 +8,9 @@
  *
  * 2026-11-24 (back-port DMX-AI-UI — tăng tốc prototype): mọi link tương đối `.js` / `.css` trong `.html` (và @import / url() trong `.css`)
  * gắn `?v=<băm nội dung>` (version.ts); link có `?v=` cache 1 năm `immutable` → lần sau 0 request.
- * Link không `?v=`: dev `no-cache` + ETag (băm nội dung trả về); production thêm `CDN-Cache-Control` (trừ .html) → Vercel CDN giữ tới lần deploy sau.
+ * Link không `?v=`: dev `no-cache` + ETag (băm nội dung trả về); production thêm `CDN-Cache-Control` → Vercel CDN giữ tới lần deploy sau.
+ * 2026-12-11: bỏ ngoại lệ `.html` + cache cả 404 — trên Vercel file prototype chỉ đổi khi deploy (deploy mới tự xoá cache CDN),
+ * trước đó mỗi lần mở PDP đều chạy lại hàm server (khởi động nguội 1–3s). Lớp mật khẩu (middleware) chạy TRƯỚC cache CDN → vẫn chặn.
  */
 import { createHash } from 'node:crypto';
 import { readFile, stat } from 'node:fs/promises';
@@ -45,9 +47,11 @@ const MIME: Record<string, string> = {
   '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
 };
 
-const notFound = () => new Response('Not found', { status: 404 });
-const IMMUTABLE = 'public, max-age=31536000, immutable';
 const PROD = process.env.NODE_ENV === 'production';
+// Production: 404 cũng cho CDN giữ (vd link `{{ … }}` trình duyệt gọi trước khi prototype điền link thật) → không chạy lại hàm mỗi lần
+const notFound = () =>
+  new Response('Not found', { status: 404, headers: PROD ? { 'Cache-Control': 'public, max-age=0, must-revalidate', 'CDN-Cache-Control': 'max-age=31536000' } : {} });
+const IMMUTABLE = 'public, max-age=31536000, immutable';
 
 export async function GET(req: Request, { params }: { params: Promise<{ path: string[] }> }) {
   const rel = path.posix.normalize((await params).path.map(decodeURIComponent).join('/'));
@@ -72,7 +76,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ path: st
     // Sửa prototype → reload là thấy (file là nguồn sự thật): link không `?v=` dùng `no-cache` = lần nào cũng hỏi lại server (304 nếu không đổi).
     const headers: Record<string, string> = versioned
       ? { ETag: etag, 'Cache-Control': IMMUTABLE }
-      : { ETag: etag, 'Cache-Control': PROD ? 'public, max-age=0, must-revalidate' : 'no-cache', ...(PROD && ext !== '.html' ? { 'CDN-Cache-Control': 'max-age=31536000' } : {}) };
+      : { ETag: etag, 'Cache-Control': PROD ? 'public, max-age=0, must-revalidate' : 'no-cache', ...(PROD ? { 'CDN-Cache-Control': 'max-age=31536000' } : {}) };
     if (req.headers.get('if-none-match') === etag) return new Response(null, { status: 304, headers });
     const body = rewrite ? text : await readFile(file);
     return new Response(body, { headers: { ...headers, 'Content-Type': MIME[ext] ?? 'application/octet-stream' } });
