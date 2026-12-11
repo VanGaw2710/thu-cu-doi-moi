@@ -21,7 +21,7 @@
   [data-id="ti-sheet"][data-layout="popup"] [data-id="ti-sheet-header"]{padding-top:20px!important}
   [data-id="ti-sheet"][data-layout="sheet"] [role="dialog"]{height:88%}
   [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-header"]{padding-top:10px!important}
-  [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-handle"]{margin-bottom:4px!important}/* QC 2026-12-11 (đợt 13 #9): khoảng thanh kéo → tiêu đề 18 → 4 */
+  [data-id="ti-sheet"][data-layout="sheet"] [data-id="ti-sheet-handle"]{margin-bottom:8px!important}/* QC 2026-12-11 (đợt 13 #9): khoảng thanh kéo → tiêu đề 18 → 4 · đợt 17 #1: 4 → 8 */
   /* QC 2026-12-11 (đợt 3 #6): mô tả nằm dưới tiêu đề, chung cột chữ tiêu đề — thụt bằng illustration 24 + khoảng 8, không chạy dưới nút X */
   [data-id="ti-sheet-desc"]{margin-left:32px!important;margin-right:38px!important}
   /* QC 2026-12-11 (đợt 2 #7): chọn model → khối dung lượng trượt xuống ngay dưới ô sản phẩm đó */
@@ -52,13 +52,18 @@
   /* QC 2026-12-11 (đợt 9 #3): mọi trạng thái đang chọn trong popup — viền 0.5px (chip DS secondary mặc định 2px · thẻ tình trạng 1px) */
   [data-id="ti-cap"][aria-checked="true"],[data-id="ti-new-variant"][aria-checked="true"],[data-id="ti-new-color"][aria-checked="true"]{box-shadow:inset 0 0 0 0.5px var(--color-border-active-accent-solid)!important}
   /* QC 2026-12-11 (đợt 14 #5): nút X đóng = nút tròn nền trắng + shadow nhẹ (trước: nền trong suốt) */
-  [data-id="ti-sheet-close"]{background:var(--zen-bg)!important;box-shadow:var(--zen-shadow-basic),0 0 0 1px var(--zen-border-pale)!important}
+  [data-id="ti-sheet-close"]{background:var(--zen-bg)!important;box-shadow:0 2px 12px 0 var(--color-shadow-neutral-base)!important}/* QC 2026-12-11 (đợt 17 #4): shadow nhạt hơn, loang rộng hơn — bỏ viền 1px + shadow 1px */
   /* QC 2026-12-11 (đợt 14 #8): thanh cuộn thân popup dạng overlay — ẩn thanh hệ thống (chiếm 15px bề ngang), vẽ thanh mảnh nổi trên nội dung (ti-scroll-thumb, JS cuối file) */
   [data-id="ti-sheet-body"]{scrollbar-width:none}
   [data-id="ti-sheet-body"]::-webkit-scrollbar{display:none}
   /* QC 2026-12-11 (đợt 16 #2): KHÔNG đặt position cho khung popup — ô tick ẩn của Checkbox (absolute) lấy khung làm mốc, rơi dưới đáy → bấm «Tôi đồng ý» trình duyệt cuộn cả khung, mất đầu popup. Thumb tự tính toạ độ theo thân popup */
   [data-id="ti-scroll-thumb"]{position:absolute;z-index:3;width:4px;border-radius:1000px;background:var(--zen-fg-light);opacity:0;pointer-events:none;transition:opacity 300ms ease}
   [data-id="ti-scroll-thumb"][data-on]{opacity:.45;transition-duration:80ms}
+  /* QC 2026-12-11 (đợt 17 #3): vạch ngăn đáy nhạt hơn (border-subtle → border-pale) + shadow nhẹ hắt lên */
+  [data-id="ti-sheet-footer"]{box-shadow:0 -1px 0 var(--zen-border-pale),0 -6px 16px -8px var(--color-shadow-neutral-base)!important}
+  /* QC 2026-12-11 (đợt 17 #5 #6): ô họ tên + SĐT nền trắng, viền xám (Input DS small chỉ có nền xám) — đang lỗi giữ viền đỏ của DS */
+  div:has(> input[data-id="ti-name"]),div:has(> input[data-id="ti-phone"]){background:var(--zen-bg)!important}
+  div:has(> input[data-id="ti-name"]):not(:focus-within):not([style*="negative"]),div:has(> input[data-id="ti-phone"]):not(:focus-within):not([style*="negative"]){box-shadow:inset 0 0 0 1px var(--zen-border)!important}
   .ti-select{width:100%;height:48px;box-sizing:border-box;padding:0 40px 0 16px;border:0;border-radius:var(--zen-radius-lg);background:var(--zen-bg-pale);font-family:inherit;font-size:14px;line-height:20px;color:var(--zen-fg);appearance:none;-webkit-appearance:none;cursor:pointer}
   .ti-select:focus-visible{outline:2px solid var(--color-border-accent-solid-default);outline-offset:0}
   </style>
@@ -245,7 +250,7 @@
         </div>
       </sc-if>
       <sc-if value="{{ hasForm }}" hint-placeholder-val="{{ false }}">
-        <sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}"><div data-id="ti-contact-title" style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">Thông tin liên hệ</div></sc-if>
+        <sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}"><div data-id="ti-contact-title" style="font-size:16px;line-height:24px;font-weight:600;color:var(--zen-fg)">Thông tin liên hệ</div><!-- QC 2026-12-11 (đợt 17 #2): 14 → 16 --></sc-if>
         <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-name" size="small" label="{{ nameLabel }}" value="{{ name }}" on-change="{{ setName }}" autocomplete="name" placeholder="Nguyễn Văn A" invalid="{{ hasNameErr }}" help-text="{{ nameHelp }}" help-theme="negative" hint-size="100%,64px"><!-- QC 2026-12-11 (đợt 3 #13): họ tên bắt buộc, dấu * đỏ · (đợt 5 #7): ô họ tên + SĐT 48 → 40 (Input DS size small) --></x-import>
         <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-phone" size="small" label="{{ phoneLabel }}" type="tel" inputmode="numeric" autocomplete="tel" value="{{ phone }}" on-change="{{ setPhone }}" placeholder="09xx xxx xxx" invalid="{{ hasPhoneErr }}" help-text="{{ phoneHelp }}" help-theme="{{ phoneHelpTheme }}" hint-size="100%,64px"></x-import>
       </sc-if>
