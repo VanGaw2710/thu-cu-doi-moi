@@ -32,7 +32,8 @@
   /* QC 2026-12-11 (đợt 2 #18 #19): ô đồng ý — chữ 16 → 14 · ô tick 20 → 16 (Checkbox DS cố định 20, chỉnh riêng popup này) */
   [data-id="ti-consent"] label > span:first-of-type{width:16px!important;height:16px!important;border-radius:4px!important;margin-top:2px}
   [data-id="ti-consent"] label > span:first-of-type svg{width:16px;height:16px}
-  [data-id="ti-consent"] label > span:nth-of-type(2), [data-id="ti-consent"] label > span:nth-of-type(2) *{font-size:14px!important;line-height:20px!important}
+  /* QC 2026-12-11 (đợt 5 #8): chữ đồng ý 14 → 12 */
+  [data-id="ti-consent"] label > span:nth-of-type(2), [data-id="ti-consent"] label > span:nth-of-type(2) *{font-size:12px!important;line-height:16px!important}
   /* QC 2026-12-11 (đợt 2 #14 #15): chọn tỉnh / phường = ô chọn thả xuống (trước: hàng chip) */
   /* QC 2026-12-11 (đợt 4 #1 #4): chip màu máy mới = pill, đệm gọn 16 → 12 (trái 8 cạnh chấm màu), nội dung canh trái */
   [data-id="ti-new-color"]{border-radius:1000px!important;padding:0 12px 0 8px!important;gap:6px!important;justify-content:flex-start!important;text-align:left!important}
@@ -69,7 +70,7 @@
       <!-- ===== Bước 1 · Máy cũ (REQ-002, REQ-012) ===== -->
       <sc-if value="{{ s1 }}" hint-placeholder-val="{{ true }}">
         <div data-id="ti-search">
-          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-search-input" size="medium" value="{{ q }}" on-change="{{ setQ }}" placeholder="Tìm tên máy, ví dụ: iPhone 15 Pro Max" aria-label="Tìm tên máy cũ" enterkeyhint="search" autocomplete="off" leading="{{ searchIcon }}" trailing="{{ searchClear }}" hint-size="100%,48px"></x-import>
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-search-input" size="small" value="{{ q }}" on-change="{{ setQ }}" placeholder="Tìm tên máy, ví dụ: iPhone 15 Pro Max" aria-label="Tìm tên máy cũ" enterkeyhint="search" autocomplete="off" leading="{{ searchIcon }}" trailing="{{ searchClear }}" hint-size="100%,40px"><!-- QC 2026-12-11 (đợt 5 #1): ô tìm 48 → 40 (Input DS size small) --></x-import>
         </div>
         <sc-if value="{{ showModels }}" hint-placeholder-val="{{ true }}">
           <div style="display:flex;flex-direction:column;gap:8px">
@@ -91,7 +92,7 @@
                         <div style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg)">Chọn dung lượng</div>
                         <div data-id="ti-cap-list" role="radiogroup" aria-label="Dung lượng máy cũ" style="display:flex;flex-wrap:wrap;gap:8px">
                           <sc-for list="{{ caps }}" as="c" hint-placeholder-count="3">
-                            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" data-id="ti-cap" role="radio" aria-checked="{{ c.checked }}" size="small" selected="{{ c.on }}" on-click="{{ c.pick }}" hint-size="auto,40px">{{ c.cap }}</x-import>
+                            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" data-id="ti-cap" role="radio" aria-checked="{{ c.checked }}" size="xsmall" selected="{{ c.on }}" on-click="{{ c.pick }}" hint-size="auto,32px">{{ c.cap }}<!-- QC 2026-12-11 (đợt 5 #3): chip dung lượng 40 → 32 (Chip DS size xsmall) --></x-import>
                           </sc-for>
                         </div>
                       </div>
@@ -126,11 +127,14 @@
           <sc-for list="{{ tiers }}" as="t" hint-placeholder-count="5">
             <button type="button" data-id="ti-tier" role="radio" aria-checked="{{ t.checked }}" onClick="{{ t.pick }}" style="{{ t.style }}">
               <span aria-hidden="true" style="{{ t.radioStyle }}"></span>
+              <!-- QC 2026-12-11 (đợt 5 #4 #5): giá nằm cùng hàng tiêu đề · mô tả chạy full chiều ngang thẻ -->
               <span style="flex:1;min-width:0;display:flex;flex-direction:column">
-                <span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">{{ t.name }}</span>
+                <span style="display:flex;align-items:baseline;justify-content:space-between;gap:8px">
+                  <span style="min-width:0;font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">{{ t.name }}</span>
+                  <span style="{{ t.priceStyle }}">{{ t.price }}</span>
+                </span>
                 <span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ t.desc }}</span>
               </span>
-              <span style="{{ t.priceStyle }}">{{ t.price }}</span>
             </button>
           </sc-for>
         </div>
@@ -169,7 +173,7 @@
               <span style="font-size:12px;line-height:16px;font-weight:600;color:var(--zen-fg)">Màu sắc</span>
               <div data-id="ti-new-colors" data-pill-ok role="radiogroup" aria-label="Màu máy mới" style="display:flex;flex-wrap:wrap;gap:8px">
                 <sc-for list="{{ newColors }}" as="c" hint-placeholder-count="3">
-                  <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" data-id="ti-new-color" role="radio" aria-checked="{{ c.checked }}" size="small" selected="{{ c.on }}" leading-icon="{{ c.dot }}" on-click="{{ c.pick }}" hint-size="auto,40px">{{ c.name }}</x-import>
+                  <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Chip" data-id="ti-new-color" role="radio" aria-checked="{{ c.checked }}" size="xsmall" selected="{{ c.on }}" leading-icon="{{ c.dot }}" on-click="{{ c.pick }}" hint-size="auto,32px">{{ c.name }}<!-- QC 2026-12-11 (đợt 5 #6): chip màu 40 → 32 (Chip DS size xsmall) --></x-import>
                 </sc-for>
               </div>
             </div>
@@ -254,8 +258,8 @@
           <!-- QC 2026-12-11 (đợt 3 #1): «Khách bù dự kiến» chuyển xuống cụm nút dính đáy (actions) -->
           <sc-if value="{{ unpriced }}" hint-placeholder-val="{{ false }}"><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">Chưa có giá cho máy này — nhân viên sẽ định giá giúp bạn khi gọi lại.</span></sc-if>
         </div>
-        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-name" size="medium" label="{{ nameLabel }}" value="{{ name }}" on-change="{{ setName }}" autocomplete="name" placeholder="Nguyễn Văn A" invalid="{{ hasNameErr }}" help-text="{{ nameHelp }}" help-theme="negative" hint-size="100%,72px"><!-- QC 2026-12-11 (đợt 3 #13): họ tên bắt buộc, dấu * đỏ --></x-import>
-        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-phone" size="medium" label="{{ phoneLabel }}" type="tel" inputmode="numeric" autocomplete="tel" value="{{ phone }}" on-change="{{ setPhone }}" placeholder="09xx xxx xxx" invalid="{{ hasPhoneErr }}" help-text="{{ phoneHelp }}" help-theme="{{ phoneHelpTheme }}" hint-size="100%,72px"></x-import>
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-name" size="small" label="{{ nameLabel }}" value="{{ name }}" on-change="{{ setName }}" autocomplete="name" placeholder="Nguyễn Văn A" invalid="{{ hasNameErr }}" help-text="{{ nameHelp }}" help-theme="negative" hint-size="100%,64px"><!-- QC 2026-12-11 (đợt 3 #13): họ tên bắt buộc, dấu * đỏ · (đợt 5 #7): ô họ tên + SĐT 48 → 40 (Input DS size small) --></x-import>
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.Input" data-id="ti-phone" size="small" label="{{ phoneLabel }}" type="tel" inputmode="numeric" autocomplete="tel" value="{{ phone }}" on-change="{{ setPhone }}" placeholder="09xx xxx xxx" invalid="{{ hasPhoneErr }}" help-text="{{ phoneHelp }}" help-theme="{{ phoneHelpTheme }}" hint-size="100%,64px"></x-import>
         <sc-if value="{{ hasStore }}" hint-placeholder-val="{{ true }}">
           <!-- QC 2026-12-11 (đợt 2 #20): «Siêu thị muốn đến kiểm máy» = tiêu đề nằm ngoài thẻ -->
           <div style="display:flex;flex-direction:column;gap:8px">
@@ -329,7 +333,7 @@ class Component extends DCLogic {
     // Tiêu đề sheet kèm illustration Thu cũ đổi mới (DS ĐMX › Foundation › Illustration — 24px, trang trí nên alt rỗng)
     const sheetTitle = h('span', { style: { display: 'flex', alignItems: 'center', gap: 8 } },
       h('img', { 'data-id': 'ti-illo', src: '/assets/ad50b6fb60b35ae1-480.webp', alt: '', 'aria-hidden': 'true', width: 24, height: 24, style: { flex: 'none', display: 'block', width: 24, height: 24, objectFit: 'contain' } }), 'Định giá thu cũ');
-    const DESC = ['Chọn đúng model và dung lượng để nhận giá tham khảo.', 'Chọn mức phù hợp nhất. Giá được xác nhận khi kiểm tra máy.',
+    const DESC = ['' /* QC 2026-12-11 (đợt 5 #2): bỏ mô tả bước Máy cũ */, 'Chọn mức phù hợp nhất. Giá được xác nhận khi kiểm tra máy.',
       'Máy mới đã chọn từ trang sản phẩm. Bạn vẫn đổi được phiên bản và màu.', '' /* QC 2026-12-11 (đợt 4 #7): bỏ mô tả bước Thông tin */, ''];
     // Thanh bước — luồng rút gọn từ PDP (Figma v3 frame 12) · không tìm thấy máy → bỏ qua Tình trạng + Kết quả
     const LABELS = ['Máy cũ', 'Tình trạng', 'Kết quả', 'Thông tin', 'Xong'];
