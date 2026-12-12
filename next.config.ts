@@ -20,7 +20,7 @@ const nextConfig: NextConfig = {
     // Route động (/flow/…, /design-system/[lib], /api/notes…) đọc project/ qua src/lib/store lúc chạy — đường dẫn ghép từ
     // process.cwd() nên trace tĩnh không thấy → khai tay (file chữ nhỏ). Thiếu dòng này lên Vercel là 500
     // 2026-11-23 (Flow viewer v2): chỉ file chữ của flows — ảnh Tổng quan đóng gói riêng cho route /shots, không nhét vào mọi function
-    '/**': ['./project/*.md', './project/*.json', './project/flows/**/*.md', './project/flows/**/*.json'],
+    '/**': ['./project/*.md', './project/*.json', './project/flows/**/*.md', './project/flows/**/*.json', './project/docs/handoff/*.md'],
     '/shots/**': ['./project/flows/*/shots/*.webp'],
     // Tab Research (2026-11-26): /research/… đọc project/research/*.json lúc chạy (ảnh đi qua route /assets)
     '/research/**': ['./project/research/*.json'],

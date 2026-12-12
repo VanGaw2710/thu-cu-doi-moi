@@ -2,5 +2,5 @@
   { "id": "zen-kaiz", "label": "ZEN Kaiz", "default": true },
   { "id": "ios", "label": "iOS", "route": true },
   { "id": "dmx-global", "label": "DMX-Global", "route": true },
-  { "id": "dmx-current", "label": "DMX-Current", "placeholder": true }
+  { "id": "tcdm-handoff", "label": "TCDM Hand-off", "route": true }
 ]
