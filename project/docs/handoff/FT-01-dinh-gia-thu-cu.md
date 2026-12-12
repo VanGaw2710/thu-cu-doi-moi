@@ -1,11 +1,11 @@
 ---
 code: FT-01
 name: "Định giá thu cũ lên đời từ PDP"
-release: "PRD v0.2 Phase 1B — Beta nội bộ (đợt [CẦN ĐIỀN])"
+release: "PRD v0.3 Phase 1B — Beta nội bộ (đợt 1)"
 version: v1.0
 status: Nháp
-owner: "[CẦN ĐIỀN]"
-approver: "[CẦN ĐIỀN]"
+owner: "Phúc PO"
+approver: "Thái PO"
 platform: "Web mobile (sheet đáy < 1024) · Web desktop (popup ≥ 1024) · TGDĐ"
 build: "/design-system/tcdm-handoff/ft-01-dinh-gia-thu-cu?case=F-AC1#muc-2"
 ticket: "[CẦN ĐIỀN]"
@@ -14,10 +14,7 @@ running: "Prototype DMXTradeIn + DMXPDP @ 0c8206e + sửa code 2026-12-12 (E1, R
 preview: "/design-system/tcdm-handoff/ft-01-dinh-gia-thu-cu#muc-2"
 source: "project/demos/dmx/DMXTradeIn.dc.html (5 bước) · DMXPDP.dc.html:1803, 2060 (điểm vào) · trade-in-data.js (DỰNG)"
 updated: 2026-12-12
-blockers:
-  - "CF1 · Họ tên bắt buộc (prototype) ↔ không bắt buộc (PRD REQ-011) — R7"
-  - "CF2 · Chưa có hệ thống nhận yêu cầu thật: thời điểm ghi, chống gửi lặp, lỗi gửi — §6, §7"
-  - "CF3 · Giá thu, bậc, trợ giá đều DỰNG — PRD Q1, Q3, Q5 chưa chốt"
+blockers: []
 ---
 
 # FT-01 · Định giá thu cũ lên đời từ PDP · v1.0
@@ -29,7 +26,7 @@ blockers:
 
 | Đợt | Bản | Tiến độ | Người duyệt | Owner | Ticket | Bản chạy | Điểm chặn |
 |---|---|---|---|---|---|---|---|
-| Phase 1B · Beta nội bộ [CẦN ĐIỀN] | v1.0 | Nháp | [CẦN ĐIỀN] | [CẦN ĐIỀN] | [CẦN ĐIỀN] | [Mục 2](#muc-2) | 3 (CF1 · CF2 · CF3) |
+| Phase 1B · Beta nội bộ đợt 1 | v1.0 | Nháp | Thái PO | Phúc PO | [CẦN ĐIỀN] | [Mục 2](#muc-2) | 0 |
 
 <!-- F1 -->
 ## 1. Mục tiêu, người dùng và phạm vi
@@ -115,7 +112,7 @@ Thanh bước hiện 4 chấm: **Máy cũ · Tình trạng · Kết quả · Xon
 | R4 | Giá thu = **mức cao nhất** của khoảng giá bậc đã chọn | D2 | Hiện 1 số | — | **Đã chốt** · PO · 2026-12-12 (PRD Q2) |
 | R5 | Dự kiến cần trả = giá bán SKU − giá thu tối đa − trợ giá; âm → 0đ | D3 · D2 · D4 | 1 số, đỏ | Phần dư khi âm: **Chờ quyết định** PRD Q6 · Kinh doanh | Công thức **Đã chốt** · PO · 2026-12-12 |
 | R6 | SĐT bắt buộc, 10 chữ số, bắt đầu bằng 0 (bỏ dấu cách, dấu chấm) | Khách nhập | Cho gửi | Lỗi dưới ô SĐT, không gửi | Theo PRD REQ-011 AC1–2 |
-| R7 | Họ tên | Khách nhập | **[CẦN CHỐT]** prototype: bắt buộc (QC 11/12 đợt 3 #13) · PRD REQ-011: **không** bắt buộc | Prototype: lỗi dưới ô họ tên | **Chờ quyết định** · PO · trước khi giao Dev (CF1) |
+| R7 | Họ tên bắt buộc | Khách nhập | Cho gửi | Lỗi dưới ô họ tên, không gửi | **Đã chốt** · PO · 2026-12-12 · PRD v0.3 REQ-011 |
 | R8 | Phải tick đồng ý liên hệ + chính sách dữ liệu cá nhân | Khách tick | Cho gửi | Lỗi dưới ô đồng ý | Theo PRD REQ-011 AC5, §7 · Legal review [CẦN ĐIỀN] |
 | R9 | Đổi bất kỳ lựa chọn → mọi số phía sau tính lại | — | Tính lại ngay | — | Theo PRD REQ-005 AC2. **[CẦN CHỐT]** đổi máy cũ có xoá bậc đã chọn không (prototype giữ) |
 | R10 | Máy mới chọn sẵn = phiên bản + màu đang chọn ở PDP; PDP chưa có giá → không mở popup | PDP | — | — | Theo PRD REQ-007 AC2 |
@@ -179,7 +176,7 @@ Dữ liệu chung: máy mới iPhone 18 Pro 256GB · Đỏ Burgundy · giá 38.9
 | F-AC2 | R6 | `?case=F-AC2` | Bỏ trống SĐT → Gửi | Ở lại B3, lỗi «Nhập số điện thoại để nhân viên gọi lại» dưới ô SĐT | Gửi yêu cầu | Khớp mô tả (hiện trạng) · @0c8206e · 2026-12-12 · Claude |
 | F-AC3 | R6 | `?case=F-AC3` | SĐT «090123» → Gửi | Lỗi «Số điện thoại gồm 10 chữ số, bắt đầu bằng 0» | Gửi yêu cầu | Khớp mô tả (hiện trạng) · @0c8206e · 2026-12-12 · Claude |
 | F-AC4 | R8 | `?case=F-AC4` | Đủ họ tên + SĐT, không tick → Gửi | Lỗi «Bạn cần đồng ý để nhân viên liên hệ.» | Gửi yêu cầu | Khớp mô tả (hiện trạng) · @0c8206e · 2026-12-12 · Claude |
-| F-AC5 | R7 | `?case=F-AC5` | Bỏ trống họ tên → Gửi | **[CẦN CHỐT]** Hiện tại: lỗi «Nhập họ tên…», không gửi. PRD: phải gửi được | — | Khớp mô tả (hiện trạng) · @0c8206e · 2026-12-12 · Claude |
+| F-AC5 | R7 | `?case=F-AC5` | Bỏ trống họ tên → Gửi | Ở lại B3, lỗi «Nhập họ tên…» dưới ô họ tên | Gửi yêu cầu | Khớp mô tả (hiện trạng) · @0c8206e · 2026-12-12 · Claude |
 | F-AC6 | R2 · R11 | `?case=F-AC6` | Gõ «nokia 3310» → «Để lại thông tin» → điền form → Gửi | B4 tóm tắt «nokia 3310 · Chờ định giá», «Chưa có giá cho máy này…»; Xong không có dòng «Dự kiến cần trả». **Sản phẩm thật:** W1 ghi từ khoá, không giá | Hiện giá 0đ | Khớp mô tả (hiện trạng) · @0c8206e · 2026-12-12 · Claude |
 | F-AC7 | R1 | `?case=F-AC7` | Gõ «macbook» | «Chưa nhận thu laptop / máy tính», nút «Tiếp tục» khoá | Có đường gửi yêu cầu | Khớp mô tả (hiện trạng) · @0c8206e · 2026-12-12 · Claude |
 | F-AC8 | R9 | `?case=F-AC8` | Tới B3 → «Quay lại» | B2: Loại 1 vẫn chọn, đáy 8.600.000đ. Quay lại lần nữa → B1: iPhone 15 + 128GB vẫn chọn | Mất lựa chọn | Khớp mô tả (hiện trạng) · @0c8206e · 2026-12-12 · Claude |
@@ -200,23 +197,21 @@ Dữ liệu chung: máy mới iPhone 18 Pro 256GB · Đỏ Burgundy · giá 38.9
 |---|---|---|---|
 | Khung popup + điều hướng B1–B5 (§3) | Giao để dựng UI | — | v1.0 |
 | Khối SF-01 · SF-02 · SF-03 | Giao để dựng UI | Theo trang SF | v1.0 · v1.0 · v1.2 |
-| Nguồn D1, D2 (giá thu, bậc) | Đợi | Tận Tâm · PRD Q1, Q3 · [CẦN ĐIỀN] | — |
-| Trợ giá D4 | Đợi | Kinh doanh · PRD Q5 · [CẦN ĐIỀN] | — |
-| Gửi yêu cầu W1 + §7 E4–E6 | Đợi | Dev + Đội Online · xác nhận §6 «Cần Dev xác nhận» · [CẦN ĐIỀN] | — |
-| Họ tên bắt buộc (R7) | Đợi | PO · trước khi giao Dev | — |
+| Nguồn D1, D2 (giá thu, bậc) | Giao — Dev gắn API | Dev · prototype dùng dữ liệu DỰNG làm mẫu · PRD Q1, Q3 | — |
+| Trợ giá D4 | Giao — Dev gắn API | Dev · dữ liệu DỰNG làm mẫu · PRD Q5 | — |
+| Gửi yêu cầu W1 + §7 E4–E6 | Giao — Dev dựng | Dev + Đội Online · xác nhận §6 «Cần Dev xác nhận» | — |
+| Họ tên bắt buộc (R7) | Giao ngay | — | v1.0 |
 | Chọn siêu thị (REQ-010) | Đợi | PO quyết có vào đợt này · Dev PRD Q9 | — |
 
 - **Sửa code prototype 2026-12-12** (sau audit): E1 bảng giá lỗi → «Thử lại» · R3 / E2 tổ hợp không có giá → «Để lại thông tin».
-- **Khác biệt bản chạy ↔ sản phẩm:** giá / bậc / trợ giá DỰNG · mã yêu cầu sinh ở trình duyệt · không có trạng thái đang gửi / lỗi gửi · siêu thị ẩn · họ tên bắt buộc (PRD không).
+- **Khác biệt bản chạy ↔ sản phẩm:** giá / bậc / trợ giá DỰNG · mã yêu cầu sinh ở trình duyệt · không có trạng thái đang gửi / lỗi gửi · siêu thị ẩn.
 - **Phụ thuộc · phần bị ảnh hưởng:** PDP (dòng Thu cũ, «Lên đời chỉ bù từ X» — X dùng máy cũ tham chiếu PRD Q4 chưa chốt) · hệ thống gọi lại của đội Online. Rollback theo PRD §8.2 (ngưỡng TBD).
 
 | Ngày | Quyết định | Người chốt | Ảnh hưởng |
 |---|---|---|---|
 | 2026-12-10 | Từ PDP chỉ dựng nhu cầu Lên đời (không có bước Nhu cầu) | PO | Bỏ REQ-013 khỏi đợt này |
 | 2026-12-12 | 1 giá thu tối đa + 1 số «Dự kiến cần trả» (PRD Q2) | PO | R4 · R5 |
+| 2026-12-12 | Họ tên bắt buộc — sửa PRD REQ-011 (v0.3) | PO | R7 · F-AC5 |
+| 2026-12-12 | Hand-off chỉ bàn giao prototype: hệ thống nhận yêu cầu thật (W1) và API giá thu / bậc / trợ giá do Dev làm — dữ liệu DỰNG là mẫu để Dev dùng trước | PO | §6 · §7 · D1 · D2 · D4 — gỡ CF2, CF3 khỏi điểm chặn |
 
-| Vấn đề chặn | Người xử lý | Hạn |
-|---|---|---|
-| CF1 · Họ tên bắt buộc hay không (R7) | PO | [CẦN ĐIỀN] |
-| CF2 · Hệ thống nhận yêu cầu: trường, chống lặp, đọc lại (§6) | Dev + Đội Online | [CẦN ĐIỀN] |
-| CF3 · Nguồn giá thu, bậc, trợ giá thật (Q1, Q3, Q5) | Tận Tâm + Kinh doanh | [CẦN ĐIỀN] |
+Không còn điểm chặn (QC 2026-12-12: CF1 đã chốt · CF2, CF3 chuyển thành việc của Dev — xem bảng quyết định).

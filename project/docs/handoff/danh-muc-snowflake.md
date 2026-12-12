@@ -15,4 +15,4 @@
 
 | Tính năng | Khối dùng (bản) | Trang Feature | Ghi chú |
 |---|---|---|---|
-| FT-01 · Định giá thu cũ lên đời từ PDP · Phase 1B · v1.0 · Nháp · Owner [CẦN ĐIỀN] | SF-01 v1.0 · SF-02 v1.0 · SF-03 v1.2 | [Spec](FT-01-dinh-gia-thu-cu.md) · [Bản chạy](/design-system/tcdm-handoff/ft-01-dinh-gia-thu-cu?case=F-AC1#muc-2) | Prototype `DMXTradeIn.dc.html` @ 0c8206e · 3 điểm chặn (CF1–CF3) |
+| FT-01 · Định giá thu cũ lên đời từ PDP · Phase 1B đợt 1 · v1.0 · Nháp · Owner Phúc PO | SF-01 v1.0 · SF-02 v1.0 · SF-03 v1.2 | [Spec](FT-01-dinh-gia-thu-cu.md) · [Bản chạy](/design-system/tcdm-handoff/ft-01-dinh-gia-thu-cu?case=F-AC1#muc-2) | Prototype `DMXTradeIn.dc.html` @ 0c8206e · 0 điểm chặn |

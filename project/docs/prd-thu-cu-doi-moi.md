@@ -2,9 +2,12 @@
 title: PRD — Thu cũ đổi mới trên web (định giá máy cũ, lên đời, chỉ thu cũ)
 status: THẬT
 type: PRD
-version: "0.2"
+version: "0.3"
 date: 2026-12-10
 changelog:
+  - version: v0.3
+    date: 2026-12-12
+    summary: Họ tên bắt buộc khi gửi yêu cầu tư vấn (REQ-011)
   - version: v0.2
     date: 2026-12-12
     summary: Chốt Q2 — giá thu hiện 1 giá tối đa, tiền bù hiện 1 số Dự kiến cần trả (REQ-005, REQ-006, REQ-011, REQ-013)
@@ -26,7 +29,7 @@ sources:
 Khách có máy cũ chưa tra được trên web là máy mình bán được bao nhiêu và lên đời phải bù bao nhiêu. Nguyên nhân là web dùng giá của đối tác cũ, tra chậm, thiếu máy và chưa có luồng "chỉ bán".
 
 **TRẠNG THÁI**
-**Draft**, phiên bản 0.2, ngày 2026-12-12 (bản đầu 0.1 ngày 2026-12-10). Nền tảng: web TGDĐ / ĐMX (desktop + mobile web).
+**Draft**, phiên bản 0.3, ngày 2026-12-12 (bản đầu 0.1 ngày 2026-12-10). Nền tảng: web TGDĐ / ĐMX (desktop + mobile web).
 Người chốt: TBD. Ngày chốt: TBD.
 → Đang là Draft nên **chưa dùng làm căn cứ triển khai**.
 
@@ -281,8 +284,8 @@ Từ PDP: đọc 1 dòng text → "xem chi tiết" → về trang chung, chọn 
   - Hệ thống tạo **yêu cầu tư vấn** gửi đội Online gọi lại, hẹn siêu thị kiểm máy.
   - **Không** tạo đơn hàng, **không** thanh toán.
 - AC:
-  - [ ] SĐT bắt buộc. Họ tên không bắt buộc. Tỉnh/quận và siêu thị đã chọn đi kèm nếu có.
-  - [ ] SĐT sai định dạng hoặc bỏ trống → không gửi được, báo lỗi đúng trường.
+  - [ ] SĐT và họ tên bắt buộc. Tỉnh/quận và siêu thị đã chọn đi kèm nếu có.
+  - [ ] SĐT sai định dạng hoặc bỏ trống, họ tên bỏ trống → không gửi được, báo lỗi đúng trường.
   - [ ] Yêu cầu chứa đủ: máy cũ, dung lượng, bậc, giá thu tối đa, nhu cầu (lên đời / chỉ thu), máy mới, trợ giá, dự kiến cần trả, siêu thị đã chọn, thời điểm gửi.
   - [ ] Gửi thành công → trả **mã yêu cầu** cho khách.
   - [ ] Có câu đồng ý cho nhân viên liên hệ trước khi gửi (xem §7).
@@ -448,6 +451,7 @@ Giả định đang dùng:
 |---|---|---|---|
 | 0.1 | 2026-12-10 | Bản nháp đầu từ họp 14/10 + Figma Demo | Claude (cho PO) |
 | 0.2 | 2026-12-12 | Chốt Q2: 1 giá thu tối đa, 1 số «Dự kiến cần trả» — sửa REQ-005, REQ-006, REQ-011, REQ-013, rủi ro, §10.3 | Claude (PO chốt qua ghi chú QC trang SF-02 · SF-03) |
+| 0.3 | 2026-12-12 | REQ-011: họ tên bắt buộc (trước đây không bắt buộc) | Claude (PO chốt qua ghi chú QC trang FT-01) |
 
 ---
 
@@ -465,7 +469,7 @@ Giả định đang dùng:
 ## 11. AI AGENT HANDOFF NOTE
 
 ```yaml
-prd_version: "0.2"
+prd_version: "0.3"
 status: "Draft"
 primary_audience: "BA / Dev / AI-Agent"
 
