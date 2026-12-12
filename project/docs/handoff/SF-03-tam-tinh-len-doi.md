@@ -162,7 +162,7 @@ Khối không phát sự kiện ra ngoài; tên = `data-id`.
 
 - **Phản hồi tại chỗ:** chip chọn đổi nền; số trong bảng + đáy đổi ngay, không hiệu ứng.
 - **Khối KHÔNG làm:** không đổi phiên bản / màu ở PDP phía sau (lựa chọn chỉ sống trong popup) [CẦN CHỐT], không giữ giá, không áp KM / PMH khác. Việc **xoá siêu thị đã chọn** khi đổi phiên bản / màu hiện nằm trong handler của khối (`DMXTradeIn.dc.html:475-476`) — là logic của popup, Dev tách ra lớp Feature.
-- **Trang chứa chịu trách nhiệm:** truyền giá SKU + trợ giá đúng, gửi phiếu kèm phiên bản / màu đã chọn · trang Feature: [CẦN ĐIỀN — FT-01]
+- **Trang chứa chịu trách nhiệm:** truyền giá SKU + trợ giá đúng, gửi phiếu kèm phiên bản / màu đã chọn · trang Feature: [FT-01](FT-01-dinh-gia-thu-cu.md)
 
 <!-- S7 -->
 ## 8. QC state
@@ -187,7 +187,7 @@ Máy cũ chung: iPhone 15 128GB · Loại 1 → giá thu cao nhất 8.600.000đ 
 ## 9. Phiên bản và nơi dùng
 | Feature | Bản khối đang dùng | Link (đúng bản) | Khác biệt |
 |---|---|---|---|
-| FT-01 Định giá thu cũ từ PDP [CẦN ĐIỀN] | v1.0 | `DMXTradeIn.dc.html` @ 7b9dee5 | — |
+| [FT-01 Định giá thu cũ từ PDP](FT-01-dinh-gia-thu-cu.md) | v1.0 | `DMXTradeIn.dc.html` @ 7b9dee5 | — |
 
 | Bản | Ngày | Thay đổi | Ai chốt | Feature phải thử lại |
 |---|---|---|---|---|

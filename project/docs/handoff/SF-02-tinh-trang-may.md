@@ -97,7 +97,7 @@ Ghi chú «Áp dụng pin từ 90%…» (`BATTERY_NOTE`) **đã bỏ khỏi UI**
 
 | Trường | Thiếu | Rỗng | Sai | Chưa tải | Xử lý ở |
 |---|---|---|---|---|---|
-| `TIERS` | — | Danh sách trống, «Tiếp tục» khoá, không thông báo (S-AC8) [CẦN CHỐT: thông báo] | `k` âm → giá âm hiển thị (chưa chặn) | Cả popup «Đang tải bảng giá…» từ bước 1, khối không hiện (S-AC12) | Lớp chuẩn bị dữ liệu |
+| `TIERS` | — | Trang chứa thay danh sách bằng «Chưa có giá cho máy này» + nút «Để lại thông tin» (S-AC8, FT-01 R3 — sửa 2026-12-12) | `k` âm → giá âm hiển thị (chưa chặn) | Cả popup «Đang tải bảng giá…» từ bước 1, khối không hiện (S-AC12) | Lớp chuẩn bị dữ liệu |
 | `desc` | Chỉ hiện tên (S-AC9) | như thiếu | — | — | Khối |
 | Ảnh máy cũ | Ô icon xám 40×40 | như thiếu | Ô icon xám 40×40 (sửa code 2026-12-11) | — | Khối |
 | Giá bậc = 0 | — | — | Hiện «0đ» xanh lá, vẫn cho chọn, đáy «0đ» (S-AC10) [CẦN CHỐT] | — | Lớp chuẩn bị dữ liệu |
@@ -131,7 +131,7 @@ Kế thừa: ZEN `IconButton`, thông số `SheetRadioList` DS ĐMX (tab Design 
 | Ưu tiên | Điều kiện | Hiển thị | Cho thao tác? | Đầu ra khi kích hoạt | Ca |
 |---|---|---|---|---|---|
 | 1 | Chưa đủ model + dung lượng | Khối không hiện (popup ở bước 1) | — | — | — |
-| 1a | Đủ máy cũ, `TIERS` rỗng | Thẻ máy cũ + danh sách trống, không thông báo | «Tiếp tục» khoá, chỉ Quay lại / Thay đổi máy | — | S-AC8 |
+| 1a | Đủ máy cũ, `TIERS` rỗng | Thẻ máy cũ + «Chưa có giá cho máy này» (do trang chứa, [FT-01 R3](FT-01-dinh-gia-thu-cu.md)) | Nút đáy «Để lại thông tin» → form không giá | — | S-AC8 |
 | 2 | Đủ máy cũ, chưa chọn bậc | 5 thẻ, giá cao nhất mỗi bậc, không giá đáy, «Tiếp tục» khoá | Chọn bậc · Thay đổi máy cũ · Quay lại | — | S-AC1, S-AC5, S-AC6 |
 | 3 | Đã chọn 1 bậc | Thẻ đó nền xanh + chấm đặc; đáy «Giá thu cũ dự kiến = giá cao nhất của bậc» | Có, «Tiếp tục» mở | Sang bước Kết quả (SF-03) | S-AC2, S-AC3 |
 
@@ -151,7 +151,7 @@ Khối không phát sự kiện ra ngoài; tên = `data-id`.
 
 - **Phản hồi tại chỗ:** nền + viền + chấm radio đổi ngay; giá đáy hiện / đổi.
 - **Khối KHÔNG làm:** không tự tính lại giá từ server, không lưu bậc, không chốt giá (giá chỉ tham khảo, chốt khi kiểm máy).
-- **Trang chứa chịu trách nhiệm:** lấy giá bậc đúng REQ-001, chuyển bước · trang Feature: [CẦN ĐIỀN — FT-01]
+- **Trang chứa chịu trách nhiệm:** lấy giá bậc đúng REQ-001, chuyển bước · trang Feature: [FT-01](FT-01-dinh-gia-thu-cu.md)
 
 <!-- S7 -->
 ## 8. QC state
@@ -166,7 +166,7 @@ Máy cũ chung: iPhone 15 128GB (base DỰNG 8.570.000đ).
 | S-AC5 | Giá biên thấp | `?case=S-AC5` | Vào bước với iPhone 13 128GB | 5.500.000đ · 5.200.000đ · 4.600.000đ · 3.800.000đ · 1.600.000đ | — | Đạt · 2026-12-11 · Claude |
 | S-AC6 | Tràn số | `?case=S-AC6` | iPhone 17 Pro Max 1TB, khung 320 | 28.200.000đ · 26.700.000đ · 23.500.000đ · 19.700.000đ · 8.000.000đ; giá 1 dòng | Giá xuống dòng / tràn | Đạt (giá) · 2026-12-11 · Claude |
 | S-AC7 | A11y phím | `?case=S-AC7` | Bấm Loại 1 → Tab → Enter → Tab → Space | Mỗi lần nhấn `ti-tier` +1; focus thấy được | Nhấn 1 ghi 2 | Đạt (3 lần → ×3, Loại 3 chọn, viền focus mặc định 1px) · 2026-12-11 · Claude |
-| S-AC8 | §6 dòng 1a | `?case=S-AC8` (`#data=tiers-empty`) | Vào bước | [CẦN CHỐT] thông báo + lối ra | Màn trống không lý do | Hiện tại: trống, «Tiếp tục» khoá · 2026-12-11 · Claude |
+| S-AC8 | §6 dòng 1a | `?case=S-AC8` (`#data=tiers-empty`) | Vào bước | «Chưa có giá cho máy này» + nút «Để lại thông tin» | Màn trống không lý do | Khớp · sửa code 2026-12-12 · Claude |
 | S-AC9 | §4 thiếu mô tả | `?case=S-AC9` (`#data=tiers-nodesc`) | Vào bước | Thẻ chỉ tên + giá | Dòng trống chiếm chỗ | Đạt · 2026-12-11 · Claude |
 | S-AC10 | §4 giá 0đ | `?case=S-AC10` (`#data=tiers-zero`) | Chọn Loại 4 | [CẦN CHỐT] | — | Hiện tại: «0đ», chọn được, đáy 0đ, «Tiếp tục» mở · 2026-12-11 · Claude |
 | S-AC11 | §5 ngưỡng | `?case=S-AC11` (rộng 1024, Loại 2) | Bấm «1023 (sheet)» | Popup → sheet, Loại 2 còn chọn, đáy 7.500.000đ | Mất lựa chọn | Đạt · 2026-12-11 · Claude |
@@ -176,7 +176,7 @@ Máy cũ chung: iPhone 15 128GB (base DỰNG 8.570.000đ).
 ## 9. Phiên bản và nơi dùng
 | Feature | Bản khối đang dùng | Link (đúng bản) | Khác biệt |
 |---|---|---|---|
-| FT-01 Định giá thu cũ từ PDP [CẦN ĐIỀN] | v1.0 | `DMXTradeIn.dc.html` @ 7b9dee5 | — |
+| [FT-01 Định giá thu cũ từ PDP](FT-01-dinh-gia-thu-cu.md) | v1.0 | `DMXTradeIn.dc.html` @ 7b9dee5 | — |
 
 | Bản | Ngày | Thay đổi | Ai chốt | Feature phải thử lại |
 |---|---|---|---|---|
@@ -186,7 +186,7 @@ Máy cũ chung: iPhone 15 128GB (base DỰNG 8.570.000đ).
 | v1.2 | 2026-12-12 | PO chốt PRD Q2: hiện 1 giá thu tối đa (khớp UI hiện tại) — gỡ điểm chặn, PRD lên v0.2 | PO (QC 2026-12-12) | — |
 
 - **Nguồn quy tắc:** PRD v0.2 REQ-003, REQ-005 + QC đợt 2–17 (2026-12-11).
-- **Khác biệt còn mở:** bỏ câu «giá tham khảo»; bậc rỗng không thông báo. Đã sửa code 2026-12-11: `aria-live` giá đáy, ảnh máy cũ lỗi → ô xám.
+- **Khác biệt còn mở:** bỏ câu «giá tham khảo». Bậc rỗng → «Để lại thông tin» (sửa 2026-12-12, FT-01 R3). Đã sửa code 2026-12-11: `aria-live` giá đáy, ảnh máy cũ lỗi → ô xám.
 - **Mã trong code:** comment `Snowflake SF-02` ở đầu khối bước 2 trong `DMXTradeIn.dc.html` (2026-12-11).
 - **Xem lại khi:** chốt PRD Q1 (nguồn khoảng giá), Q3 (số bậc).
 

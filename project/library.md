@@ -37,6 +37,11 @@ items:
     href: project/docs/prd-thu-cu-doi-moi.md
     type: PRD
     date: 2026-12-10
+  - id: ft-01-dinh-gia
+    title: FT-01 · Feature Hand-off — Định giá thu cũ lên đời từ PDP (bản chạy /design-system/tcdm-handoff/ft-01-dinh-gia-thu-cu)
+    href: project/docs/handoff/FT-01-dinh-gia-thu-cu.md
+    type: Khác
+    date: 2026-12-12
   - id: sf-handoff-danh-muc
     title: Danh mục bàn giao Snowflake — popup định giá thu cũ (SF-01..03)
     href: project/docs/handoff/danh-muc-snowflake.md

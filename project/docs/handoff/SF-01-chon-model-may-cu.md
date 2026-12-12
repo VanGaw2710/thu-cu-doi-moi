@@ -159,7 +159,7 @@ Khối **không phát sự kiện ra ngoài**: mọi thao tác đổi trạng th
 
 - **Phản hồi tại chỗ:** ô chọn đổi nền + viền + xoay mũi tên, chip trượt xuống dưới ô; nút × hiện khi có chữ.
 - **Khối KHÔNG làm:** không gọi API tìm kiếm (lọc trên danh mục đã tải), không lưu lựa chọn, không chuyển bước.
-- **Trang chứa chịu trách nhiệm:** nạp danh mục, nút đáy + chuyển bước, nhánh «Để lại thông tin» · trang Feature: [CẦN ĐIỀN — FT-01 Định giá thu cũ, chưa dựng]
+- **Trang chứa chịu trách nhiệm:** nạp danh mục, nút đáy + chuyển bước, nhánh «Để lại thông tin» · trang Feature: [FT-01 Định giá thu cũ](FT-01-dinh-gia-thu-cu.md)
 
 <!-- S7 -->
 ## 8. QC state
@@ -187,7 +187,7 @@ Khối **không phát sự kiện ra ngoài**: mọi thao tác đổi trạng th
 ## 9. Phiên bản và nơi dùng
 | Feature | Bản khối đang dùng | Link (đúng bản) | Khác biệt |
 |---|---|---|---|
-| FT-01 Định giá thu cũ từ PDP [CẦN ĐIỀN — chưa dựng trang] | v1.0 | `DMXTradeIn.dc.html` @ 7b9dee5 | — |
+| [FT-01 Định giá thu cũ từ PDP](FT-01-dinh-gia-thu-cu.md) | v1.0 | `DMXTradeIn.dc.html` @ 7b9dee5 | — |
 
 | Bản | Ngày | Thay đổi | Ai chốt | Feature phải thử lại |
 |---|---|---|---|---|

@@ -3,7 +3,7 @@
 title: PDP · Thu cũ đổi mới
 group: Thu cũ đổi mới
 source: project/demos/01-pdp-thu-cu
-docs: []
+docs: [ft-01-dinh-gia]
 states:
   - id: pdp-iphone-18-pro
     title: Chi tiết SP · iPhone 18 Pro 256GB (TGDĐ)

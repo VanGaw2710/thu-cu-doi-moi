@@ -98,6 +98,10 @@
       <!-- QC 2026-12-11 (đợt 6 #2): bù nhãn thanh bước — mỗi bước có tiêu đề ở đầu body (bước Xong dùng tiêu đề của EmptyState) -->
       <sc-if value="{{ hasStepTitle }}" hint-placeholder-val="{{ true }}"><h3 data-id="ti-step-title" style="margin:0;font-size:16px;line-height:24px;font-weight:600;color:var(--zen-fg)">{{ stepTitle }}</h3></sc-if>
       <sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}"><div style="padding:48px 0;text-align:center;font-size:14px;line-height:20px;color:var(--zen-fg-light)">Đang tải bảng giá…</div></sc-if>
+      <!-- 2026-12-12 (audit FT-01 §7 E1): bảng giá lỗi / quá 10 giây → báo + «Thử lại» (trước: «Đang tải…» mãi) -->
+      <sc-if value="{{ loadErr }}" hint-placeholder-val="{{ false }}">
+        <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.EmptyState" data-id="ti-load-error" role="alert" size="small" icon="{{ loadErrIcon }}" title="Chưa tải được bảng giá" description="Kiểm tra kết nối mạng rồi thử lại." actions="{{ loadRetry }}" hint-size="100%,220px"></x-import>
+      </sc-if>
 
       <!-- ===== Bước 1 · Máy cũ (REQ-002, REQ-012) — Snowflake SF-01 · Chọn model máy cũ (project/docs/handoff/SF-01-chon-model-may-cu.md) ===== -->
       <sc-if value="{{ s1 }}" hint-placeholder-val="{{ true }}">
@@ -167,6 +171,10 @@
             </button>
           </sc-for>
         </div>
+        <!-- 2026-12-12 (audit FT-01 R3 · E2, PRD REQ-012 AC2): máy có trong danh mục nhưng chưa có bậc / giá → không hiện số, mời để lại thông tin (trước: danh sách trống, khách kẹt) -->
+        <sc-if value="{{ noTierPrice }}" hint-placeholder-val="{{ false }}">
+          <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.EmptyState" data-id="ti-tier-empty" size="small" icon="{{ nfIcon }}" title="Chưa có giá cho máy này" description="Để lại thông tin, nhân viên sẽ định giá giúp bạn." hint-size="100%,200px"></x-import>
+        </sc-if>
         <!-- QC 2026-12-11 (đợt 6 #5 #10): bỏ ghi chú «Áp dụng pin từ 90%…» (ti-battery-note) -->
       </sc-if>
 
@@ -380,7 +388,7 @@ class Component extends DCLogic {
   // Esc · khoá cuộn trang nền · hiệu ứng mở / đóng: BottomSheet dùng chung (dmx-sheet.js) lo
   // QC 2026-12-11 (đợt 14 #8): thanh cuộn overlay — thumb mảnh nổi trên nội dung, hiện khi cuộn rồi mờ dần
   componentDidUpdate() { this.attachBar(); }
-  componentWillUnmount() { this._barOff && this._barOff(); }
+  componentWillUnmount() { this._barOff && this._barOff(); clearTimeout(this._loadT); }
   attachBar() {
     const b = document.querySelector('[data-id="ti-sheet-body"]'), d = b && b.closest('[role="dialog"]');
     if (!b || !d || this._barEl === b) return; this._barOff && this._barOff(); this._barEl = b;
@@ -396,7 +404,16 @@ class Component extends DCLogic {
     b.addEventListener('scroll', onScroll, { passive: true }); ro.observe(b); b.firstElementChild && ro.observe(b.firstElementChild); draw(false);
     this._barOff = () => { b.removeEventListener('scroll', onScroll); ro.disconnect(); clearTimeout(hide); t.remove(); this._barEl = null; };
   }
-  componentDidMount() { import(new URL('./trade-in-data.js', location.href).href).then((T) => this.setState({ T })).catch((e) => console.error('trade-in-data', e)); }
+  componentDidMount() { this.loadData(); }
+  // 2026-12-12 (audit FT-01 §7 E1): quá 10 giây hoặc nạp lỗi → loadErr, «Thử lại» nạp lại (thêm ?r=n: trình duyệt nhớ lần import lỗi theo URL). Bảng về muộn sau khi báo lỗi vẫn nhận
+  loadData() {
+    const n = (this._tries = (this._tries || 0) + 1), u = new URL('./trade-in-data.js', location.href);
+    if (n > 1) u.searchParams.set('r', String(n));
+    clearTimeout(this._loadT); this.setState({ loadErr: false });
+    this._loadT = setTimeout(() => { if (!this.state.T) this.setState({ loadErr: true }); }, 10000);
+    import(u.href).then((T) => { clearTimeout(this._loadT); this.setState({ T, loadErr: false }); })
+      .catch((e) => { clearTimeout(this._loadT); console.warn('trade-in-data', e); if (!this.state.T) this.setState({ loadErr: true }); });
+  }
   close = () => { const t = this.props.ti; t && t.onClose && t.onClose(); };
   // QC 2026-12-11 (đợt 13 #5): nút «Xong» — trượt popup / sheet xuống, GIỮ nguyên khổ, rồi mới gỡ.
   // Trước: gỡ ngay → lớp đóng dùng chung (dmx-sheet.js) dựng bản sao nằm ngoài [data-id="ti-sheet"], mất luật popup 480×640 → bung full màn rồi mới trượt (nhìn như zoom out)
@@ -427,7 +444,7 @@ class Component extends DCLogic {
     // QC 2026-12-11 (đợt 7 #14): 4 chấm — bỏ bước Thông tin (form nằm trong Kết quả). Step nội bộ 4 = màn form của nhánh không tìm thấy máy → hiện ở chấm 3
     const dotAt = st.step <= 3 ? st.step : st.step === 4 ? 3 : 4;
     const LABELS = ['Máy cũ', 'Tình trạng', st.unpriced ? 'Thông tin' : 'Kết quả', 'Xong'];
-    const steps = LABELS.map((label, i) => { const n = i + 1, skipped = st.unpriced && n === 2, done = !skipped && (n < dotAt || st.step === 5), cur = n === dotAt && !done;
+    const steps = LABELS.map((label, i) => { const n = i + 1, skipped = st.unpriced && n === 2 && !(st.model && st.cap) /* R3: đi qua Tình trạng thì không tính là bỏ qua */, done = !skipped && (n < dotAt || st.step === 5), cur = n === dotAt && !done;
       const dot = done ? 'background:var(--color-background-accent-solid-default);color:var(--color-content-on-accent-default)'
         : cur ? 'background:var(--color-background-accent-subtle-default);color:var(--color-content-accent-base);box-shadow:inset 0 0 0 2px var(--color-border-accent-solid-default)'
         : 'background:var(--color-background-neutral-pale-default);color:var(--color-content-neutral-light);box-shadow:inset 0 0 0 1px var(--color-border-neutral-subtle-default)';
@@ -444,7 +461,8 @@ class Component extends DCLogic {
       stepTitle: STEP_TITLES[st.step - 1] || '', hasStepTitle: !!STEP_TITLES[st.step - 1],
       msgStyle: { alignItems: 'flex-start', lineHeight: '18px' },
       infoIcon: icon('IconInfoCircleLine', 16), warnIcon: icon('IconAlertTriangleLine', 16), errIcon: icon('IconAlertCircleLine', 16), checkIcon: icon('IconCheckLine', 16, 'var(--zen-positive)') };
-    if (!T) return { ...base, loading: true, s1: false, s2: false, s3: false, s4: false, s5: false, hasForm: false, actions: null };
+    if (!T) return { ...base, loading: !st.loadErr, loadErr: !!st.loadErr, s1: false, s2: false, s3: false, s4: false, s5: false, hasForm: false, actions: null,
+      loadErrIcon: h(NS.Icon, { name: 'IconWifiLine', size: 24 }), loadRetry: h(NS.Button, { 'data-id': 'ti-load-retry', level: 'flat', size: 'small', onClick: () => this.loadData() }, 'Thử lại') };
 
     const model = st.model ? T.MODELS.find((m) => m.id === st.model) : null, cap = model && st.cap ? model.caps.find((c) => c.cap === st.cap) : null;
     const tier = T.TIERS.find((t) => t.id === st.tier) || null; // QC 2026-12-11 (đợt 10 #4): chưa chọn = null, bước 2 khoá nút Tiếp tục
@@ -511,16 +529,17 @@ class Component extends DCLogic {
 
     // Đáy sheet — nút DS chia đều 1 hàng (BottomSheet dùng chung), 1 nút thì full ngang
     const s = st.step;
-    const nextDisabled = (s === 1 && !(model && cap) && !(notFound && !notAccepted)) || (s === 2 && !tier);
-    const nextLabel = s === 1 && notFound && !notAccepted ? 'Để lại thông tin' : s === 3 || s === 4 ? 'Gửi thông tin' : s === 5 ? 'Xong' : 'Tiếp tục';
+    const noTierPrice = !!(model && cap) && !T.TIERS.length; // R3 (2026-12-12): tổ hợp chưa có bậc / giá
+    const nextDisabled = (s === 1 && !(model && cap) && !(notFound && !notAccepted)) || (s === 2 && !tier && !noTierPrice);
+    const nextLabel = (s === 1 && notFound && !notAccepted) || (s === 2 && noTierPrice) ? 'Để lại thông tin' : s === 3 || s === 4 ? 'Gửi thông tin' : s === 5 ? 'Xong' : 'Tiếp tục';
     const next = () => {
       if (s === 1) { if (notFound && !notAccepted) return this.go(4, { unpriced: true }); if (model && cap) return this.go(2, { unpriced: false }); return; }
-      if (s === 2) { if (!tier) return; return this.go(3); }
+      if (s === 2) { if (noTierPrice) return this.go(4, { unpriced: true, tier: null }); if (!tier) return; return this.go(3); }
       if (s === 3 || s === 4) { // QC 2026-12-11 (đợt 7 #14): bước Kết quả gửi luôn (trước: sang bước Thông tin)
         if (s === 3) this.setState({ store: storeSel ? storeSel.id : null }); if (nameErr || phoneErr || !st.agree) return this.setState({ tried: true }); return this.go(5, { code: T.requestCode() }); }
       if (s === 5) return this.finish(); // QC 2026-12-11 (đợt 13 #5): trượt xuống giữ khổ (trước: close() gỡ ngay)
     };
-    const back = () => { if (s === 4 && st.unpriced) return this.go(1, { tried: false }); if (s > 1) this.go(s - 1, { tried: false }); };
+    const back = () => { if (s === 4 && st.unpriced) return this.go(model && cap ? 2 : 1, { tried: false }); /* R3: về Tình trạng nếu đã chọn máy */ if (s > 1) this.go(s - 1, { tried: false }); };
     const btn = (id, level, label, onClick, disabled) => h(NS.Button, { key: id, 'data-id': id, level, size: 'medium', fullWidth: true, disabled: !!disabled, onClick }, label);
     const btns = [s > 1 && s < 5 ? btn('ti-back', 'secondary', 'Quay lại', back) : null, btn('ti-next', 'primary', nextLabel, next, nextDisabled)].filter(Boolean);
     // QC 2026-12-11 (đợt 3 #1): bước 4 — «Khách bù dự kiến» nằm chung cụm nút dính đáy, trên hàng nút
@@ -539,12 +558,12 @@ class Component extends DCLogic {
     return { ...base, loading: false,
       s1: s === 1, s2: s === 2, s3: s === 3, s4: s === 4, s5: s === 5, hasForm: s === 3 || s === 4, showStores: false, actions,
       q: st.q, setQ: (e) => setQuery(e.target.value), searchIcon: icon('IconSearchMdLine', 20, 'var(--zen-fg-light)'), searchClear,
-      showModels: !notFound, modelsTitle: q ? 'Kết quả cho “' + q + '”' : 'Model phổ biến', models,
+      noTierPrice, showModels: !notFound, modelsTitle: q ? 'Kết quả cho “' + q + '”' : 'Model phổ biến', models,
       notFound, nfIcon: h(NS.Icon, { name: 'IconSearchMdLine', size: 24 }), nfTitle: notAccepted ? 'Chưa nhận thu laptop / máy tính' : 'Chưa có kết quả cho “' + q + '”',
       nfDesc: notAccepted ? 'Thu cũ đổi mới hiện chỉ nhận điện thoại và máy tính bảng.' : 'Không tìm thấy máy? Để lại thông tin, nhân viên sẽ định giá giúp bạn.',
       nfAction: h(NS.Button, { 'data-id': 'ti-not-found-retry', level: 'flat', size: 'small', onClick: clearQ }, 'Tìm lại bằng tên model khác'),
       caps, oldImg: model ? model.img : '', oldHasImg: okImg(model && model.img), oldNoImg: !okImg(model && model.img), oldImgErr: imgErr(model && model.img),
-      sumOldName: st.unpriced ? (q || 'Máy cũ') : oldName, sumOldSub: st.unpriced ? 'Chờ định giá' : tier ? tier.name : '', hasPick1: !!(model && cap) && !notFound, oldName,
+      sumOldName: st.unpriced ? (model && cap ? oldName : q || 'Máy cũ') : oldName, sumOldSub: st.unpriced ? 'Chờ định giá' : tier ? tier.name : '', hasPick1: !!(model && cap) && !notFound, oldName,
       goStep1: () => this.go(1), changeIcon: icon('IconRefreshCw01Line', 20, 'var(--zen-fg-link)'), goStores: () => this.go(3),
       sq: st.sq, setSq: (e) => this.setState({ sq: e.target.value, store: null }),
       sqClear: st.sq ? h('button', { type: 'button', 'data-id': 'ti-store-search-clear', 'aria-label': 'Xoá từ khoá địa điểm', onClick: () => this.setState({ sq: '' }),

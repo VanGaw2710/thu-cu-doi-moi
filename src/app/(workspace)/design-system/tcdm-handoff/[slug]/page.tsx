@@ -23,7 +23,7 @@ type Params = { slug: string };
 const title = (e: HandoffDoc) => (e.code ? `${e.code} · ${e.name}` : e.name);
 const href = (slug: string) => `/design-system/${HANDOFF_LIB}/${slug}`;
 
-/** Mục lục: Bắt đầu (Danh mục) · Snowflake (SF-nn) — cùng DsNavPanel với ZEN */
+/** Mục lục: Bắt đầu (Danh mục) · Feature (FT-nn, 2026-12-12) · Snowflake (SF-nn) — cùng DsNavPanel với ZEN */
 function handoffTiers(docs: HandoffDoc[]): DsNavTier[] {
   const item = (e: HandoffDoc) => ({
     id: e.slug,
@@ -33,6 +33,7 @@ function handoffTiers(docs: HandoffDoc[]): DsNavTier[] {
   });
   return [
     { id: 'start', title: 'Bắt đầu', sections: [{ id: 'start-list', items: docs.filter((d) => d.kind === 'catalog').map(item) }] },
+    { id: 'feature', title: 'Feature', sections: [{ id: 'feature-trade-in', title: 'Thu cũ đổi mới', items: docs.filter((d) => d.kind === 'feature').map(item) }] },
     { id: 'snowflake', title: 'Snowflake', sections: [{ id: 'snowflake-trade-in', title: 'Popup định giá thu cũ', items: docs.filter((d) => d.kind === 'snowflake').map(item) }] },
   ];
 }
@@ -62,6 +63,8 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
   const library = libraries.find((l) => l.id === HANDOFF_LIB);
   const d = 'design-system-doc';
   const sf = docs.filter((x) => x.kind === 'snowflake');
+  const ft = docs.filter((x) => x.kind === 'feature');
+  const KIND = { catalog: 'Bắt đầu', feature: 'Feature', snowflake: 'Snowflake' } as const;
   const toc = e.sections.map((s) => ({ id: s.id, title: s.title }));
   /* QC 2026-12-12: chữ tối thiểu ở trang hand-off = 14px (text-body-base) — 12px chỉ cho caption */
   const chip = 'rounded-full border border-border-neutral-subtle px-2.5 py-0.5 text-content-neutral-base';
@@ -75,7 +78,7 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
         meta={project.name}
         actions={<LibrarySwitch dataId="design-system-library" libraries={libraries} active={HANDOFF_LIB} hrefs={await libraryEntryHrefs(libraries)} />}
         toolbar={<DsModeSwitch dataId="design-system-mode" libraryHref={`/design-system/${HANDOFF_LIB}`} />}
-        footer={<PanelStats dataId="design-system-panel-stats" items={[`${sf.length} Snowflake`, `${sf.reduce((n, x) => n + x.meta.blockers.length, 0)} điểm chặn`]} />}
+        footer={<PanelStats dataId="design-system-panel-stats" items={[`${ft.length} Feature`, `${sf.length} Snowflake`, `${[...ft, ...sf].reduce((n, x) => n + x.meta.blockers.length, 0)} điểm chặn`]} />}
       >
         <DsNavPanel tiers={handoffTiers(docs)} placeholder="Tìm khối, mục spec…" />
       </SidePanel>
@@ -85,7 +88,7 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
             <nav aria-label="Breadcrumb" data-id={`${d}-breadcrumb`} className="mb-3 flex items-center gap-1 text-body-base text-content-neutral-light">
               <span>{library?.label ?? 'TCDM Hand-off'}</span>
               <Icon glyph={IconChevronRightLineSmall} size={16} />
-              <span>{e.kind === 'catalog' ? 'Bắt đầu' : 'Snowflake'}</span>
+              <span>{KIND[e.kind]}</span>
               <Icon glyph={IconChevronRightLineSmall} size={16} />
               <span className="text-content-neutral-strongest">{title(e)}</span>
             </nav>
@@ -93,12 +96,14 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
             <header data-id={`${d}-header`} className="mb-8">
               <h2 data-id={`${d}-title`} className="text-heading-1 font-semibold text-content-neutral-strongest">{title(e)}</h2>
               {e.description && <p className="mt-2 text-body-extra text-content-neutral-base">{e.description}</p>}
-              {e.kind === 'snowflake' && (
+              {e.kind !== 'catalog' && (
                 <div data-id={`${d}-meta`} className="mt-4 flex flex-wrap gap-2 text-body-base">
                   <span className="rounded-full bg-bg-neutral-subtle px-2.5 py-0.5 font-medium">{e.meta.version}</span>
                   {e.meta.status && <span className={chip}>Tiến độ: {e.meta.status}</span>}
+                  {e.meta.release && <span className={chip}>Đợt: {e.meta.release}</span>}
                   {e.meta.scope && <span className={chip}>Phạm vi: {e.meta.scope}</span>}
                   {e.meta.owner && <span className={chip}>Owner: {e.meta.owner}</span>}
+                  {e.meta.approver && <span className={chip}>Người duyệt: {e.meta.approver}</span>}
                   {e.meta.updated && <span className={chip}>Cập nhật: {e.meta.updated}</span>}
                 </div>
               )}
@@ -125,9 +130,9 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
                         <SfPreview dir={`/proto/handoff/${e.slug}`} dataId={`${d}-preview`} />
                       </div>
                     )}
-                    {/* QC 2026-12-12 #3: mục Bản xem thử chỉ còn preview — ẩn đoạn mô tả bên dưới */}
-                    {!s.preview && (
-                      <div className="zen-prose max-w-none p-6 text-body-base sm:p-8 [&_table]:table [&_table]:w-full [&_th]:min-w-56 [&_th:first-child]:min-w-12 [&_td]:text-body-base [&_th]:text-body-base [&_code]:text-body-base [&_td_img]:my-0 [&_td_img]:max-h-14 [&_td_img]:w-auto [&_td_img]:max-w-48 [&_td_img]:rounded-lg [&_td_img]:border [&_td_img]:border-border-container-subtle" dangerouslySetInnerHTML={{ __html: s.html }} />
+                    {/* QC 2026-12-12 #3: mục Bản xem thử (Snowflake) chỉ còn preview — ẩn đoạn mô tả. Feature giữ mô tả dưới bản chạy (giả lập, kịch bản) */}
+                    {(!s.preview || e.kind === 'feature') && (
+                      <div className={`zen-prose max-w-none p-6 text-body-base sm:p-8 ${s.preview ? 'border-t border-border-container-subtle' : ''} [&_table]:table [&_table]:w-full [&_th]:min-w-56 [&_th:first-child]:min-w-12 [&_td]:text-body-base [&_th]:text-body-base [&_code]:text-body-base [&_td_img]:my-0 [&_td_img]:max-h-14 [&_td_img]:w-auto [&_td_img]:max-w-48 [&_td_img]:rounded-lg [&_td_img]:border [&_td_img]:border-border-container-subtle`} dangerouslySetInnerHTML={{ __html: s.html }} />
                     )}
                   </div>
                 </section>
