@@ -107,7 +107,7 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
                   {e.meta.blockers.join(' · ')}
                 </InlineMessage>
               )}
-              {e.introHtml && <div data-id={`${d}-intro`} className="zen-prose mt-6 max-w-none text-body-base [&_table]:table [&_table]:w-full [&_td]:text-body-base [&_th]:text-body-base [&_code]:text-body-base" dangerouslySetInnerHTML={{ __html: e.introHtml }} />}
+              {e.introHtml && <div data-id={`${d}-intro`} className="zen-prose mt-6 max-w-none [&_.handoff-table]:mx-0 [&_.handoff-table]:px-0 text-body-base [&_table]:table [&_table]:w-full [&_th]:min-w-56 [&_th:first-child]:min-w-12 [&_td]:text-body-base [&_th]:text-body-base [&_code]:text-body-base" dangerouslySetInnerHTML={{ __html: e.introHtml }} />}
             </header>
 
             <div className="flex flex-col gap-12">
@@ -127,7 +127,7 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
                     )}
                     {/* QC 2026-12-12 #3: mục Bản xem thử chỉ còn preview — ẩn đoạn mô tả bên dưới */}
                     {!s.preview && (
-                      <div className="zen-prose max-w-none p-6 text-body-base sm:p-8 [&_table]:table [&_table]:w-full [&_td]:text-body-base [&_th]:text-body-base [&_code]:text-body-base [&_td_img]:my-0 [&_td_img]:max-h-14 [&_td_img]:w-auto [&_td_img]:max-w-48 [&_td_img]:rounded-lg [&_td_img]:border [&_td_img]:border-border-container-subtle" dangerouslySetInnerHTML={{ __html: s.html }} />
+                      <div className="zen-prose max-w-none p-6 text-body-base sm:p-8 [&_table]:table [&_table]:w-full [&_th]:min-w-56 [&_th:first-child]:min-w-12 [&_td]:text-body-base [&_th]:text-body-base [&_code]:text-body-base [&_td_img]:my-0 [&_td_img]:max-h-14 [&_td_img]:w-auto [&_td_img]:max-w-48 [&_td_img]:rounded-lg [&_td_img]:border [&_td_img]:border-border-container-subtle" dangerouslySetInnerHTML={{ __html: s.html }} />
                     )}
                   </div>
                 </section>

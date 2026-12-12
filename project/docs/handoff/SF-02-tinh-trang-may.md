@@ -1,7 +1,7 @@
 ---
 code: SF-02
 name: "Chọn tình trạng máy kèm giá thu"
-version: v1.1
+version: v1.2
 running: "Prototype DMXTradeIn @ 7b9dee5 + sửa code 2026-12-11 (chưa commit) — chưa có production"
 status: Nháp
 scope: Cục bộ
@@ -9,8 +9,8 @@ owner: "[CẦN ĐIỀN]"
 platform: "Web mobile (sheet đáy < 1024) · Web desktop (popup ≥ 1024)"
 preview: "/design-system/tcdm-handoff/sf-02-tinh-trang-may#muc-2"
 source: "project/demos/dmx/DMXTradeIn.dc.html — bước 2 (data-id ti-old-card · ti-tier-list · ti-foot-old)"
-updated: 2026-12-11
-blockers: ["CS: hiển thị 1 giá cao nhất trái PRD REQ-005 (khoảng giá) — chờ PRD Q2"]
+updated: 2026-12-12
+blockers: []
 ---
 
 # SF-02 · Chọn tình trạng máy kèm giá thu · v1.0
@@ -22,7 +22,7 @@ blockers: ["CS: hiển thị 1 giá cao nhất trái PRD REQ-005 (khoảng giá)
 
 | Tiến độ | Phạm vi | Bản đặc tả | Bản đang chạy | Owner | Điểm chặn |
 |---|---|---|---|---|---|
-| Nháp | Cục bộ | v1.1 | Prototype @ 7b9dee5 + sửa code 2026-12-11 (chưa commit) | [CẦN ĐIỀN] | 1 (PRD Q2) |
+| Nháp | Cục bộ | v1.2 | Prototype @ 7b9dee5 + sửa code 2026-12-11 (chưa commit) | [CẦN ĐIỀN] | 0 (PRD Q2 đã chốt 2026-12-12) |
 
 <!-- S1 -->
 ## 1. Phạm vi và lý do tồn tại
@@ -183,16 +183,17 @@ Máy cũ chung: iPhone 15 128GB (base DỰNG 8.570.000đ).
 | v1.0 | 2026-12-11 | Tạo trang từ code prototype | [CẦN CHỐT] | — |
 | v1.0 (bổ sung) | 2026-12-11 | Sửa theo audit `.handoff-audit/snowflake-SF-02-2026-12-11.md`: link màn thật, bản Core / DS ĐMX, đánh số, bộ dữ liệu lỗi S-AC8–12, chạy S-AC3/4/7 | [CẦN CHỐT] | — |
 | v1.1 | 2026-12-11 | Sửa code `DMXTradeIn.dc.html` theo audit (+ chặn PDP thiếu giá ở `DMXPDP.dc.html`) — chạy lại ca liên quan, cập nhật §3–§10 | [CẦN CHỐT] | — |
+| v1.2 | 2026-12-12 | PO chốt PRD Q2: hiện 1 giá thu tối đa (khớp UI hiện tại) — gỡ điểm chặn, PRD lên v0.2 | PO (QC 2026-12-12) | — |
 
-- **Nguồn quy tắc:** PRD v0.1 REQ-003, REQ-005 + QC đợt 2–17 (2026-12-11).
-- **Khác biệt còn mở:** 1 giá thay vì khoảng (Q2); bỏ câu «giá tham khảo»; bậc rỗng không thông báo. Đã sửa code 2026-12-11: `aria-live` giá đáy, ảnh máy cũ lỗi → ô xám.
+- **Nguồn quy tắc:** PRD v0.2 REQ-003, REQ-005 + QC đợt 2–17 (2026-12-11).
+- **Khác biệt còn mở:** bỏ câu «giá tham khảo»; bậc rỗng không thông báo. Đã sửa code 2026-12-11: `aria-live` giá đáy, ảnh máy cũ lỗi → ô xám.
 - **Mã trong code:** comment `Snowflake SF-02` ở đầu khối bước 2 trong `DMXTradeIn.dc.html` (2026-12-11).
-- **Xem lại khi:** chốt PRD Q1 (nguồn khoảng giá), Q2, Q3 (số bậc).
+- **Xem lại khi:** chốt PRD Q1 (nguồn khoảng giá), Q3 (số bậc).
 
 ## 10. Quyết định và câu hỏi mở
 | Câu hỏi | Ảnh hưởng tới triển khai | Ai trả lời | Hạn | Trạng thái |
 |---|---|---|---|---|
-| Hiện khoảng giá (REQ-005) hay 1 giá cao nhất (QC đợt 7 #5)? = PRD Q2 | Cột giá, giá đáy, cách tính SF-03 | Kinh doanh | [CẦN ĐIỀN] | Chờ quyết định |
+| Hiện khoảng giá (REQ-005) hay 1 giá cao nhất (QC đợt 7 #5)? = PRD Q2 | Cột giá, giá đáy, cách tính SF-03 | PO | 2026-12-12 | **Đã chốt** (PO, QC 2026-12-12): 1 giá tối đa — PRD v0.2 REQ-005 đã sửa theo |
 | Câu «giá tham khảo, chốt khi kiểm máy tại siêu thị» (REQ-005 AC3) đã bỏ khỏi bước này — đặt lại ở đâu? | Thiếu cảnh báo pháp lý / kỳ vọng giá | PO | [CẦN ĐIỀN] | Chờ quyết định |
 | Đổi máy cũ có xoá bậc đã chọn? | Khách quên chọn lại bậc cho máy mới | PO | [CẦN ĐIỀN] | Chờ quyết định |
 | Bậc có giá 0đ (máy quá cũ) có cho chọn? | Luồng thu 0đ | Tận Tâm | [CẦN ĐIỀN] | Chờ quyết định |

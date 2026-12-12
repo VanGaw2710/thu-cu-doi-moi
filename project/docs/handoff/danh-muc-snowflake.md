@@ -8,8 +8,8 @@
 | Mã và tên | Màn hình đang dùng | Phạm vi | Tiến độ | Owner | Xem lại khi | Link |
 |---|---|---|---|---|---|---|
 | SF-01 · Chọn model máy cũ | PDP › popup Định giá thu cũ › bước 1 | Cục bộ | Nháp | [CẦN ĐIỀN] | Có API danh mục thật · trang thu cũ độc lập (REQ-012) | [Spec](SF-01-chon-model-may-cu.md) · [Preview](/design-system/tcdm-handoff/sf-01-chon-model-may-cu#muc-2) |
-| SF-02 · Chọn tình trạng máy kèm giá thu | PDP › popup Định giá thu cũ › bước 2 | Cục bộ | Nháp | [CẦN ĐIỀN] | Chốt PRD Q2 · Q3 | [Spec](SF-02-tinh-trang-may.md) · [Preview](/design-system/tcdm-handoff/sf-02-tinh-trang-may#muc-2) |
-| SF-03 · Khối tạm tính lên đời | PDP › popup Định giá thu cũ › bước 3 | Cục bộ | Nháp | [CẦN ĐIỀN] | Chốt PRD Q2 · Q5 · Q6 | [Spec](SF-03-tam-tinh-len-doi.md) · [Preview](/design-system/tcdm-handoff/sf-03-tam-tinh-len-doi#muc-2) |
+| SF-02 · Chọn tình trạng máy kèm giá thu | PDP › popup Định giá thu cũ › bước 2 | Cục bộ | Nháp | [CẦN ĐIỀN] | Chốt PRD Q3 | [Spec](SF-02-tinh-trang-may.md) · [Preview](/design-system/tcdm-handoff/sf-02-tinh-trang-may#muc-2) |
+| SF-03 · Khối tạm tính lên đời | PDP › popup Định giá thu cũ › bước 3 | Cục bộ | Nháp | [CẦN ĐIỀN] | Chốt PRD Q5 · Q6 | [Spec](SF-03-tam-tinh-len-doi.md) · [Preview](/design-system/tcdm-handoff/sf-03-tam-tinh-len-doi#muc-2) |
 
 ## Theo tính năng
 

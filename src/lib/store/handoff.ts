@@ -39,7 +39,11 @@ function rewriteLinks(md: string) {
   return md.replace(/\]\((SF-\d+[\w-]*\.md|danh-muc-snowflake\.md)(#[\w-]+)?\)/g, (_, f: string, hash = '') => `](/design-system/${HANDOFF_LIB}/${slugOf(f)}${hash})`);
 }
 
-const render = (md: string) => marked.parse(rewriteLinks(md), { async: false }) as string;
+/** QC 2026-12-12: bảng không bó trong khung chữ — mỗi bảng nằm trong vùng cuộn ngang tràn sát mép thẻ, cột tối thiểu 14rem
+ *  (class đặt ở đây để Tailwind quét được; trang đặt `[&_table]` còn lại) */
+const TABLE_WRAP = '<div class="handoff-table -mx-6 overflow-x-auto px-6 sm:-mx-8 sm:px-8">';
+const render = (md: string) =>
+  (marked.parse(rewriteLinks(md), { async: false }) as string).replace(/<table>/g, `${TABLE_WRAP}<table>`).replace(/<\/table>/g, '</table></div>');
 
 function sectionId(title: string, i: number) {
   const n = title.match(/^(\d+)\./)?.[1];

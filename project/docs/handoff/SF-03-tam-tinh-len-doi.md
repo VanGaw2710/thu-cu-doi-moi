@@ -1,7 +1,7 @@
 ---
 code: SF-03
 name: "Khối tạm tính lên đời"
-version: v1.1
+version: v1.2
 running: "Prototype DMXTradeIn @ 7b9dee5 + sửa code 2026-12-11 (chưa commit) — chưa có production"
 status: Nháp
 scope: Cục bộ
@@ -9,8 +9,8 @@ owner: "[CẦN ĐIỀN]"
 platform: "Web mobile (sheet đáy < 1024) · Web desktop (popup ≥ 1024)"
 preview: "/design-system/tcdm-handoff/sf-03-tam-tinh-len-doi#muc-2"
 source: "project/demos/dmx/DMXTradeIn.dc.html — bước 3 (data-id ti-new-card · ti-new-variants · ti-new-colors · ti-calc · ti-foot-topup)"
-updated: 2026-12-11
-blockers: ["CS: 1 giá «Dự kiến cần trả» trái PRD REQ-006 (khoảng bù)"]
+updated: 2026-12-12
+blockers: []
 ---
 
 # SF-03 · Khối tạm tính lên đời · v1.0
@@ -22,7 +22,7 @@ blockers: ["CS: 1 giá «Dự kiến cần trả» trái PRD REQ-006 (khoảng b
 
 | Tiến độ | Phạm vi | Bản đặc tả | Bản đang chạy | Owner | Điểm chặn |
 |---|---|---|---|---|---|
-| Nháp | Cục bộ | v1.1 | Prototype @ 7b9dee5 + sửa code 2026-12-11 (chưa commit) | [CẦN ĐIỀN] | 1 (PRD REQ-006) |
+| Nháp | Cục bộ | v1.2 | Prototype @ 7b9dee5 + sửa code 2026-12-11 (chưa commit) | [CẦN ĐIỀN] | 0 (PRD Q2 đã chốt 2026-12-12) |
 
 <!-- S1 -->
 ## 1. Phạm vi và lý do tồn tại
@@ -96,8 +96,8 @@ Mở preview `?case=S-AC1` → bấm **Đánh số cấu tạo**: số trên hì
 | `ti.colors[]` `{name, hex}` | mảng | PDP | Không | `[]` | ≤ 1 màu → ẩn nhóm màu | — | Minh hoạ |
 | `ti.ci` | số | PDP — màu đang chọn | Không | 0 | — | — | Minh hoạ |
 | `ti.subsidy` | số | Trợ giá theo máy mới (REQ-004) — PDP truyền mệnh giá chương trình | Không | 0 | ≥ 0 | `−2.000.000đ` | Minh hoạ (Q5: theo màu?) |
-| Giá thu máy cũ | số | SF-02: giá **cao nhất** của bậc đã chọn | Có | — | ≥ 0 | `−8.600.000đ` | Minh hoạ (Q2) |
-| **Dự kiến cần trả** | số tính | `max(0, giá mới − giá thu cao nhất − trợ giá)` | — | — | ≥ 0 | đỏ | Minh hoạ — PRD REQ-006 yêu cầu **khoảng** |
+| Giá thu máy cũ | số | SF-02: giá **cao nhất** của bậc đã chọn | Có | — | ≥ 0 | `−8.600.000đ` | **Đã chốt** (PO, Q2, 2026-12-12) |
+| **Dự kiến cần trả** | số tính | `max(0, giá mới − giá thu cao nhất − trợ giá)` | — | — | ≥ 0 | đỏ | **Đã chốt** (PO, Q2, 2026-12-12) — PRD v0.2 REQ-006: 1 số |
 
 **Khi dữ liệu bất thường**
 
@@ -194,16 +194,17 @@ Máy cũ chung: iPhone 15 128GB · Loại 1 → giá thu cao nhất 8.600.000đ 
 | v1.0 | 2026-12-11 | Tạo trang từ code prototype | [CẦN CHỐT] | — |
 | v1.0 (bổ sung) | 2026-12-11 | Sửa theo audit `.handoff-audit/snowflake-SF-03-2026-12-11.md`: link màn thật, bản Core, đánh số, `vi` ngoài khoảng, side effect xoá siêu thị, ca S-AC10–12 | [CẦN CHỐT] | — |
 | v1.1 | 2026-12-11 | Sửa code `DMXTradeIn.dc.html` theo audit (+ chặn PDP thiếu giá ở `DMXPDP.dc.html`) — chạy lại ca liên quan, cập nhật §3–§10 | [CẦN CHỐT] | — |
+| v1.2 | 2026-12-12 | PO chốt PRD Q2: 1 số «Dự kiến cần trả» (khớp UI hiện tại) — gỡ điểm chặn, PRD lên v0.2 | PO (QC 2026-12-12) | — |
 
-- **Nguồn quy tắc:** PRD v0.1 REQ-004, REQ-006, REQ-007, REQ-008 + QC đợt 2–19 (2026-12-11).
-- **Khác biệt còn mở:** 1 số cần trả (thấp nhất) thay khoảng bù; nhãn «Dự kiến cần trả» thay «Khách bù dự kiến» (QC đợt 14). Đã sửa code 2026-12-11: thiếu giá / `vi` sai, ảnh thiếu, `aria-live`.
+- **Nguồn quy tắc:** PRD v0.2 REQ-004, REQ-006, REQ-007, REQ-008 + QC đợt 2–19 (2026-12-11).
+- **Khác biệt còn mở:** nhãn «Dự kiến cần trả» thay «Khách bù dự kiến» (QC đợt 14). 1 số thay khoảng bù đã chốt (PRD v0.2 Q2). Đã sửa code 2026-12-11: thiếu giá / `vi` sai, ảnh thiếu, `aria-live`.
 - **Mã trong code:** comment `Snowflake SF-03` ở đầu khối bước 3 trong `DMXTradeIn.dc.html` (2026-12-11).
-- **Xem lại khi:** chốt PRD Q2, Q5, Q6; có API trợ giá thật.
+- **Xem lại khi:** chốt PRD Q5, Q6; có API trợ giá thật.
 
 ## 10. Quyết định và câu hỏi mở
 | Câu hỏi | Ảnh hưởng tới triển khai | Ai trả lời | Hạn | Trạng thái |
 |---|---|---|---|---|
-| REQ-006 yêu cầu khoảng bù (thấp – cao), UI hiện 1 số thấp nhất — giữ bên nào? (gắn Q2) | Công thức + nội dung 2 chỗ (bảng, đáy) | Kinh doanh + PO | [CẦN ĐIỀN] | Chờ quyết định |
+| REQ-006 yêu cầu khoảng bù (thấp – cao), UI hiện 1 số thấp nhất — giữ bên nào? (gắn Q2) | Công thức + nội dung 2 chỗ (bảng, đáy) | PO | 2026-12-12 | **Đã chốt** (PO, QC 2026-12-12): 1 số «Dự kiến cần trả» — PRD v0.2 REQ-006 đã sửa theo |
 | Giá thu + trợ giá > giá mới: phần dư xử lý sao? (Q6) | Dòng thêm «Bạn được hoàn …»? | Kinh doanh | [CẦN ĐIỀN] | Chờ quyết định |
 | Máy mới thiếu giá: đã chặn ở PDP + thông báo trong khối — có cho «Gửi thông tin» không? (S-AC7) | Khách gửi phiếu không có số | Dev + PO | [CẦN ĐIỀN] | Đã sửa code, chờ chốt |
 | Trợ giá 0đ: hiện «−0đ», «0đ» hay ẩn dòng? | Nội dung | PO + Designer | [CẦN ĐIỀN] | Chờ quyết định |

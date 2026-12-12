@@ -33,7 +33,7 @@ items:
     type: Note
     date: 2026-12-10
   - id: prd-thu-cu
-    title: PRD — Thu cũ đổi mới trên web (v0.1 Draft)
+    title: PRD — Thu cũ đổi mới trên web (v0.2 Draft)
     href: project/docs/prd-thu-cu-doi-moi.md
     type: PRD
     date: 2026-12-10

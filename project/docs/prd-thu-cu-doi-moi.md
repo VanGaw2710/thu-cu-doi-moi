@@ -2,8 +2,12 @@
 title: PRD — Thu cũ đổi mới trên web (định giá máy cũ, lên đời, chỉ thu cũ)
 status: THẬT
 type: PRD
-version: "0.1"
+version: "0.2"
 date: 2026-12-10
+changelog:
+  - version: v0.2
+    date: 2026-12-12
+    summary: Chốt Q2 — giá thu hiện 1 giá tối đa, tiền bù hiện 1 số Dự kiến cần trả (REQ-005, REQ-006, REQ-011, REQ-013)
 sources:
   - project/docs/hop-2026-10-14-tom-tat.md
   - project/docs/hop-2026-10-14-transcript.md
@@ -22,7 +26,7 @@ sources:
 Khách có máy cũ chưa tra được trên web là máy mình bán được bao nhiêu và lên đời phải bù bao nhiêu. Nguyên nhân là web dùng giá của đối tác cũ, tra chậm, thiếu máy và chưa có luồng "chỉ bán".
 
 **TRẠNG THÁI**
-**Draft**, phiên bản 0.1, ngày 2026-12-10. Nền tảng: web TGDĐ / ĐMX (desktop + mobile web).
+**Draft**, phiên bản 0.2, ngày 2026-12-12 (bản đầu 0.1 ngày 2026-12-10). Nền tảng: web TGDĐ / ĐMX (desktop + mobile web).
 Người chốt: TBD. Ngày chốt: TBD.
 → Đang là Draft nên **chưa dùng làm căn cứ triển khai**.
 
@@ -53,7 +57,6 @@ Biết web phải tính và trả về những gì cho 2 luồng lên đời và
 
 **Phần CHƯA quyết (tính đến 2026-12-10)**
 - Hệ thống khai giá ("New RB") có khai được **khoảng giá 10 mốc** không? Owner: Tận Tâm. Hạn: TBD.
-- Ở trang thu cũ, giá thu hiện **khoảng thật** hay **giá cao nhất**? PDP đã chốt dùng giá cao nhất. Owner: kinh doanh.
 - Có **báo cho siêu thị** khi khách gửi yêu cầu không? Owner: vận hành.
 - Có **đẩy yêu cầu sang CRM / ARB** không? Owner: anh Quân. Đang pending.
 - Bậc tình trạng: họp nói "5 loại, loại 1 cao nhất", còn Figma v3 vẽ "Như mới + Loại 1–4". Owner: Tận Tâm.
@@ -64,8 +67,8 @@ Biết web phải tính và trả về những gì cho 2 luồng lên đời và
 
 ## 0B. TL;DR
 
-Web thu cũ đổi mới chuyển sang **giá của mình** (đội Tận Tâm). Khách chọn máy cũ, dung lượng và tình trạng thì thấy **khoảng giá thu**.
-- Nếu lên đời: chọn máy mới để thấy trợ giá, **khoảng tiền bù** và siêu thị còn hàng.
+Web thu cũ đổi mới chuyển sang **giá của mình** (đội Tận Tâm). Khách chọn máy cũ, dung lượng và tình trạng thì thấy **giá thu tối đa** (1 giá).
+- Nếu lên đời: chọn máy mới để thấy trợ giá, **số tiền dự kiến cần trả** (1 số) và siêu thị còn hàng.
 - Nếu chỉ bán: dừng ở giá thu.
 
 Cuối luồng khách để lại SĐT, nhân viên Online gọi lại hẹn ra siêu thị kiểm máy. **Không tạo đơn online.** Phase 1 làm lên đời, phase 2 làm chỉ thu cũ.
@@ -112,8 +115,8 @@ Cuối luồng khách để lại SĐT, nhân viên Online gọi lại hẹn ra 
 - Hoàn thiện trong tháng 12/2026 để kịp mùa mua sắm đầu năm.
 
 ### 2.2 User Goals
-- Biết nhanh **máy cũ bán được khoảng bao nhiêu**, đúng với tình trạng máy.
-- Nếu lên đời: biết **phải bù khoảng bao nhiêu** cho máy mới cụ thể.
+- Biết nhanh **máy cũ bán được tối đa bao nhiêu**, đúng với tình trạng máy.
+- Nếu lên đời: biết **dự kiến phải trả thêm bao nhiêu** cho máy mới cụ thể.
 - Biết **siêu thị nào gần** còn máy mới để ra đúng chỗ.
 - Không bị hứa giá cao rồi bị ép giá khi kiểm máy.
 
@@ -148,9 +151,9 @@ Từ PDP: đọc 1 dòng text → "xem chi tiết" → về trang chung, chọn 
 
 ### 4.2 To-Be
 1. Khách vào **trang thu cũ**, hoặc bấm **định giá từ PDP** (máy mới đã chọn sẵn).
-2. Tìm máy cũ, chọn dung lượng và tình trạng → thấy **khoảng giá thu**.
+2. Tìm máy cũ, chọn dung lượng và tình trạng → thấy **giá thu tối đa**.
 3. Chọn nhu cầu:
-   - **Lên đời** → chọn máy mới (dung lượng, màu) → thấy trợ giá và **khoảng bù** → xem siêu thị còn hàng → để lại SĐT.
+   - **Lên đời** → chọn máy mới (dung lượng, màu) → thấy trợ giá và **dự kiến cần trả** → xem siêu thị còn hàng → để lại SĐT.
    - **Chỉ thu cũ** (phase 2) → thấy khoản nhận dự kiến → để lại SĐT.
 4. Online gọi lại, hẹn siêu thị → khách ra siêu thị kiểm máy, giá được chốt tại đây.
 
@@ -217,21 +220,21 @@ Từ PDP: đọc 1 dòng text → "xem chi tiết" → về trang chung, chọn 
 ### 5.2 Phase 1B — Luồng thu cũ lên đời
 
 **[MUST] REQ-005 — Định giá máy cũ**
-- Mô tả: khách chọn **model → dung lượng → bậc tình trạng** thì nhận **khoảng giá thu**.
+- Mô tả: khách chọn **model → dung lượng → bậc tình trạng** thì nhận **giá thu tối đa** (1 giá = mức cao nhất của bậc đã chọn).
 - AC:
-  - [ ] Khi đủ 3 lựa chọn → trả khoảng giá thu (thấp, cao) đúng REQ-001.
-  - [ ] Khi đổi bất kỳ lựa chọn nào → khoảng giá và mọi số phía sau (bù, trợ giá) tính lại.
+  - [ ] Khi đủ 3 lựa chọn → trả 1 giá thu tối đa = mức cao nhất của khoảng giá đúng REQ-001.
+  - [ ] Khi đổi bất kỳ lựa chọn nào → giá thu và mọi số phía sau (bù, trợ giá) tính lại.
   - [ ] Mọi giá kèm câu "giá tham khảo, chốt khi kiểm máy tại siêu thị".
   - [ ] Khách không cần đăng nhập.
 - Dependency: REQ-001, REQ-002, REQ-003.
-- Notes: hiện khoảng thật hay giá cao nhất ở trang thu cũ là câu **chưa chốt**. Mặc định theo kinh doanh là khoảng thật.
+- Notes: **Đã chốt 2026-12-12 (PO, Q2):** hiện 1 giá tối đa, không hiện khoảng — đồng bộ với PDP (đã dùng giá cao nhất). Dữ liệu nguồn vẫn là khoảng (REQ-001); web chỉ lấy mức cao nhất.
 
 **[MUST] REQ-006 — Tính tiền bù khi lên đời**
-- Mô tả: **tiền bù = giá máy mới − giá thu máy cũ − trợ giá**, kết quả là khoảng.
+- Mô tả: **dự kiến cần trả = giá máy mới − giá thu tối đa − trợ giá**, kết quả là **1 số** (đã chốt 2026-12-12, PO, Q2).
 - AC:
-  - [ ] Bù thấp nhất = giá mới − giá thu **cao nhất** − trợ giá. Bù cao nhất = giá mới − giá thu **thấp nhất** − trợ giá.
-    Ví dụ: 38.690.000đ − (18.000.000đ…20.000.000đ) − 2.000.000đ = 16.690.000đ – 18.690.000đ.
-  - [ ] Trả kèm đủ 4 thành phần: giá máy mới, khoảng giá thu, trợ giá, khoảng bù.
+  - [ ] Dự kiến cần trả = giá mới − giá thu **tối đa** (REQ-005) − trợ giá.
+    Ví dụ: 38.690.000đ − 20.000.000đ − 2.000.000đ = 16.690.000đ.
+  - [ ] Trả kèm đủ 4 thành phần: giá máy mới, giá thu tối đa, trợ giá, dự kiến cần trả.
   - [ ] Khi giá thu + trợ giá ≥ giá máy mới → tiền bù = 0đ. Cách xử lý phần dư: **TBD**.
   - [ ] Giá máy mới là giá bán hiện hành của đúng SKU (model + dung lượng + màu) khách chọn.
 - Dependency: REQ-004, REQ-005.
@@ -280,7 +283,7 @@ Từ PDP: đọc 1 dòng text → "xem chi tiết" → về trang chung, chọn 
 - AC:
   - [ ] SĐT bắt buộc. Họ tên không bắt buộc. Tỉnh/quận và siêu thị đã chọn đi kèm nếu có.
   - [ ] SĐT sai định dạng hoặc bỏ trống → không gửi được, báo lỗi đúng trường.
-  - [ ] Yêu cầu chứa đủ: máy cũ, dung lượng, bậc, khoảng giá thu, nhu cầu (lên đời / chỉ thu), máy mới, trợ giá, khoảng bù, siêu thị đã chọn, thời điểm gửi.
+  - [ ] Yêu cầu chứa đủ: máy cũ, dung lượng, bậc, giá thu tối đa, nhu cầu (lên đời / chỉ thu), máy mới, trợ giá, dự kiến cần trả, siêu thị đã chọn, thời điểm gửi.
   - [ ] Gửi thành công → trả **mã yêu cầu** cho khách.
   - [ ] Có câu đồng ý cho nhân viên liên hệ trước khi gửi (xem §7).
   - [ ] Không cần đăng nhập.
@@ -299,9 +302,9 @@ Từ PDP: đọc 1 dòng text → "xem chi tiết" → về trang chung, chọn 
 ### 5.3 Phase 2 — Luồng chỉ thu cũ
 
 **[MUST] REQ-013 — Chỉ bán máy cũ**
-- Mô tả: khách chọn "chỉ thu cũ" thì nhận **khoảng tiền nhận dự kiến** = khoảng giá thu, **không** có trợ giá và không chọn máy mới.
+- Mô tả: khách chọn "chỉ thu cũ" thì nhận **số tiền nhận dự kiến** = giá thu tối đa (1 giá), **không** có trợ giá và không chọn máy mới.
 - AC:
-  - [ ] Kết quả = đúng khoảng giá thu của REQ-005, trợ giá = 0đ.
+  - [ ] Kết quả = đúng giá thu tối đa của REQ-005, trợ giá = 0đ.
   - [ ] Không yêu cầu chọn máy mới, không tra tồn kho máy mới.
   - [ ] Đổi qua lại giữa "lên đời" và "chỉ thu cũ" thì giữ máy cũ đã chọn.
   - [ ] Yêu cầu gửi đi (REQ-011) ghi nhu cầu = chỉ thu cũ.
@@ -381,7 +384,7 @@ Truyền thông / quảng cáo: chỉ chạy sau khi phase 1 ổn định.
 | # | Câu hỏi | Owner | Hạn | Status |
 |---|---|---|---|---|
 | Q1 | "New RB" có khai được khoảng giá 10 mốc không, hay phải lấy giá ở nơi khác? | Tận Tâm | TBD | Open |
-| Q2 | Trang thu cũ hiện khoảng thật hay giá cao nhất? | Kinh doanh | TBD | Open |
+| Q2 | Trang thu cũ hiện khoảng thật hay giá cao nhất? | Kinh doanh | 2026-12-12 | **Closed** — PO chốt 1 giá tối đa + 1 số «Dự kiến cần trả» |
 | Q3 | Bậc tình trạng: "5 loại, loại 1 cao nhất" hay "Như mới + Loại 1–4"? | Tận Tâm | TBD | Open |
 | Q4 | "Bù chỉ từ" ở PDP tính trên máy cũ tham chiếu nào? | Kinh doanh | TBD | Open |
 | Q5 | Trợ giá theo model + dung lượng hay theo cả màu? Có thời hạn không? | Kinh doanh | TBD | Open |
@@ -396,7 +399,7 @@ Truyền thông / quảng cáo: chỉ chạy sau khi phase 1 ổn định.
 | Risk | Prob | Impact | Mitigation |
 |---|---|---|---|
 | Hệ thống khai giá không hỗ trợ khoảng giá | Med | High | Chốt Q1 sớm. Phương án dự phòng: Tận Tâm xuất file khoảng giá riêng |
-| Khách thấy giá web rồi bị thu thấp hơn tại siêu thị | Med | High | Dùng khoảng thật, luôn ghi "giá tham khảo", mô tả bậc rõ ràng |
+| Khách thấy giá web rồi bị thu thấp hơn tại siêu thị | Med | High | Ghi rõ là giá **tối đa**, luôn ghi "giá tham khảo, chốt khi kiểm máy", mô tả bậc rõ ràng |
 | Câu chữ tồn kho / "đặt lịch" bị hiểu là giữ hàng | Med | Med | Chuẩn hoá câu chữ theo REQ-010 |
 | Trễ mốc tháng 12 vì phụ thuộc dữ liệu Tận Tâm | Med | High | Làm REQ-001..003 trước, chốt nguồn dữ liệu đầu tiên |
 | Siêu thị không biết khách sắp đến | High | Med | REQ-014 (SHOULD) |
@@ -428,7 +431,7 @@ Truyền thông / quảng cáo: chỉ chạy sau khi phase 1 ổn định.
 
 | Phương án | Vì sao loại | Khi nào xem lại |
 |---|---|---|
-| Hiện 1 giá cao nhất ("thu đến…") ở mọi nơi | Hứa cao rồi thu thấp làm khách mất lòng tin. Kinh doanh chốt ghi đúng thực tế | Nếu khoảng giá quá rộng, không có nghĩa |
+| Hiện khoảng thật (thấp – cao) cho giá thu và tiền bù | PO chốt 2026-12-12 (Q2) dùng 1 giá tối đa + 1 số «Dự kiến cần trả», đồng bộ PDP. Bản 0.1 từng chọn khoảng thật | Nếu khách phản ánh bị thu thấp hơn giá web nhiều |
 | Tạo đơn online + phiếu giữ giá 24h | Máy cũ bắt buộc kiểm tại shop, giữ giá không khả thi | Khi có quy trình CRM / ARB (REQ-015) |
 | Đưa laptop vào hệ thống mới | Rủi ro BIOS / RAM bị chỉnh, chủ yếu thu xác giá thấp | Khi có quy trình kiểm laptop chuẩn |
 | Giữ hàng máy mới cho khách thu cũ | Chỉ giữ khi khách đặt mua online | — |
@@ -444,6 +447,7 @@ Giả định đang dùng:
 | Version | Ngày | Thay đổi | Author |
 |---|---|---|---|
 | 0.1 | 2026-12-10 | Bản nháp đầu từ họp 14/10 + Figma Demo | Claude (cho PO) |
+| 0.2 | 2026-12-12 | Chốt Q2: 1 giá thu tối đa, 1 số «Dự kiến cần trả» — sửa REQ-005, REQ-006, REQ-011, REQ-013, rủi ro, §10.3 | Claude (PO chốt qua ghi chú QC trang SF-02 · SF-03) |
 
 ---
 
@@ -461,7 +465,7 @@ Giả định đang dùng:
 ## 11. AI AGENT HANDOFF NOTE
 
 ```yaml
-prd_version: "0.1"
+prd_version: "0.2"
 status: "Draft"
 primary_audience: "BA / Dev / AI-Agent"
 
@@ -477,11 +481,11 @@ hard_constraints:
   - "Giá thu và bậc tình trạng chỉ đọc từ hệ thống Tận Tâm, không hardcode, không dùng giá đối tác"
   - "Không nhận laptop / máy tính"
   - "Luồng chỉ thu cũ không cộng trợ giá"
-  - "Tiền bù = giá máy mới − giá thu − trợ giá, trả dạng khoảng"
+  - "Dự kiến cần trả = giá máy mới − giá thu tối đa − trợ giá, trả 1 số (Q2 đã chốt 2026-12-12)"
+  - "Giá thu hiện 1 giá tối đa (mức cao nhất của bậc), không hiện khoảng"
   - "Số tiền viết dạng 2.600.000đ (chữ đ thường)"
 
 undecided_do_not_infer:
-  - "Khoảng thật hay giá cao nhất ở trang thu cũ (Q2)"
   - "Số bậc và tên bậc tình trạng (Q3)"
   - "Máy cũ tham chiếu cho 'bù chỉ từ' ở PDP (Q4)"
   - "Trợ giá theo màu hay không (Q5)"
