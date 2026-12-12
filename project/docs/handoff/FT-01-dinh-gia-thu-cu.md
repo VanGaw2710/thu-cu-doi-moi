@@ -10,7 +10,7 @@ platform: "Web mobile (sheet đáy < 1024) · Web desktop (popup ≥ 1024) · TG
 build: "/design-system/tcdm-handoff/ft-01-dinh-gia-thu-cu?case=F-AC1#muc-2"
 ticket: "[CẦN ĐIỀN]"
 flow: project/flows/01-pdp-thu-cu/flow.md
-running: "Prototype DMXTradeIn + DMXPDP @ 0c8206e + sửa code 2026-12-12 (E1, R3 — chưa commit) — chưa có production"
+running: "Prototype DMXTradeIn + DMXPDP @ 9ea6617 (E1, R3 đã commit) — chưa có production"
 preview: "/design-system/tcdm-handoff/ft-01-dinh-gia-thu-cu#muc-2"
 source: "project/demos/dmx/DMXTradeIn.dc.html (5 bước) · DMXPDP.dc.html:1803, 2060 (điểm vào) · trade-in-data.js (DỰNG)"
 updated: 2026-12-12

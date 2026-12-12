@@ -2,10 +2,10 @@
 code: SF-03
 name: "Khối tạm tính lên đời"
 version: v1.2
-running: "Prototype DMXTradeIn @ 7b9dee5 + sửa code 2026-12-11 (chưa commit) — chưa có production"
+running: "Prototype DMXTradeIn @ 93def20 (sửa code 2026-12-11 đã commit) — chưa có production"
 status: Nháp
 scope: Cục bộ
-owner: "[CẦN ĐIỀN]"
+owner: "Phúc PO"
 platform: "Web mobile (sheet đáy < 1024) · Web desktop (popup ≥ 1024)"
 preview: "/design-system/tcdm-handoff/sf-03-tam-tinh-len-doi#muc-2"
 source: "project/demos/dmx/DMXTradeIn.dc.html — bước 3 (data-id ti-new-card · ti-new-variants · ti-new-colors · ti-calc · ti-foot-topup)"
@@ -22,7 +22,7 @@ blockers: []
 
 | Tiến độ | Phạm vi | Bản đặc tả | Bản đang chạy | Owner | Điểm chặn |
 |---|---|---|---|---|---|
-| Nháp | Cục bộ | v1.2 | Prototype @ 7b9dee5 + sửa code 2026-12-11 (chưa commit) | [CẦN ĐIỀN] | 0 (PRD Q2 đã chốt 2026-12-12) |
+| Nháp | Cục bộ | v1.2 | Prototype @ 93def20 (sửa code 2026-12-11 đã commit) | Phúc PO | 0 (PRD Q2 đã chốt 2026-12-12) |
 
 <!-- S1 -->
 ## 1. Phạm vi và lý do tồn tại
@@ -56,7 +56,7 @@ blockers: []
 - Nhật ký sự kiện · khung co giãn 320–1440
 - **Đánh số cấu tạo:** nút trên thanh preview — vẽ số + khung nét đứt lên đúng vùng ở §3
 - Bộ dữ liệu lỗi (chưa tải, rỗng, ảnh lỗi…) nạp bằng `#data=<bộ>` ở trang chứa riêng → import map thay `trade-in-data.js` bằng `project/demos/handoff/_sf/data/<bộ>.js`, không sửa DMXTradeIn
-- **Giữ bản:** preview chạy bản HEAD của `DMXTradeIn.dc.html`; spec v1.1 = `7b9dee5` + sửa code 2026-12-11 (chưa commit). Code đổi sau commit đó → so lại spec trước khi tin preview
+- **Giữ bản:** preview chạy bản HEAD của `DMXTradeIn.dc.html`; spec v1.1 = `93def20` (gồm sửa code 2026-12-11). Code đổi sau commit đó → so lại spec trước khi tin preview
 
 ## 3. Cấu tạo
 Mở preview `?case=S-AC1` → bấm **Đánh số cấu tạo**: số trên hình khớp cột #.

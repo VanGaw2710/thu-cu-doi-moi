@@ -1,15 +1,16 @@
 # Danh mục bàn giao — Snowflake · Thu cũ đổi mới
 
 > Tạo 2026-12-11. Mỗi khối 1 mã ổn định `SF-nn` (không đổi, không dùng lại). Preview chạy ngay trong trang spec (mục 2) ở tab Design System › TCDM Hand-off.
+> Đọc trước: [Cấu trúc bàn giao](cau-truc.md) — mỗi tầng Token → DS → Snowflake → Template → Screen → Flow chứa gì, lấy instance từ đâu.
 > Snowflake = khối UI đặc thù của sản phẩm. Phần luồng (chuyển bước, gửi phiếu, siêu thị) thuộc trang Feature hand-off — FT-01 dựng 2026-12-12.
 
 ## Theo khối
 
 | Mã và tên | Màn hình đang dùng | Phạm vi | Tiến độ | Owner | Xem lại khi | Link |
 |---|---|---|---|---|---|---|
-| SF-01 · Chọn model máy cũ | PDP › popup Định giá thu cũ › bước 1 | Cục bộ | Nháp | [CẦN ĐIỀN] | Có API danh mục thật · trang thu cũ độc lập (REQ-012) | [Spec](SF-01-chon-model-may-cu.md) · [Preview](/design-system/tcdm-handoff/sf-01-chon-model-may-cu#muc-2) |
-| SF-02 · Chọn tình trạng máy kèm giá thu | PDP › popup Định giá thu cũ › bước 2 | Cục bộ | Nháp | [CẦN ĐIỀN] | Chốt PRD Q3 | [Spec](SF-02-tinh-trang-may.md) · [Preview](/design-system/tcdm-handoff/sf-02-tinh-trang-may#muc-2) |
-| SF-03 · Khối tạm tính lên đời | PDP › popup Định giá thu cũ › bước 3 | Cục bộ | Nháp | [CẦN ĐIỀN] | Chốt PRD Q5 · Q6 | [Spec](SF-03-tam-tinh-len-doi.md) · [Preview](/design-system/tcdm-handoff/sf-03-tam-tinh-len-doi#muc-2) |
+| SF-01 · Chọn model máy cũ | PDP › popup Định giá thu cũ › bước 1 | Cục bộ | Nháp | Phúc PO | Có API danh mục thật · trang thu cũ độc lập (REQ-012) | [Spec](SF-01-chon-model-may-cu.md) · [Preview](/design-system/tcdm-handoff/sf-01-chon-model-may-cu#muc-2) |
+| SF-02 · Chọn tình trạng máy kèm giá thu | PDP › popup Định giá thu cũ › bước 2 | Cục bộ | Nháp | Phúc PO | Chốt PRD Q3 | [Spec](SF-02-tinh-trang-may.md) · [Preview](/design-system/tcdm-handoff/sf-02-tinh-trang-may#muc-2) |
+| SF-03 · Khối tạm tính lên đời | PDP › popup Định giá thu cũ › bước 3 | Cục bộ | Nháp | Phúc PO | Chốt PRD Q5 · Q6 | [Spec](SF-03-tam-tinh-len-doi.md) · [Preview](/design-system/tcdm-handoff/sf-03-tam-tinh-len-doi#muc-2) |
 
 ## Theo tính năng
 

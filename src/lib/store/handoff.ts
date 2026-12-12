@@ -14,11 +14,14 @@ export const HANDOFF_LIB = 'tcdm-handoff';
 const DIR = path.join(PROJECT_DIR, 'docs', 'handoff');
 const CATALOG_FILE = 'danh-muc-snowflake.md';
 export const CATALOG_SLUG = 'danh-muc';
+/** Trang Cấu trúc (2026-12-12, BTVN DoD): 6 tầng Token → DS → Snowflake → Template → Screen → Flow — trang đầu của thư viện */
+const STRUCTURE_FILE = 'cau-truc.md';
+export const STRUCTURE_SLUG = 'cau-truc';
 
 export type HandoffSection = { id: string; title: string; html: string; preview: boolean };
 export type HandoffDoc = {
   slug: string;
-  kind: 'catalog' | 'snowflake' | 'feature';
+  kind: 'structure' | 'catalog' | 'snowflake' | 'feature';
   code: string;
   name: string;
   /** Câu kiểm tra / mô tả 1 dòng dưới tiêu đề */
@@ -32,11 +35,11 @@ export type HandoffDoc = {
 
 const str = (v: FrontmatterValue | undefined) => (typeof v === 'string' ? v : '');
 const list = (v: FrontmatterValue | undefined) => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : v ? [String(v)] : []);
-const slugOf = (file: string) => (file === CATALOG_FILE ? CATALOG_SLUG : file.replace(/\.md$/, '').toLowerCase());
+const slugOf = (file: string) => (file === CATALOG_FILE ? CATALOG_SLUG : file === STRUCTURE_FILE ? STRUCTURE_SLUG : file.replace(/\.md$/, '').toLowerCase());
 
 /** `SF-01-….md` (link tương đối giữa các spec) → route DS */
 function rewriteLinks(md: string) {
-  return md.replace(/\]\(((?:SF|FT)-\d+[\w-]*\.md|danh-muc-snowflake\.md)(#[\w-]+)?\)/g, (_, f: string, hash = '') => `](/design-system/${HANDOFF_LIB}/${slugOf(f)}${hash})`);
+  return md.replace(/\]\(((?:SF|FT)-\d+[\w-]*\.md|danh-muc-snowflake\.md|cau-truc\.md)(#[\w-]+)?\)/g, (_, f: string, hash = '') => `](/design-system/${HANDOFF_LIB}/${slugOf(f)}${hash})`);
 }
 
 /** QC 2026-12-12: bảng không bó trong khung chữ — mỗi bảng nằm trong vùng cuộn ngang tràn sát mép thẻ, cột tối thiểu 14rem
@@ -75,13 +78,14 @@ async function readDoc(file: string): Promise<HandoffDoc> {
   });
 
   const isCatalog = file === CATALOG_FILE;
+  const isStructure = file === STRUCTURE_FILE;
   const code = str(data.code);
   const name = str(data.name) || h1.replace(/^(?:SF|FT)-\d+\s*·\s*/, '').replace(/\s*·\s*v[\d.]+$/, '');
   return {
     slug: slugOf(file),
-    kind: isCatalog ? 'catalog' : file.startsWith('FT-') ? 'feature' : 'snowflake',
+    kind: isStructure ? 'structure' : isCatalog ? 'catalog' : file.startsWith('FT-') ? 'feature' : 'snowflake',
     code,
-    name: isCatalog ? 'Danh mục bàn giao' : name,
+    name: isCatalog ? 'Danh mục bàn giao' : isStructure ? 'Cấu trúc bàn giao' : name,
     description: description || (isCatalog ? 'Mỗi khối 1 mã SF-nn, mỗi tính năng 1 mã FT-nn. Tra theo khối hoặc theo tính năng — bấm tên để mở spec + preview.' : ''),
     introHtml: intro ? render(intro) : '',
     meta: {
@@ -102,9 +106,9 @@ async function readDoc(file: string): Promise<HandoffDoc> {
   };
 }
 
-/** Danh mục trước, rồi FT-01…, SF-01… theo tên file */
+/** Cấu trúc trước, Danh mục, rồi FT-01…, SF-01… theo tên file */
 export async function getHandoffDocs(): Promise<HandoffDoc[]> {
   const files = (await readdir(DIR)).filter((f) => /^(?:FT|SF)-\d+.*\.md$/.test(f)).sort();
-  const all = [CATALOG_FILE, ...files];
+  const all = [STRUCTURE_FILE, CATALOG_FILE, ...files];
   return Promise.all(all.map(readDoc));
 }

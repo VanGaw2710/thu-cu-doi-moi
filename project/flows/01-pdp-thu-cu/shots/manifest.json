@@ -1,0 +1,170 @@
+{
+  "rev": 1,
+  "shots": {
+    "pdp-iphone-18-pro@1440": {
+      "input": "b282b0d9c5ebb582",
+      "v": "fdbd97b9de",
+      "w": 1440,
+      "h": 3550,
+      "focus": [],
+      "at": "2026-12-12T06:39:21.452Z",
+      "bytes": {
+        "full": 607900,
+        "thumb": 79546
+      }
+    },
+    "pdp-iphone-18-pro@375": {
+      "input": "7116013633c4a715",
+      "v": "2484d96981",
+      "w": 375,
+      "h": 4000,
+      "focus": [],
+      "cut": true,
+      "at": "2026-12-12T06:39:20.899Z",
+      "bytes": {
+        "full": 304528,
+        "thumb": 42378
+      }
+    },
+    "popup-b1-may-cu@1024": {
+      "input": "443e0f62bdeac0ec",
+      "v": "319dee08c8",
+      "w": 1024,
+      "h": 900,
+      "focus": [
+        "ti-sheet"
+      ],
+      "at": "2026-12-12T06:40:00.334Z",
+      "bytes": {
+        "full": 34410,
+        "thumb": 4828
+      }
+    },
+    "popup-b1-may-cu@375": {
+      "input": "7cd7f457da9fdb2e",
+      "v": "2f3f1ce9ae",
+      "w": 375,
+      "h": 812,
+      "focus": [
+        "ti-sheet"
+      ],
+      "at": "2026-12-12T06:40:00.267Z",
+      "bytes": {
+        "full": 29912,
+        "thumb": 4556
+      }
+    },
+    "popup-b2-tinh-trang@1024": {
+      "input": "152a196d6244c1c3",
+      "v": "e18c5c1463",
+      "w": 1024,
+      "h": 900,
+      "focus": [
+        "ti-sheet"
+      ],
+      "at": "2026-12-12T06:40:03.896Z",
+      "bytes": {
+        "full": 48358,
+        "thumb": 6092
+      }
+    },
+    "popup-b2-tinh-trang@375": {
+      "input": "b1fbc31849ec3305",
+      "v": "86ddb31d09",
+      "w": 375,
+      "h": 812,
+      "focus": [
+        "ti-sheet"
+      ],
+      "at": "2026-12-12T06:40:00.247Z",
+      "bytes": {
+        "full": 42292,
+        "thumb": 6064
+      }
+    },
+    "popup-b3-ket-qua@1024": {
+      "input": "3e972f7eaa3e71e2",
+      "v": "922ba47e8e",
+      "w": 1024,
+      "h": 900,
+      "focus": [
+        "ti-sheet"
+      ],
+      "at": "2026-12-12T06:40:04.727Z",
+      "bytes": {
+        "full": 53688,
+        "thumb": 7180
+      }
+    },
+    "popup-b3-ket-qua@375": {
+      "input": "195dde6fdc6b4f2c",
+      "v": "18701d7f16",
+      "w": 375,
+      "h": 812,
+      "focus": [
+        "ti-sheet"
+      ],
+      "at": "2026-12-12T06:40:04.618Z",
+      "bytes": {
+        "full": 52738,
+        "thumb": 7810
+      }
+    },
+    "popup-b4-thong-tin@1024": {
+      "input": "0b02fe1ca4e1d708",
+      "v": "c5b5cbd123",
+      "w": 1024,
+      "h": 900,
+      "focus": [
+        "ti-sheet"
+      ],
+      "at": "2026-12-12T06:40:08.065Z",
+      "bytes": {
+        "full": 44550,
+        "thumb": 5696
+      }
+    },
+    "popup-b4-thong-tin@375": {
+      "input": "cbefaaf1368a0d88",
+      "v": "2cd45195a5",
+      "w": 375,
+      "h": 812,
+      "focus": [
+        "ti-sheet"
+      ],
+      "at": "2026-12-12T06:40:07.409Z",
+      "bytes": {
+        "full": 38122,
+        "thumb": 5620
+      }
+    },
+    "popup-b5-xong@1024": {
+      "input": "b04a3671ae4cc350",
+      "v": "a15736def3",
+      "w": 1024,
+      "h": 900,
+      "focus": [
+        "ti-sheet"
+      ],
+      "at": "2026-12-12T06:40:11.274Z",
+      "bytes": {
+        "full": 45324,
+        "thumb": 6230
+      }
+    },
+    "popup-b5-xong@375": {
+      "input": "f77d792151ab2cf4",
+      "v": "5e213645c1",
+      "w": 375,
+      "h": 812,
+      "focus": [
+        "ti-sheet"
+      ],
+      "at": "2026-12-12T06:40:08.692Z",
+      "bytes": {
+        "full": 44420,
+        "thumb": 6524
+      }
+    }
+  }
+}

@@ -54,5 +54,26 @@ class Component extends DCLogic {
   }
 }
 </script>
+<script>/* 2026-12-12 — #step=b1..b5: Flow viewer (flow 01-pdp-thu-cu) mở thẳng từng bước popup FT-01. Tự bấm / gõ như ca F-AC1 · F-AC6
+   (cùng thao tác src/lib/sf-preview.ts), không sửa DMXTradeIn. Dữ liệu DỰNG (trade-in-data.js). */
+(function () {
+  var step = new URLSearchParams(location.hash.slice(1)).get('step'); if (!step || step === 'b1') return;
+  var find = function (sel, text) { return [].slice.call(document.querySelectorAll(sel)).find(function (x) { return !text || (x.textContent || x.value || '').indexOf(text) >= 0; }); };
+  var sleep = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+  var wait = async function (sel, text) { for (var t0 = Date.now(); Date.now() - t0 < 8000; await sleep(50)) { var x = find(sel, text); if (x) return x; } throw new Error('Không thấy ' + sel); };
+  var click = async function (sel, text) { (await wait(sel, text)).click(); await sleep(150); };
+  var type = async function (sel, v) { var w = await wait(sel), inp = w.matches('input') ? w : w.querySelector('input');
+    Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(inp, v); inp.dispatchEvent(new Event('input', { bubbles: true })); await sleep(180); };
+  var next = function () { return click('[data-id="ti-next"]'); };
+  var form = async function () { await type('[data-id="ti-name"]', 'Nguyễn Văn A'); await type('[data-id="ti-phone"]', '0901234567'); await click('[data-id="ti-consent"] label'); };
+  (async function () {
+    if (step === 'b4') { await type('[data-id="ti-search"]', 'nokia 3310'); await next(); return; }
+    await click('[data-id="ti-model"]', 'iPhone 15'); await click('[data-id="ti-cap"]', '128GB'); await next();
+    if (step === 'b2') return;
+    await click('[data-id="ti-tier"]', 'Loại 1'); await next();
+    if (step === 'b5') { await wait('[data-id="ti-calc"]'); await form(); await next(); }
+  })().catch(function (e) { console.warn('[#step]', e.message); });
+})();
+</script>
 </body>
 </html>

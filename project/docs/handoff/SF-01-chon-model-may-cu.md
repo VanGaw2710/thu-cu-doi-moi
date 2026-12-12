@@ -2,14 +2,14 @@
 code: SF-01
 name: "Chọn model máy cũ"
 version: v1.1
-running: "Prototype DMXTradeIn @ 7b9dee5 + sửa code 2026-12-11 (chưa commit) — chưa có production"
+running: "Prototype DMXTradeIn @ 93def20 (sửa code 2026-12-11 đã commit) — chưa có production"
 status: Nháp
 scope: Cục bộ
-owner: "[CẦN ĐIỀN]"
+owner: "Phúc PO"
 platform: "Web mobile (sheet đáy < 1024) · Web desktop (popup ≥ 1024)"
 preview: "/design-system/tcdm-handoff/sf-01-chon-model-may-cu#muc-2"
 source: "project/demos/dmx/DMXTradeIn.dc.html — bước 1 (data-id ti-search · ti-model-list · ti-cap-list · ti-not-found)"
-updated: 2026-12-11
+updated: 2026-12-12
 blockers: []
 ---
 
@@ -22,7 +22,7 @@ blockers: []
 
 | Tiến độ | Phạm vi | Bản đặc tả | Bản đang chạy | Owner | Điểm chặn |
 |---|---|---|---|---|---|
-| Nháp | Cục bộ | v1.1 | Prototype @ 7b9dee5 + sửa code 2026-12-11 (chưa commit) | [CẦN ĐIỀN] | 0 (S-AC10 đã sửa code 2026-12-11) |
+| Nháp | Cục bộ | v1.1 | Prototype @ 93def20 (sửa code 2026-12-11 đã commit) | Phúc PO | 0 (S-AC10 đã sửa code 2026-12-11) |
 
 <!-- S1 -->
 ## 1. Phạm vi và lý do tồn tại
@@ -55,7 +55,7 @@ blockers: []
 - Nhật ký sự kiện cạnh preview (tên = data-id, đếm số lần) · khung co giãn 320–1440 + nút 375 / 1023 / 1024 / 1280
 - **Đánh số cấu tạo:** nút trên thanh preview — vẽ số + khung nét đứt lên đúng vùng ở §3
 - Bộ dữ liệu lỗi (chưa tải, rỗng, ảnh lỗi…) nạp bằng `#data=<bộ>` ở trang chứa riêng → import map thay `trade-in-data.js` bằng `project/demos/handoff/_sf/data/<bộ>.js`, không sửa DMXTradeIn
-- **Giữ bản:** preview chạy bản HEAD của `DMXTradeIn.dc.html`; spec v1.1 = `7b9dee5` + sửa code 2026-12-11 (chưa commit). Code đổi sau commit đó → so lại spec trước khi tin preview
+- **Giữ bản:** preview chạy bản HEAD của `DMXTradeIn.dc.html`; spec v1.1 = `93def20` (gồm sửa code 2026-12-11). Code đổi sau commit đó → so lại spec trước khi tin preview
 
 ## 3. Cấu tạo
 Mở preview `?case=S-AC2` (vùng 1–5) hoặc `?case=S-AC7` (vùng 6) → bấm **Đánh số cấu tạo**: số trên hình khớp cột #.
@@ -203,7 +203,7 @@ Khối **không phát sự kiện ra ngoài**: mọi thao tác đổi trạng th
 ## 10. Quyết định và câu hỏi mở
 | Câu hỏi | Ảnh hưởng tới triển khai | Ai trả lời | Hạn | Trạng thái |
 |---|---|---|---|---|
-| Đổi từ khoá có bỏ chọn model đang ẩn không? (S-AC10) | Hiện cho đi tiếp với máy khách không thấy | Owner khối [CẦN ĐIỀN] | Trước Sẵn sàng lập trình | Đã sửa code theo đề xuất (bỏ chọn) — chờ owner xác nhận |
+| Đổi từ khoá có bỏ chọn model đang ẩn không? (S-AC10) | Hiện cho đi tiếp với máy khách không thấy | Owner khối (Phúc PO) | Trước Sẵn sàng lập trình | Đã sửa code theo đề xuất (bỏ chọn) — chờ owner xác nhận |
 | Tìm có bỏ dấu không? («điện thoại» vs «dien thoai»; siêu thị đã bỏ dấu, model chưa) | Khách gõ không dấu không ra máy có dấu trong tên | PO | [CẦN ĐIỀN] | Chờ quyết định |
 | Quá 9 kết quả: thêm «xem thêm» hay gợi ý gõ cụ thể hơn? | Model thứ 10+ không chọn được | PO + Designer | [CẦN ĐIỀN] | Chờ quyết định |
 | Danh sách «phổ biến» do ai cấu hình, cập nhật khi nào? | Nguồn dữ liệu | Tận Tâm / Kinh doanh | [CẦN ĐIỀN] | Chờ quyết định |

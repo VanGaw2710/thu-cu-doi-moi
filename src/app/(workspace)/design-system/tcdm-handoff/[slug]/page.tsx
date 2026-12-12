@@ -23,7 +23,7 @@ type Params = { slug: string };
 const title = (e: HandoffDoc) => (e.code ? `${e.code} · ${e.name}` : e.name);
 const href = (slug: string) => `/design-system/${HANDOFF_LIB}/${slug}`;
 
-/** Mục lục: Bắt đầu (Danh mục) · Feature (FT-nn, 2026-12-12) · Snowflake (SF-nn) — cùng DsNavPanel với ZEN */
+/** Mục lục: Bắt đầu (Cấu trúc · Danh mục) · Feature (FT-nn, 2026-12-12) · Snowflake (SF-nn) — cùng DsNavPanel với ZEN */
 function handoffTiers(docs: HandoffDoc[]): DsNavTier[] {
   const item = (e: HandoffDoc) => ({
     id: e.slug,
@@ -32,7 +32,7 @@ function handoffTiers(docs: HandoffDoc[]): DsNavTier[] {
     keywords: [e.code, e.name, e.description, ...e.sections.map((s) => s.title)].join(' '),
   });
   return [
-    { id: 'start', title: 'Bắt đầu', sections: [{ id: 'start-list', items: docs.filter((d) => d.kind === 'catalog').map(item) }] },
+    { id: 'start', title: 'Bắt đầu', sections: [{ id: 'start-list', items: docs.filter((d) => d.kind === 'structure' || d.kind === 'catalog').map(item) }] },
     { id: 'feature', title: 'Feature', sections: [{ id: 'feature-trade-in', title: 'Thu cũ đổi mới', items: docs.filter((d) => d.kind === 'feature').map(item) }] },
     { id: 'snowflake', title: 'Snowflake', sections: [{ id: 'snowflake-trade-in', title: 'Popup định giá thu cũ', items: docs.filter((d) => d.kind === 'snowflake').map(item) }] },
   ];
@@ -64,7 +64,7 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
   const d = 'design-system-doc';
   const sf = docs.filter((x) => x.kind === 'snowflake');
   const ft = docs.filter((x) => x.kind === 'feature');
-  const KIND = { catalog: 'Bắt đầu', feature: 'Feature', snowflake: 'Snowflake' } as const;
+  const KIND = { structure: 'Bắt đầu', catalog: 'Bắt đầu', feature: 'Feature', snowflake: 'Snowflake' } as const;
   const toc = e.sections.map((s) => ({ id: s.id, title: s.title }));
   /* QC 2026-12-12: chữ tối thiểu ở trang hand-off = 14px (text-body-base) — 12px chỉ cho caption */
   const chip = 'rounded-full border border-border-neutral-subtle px-2.5 py-0.5 text-content-neutral-base';
@@ -96,7 +96,7 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
             <header data-id={`${d}-header`} className="mb-8">
               <h2 data-id={`${d}-title`} className="text-heading-1 font-semibold text-content-neutral-strongest">{title(e)}</h2>
               {e.description && <p className="mt-2 text-body-extra text-content-neutral-base">{e.description}</p>}
-              {e.kind !== 'catalog' && (
+              {(e.kind === 'feature' || e.kind === 'snowflake') && (
                 <div data-id={`${d}-meta`} className="mt-4 flex flex-wrap gap-2 text-body-base">
                   <span className="rounded-full bg-bg-neutral-subtle px-2.5 py-0.5 font-medium">{e.meta.version}</span>
                   {e.meta.status && <span className={chip}>Tiến độ: {e.meta.status}</span>}

@@ -62,6 +62,11 @@ items:
     href: project/docs/handoff/SF-03-tam-tinh-len-doi.md
     type: Khác
     date: 2026-12-11
+  - id: cau-truc-handoff
+    title: Cấu trúc bàn giao — 6 tầng Token → DS → Snowflake → Template → Screen → Flow (/design-system/tcdm-handoff/cau-truc)
+    href: project/docs/handoff/cau-truc.md
+    type: Khác
+    date: 2026-12-12
 ---
 
 Danh sách tài liệu nằm ở frontmatter `items` — phần thân file này không hiển thị trên UI.

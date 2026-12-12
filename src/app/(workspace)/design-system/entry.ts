@@ -8,13 +8,13 @@
 import { nav } from '@/components/zen/docs/data/nav.generated';
 import { DOCS_PAGES } from '@/data/dmx-ds/docs/nav';
 import { IOS_ENTRIES, IOS_LIB } from '@/lib/ios-ds';
-import { CATALOG_SLUG, HANDOFF_LIB } from '@/lib/store/handoff';
+import { HANDOFF_LIB, STRUCTURE_SLUG } from '@/lib/store/handoff';
 import type { Library } from '@/lib/store/libraries';
 
 export async function libraryEntryHref(lib: Library): Promise<string> {
   if (lib.id === 'dmx-global') return `/design-system/dmx-global${DOCS_PAGES[0].href}`; // dmx-global/page.tsx
   if (lib.id === IOS_LIB) return `/design-system/${IOS_LIB}/${IOS_ENTRIES[0].slug}`; // ios/page.tsx — QC 2026-11-29: đổi thư viện không qua redirect
-  if (lib.id === HANDOFF_LIB) return `/design-system/${HANDOFF_LIB}/${CATALOG_SLUG}`; // tcdm-handoff/page.tsx — 2026-12-12
+  if (lib.id === HANDOFF_LIB) return `/design-system/${HANDOFF_LIB}/${STRUCTURE_SLUG}`; // tcdm-handoff/page.tsx — 2026-12-12
   if (lib.route) return `/design-system/${lib.id}`; // thư viện có route riêng → trang gốc của nó tự redirect
   if (!lib.placeholder && nav[0]) return `/design-system/${lib.id}/${nav[0].slug}`; // [lib]/page.tsx
   return `/design-system/${lib.id}`;
