@@ -43,17 +43,17 @@ items:
     type: Khác
     date: 2026-12-11
   - id: sf-01-chon-model
-    title: SF-01 · Snowflake — Chọn model máy cũ (preview /proto/handoff/sf-01-chon-model-may-cu/index.html)
+    title: SF-01 · Snowflake — Chọn model máy cũ (preview /design-system/tcdm-handoff/sf-01-chon-model-may-cu)
     href: project/docs/handoff/SF-01-chon-model-may-cu.md
     type: Khác
     date: 2026-12-11
   - id: sf-02-tinh-trang
-    title: SF-02 · Snowflake — Chọn tình trạng máy kèm giá thu (preview /proto/handoff/sf-02-tinh-trang-may/index.html)
+    title: SF-02 · Snowflake — Chọn tình trạng máy kèm giá thu (preview /design-system/tcdm-handoff/sf-02-tinh-trang-may)
     href: project/docs/handoff/SF-02-tinh-trang-may.md
     type: Khác
     date: 2026-12-11
   - id: sf-03-tam-tinh
-    title: SF-03 · Snowflake — Khối tạm tính lên đời (preview /proto/handoff/sf-03-tam-tinh-len-doi/index.html)
+    title: SF-03 · Snowflake — Khối tạm tính lên đời (preview /design-system/tcdm-handoff/sf-03-tam-tinh-len-doi)
     href: project/docs/handoff/SF-03-tam-tinh-len-doi.md
     type: Khác
     date: 2026-12-11

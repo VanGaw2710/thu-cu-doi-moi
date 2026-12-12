@@ -7,7 +7,7 @@ status: Nháp
 scope: Cục bộ
 owner: "[CẦN ĐIỀN]"
 platform: "Web mobile (sheet đáy < 1024) · Web desktop (popup ≥ 1024)"
-preview: "/proto/handoff/sf-01-chon-model-may-cu/index.html"
+preview: "/design-system/tcdm-handoff/sf-01-chon-model-may-cu#muc-2"
 source: "project/demos/dmx/DMXTradeIn.dc.html — bước 1 (data-id ti-search · ti-model-list · ti-cap-list · ti-not-found)"
 updated: 2026-12-11
 blockers: []
@@ -48,7 +48,7 @@ blockers: []
 
 <!-- S2 -->
 ## 2. Bản xem thử
-[Mở preview](/proto/handoff/sf-01-chon-model-may-cu/index.html) · **Mô phỏng:** danh mục 16 model + giá DỰNG (`trade-in-data.js`), ảnh model THẬT TGDĐ; trạng thái của ca dựng bằng script bấm / gõ trong iframe.
+[Mở preview](/design-system/tcdm-handoff/sf-01-chon-model-may-cu#muc-2) · **Mô phỏng:** danh mục 16 model + giá DỰNG (`trade-in-data.js`), ảnh model THẬT TGDĐ; trạng thái của ca dựng bằng script bấm / gõ trong iframe.
 
 - Chế độ: **trong trang chứa** (PDP thật, tự bấm «Thu cũ») · **độc lập** (`SFTradeInHost.dc.html` chạy component thật DMXTradeIn)
 - Bộ dữ liệu: `?case=S-AC1` … `?case=S-AC17` (id = mã ca §8) · nút **Đặt lại**
@@ -60,7 +60,12 @@ blockers: []
 ## 3. Cấu tạo
 Mở preview `?case=S-AC2` (vùng 1–5) hoặc `?case=S-AC7` (vùng 6) → bấm **Đánh số cấu tạo**: số trên hình khớp cột #.
 
-**Kế thừa:** ZEN Kaiz DS — bản prototype `project/demos/_ds/zen-kaiz-design-system-fbdf9302…` (namespace `ZENKaizDesignSystem_fbdf93`, nạp ngày 2026-12-10 @ 533e0bf) · tài liệu: [tab Design System](/design-system).
+**Kế thừa:**
+
+- **ZEN Kaiz DS**
+  - Bản prototype: `project/demos/_ds/zen-kaiz-design-system-fbdf9302…` (namespace `ZENKaizDesignSystem_fbdf93`, nạp ngày 2026-12-10 @ 533e0bf)
+  - Tài liệu: [tab Design System](/design-system).
+
 **Ngoại lệ token:** ai duyệt — [CẦN ĐIỀN] (hiện chỉ có ghi chú QC theo đợt trong code, chưa có người duyệt).
 
 | # | Vùng | Cố định / Thay được / Tuỳ chọn | Kế thừa (Core · bản · link) | Token / asset ngoại lệ + lý do | Ẩn thì bố cục |
@@ -143,21 +148,21 @@ Nhiều điều kiện cùng đúng → **dòng trên thắng**.
 ## 7. Tương tác và sự kiện
 Khối **không phát sự kiện ra ngoài**: mọi thao tác đổi trạng thái nội bộ của popup. Tên dưới đây = `data-id`, dùng cho nhật ký preview và cho Dev đặt tên handler.
 
-| Sự kiện | Kích hoạt | Cho phép khi (§6) | Dữ liệu gửi ra | Số lần | Bỏ qua khi | Trang chứa xử lý |
-|---|---|---|---|---|---|---|
-| `ti-search` | gõ vào ô tìm | dòng 2–5 | `{ value }` | Mỗi lần đổi chữ (preview gom 400ms) | — | — |
-| `ti-search-clear` | chuột · chạm · Enter / Space | có chữ | — | 1 / lần bấm | Không có chữ (nút ẩn) | — |
-| `ti-model` | chuột · chạm · Enter / Space | dòng 4–5 | `{ model, wasOpen }` | 1 / lần bấm | — | — |
-| `ti-cap` | chuột · chạm · Enter / Space | dòng 5a–5b | `{ cap }` | 1 / lần bấm | — | — |
-| `ti-not-found-retry` | chuột · chạm · Enter / Space | dòng 2–3 | — | 1 | — | — |
-| `ti-next` | chuột · chạm · Enter / Space | 3, 5b | `{ label }` | 1 | Nút khoá → 0 | Popup chuyển bước (Feature) |
+| Sự kiện | Element | Kích hoạt | Cho phép khi (§6) | Dữ liệu gửi ra | Số lần | Bỏ qua khi | Trang chứa xử lý |
+|---|---|---|---|---|---|---|---|
+| `ti-search` | ![ti-search](/assets/06f954a0d3de06cb-704.webp) | gõ vào ô tìm | dòng 2–5 | `{ value }` | Mỗi lần đổi chữ (preview gom 400ms) | — | — |
+| `ti-search-clear` | ![ti-search-clear](/assets/5275b643f8c76f30-72.webp) | chuột · chạm · Enter / Space | có chữ | — | 1 / lần bấm | Không có chữ (nút ẩn) | — |
+| `ti-model` | ![ti-model](/assets/da898dacd515c127-704.webp) | chuột · chạm · Enter / Space | dòng 4–5 | `{ model, wasOpen }` | 1 / lần bấm | — | — |
+| `ti-cap` | ![ti-cap](/assets/faa8e491bbd472ab-150.webp) | chuột · chạm · Enter / Space | dòng 5a–5b | `{ cap }` | 1 / lần bấm | — | — |
+| `ti-not-found-retry` | ![ti-not-found-retry](/assets/8e4c7b09699ef6b5-448.webp) | chuột · chạm · Enter / Space | dòng 2–3 | — | 1 | — | — |
+| `ti-next` | ![ti-next](/assets/0be93128e8475f5e-704.webp) | chuột · chạm · Enter / Space | 3, 5b | `{ label }` | 1 | Nút khoá → 0 | Popup chuyển bước (Feature) |
 
 - **Phản hồi tại chỗ:** ô chọn đổi nền + viền + xoay mũi tên, chip trượt xuống dưới ô; nút × hiện khi có chữ.
 - **Khối KHÔNG làm:** không gọi API tìm kiếm (lọc trên danh mục đã tải), không lưu lựa chọn, không chuyển bước.
 - **Trang chứa chịu trách nhiệm:** nạp danh mục, nút đáy + chuyển bước, nhánh «Để lại thông tin» · trang Feature: [CẦN ĐIỀN — FT-01 Định giá thu cũ, chưa dựng]
 
 <!-- S7 -->
-## 8. Ca kiểm
+## 8. QC state
 | Mã | Quy tắc | Cho trước | Khi thực hiện | Phải xảy ra (UI + sự kiện) | Không được xảy ra | Kết quả thực tế |
 |---|---|---|---|---|---|---|
 | S-AC1 | §6 dòng 5 | `?case=S-AC1` | Mở | «Model phổ biến», 6 ô, chưa chọn, «Tiếp tục» khoá | Ô nào đó chọn sẵn | Đạt · prototype 7b9dee5 · 2026-12-11 · Claude |

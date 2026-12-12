@@ -2,7 +2,7 @@
  * Bộ chạy preview Snowflake trong thư viện TCDM Hand-off (QC 2026-12-12 — user: "button / element / property bên trong dùng DS ZEN Kaiz").
  * Phần điều khiển (chế độ, ca, đặt lại, khung co giãn, nhật ký) dựng bằng component ZEN ở `SfPreview`; file này chỉ lo phần chạm vào iframe:
  * nạp bộ ca của SF (`/proto/handoff/<sf>/cases.js` — cùng file trang preview HTML dùng), dựng ca bằng bước bấm / gõ, nghe thao tác để ghi nhật ký,
- * vẽ số cấu tạo. Logic chép từ `project/demos/handoff/_sf/sf-preview.js` (bản HTML độc lập, vẫn giữ cho nút "Mở preview tab mới") — sửa 1 bên thì soát bên kia.
+ * vẽ số cấu tạo. Logic chép từ bộ chạy HTML cũ (bản HTML độc lập đã bỏ QC 2026-12-12).
  * Chạy ở client (iframe cùng origin /proto).
  */
 

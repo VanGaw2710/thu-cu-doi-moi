@@ -7,7 +7,7 @@ status: Nháp
 scope: Cục bộ
 owner: "[CẦN ĐIỀN]"
 platform: "Web mobile (sheet đáy < 1024) · Web desktop (popup ≥ 1024)"
-preview: "/proto/handoff/sf-03-tam-tinh-len-doi/index.html"
+preview: "/design-system/tcdm-handoff/sf-03-tam-tinh-len-doi#muc-2"
 source: "project/demos/dmx/DMXTradeIn.dc.html — bước 3 (data-id ti-new-card · ti-new-variants · ti-new-colors · ti-calc · ti-foot-topup)"
 updated: 2026-12-11
 blockers: ["CS: 1 giá «Dự kiến cần trả» trái PRD REQ-006 (khoảng bù)"]
@@ -49,7 +49,7 @@ blockers: ["CS: 1 giá «Dự kiến cần trả» trái PRD REQ-006 (khoảng b
 
 <!-- S2 -->
 ## 2. Bản xem thử
-[Mở preview](/proto/handoff/sf-03-tam-tinh-len-doi/index.html) · **Mô phỏng:** máy mới iPhone 18 Pro (giá 256GB THẬT TGDĐ 11/12, giá 512GB / 1TB, màu, trợ giá DỰNG) + 5 bộ máy mới DỰNG khác (`#p=` trong `SFTradeInHost.dc.html`); giá thu DỰNG.
+[Mở preview](/design-system/tcdm-handoff/sf-03-tam-tinh-len-doi#muc-2) · **Mô phỏng:** máy mới iPhone 18 Pro (giá 256GB THẬT TGDĐ 11/12, giá 512GB / 1TB, màu, trợ giá DỰNG) + 5 bộ máy mới DỰNG khác (`#p=` trong `SFTradeInHost.dc.html`); giá thu DỰNG.
 
 - Chế độ: trong trang chứa (PDP) · độc lập
 - Bộ dữ liệu: `?case=S-AC1` … `?case=S-AC12` · nút Đặt lại
@@ -61,7 +61,12 @@ blockers: ["CS: 1 giá «Dự kiến cần trả» trái PRD REQ-006 (khoảng b
 ## 3. Cấu tạo
 Mở preview `?case=S-AC1` → bấm **Đánh số cấu tạo**: số trên hình khớp cột #.
 
-**Kế thừa:** ZEN Kaiz DS — bản prototype `project/demos/_ds/zen-kaiz-design-system-fbdf9302…` (namespace `ZENKaizDesignSystem_fbdf93`, nạp ngày 2026-12-10 @ 533e0bf) · tài liệu: [tab Design System](/design-system).
+**Kế thừa:**
+
+- **ZEN Kaiz DS**
+  - Bản prototype: `project/demos/_ds/zen-kaiz-design-system-fbdf9302…` (namespace `ZENKaizDesignSystem_fbdf93`, nạp ngày 2026-12-10 @ 533e0bf)
+  - Tài liệu: [tab Design System](/design-system).
+
 **Ngoại lệ token:** ai duyệt — [CẦN ĐIỀN].
 
 | # | Vùng | Cố định / Thay được / Tuỳ chọn | Kế thừa | Token / asset ngoại lệ + lý do | Ẩn thì bố cục |
@@ -149,18 +154,18 @@ Kế thừa: ZEN `Badge`, `Chip` · WCAG 2.2 AA. Khác Core: màu xanh / đỏ m
 ## 7. Tương tác và sự kiện
 Khối không phát sự kiện ra ngoài; tên = `data-id`.
 
-| Sự kiện | Kích hoạt | Cho phép khi (§6) | Dữ liệu gửi ra | Số lần | Bỏ qua khi | Trang chứa xử lý |
-|---|---|---|---|---|---|---|
-| `ti-new-variant` | chuột · chạm · Enter / Space | 3–6 | `{ variant }` | 1 / lần bấm | — | Xoá siêu thị đã chọn |
-| `ti-new-color` | chuột · chạm · Enter / Space | 3, 4, 6 | `{ color }` | 1 / lần bấm | Nhóm ẩn | Xoá siêu thị đã chọn |
-| `ti-old-change` | (thẻ máy cũ phía trên — xem SF-02) | — | — | — | — | Về bước 1 |
+| Sự kiện | Element | Kích hoạt | Cho phép khi (§6) | Dữ liệu gửi ra | Số lần | Bỏ qua khi | Trang chứa xử lý |
+|---|---|---|---|---|---|---|---|
+| `ti-new-variant` | ![ti-new-variant](/assets/618cdd28624cfd49-160.webp) | chuột · chạm · Enter / Space | 3–6 | `{ variant }` | 1 / lần bấm | — | Xoá siêu thị đã chọn |
+| `ti-new-color` | ![ti-new-color](/assets/b84386d21bb4d675-258.webp) | chuột · chạm · Enter / Space | 3, 4, 6 | `{ color }` | 1 / lần bấm | Nhóm ẩn | Xoá siêu thị đã chọn |
+| `ti-old-change` | ![ti-old-change](/assets/4b2e8cd672bb6050-112.webp) | (thẻ máy cũ phía trên — xem SF-02) | — | — | — | — | Về bước 1 |
 
 - **Phản hồi tại chỗ:** chip chọn đổi nền; số trong bảng + đáy đổi ngay, không hiệu ứng.
 - **Khối KHÔNG làm:** không đổi phiên bản / màu ở PDP phía sau (lựa chọn chỉ sống trong popup) [CẦN CHỐT], không giữ giá, không áp KM / PMH khác. Việc **xoá siêu thị đã chọn** khi đổi phiên bản / màu hiện nằm trong handler của khối (`DMXTradeIn.dc.html:475-476`) — là logic của popup, Dev tách ra lớp Feature.
 - **Trang chứa chịu trách nhiệm:** truyền giá SKU + trợ giá đúng, gửi phiếu kèm phiên bản / màu đã chọn · trang Feature: [CẦN ĐIỀN — FT-01]
 
 <!-- S7 -->
-## 8. Ca kiểm
+## 8. QC state
 Máy cũ chung: iPhone 15 128GB · Loại 1 → giá thu cao nhất 8.600.000đ (DỰNG).
 
 | Mã | Quy tắc | Cho trước | Khi thực hiện | Phải xảy ra | Không được xảy ra | Kết quả thực tế |

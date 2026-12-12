@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Icon } from '@/components/zen/atoms/Icon/Icon';
-import { IconChevronLeftLineSmall, IconChevronRightLineSmall, IconLinkExternalLine } from '@/components/zen/atoms/Icon/icons';
+import { IconChevronLeftLineSmall, IconChevronRightLineSmall } from '@/components/zen/atoms/Icon/icons';
 import { InlineMessage } from '@/components/zen/molecules/InlineMessage/InlineMessage';
 import { Toc } from '@/components/zen/docs/Toc';
 import { DsModeSwitch } from '@/components/workspace/molecules/DsModeSwitch/DsModeSwitch';
@@ -100,12 +100,6 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
                   {e.meta.scope && <span className={chip}>Phạm vi: {e.meta.scope}</span>}
                   {e.meta.owner && <span className={chip}>Owner: {e.meta.owner}</span>}
                   {e.meta.updated && <span className={chip}>Cập nhật: {e.meta.updated}</span>}
-                  {e.preview && (
-                    <a href={e.preview} target="_blank" rel="noopener noreferrer" data-id={`${d}-open-preview`} className={`${chip} inline-flex items-center gap-1 transition-colors duration-(--motion-fast) hover:bg-bg-neutral-pale`}>
-                      Mở preview tab mới
-                      <Icon glyph={IconLinkExternalLine} size={16} />
-                    </a>
-                  )}
                 </div>
               )}
               {e.meta.blockers.length > 0 && (
@@ -126,12 +120,15 @@ export default async function HandoffDocPage({ params }: { params: Promise<Param
                     </a>
                   </h2>
                   <div className="overflow-hidden rounded-2xl border border-border-container-subtle bg-bg-surface">
-                    {s.preview && e.preview && (
-                      <div className="border-b border-border-container-subtle">
-                        <SfPreview dir={e.preview.replace(/\/index\.html$/, '')} dataId={`${d}-preview`} />
+                    {s.preview && (
+                      <div>
+                        <SfPreview dir={`/proto/handoff/${e.slug}`} dataId={`${d}-preview`} />
                       </div>
                     )}
-                    <div className="zen-prose max-w-none p-6 text-body-base sm:p-8 [&_table]:table [&_table]:w-full [&_td]:text-body-base [&_th]:text-body-base [&_code]:text-body-base" dangerouslySetInnerHTML={{ __html: s.html }} />
+                    {/* QC 2026-12-12 #3: mục Bản xem thử chỉ còn preview — ẩn đoạn mô tả bên dưới */}
+                    {!s.preview && (
+                      <div className="zen-prose max-w-none p-6 text-body-base sm:p-8 [&_table]:table [&_table]:w-full [&_td]:text-body-base [&_th]:text-body-base [&_code]:text-body-base [&_td_img]:my-0 [&_td_img]:max-h-14 [&_td_img]:w-auto [&_td_img]:max-w-48 [&_td_img]:rounded-lg [&_td_img]:border [&_td_img]:border-border-container-subtle" dangerouslySetInnerHTML={{ __html: s.html }} />
+                    )}
                   </div>
                 </section>
               ))}

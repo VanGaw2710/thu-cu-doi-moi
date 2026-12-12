@@ -69,6 +69,20 @@
     ],
     "added": "2026-11-22"
   },
+  "05b54b418bbecfbb": {
+    "kind": "local",
+    "src": "/assets/05b54b418bbecfbb-704.webp",
+    "widths": [
+      480,
+      704
+    ],
+    "w": 704,
+    "h": 176,
+    "from": [
+      "sf-02-tinh-trang-may--ti-tier.png"
+    ],
+    "added": "2026-12-12"
+  },
   "05cabde77c937b58": {
     "kind": "local",
     "src": "/assets/05cabde77c937b58-868.webp",
@@ -120,6 +134,20 @@
       "header-mega-leaf-2026-11-29/dmx-dieu-khien-tivi.png"
     ],
     "added": "2026-11-29"
+  },
+  "06f954a0d3de06cb": {
+    "kind": "local",
+    "src": "/assets/06f954a0d3de06cb-704.webp",
+    "widths": [
+      480,
+      704
+    ],
+    "w": 704,
+    "h": 112,
+    "from": [
+      "sf-01-chon-model-may-cu--ti-search.png"
+    ],
+    "added": "2026-12-12"
   },
   "0833c6df4ce4cc28": {
     "kind": "local",
@@ -187,6 +215,20 @@
       "fpt-3-gia-thu-buoc-2.jpg"
     ],
     "added": "2026-12-10"
+  },
+  "0be93128e8475f5e": {
+    "kind": "local",
+    "src": "/assets/0be93128e8475f5e-704.webp",
+    "widths": [
+      480,
+      704
+    ],
+    "w": 704,
+    "h": 128,
+    "from": [
+      "sf-01-chon-model-may-cu--ti-next.png"
+    ],
+    "added": "2026-12-12"
   },
   "0c622937c6e670bd": {
     "kind": "local",
@@ -419,6 +461,20 @@
       "hssv.png"
     ],
     "added": "2026-12-01"
+  },
+  "156c6ba4bf24fec0": {
+    "kind": "local",
+    "src": "/assets/156c6ba4bf24fec0-704.webp",
+    "widths": [
+      480,
+      704
+    ],
+    "w": 704,
+    "h": 144,
+    "from": [
+      "sf-01-chon-model-may-cu--ti-model.png"
+    ],
+    "added": "2026-12-12"
   },
   "15c21755657df8a9": {
     "kind": "local",
@@ -1736,6 +1792,19 @@
     ],
     "added": "2026-11-22"
   },
+  "4b2e8cd672bb6050": {
+    "kind": "local",
+    "src": "/assets/4b2e8cd672bb6050-112.webp",
+    "widths": [
+      112
+    ],
+    "w": 112,
+    "h": 112,
+    "from": [
+      "sf-03-tam-tinh-len-doi--ti-old-change.png"
+    ],
+    "added": "2026-12-12"
+  },
   "4b5b086e11aaf3f5": {
     "kind": "local",
     "src": "/assets/4b5b086e11aaf3f5-1086.webp",
@@ -1855,6 +1924,32 @@
       "dmx/assets/flash-sale-bolt.svg"
     ],
     "added": "2026-11-22"
+  },
+  "5186f1d8204fa2f6": {
+    "kind": "local",
+    "src": "/assets/5186f1d8204fa2f6-360.webp",
+    "widths": [
+      360
+    ],
+    "w": 360,
+    "h": 128,
+    "from": [
+      "sf-02-tinh-trang-may--ti-next.png"
+    ],
+    "added": "2026-12-12"
+  },
+  "5275b643f8c76f30": {
+    "kind": "local",
+    "src": "/assets/5275b643f8c76f30-72.webp",
+    "widths": [
+      72
+    ],
+    "w": 72,
+    "h": 72,
+    "from": [
+      "sf-01-chon-model-may-cu--ti-search-clear.png"
+    ],
+    "added": "2026-12-12"
   },
   "52e300d8f9fb0e54": {
     "kind": "local",
@@ -2155,6 +2250,19 @@
       "home-social-2026-11-29/dmx-fb-1.png"
     ],
     "added": "2026-11-29"
+  },
+  "618cdd28624cfd49": {
+    "kind": "local",
+    "src": "/assets/618cdd28624cfd49-160.webp",
+    "widths": [
+      160
+    ],
+    "w": 160,
+    "h": 96,
+    "from": [
+      "sf-03-tam-tinh-len-doi--ti-new-variant.png"
+    ],
+    "added": "2026-12-12"
   },
   "619a08cf80d1a22c": {
     "kind": "local",
@@ -3203,6 +3311,19 @@
     ],
     "added": "2026-11-22"
   },
+  "8e4c7b09699ef6b5": {
+    "kind": "local",
+    "src": "/assets/8e4c7b09699ef6b5-448.webp",
+    "widths": [
+      448
+    ],
+    "w": 448,
+    "h": 112,
+    "from": [
+      "sf-01-chon-model-may-cu--ti-not-found-retry.png"
+    ],
+    "added": "2026-12-12"
+  },
   "8e6915926207d498": {
     "kind": "local",
     "src": "/assets/8e6915926207d498-924.webp",
@@ -3795,6 +3916,19 @@
     ],
     "added": "2026-11-22"
   },
+  "a9917bcaebdf7fd9": {
+    "kind": "local",
+    "src": "/assets/a9917bcaebdf7fd9-112.webp",
+    "widths": [
+      112
+    ],
+    "w": 112,
+    "h": 112,
+    "from": [
+      "sf-02-tinh-trang-may--ti-old-change.png"
+    ],
+    "added": "2026-12-12"
+  },
   "a995ba6219cc8352": {
     "kind": "local",
     "src": "/assets/a995ba6219cc8352-1536.webp",
@@ -4131,6 +4265,19 @@
     ],
     "added": "2026-11-22"
   },
+  "b84386d21bb4d675": {
+    "kind": "local",
+    "src": "/assets/b84386d21bb4d675-258.webp",
+    "widths": [
+      258
+    ],
+    "w": 258,
+    "h": 96,
+    "from": [
+      "sf-03-tam-tinh-len-doi--ti-new-color.png"
+    ],
+    "added": "2026-12-12"
+  },
   "b861623363907154": {
     "kind": "local",
     "src": "/assets/b861623363907154-1086.webp",
@@ -4288,6 +4435,19 @@
       "header-mega-leaf-2026-11-29/tgdd-the-cao-game.png"
     ],
     "added": "2026-11-29"
+  },
+  "be3c20a131aaf7e4": {
+    "kind": "local",
+    "src": "/assets/be3c20a131aaf7e4-112.webp",
+    "widths": [
+      112
+    ],
+    "w": 112,
+    "h": 112,
+    "from": [
+      "sf-02-tinh-trang-may--ti-old-change.png"
+    ],
+    "added": "2026-12-12"
   },
   "be7599114492c369": {
     "kind": "local",
@@ -4928,6 +5088,20 @@
       "dmx/assets/brand-mall-v1/bluestone-kitchen.webp"
     ],
     "added": "2026-11-22"
+  },
+  "da898dacd515c127": {
+    "kind": "local",
+    "src": "/assets/da898dacd515c127-704.webp",
+    "widths": [
+      480,
+      704
+    ],
+    "w": 704,
+    "h": 144,
+    "from": [
+      "sf-01-chon-model-may-cu--ti-model.png"
+    ],
+    "added": "2026-12-12"
   },
   "db6dbb7985ab550f": {
     "kind": "local",
@@ -5741,6 +5915,19 @@
       "dmx/assets/cate-tu-lanh.png"
     ],
     "added": "2026-11-22"
+  },
+  "faa8e491bbd472ab": {
+    "kind": "local",
+    "src": "/assets/faa8e491bbd472ab-150.webp",
+    "widths": [
+      150
+    ],
+    "w": 150,
+    "h": 96,
+    "from": [
+      "sf-01-chon-model-may-cu--ti-cap.png"
+    ],
+    "added": "2026-12-12"
   },
   "fb03f54567507620": {
     "kind": "local",

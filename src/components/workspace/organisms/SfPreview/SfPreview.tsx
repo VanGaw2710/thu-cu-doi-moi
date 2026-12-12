@@ -2,8 +2,8 @@
 
 /**
  * DỰNG — Preview 1 Snowflake trong thư viện TCDM Hand-off (QC 2026-12-12: "button / element / property bên trong dùng DS ZEN Kaiz").
- * Thay iframe trang preview HTML tự vẽ bằng bảng điều khiển ZEN: Segmented chế độ · Chip ca kiểm (= mã ca §8, mở thẳng bằng ?case=) ·
- * Button Đặt lại / Đánh số cấu tạo · RangeSlider + Chip khổ rộng · InlineMessage kỳ vọng · Nhật ký sự kiện.
+ * Thay iframe trang preview HTML tự vẽ bằng bảng điều khiển ZEN: Segmented chế độ · dropdown QC state (= mã ca §8, mở thẳng bằng ?case=) ·
+ * Button Đặt lại / Đánh số cấu tạo · Chip khổ rộng · InlineMessage kỳ vọng · Nhật ký sự kiện.
  * Iframe chỉ còn sân khấu: trang chứa riêng SFTradeInHost chạy component thật DMXTradeIn (hoặc PDP thật ở chế độ Trong trang chứa).
  * Chạm iframe (dựng ca, nghe thao tác, vẽ số) ở `src/lib/sf-preview.ts`.
  */
@@ -11,9 +11,9 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Badge } from '@/components/zen/atoms/Badge/Badge';
 import { Button } from '@/components/zen/atoms/Button/Button';
 import { Chip } from '@/components/zen/atoms/Chip/Chip';
-import { RangeSlider } from '@/components/zen/atoms/RangeSlider/RangeSlider';
-import { IconHash01Line, IconRefreshCcw01Line, IconTrashLine } from '@/components/zen/atoms/Icon/icons';
+import { IconCheckLine, IconHash01Line, IconRefreshCcw01Line, IconTrashLine } from '@/components/zen/atoms/Icon/icons';
 import { InlineMessage } from '@/components/zen/molecules/InlineMessage/InlineMessage';
+import { PopoverMenu } from '@/components/zen/molecules/PopoverMenu/PopoverMenu';
 import { Segmented } from '@/components/zen/molecules/Segmented/Segmented';
 import { loadSfDef, sfAnatomy, sfAttach, sfDriver, sfFrameSrc, SF_BP, SF_PDP, type SfDef } from '@/lib/sf-preview';
 
@@ -155,25 +155,31 @@ export function SfPreview({ dir, dataId = 'sf-preview' }: SfPreviewProps) {
         <Button dataId={`${dataId}-reset`} level="secondary" size="md" leadingIcon={IconRefreshCcw01Line} onClick={reset}>Đặt lại</Button>
       </div>
 
-      <div data-id={`${dataId}-cases`} className="flex flex-col gap-2">
-        <span className="font-medium text-content-neutral-strongest">Ca kiểm {mode === 'container' && <span className="font-regular text-content-neutral-light">— không áp ở chế độ Trong trang chứa</span>}</span>
-        <div role="radiogroup" aria-label="Bộ dữ liệu / ca kiểm" className="flex flex-wrap gap-2">
-          {def?.cases.map((x) => (
-            <Chip
-              key={x.id}
-              dataId={`${dataId}-case-${x.id}`}
-              size="md"
-              role="radio"
-              aria-checked={x.id === caseId}
-              title={x.label}
-              disabled={mode === 'container'}
-              selected={x.id === caseId}
-              onClick={() => setCaseId(x.id)}
-            >
-              {x.id}
-            </Chip>
-          ))}
-        </div>
+      {/* QC 2026-12-12 #2 #7: "Ca kiểm" → QC state, chọn bằng dropdown (Chip mở PopoverMenu) thay hàng chip */}
+      <div data-id={`${dataId}-cases`} className="flex flex-wrap items-center gap-3">
+        <span className="font-medium text-content-neutral-strongest">QC state</span>
+        {mode === 'container' ? (
+          <span className="text-content-neutral-light">Không áp ở chế độ Trong trang chứa</span>
+        ) : (
+          <PopoverMenu
+            dataId={`${dataId}-case`}
+            align="start"
+            label="Chọn QC state"
+            trigger={
+              <Chip dataId={`${dataId}-case-trigger`} size="md" trailing="dropdown" aria-label="Chọn QC state">
+                {c ? `${c.id} · ${c.label}` : 'Đang nạp…'}
+              </Chip>
+            }
+            groups={[
+              (def?.cases ?? []).map((x) => ({
+                id: x.id,
+                label: `${x.id} · ${x.label}`,
+                icon: x.id === caseId ? IconCheckLine : undefined,
+                onSelect: () => setCaseId(x.id),
+              })),
+            ]}
+          />
+        )}
       </div>
 
       <InlineMessage
@@ -187,16 +193,8 @@ export function SfPreview({ dir, dataId = 'sf-preview' }: SfPreviewProps) {
       </InlineMessage>
 
       <div data-id={`${dataId}-width`} className="flex flex-wrap items-center gap-3">
-        <RangeSlider
-          dataId={`${dataId}-width-slider`}
-          className="min-w-64 flex-1"
-          label="Rộng khung"
-          min={320}
-          max={1440}
-          value={width}
-          onChange={(v) => setWidth(clampW(v))}
-          formatValue={(v) => `${v}px · ${v >= SF_BP ? 'popup' : 'sheet đáy'}`}
-        />
+        {/* QC 2026-12-12 #1: bỏ thanh kéo khổ rộng — chỉ giữ 4 khổ chuẩn */}
+        <span className="font-medium text-content-neutral-strongest">Khổ rộng</span>
         <div className="flex flex-wrap gap-2">
           {WIDTHS.map((w) => (
             <Chip key={w} dataId={`${dataId}-w-${w}`} size="md" selected={width === w} onClick={() => setWidth(w)}>{wLabel(w)}</Chip>

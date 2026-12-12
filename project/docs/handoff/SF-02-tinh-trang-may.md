@@ -7,7 +7,7 @@ status: Nháp
 scope: Cục bộ
 owner: "[CẦN ĐIỀN]"
 platform: "Web mobile (sheet đáy < 1024) · Web desktop (popup ≥ 1024)"
-preview: "/proto/handoff/sf-02-tinh-trang-may/index.html"
+preview: "/design-system/tcdm-handoff/sf-02-tinh-trang-may#muc-2"
 source: "project/demos/dmx/DMXTradeIn.dc.html — bước 2 (data-id ti-old-card · ti-tier-list · ti-foot-old)"
 updated: 2026-12-11
 blockers: ["CS: hiển thị 1 giá cao nhất trái PRD REQ-005 (khoảng giá) — chờ PRD Q2"]
@@ -48,7 +48,7 @@ blockers: ["CS: hiển thị 1 giá cao nhất trái PRD REQ-005 (khoảng giá)
 
 <!-- S2 -->
 ## 2. Bản xem thử
-[Mở preview](/proto/handoff/sf-02-tinh-trang-may/index.html) · **Mô phỏng:** bậc tình trạng + hệ số giá DỰNG (`trade-in-data.js`, suy từ bảng FPT / CellphoneS); tới bước 2 bằng script chọn model + dung lượng.
+[Mở preview](/design-system/tcdm-handoff/sf-02-tinh-trang-may#muc-2) · **Mô phỏng:** bậc tình trạng + hệ số giá DỰNG (`trade-in-data.js`, suy từ bảng FPT / CellphoneS); tới bước 2 bằng script chọn model + dung lượng.
 
 - Chế độ: trong trang chứa (PDP) · độc lập (`SFTradeInHost.dc.html`)
 - Bộ dữ liệu: `?case=S-AC1` … `?case=S-AC12` · nút Đặt lại
@@ -60,7 +60,16 @@ blockers: ["CS: hiển thị 1 giá cao nhất trái PRD REQ-005 (khoảng giá)
 ## 3. Cấu tạo
 Mở preview `?case=S-AC2` → bấm **Đánh số cấu tạo**: số trên hình khớp cột #.
 
-**Kế thừa:** ZEN Kaiz DS — bản prototype `project/demos/_ds/zen-kaiz-design-system-fbdf9302…` (namespace `ZENKaizDesignSystem_fbdf93`, nạp ngày 2026-12-10 @ 533e0bf) · tài liệu: [tab Design System](/design-system) · DS ĐMX `SheetRadioList` — `src/components/dmx-ds/molecules/SheetRadioList/SheetRadioList.tsx` @ feae9dd (2026-12-11) · tài liệu: [Design System › DMX-Global](/design-system/dmx-global) (bản DS trong prototype chưa có comp này → dựng lại theo thông số).
+**Kế thừa:**
+
+- **ZEN Kaiz DS**
+  - Bản prototype: `project/demos/_ds/zen-kaiz-design-system-fbdf9302…` (namespace `ZENKaizDesignSystem_fbdf93`, nạp ngày 2026-12-10 @ 533e0bf)
+  - Tài liệu: [tab Design System](/design-system)
+- **DS ĐMX `SheetRadioList`**
+  - Code: `src/components/dmx-ds/molecules/SheetRadioList/SheetRadioList.tsx` @ feae9dd (2026-12-11)
+  - Tài liệu: [Design System › DMX-Global](/design-system/dmx-global)
+  - Bản DS trong prototype chưa có comp này → dựng lại theo thông số
+
 **Ngoại lệ token:** ai duyệt — [CẦN ĐIỀN].
 
 | # | Vùng | Cố định / Thay được / Tuỳ chọn | Kế thừa | Token / asset ngoại lệ + lý do | Ẩn thì bố cục |
@@ -134,18 +143,18 @@ Kế thừa: ZEN `IconButton`, thông số `SheetRadioList` DS ĐMX (tab Design 
 ## 7. Tương tác và sự kiện
 Khối không phát sự kiện ra ngoài; tên = `data-id`.
 
-| Sự kiện | Kích hoạt | Cho phép khi (§6) | Dữ liệu gửi ra | Số lần | Bỏ qua khi | Trang chứa xử lý |
-|---|---|---|---|---|---|---|
-| `ti-tier` | chuột · chạm · Enter / Space | 2, 3 | `{ tier, price }` | 1 / lần bấm (kể cả bấm lại thẻ đang chọn) | — | — |
-| `ti-old-change` | chuột · chạm · Enter / Space | 2, 3 | — | 1 | — | Popup về bước 1 (Feature) |
-| `ti-next` | chuột · chạm · Enter / Space | 3 | `{ label: "Tiếp tục" }` | 1 | Khoá → 0 | Popup sang bước 3 |
+| Sự kiện | Element | Kích hoạt | Cho phép khi (§6) | Dữ liệu gửi ra | Số lần | Bỏ qua khi | Trang chứa xử lý |
+|---|---|---|---|---|---|---|---|
+| `ti-tier` | ![ti-tier](/assets/05b54b418bbecfbb-704.webp) | chuột · chạm · Enter / Space | 2, 3 | `{ tier, price }` | 1 / lần bấm (kể cả bấm lại thẻ đang chọn) | — | — |
+| `ti-old-change` | ![ti-old-change](/assets/be3c20a131aaf7e4-112.webp) | chuột · chạm · Enter / Space | 2, 3 | — | 1 | — | Popup về bước 1 (Feature) |
+| `ti-next` | ![ti-next](/assets/5186f1d8204fa2f6-360.webp) | chuột · chạm · Enter / Space | 3 | `{ label: "Tiếp tục" }` | 1 | Khoá → 0 | Popup sang bước 3 |
 
 - **Phản hồi tại chỗ:** nền + viền + chấm radio đổi ngay; giá đáy hiện / đổi.
 - **Khối KHÔNG làm:** không tự tính lại giá từ server, không lưu bậc, không chốt giá (giá chỉ tham khảo, chốt khi kiểm máy).
 - **Trang chứa chịu trách nhiệm:** lấy giá bậc đúng REQ-001, chuyển bước · trang Feature: [CẦN ĐIỀN — FT-01]
 
 <!-- S7 -->
-## 8. Ca kiểm
+## 8. QC state
 Máy cũ chung: iPhone 15 128GB (base DỰNG 8.570.000đ).
 
 | Mã | Quy tắc | Cho trước | Khi thực hiện | Phải xảy ra | Không được xảy ra | Kết quả thực tế |
