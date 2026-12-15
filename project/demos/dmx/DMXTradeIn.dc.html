@@ -345,6 +345,14 @@
       <!-- ===== Bước 5 · Hoàn tất — mã yêu cầu (REQ-011 AC4). Không ghi "gọi trong 30 phút": PRD Q8 chưa chốt ===== -->
       <sc-if value="{{ s5 }}" hint-placeholder-val="{{ false }}">
         <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.EmptyState" data-id="ti-done" size="small" illustration="{{ doneIllo }}" title="Yêu cầu của bạn đã được gửi" description="{{ doneDesc }}" hint-size="100%,200px"></x-import>
+        <!-- QC 2026-12-15 (đợt 1 #2): dời lên trên khối Thông tin yêu cầu + nền vàng nhạt để nổi bật (trước: cuối bước Xong, không nền) -->
+        <div data-id="ti-checklist" style="display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:var(--zen-radius-lg);background:var(--color-background-support-yellow-pale)">
+          <span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">Trước khi mang máy đến siêu thị</span>
+          <sc-for list="{{ checklist }}" as="c" hint-placeholder-count="2">
+            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.InlineMessage" theme="default" size="medium" icon="{{ checkIcon }}" style="{{ msgStyle }}" hint-size="100%,20px"><span>{{ c }}</span></x-import>
+          </sc-for>
+          <!-- QC 2026-12-11 (đợt 14 #14): bỏ dòng «Áp dụng pin từ 90%…» ở bước Xong -->
+        </div>
         <div data-id="ti-done-summary" style="display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:var(--zen-radius-lg);background:var(--zen-bg-pale)">
           <!-- QC 2026-12-11 (đợt 10 #5): thông tin yêu cầu của khách — mã phiếu · họ tên · SĐT (mã phiếu trước nằm ở badge dưới EmptyState) -->
           <div data-id="ti-done-request" style="display:flex;flex-direction:column;gap:4px;margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--zen-border-pale)">
@@ -369,13 +377,6 @@
           </div>
           <sc-if value="{{ priced }}" hint-placeholder-val="{{ true }}"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><span style="font-size:14px;line-height:20px;color:var(--zen-fg-light)">Dự kiến cần trả</span><!-- QC 2026-12-11 (đợt 15): đồng bộ nhãn với đợt 14 #9 #10 --><span style="font-size:16px;line-height:24px;font-weight:700;color:var(--color-content-negative-base)">{{ topUp }}</span></div></sc-if>
           <sc-if value="{{ hasStore }}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-direction:column;margin-top:4px;padding-top:8px;border-top:1px solid var(--zen-border-pale)"><span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">{{ storeName }}</span><span style="font-size:12px;line-height:16px;color:var(--zen-fg-light)">{{ storeAddr }}</span></div></sc-if>
-        </div>
-        <div data-id="ti-checklist" style="display:flex;flex-direction:column;gap:8px">
-          <span style="font-size:14px;line-height:20px;font-weight:600;color:var(--zen-fg)">Trước khi mang máy đến siêu thị</span>
-          <sc-for list="{{ checklist }}" as="c" hint-placeholder-count="2">
-            <x-import component-from-global-scope="ZENKaizDesignSystem_fbdf93.InlineMessage" theme="default" size="medium" icon="{{ checkIcon }}" style="{{ msgStyle }}" hint-size="100%,20px"><span>{{ c }}</span></x-import>
-          </sc-for>
-          <!-- QC 2026-12-11 (đợt 14 #14): bỏ dòng «Áp dụng pin từ 90%…» ở bước Xong -->
         </div>
       </sc-if>
     </div>

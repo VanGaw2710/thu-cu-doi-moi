@@ -1,7 +1,7 @@
 // Thu cũ lên đời từ PDP — dữ liệu DỰNG (2026-12-10), theo PRD project/docs/prd-thu-cu-doi-moi.md v0.1 (Draft).
 // Giá thu: mốc "máy đẹp trầy nhẹ" của bảng FPT Shop (research 10/12, project/docs/research-fpt-bang-gia-iphone.csv) lấy làm Loại 1,
 // các bậc khác nhân hệ số DỰNG suy từ chênh lệch CellphoneS (research-gia-iphone13-theo-loai.csv). KHÔNG phải giá Tận Tâm (PRD Q1 chưa chốt).
-// Bậc tình trạng: "Như mới + Loại 1–4" theo Figma v3 — PRD Q3 chưa chốt số bậc / tên bậc.
+// Bậc tình trạng: "Loại 1–5, loại 1 cao nhất" (QC 2026-12-15, trước: "Như mới + Loại 1–4" theo Figma v3) — PRD Q3 chưa ghi chốt.
 // Siêu thị + tồn kho: DỰNG (PRD Q9 chưa có API tồn kho tới màu). Chỉ tham khảo, không giữ hàng (REQ-010).
 
 // Ngành nhận thu (REQ-002): điện thoại + máy tính bảng
@@ -51,12 +51,13 @@ export const MODELS = M.map(([name, cate, caps], i) => ({ id: 'm' + i, name, cat
 export const POPULAR = ['iPhone 16 Pro Max', 'iPhone 15', 'iPhone 13', 'iPhone 17 Pro', 'Samsung Galaxy S25 Ultra', 'Samsung Galaxy S24'];
 
 // Bậc tình trạng — tên + mô tả do Tận Tâm cấu hình (REQ-003). k = hệ số so với Loại 1 (DỰNG)
+// QC 2026-12-15 (đợt 1 #1): 5 bậc «Loại 1–5, loại 1 cao nhất» + mô tả theo ghi chú PO (trước: Như mới + Loại 1–4). Hệ số k vẫn DỰNG
 export const TIERS = [
-  { id: 't0', name: 'Như mới', desc: 'Kích hoạt dưới 90 ngày, đủ hộp, không trầy', k: 1.06 },
-  { id: 't1', name: 'Loại 1', desc: 'Màn đẹp, thân đẹp, hoạt động bình thường', k: 1 },
-  { id: 't2', name: 'Loại 2', desc: 'Màn đẹp, thân trầy xước nhẹ', k: 0.88 },
-  { id: 't3', name: 'Loại 3', desc: 'Màn trầy nhẹ, thân cấn móp nhẹ', k: 0.74 },
-  { id: 't4', name: 'Loại 4', desc: 'Ngoại hình xấu, màn còn hiển thị và cảm ứng', k: 0.3 },
+  { id: 't1', name: 'Loại 1', desc: 'Máy Việt Nam, màn chính hãng. Các chức năng hoạt động tốt. Thân, màn không trầy xước', k: 1 },
+  { id: 't2', name: 'Loại 2', desc: 'Máy Việt Nam, màn chính hãng, không lỗi hiển thị, đầy đủ chức năng, có 1-2 vết trầy ≤1 cm, sờ không gợn', k: 0.88 },
+  { id: 't3', name: 'Loại 3', desc: 'Máy Việt Nam, màn chính hãng, không lỗi hiển thị, đầy đủ chức năng, trầy xước từ 3 vết trở lên hoặc dài > 1cm, sờ có gợn hoặc có cấn móp, tróc sơn, oxy hóa', k: 0.74 },
+  { id: 't4', name: 'Loại 4', desc: 'Máy Việt Nam, màn chính hãng, không lỗi hiển thị, có lỗi chức năng hoặc có nứt mẻ màn, vỡ thân máy, cấn/móp', k: 0.45 },
+  { id: 't5', name: 'Loại 5', desc: 'Máy Việt Nam, máy có lỗi màn hình hoặc màn không chính hãng, ngoại hình xấu, có lỗi chức năng. Bị nứt/vỡ/cấn/móp, ám ảnh, ám màn, đốm mờ, điểm chết, sọc màn,...', k: 0.3 },
 ];
 export const BATTERY_NOTE = 'Áp dụng pin từ 90%. Giá tham khảo, chốt khi kiểm máy tại siêu thị';
 
